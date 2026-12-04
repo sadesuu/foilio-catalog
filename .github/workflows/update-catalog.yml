@@ -33,13 +33,20 @@ jobs:
       - name: Read the Pokémon catalog from TCGdex
         run: python scripts/update_pokemon.py
 
+      # Needs the repository secret POKEWALLET_API_KEY; without it this step does nothing.
+      # Only new or changed sets are asked for, and it stops before the hourly quota runs out.
+      - name: Read the One Piece catalog from PokéWallet
+        env:
+          POKEWALLET_API_KEY: ${{ secrets.POKEWALLET_API_KEY }}
+        run: python scripts/update_onepiece.py
+
       - name: Commit what changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain data)" ]; then
             git add data
-            git commit -m "data: update the Pokémon catalog"
+            git commit -m "data: update the card catalogs"
             git push
           else
             echo "Nothing new: no commit."

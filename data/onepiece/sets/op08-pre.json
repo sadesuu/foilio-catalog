@@ -1,0 +1,609 @@
+{
+ "set": {
+  "id": "OP08 PRE",
+  "name": "Two Legends Pre-Release Cards",
+  "releaseDate": "2024-09-06"
+ },
+ "cards": [
+  {
+   "id": "op_9c775db32380b1f2f9d29f834d9115601addbb41a3399856d9764dff97eee98ece16eb96146a5b0ef220e1555fbdf1d765",
+   "number": "OP08-003",
+   "name": "Twenty Doctors",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Twenty-Doctors-OP08-003"
+  },
+  {
+   "id": "op_dceea26d81dcaac033fc45d72493dba2b1887766d87379dabea411d31e3598cfe7f78bcf6f8b956a9817bdcb28169d118f",
+   "number": "OP08-004",
+   "name": "Kuromarimo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Kuromarimo-OP08-004"
+  },
+  {
+   "id": "op_a064b4ee628e50decd4de5c37ae465974712c5584ef3c7faaa5e999e2b7aab98ee53623d2d3d03bd41bfa1d38742af035a",
+   "number": "OP08-005",
+   "name": "Chess",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Chess-OP08-005"
+  },
+  {
+   "id": "op_e17786a9da95ffa16968a759adb297ac2fc1181a6824157fb7bb5a4e5bfebe9369b7f6e82ebb150f01969e2e92b39ca353",
+   "number": "OP08-006",
+   "name": "Chessmarimo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Chessmarimo-OP08-006"
+  },
+  {
+   "id": "op_caceadeca6004da0ce56507dfa4a888617a9b8d33d63d28084218064d23382af9d8610a166eb76604b2ce8db04b55f866b",
+   "number": "OP08-009",
+   "name": "Maria Onion Bear",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Maria-Onion-Bear-OP08-009"
+  },
+  {
+   "id": "op_6ffcc1a44742a9d80f2e1b1b8cf8d9cd6c859fe18f727bd9b659dd195eec96db241896ed6f1010a451cfc18f035af9019f",
+   "number": "OP08-010",
+   "name": "Hiking Bear",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Hiking-Bear-OP08-010"
+  },
+  {
+   "id": "op_ef9126f5dad1d57645ee1014047a0ee31a0779a9b815118139e6704d960f0aeecdc8d319ccfe071cb66c1bc3f6242b9c4d",
+   "number": "OP08-011",
+   "name": "Musshuru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Musshuru-OP08-011"
+  },
+  {
+   "id": "op_5ddee51aa3d5f863afc008ba974a54ebf61f6d407c903a9dba57e7a9851abd404a686bff25ac8a3503124e3dccf806cd54",
+   "number": "OP08-012",
+   "name": "Lapins",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Lapins-OP08-012"
+  },
+  {
+   "id": "op_d2d7139fa297e3a8db390d55eb43ea5d21f48259aafe786c4c1b497d6eb561401c1032bf5fdef9239b50be335b5c5bc14f",
+   "number": "OP08-013",
+   "name": "Robson",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Robson-OP08-013"
+  },
+  {
+   "id": "op_b47c523adb59482f2574da76a051a51996049bf782ebd6d40cb72f6316fa39784edb4e389b6a2ea29761cc537a386f169b",
+   "number": "OP08-017",
+   "name": "I'd Never Shoot You!!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Id-Never-Shoot-You-OP08-017"
+  },
+  {
+   "id": "op_4fc3bf66fab0c8c57ab021a88794d3607b044ac701007cedd3d04e325f2ea22e9447db115f5b8b7f9d969ea0b75397872e",
+   "number": "OP08-019",
+   "name": "Munch-Munch Mutation",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Munch-Munch-Mutation-OP08-019"
+  },
+  {
+   "id": "op_4b5404a6081eb7e6d37a73a8b94c3ac1deb8ee79ccbbfd28cae940808638318e1d62c38be971d839840e0e38b218344c5c",
+   "number": "OP08-020",
+   "name": "Drum Kingdom",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Drum-Kingdom-OP08-020"
+  },
+  {
+   "id": "op_0681b45ec5552fc4625afc566b774f2100a15b8737fa7f523f4dacc7f67f4a5bd61a15a2e8695df41ea3dac264cb4e512c",
+   "number": "OP08-022",
+   "name": "Inuarashi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Inuarashi-OP08-022"
+  },
+  {
+   "id": "op_a48efdcd733c86c0a527c9ca500610989ba99dc1d1a14c011e869fdd7c82a0075e136eec5fd3a24378a7760cfbc589cb41",
+   "number": "OP08-024",
+   "name": "Concelot",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Concelot-OP08-024"
+  },
+  {
+   "id": "op_8190ed8316f86bf727e8aea134ffc6d02744d1e3cb4d5cd047b99b6fda577fe9a0c50f57bd267edf386265e32c42a7edb7",
+   "number": "OP08-025",
+   "name": "Shishilian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Shishilian-OP08-025"
+  },
+  {
+   "id": "op_3d4875d12a9559f7a254278930eea5d5761b7689f88e0ffbb135253fcc7e5c89c210516423916b39df40e9bb707f1726e9",
+   "number": "OP08-026",
+   "name": "Giovanni",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Giovanni-OP08-026"
+  },
+  {
+   "id": "op_dde87df52bdd06001e225d18ef64dd52b671cf165012fc6215450307ca8f1131a6462fe2d95e55ee2aded505f86bbdac66",
+   "number": "OP08-027",
+   "name": "Tristan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Tristan-OP08-027"
+  },
+  {
+   "id": "op_4b5b77974402ae277ef77ccc9ee911c5a1e2e3caf540e8c7463ff475ba9ef5d912501d428e9918b2f9541a050b3fdd93ca",
+   "number": "OP08-028",
+   "name": "Nekomamushi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Nekomamushi-OP08-028"
+  },
+  {
+   "id": "op_7ed2f1c2a3c758ebff67443cc3c289365ad358b3194639fd06714bb64bb1f36f936e55716bc71799cab03dbf526f460145",
+   "number": "OP08-029",
+   "name": "Pekoms",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Pekoms-OP08-029"
+  },
+  {
+   "id": "op_575e3e737abcd5fdf049811e32fa23d6134dfbd5fbf1b729f164142ba29b5dd0e73bfd60af57d4dbf3425bbb7f0973ba53",
+   "number": "OP08-031",
+   "name": "Miyagi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Miyagi-OP08-031"
+  },
+  {
+   "id": "op_6de3e51203f0cb92ccd3ec6b7bde75d7bd110ea5be906d8fafbb864328959b007b301aff4a187c933fd52161d746637086",
+   "number": "OP08-032",
+   "name": "Milky",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Milky-OP08-032"
+  },
+  {
+   "id": "op_f66e35dad03f51a8eb19b88a82361c77fd6543f5604c2b24af76252e9ea4b674d8afa81e6e6616896db1da3f484c13b596",
+   "number": "OP08-033",
+   "name": "Roddy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Roddy-OP08-033"
+  },
+  {
+   "id": "op_affe4b232d39e7bdfddd3bafba27267f163ce422e154c5ea14fded3660052db0e279e7ee69c431fdf5a5990a26f666b19e",
+   "number": "OP08-035",
+   "name": "BB",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/BB-OP08-035"
+  },
+  {
+   "id": "op_595117cfc3bc5a7ffd00755bad5d1f35ecc9623596cf384de70b4df4eacbd23ab2ebb90451dac781488bb17d8bbec68196",
+   "number": "OP08-037",
+   "name": "Garchu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Garchu-OP08-037"
+  },
+  {
+   "id": "op_f256324fbca6bec96c1fc43cc8754fe64ab06f493cc1ef5615b6fb8ec056b0b3693751900086216eef800fa2485a255204",
+   "number": "OP08-038",
+   "name": "We Would Never Sell a Comrade to an Enemy!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/We-Would-Never-Sell-a-Comrade-to-an-Enemy-OP08-038"
+  },
+  {
+   "id": "op_5d9bdf8261e80e2321df86da7561eced9352c00303800c4a4c87dca4e371ce0c7d0061ed02c4508bbcd7d9420cb4dc9323",
+   "number": "OP08-040",
+   "name": "Atmos",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Atmos-OP08-040"
+  },
+  {
+   "id": "op_db0f1fa143f42fac566bf00c814e9503d5cd354f168885b48920f7fecfdbbdd9774ae98a8abbed0b3edd78a7cbb950b87f",
+   "number": "OP08-041",
+   "name": "Aphelandra",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Aphelandra-OP08-041"
+  },
+  {
+   "id": "op_74675286aee13d9306fbdd3e86b5eb8f10e5150de12b286bd63aaaf96bcf67e33e827b22edae5cca1abd235b787a8d51cd",
+   "number": "OP08-042",
+   "name": "Edward Weevil",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Edward-Weevil-OP08-042"
+  },
+  {
+   "id": "op_82cc8ed984105915b913388adad1216f8afe45d19a1943172e4584dfdbee0716f4837a5d492613d3c25ff20a3f12077140",
+   "number": "OP08-044",
+   "name": "Kingdew",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Kingdew-OP08-044"
+  },
+  {
+   "id": "op_9fdc3b217471acf5e1846058055f7bf046978339e8af5d064edbbc668c862272628a07ca1b91d302219158555182b3e0d6",
+   "number": "OP08-045",
+   "name": "Thatch",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Thatch-OP08-045"
+  },
+  {
+   "id": "op_331556934707482e49a94f0632cee459328dd85185de79b2a221d8ebe030483b7d6278b9b9aab6b646901f43167f1a21d3",
+   "number": "OP08-048",
+   "name": "Sweetpea",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Sweetpea-OP08-048"
+  },
+  {
+   "id": "op_3b20abbccc79cc771f163e71523c4c8aa632ea391239f6ce61d832e233358e1389febdae480ec0eb622ebab78d04f8f27e",
+   "number": "OP08-049",
+   "name": "Speed Jil",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Speed-Jil-OP08-049"
+  },
+  {
+   "id": "op_92e509265e8cfd5c491e4d12d3cae187f826cd6dcbb114323c320107cccb8178b21bc48c25356a5ed0e360670712cc15da",
+   "number": "OP08-050",
+   "name": "Namule",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Namule-OP08-050"
+  },
+  {
+   "id": "op_c7c6f8b72a86da78fd78e5e668aa3cd89675f5f5a18882599cd262f5367e20e264c2741578f8401bef5705200ad753f83c",
+   "number": "OP08-051",
+   "name": "Buckin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Buckin-OP08-051"
+  },
+  {
+   "id": "op_30f59844b24f339b3d2758eef0f5042adb5ff09b7bdbd6cf5cad9e601560094d073e5deae59094d4044596e866271571cf",
+   "number": "OP08-054",
+   "name": "You Can't Take Our King This Early in the Game.",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/You-Cant-Take-Our-King-This-Early-in-the-Game-OP08-054"
+  },
+  {
+   "id": "op_0c9df93f75d26d777281a1f2b5751fd8f7c9bc469c37a7143ca6f260fa6bef6179697ed101c190257239ad4d84e3b51f20",
+   "number": "OP08-055",
+   "name": "Phoenix Brand",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Phoenix-Brand-OP08-055"
+  },
+  {
+   "id": "op_8f3cb87273e5563e20fad3fe480371e946da8639b38fddecca462b4be7a3779a5e81c90afcbdb84da422fe51679237851a",
+   "number": "OP08-056",
+   "name": "Moby Dick",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Moby-Dick-OP08-056"
+  },
+  {
+   "id": "op_ce56c05dfd6a3787c9bbd42b0e33b7944b38cf8e30b0b58ee72650161d9eff5235fdee2088192ba0be458c1d38bc6329e4",
+   "number": "OP08-059",
+   "name": "Alber",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Alber-OP08-059"
+  },
+  {
+   "id": "op_04f78a5967505cb22f75a3bd012f42755920b1cdb898697ba92ce4bae95844357df83cea680bd8b7b4853aeac385dddf2b",
+   "number": "OP08-061",
+   "name": "Charlotte Oven",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Charlotte-Oven-OP08-061"
+  },
+  {
+   "id": "op_02d605cdc44c8d6ddaead2940a010480bd01f463cd035801e012a63890bf36950f3467f668421b7e8cc8147db548706ebd",
+   "number": "OP08-062",
+   "name": "Charlotte Katakuri (062)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Charlotte-Katakuri-OP08-062"
+  },
+  {
+   "id": "op_d5fca22007e55d75d829152fe032cb286ead4fa7a5355528b8007bfd5ed747547953df4219ad41e72cb62c64a8c22e709a",
+   "number": "OP08-064",
+   "name": "Charlotte Cracker",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Charlotte-Cracker-OP08-064"
+  },
+  {
+   "id": "op_88713f84676a0984512c05c36227671011a9bab79e01a0614030202dc83a05d2dabce0325f385b997dbeb37f599fb61ac3",
+   "number": "OP08-065",
+   "name": "Charlotte Smoothie",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Charlotte-Smoothie-OP08-065"
+  },
+  {
+   "id": "op_6483190eb146346ab3d140dd248477a327484c1220085a04cbd2df519944323fcec2a7a0564f08b013cf8e7abb43371b4d",
+   "number": "OP08-066",
+   "name": "Charlotte Brulee",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Charlotte-Brulee-OP08-066"
+  },
+  {
+   "id": "op_7187c1ad14a58f01f413d2bcf026619031a2f4baee8220f7a80ebeefcc0b0f5f0d2aff619e828dd73fbbea2db4878a934e",
+   "number": "OP08-068",
+   "name": "Charlotte Perospero",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Charlotte-Perospero-OP08-068"
+  },
+  {
+   "id": "op_8490b9c3d82b6469b22e7f53b33b8838ddd3f55a9623862c8110ed2e63ee876b02645a5b2e55ce65cc80d21daeb2485c5b",
+   "number": "OP08-070",
+   "name": "Baron Tamago",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Baron-Tamago-OP08-070"
+  },
+  {
+   "id": "op_4ff8efeaf0a2c16ed9f99854a25f4e36b657a6424aca54591861133d73ae34e8b928a84936ead8c7e56a3e529becab7aae",
+   "number": "OP08-071",
+   "name": "Count Niwatori",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Count-Niwatori-OP08-071"
+  },
+  {
+   "id": "op_7d7428f0e8c8197393ee5cf0dbd5f003f3a2349c636c72de26370ac50ef007ba8ad30606ce3644f8af8e1b77f9ddcc3d31",
+   "number": "OP08-072",
+   "name": "Biscuit Warrior",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Biscuit-Warrior-OP08-072"
+  },
+  {
+   "id": "op_5cb83badc55fd97c4d5ae3b6145a46089257cdd5f6ed78262bef9bd1b7447b725e271a964ec38600f296a2bf0924bc83a4",
+   "number": "OP08-073",
+   "name": "Viscount Hiyoko",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Viscount-Hiyoko-OP08-073"
+  },
+  {
+   "id": "op_ed44655feefc59b94d284a9e2d82277d038f18b7803483ffbf9a557df2bb5c52d07ed979e783b9c7e47351ab0e10cd8c9e",
+   "number": "OP08-075",
+   "name": "Candy Maiden",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Candy-Maiden-OP08-075"
+  },
+  {
+   "id": "op_478c802058cc3763a0ed1ec1c63b1e6cece83714d282118a4b852ca2f4484306fd735e764668eccd4f7dadc0236fbf90e4",
+   "number": "OP08-076",
+   "name": "It's to Die For",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Its-to-Die-For-OP08-076"
+  },
+  {
+   "id": "op_fed9a4adaacf961f7ab42c4725019c36ae0970672c506f3adb9c0eebd8f674e979cbef0c84f971c375f09bf607aac8ca93",
+   "number": "OP08-078",
+   "name": "Ulti",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Ulti-OP08-078"
+  },
+  {
+   "id": "op_ba6d80de421adc94018f5dca8db6e3c2f141e6b9363104e3b0f8204834f0802ee8ab7749725cea94e67f0a102863f22a67",
+   "number": "OP08-081",
+   "name": "Guernica",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Guernica-OP08-081"
+  },
+  {
+   "id": "op_c9dea3d7f205c92984330ea186a325911d081c60581c1c7abfe1c7110a194d00003a54a8ea0175cd8af5a321a525b5d011",
+   "number": "OP08-083",
+   "name": "Sheepshead",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Sheepshead-OP08-083"
+  },
+  {
+   "id": "op_cabcf795dfed9160a00453e34dba18bc4afb68384a54561fcd514f23ed1e01d308bf2e74f2aae1b35f56e6f581ad7782f0",
+   "number": "OP08-085",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Jinbe-OP08-085"
+  },
+  {
+   "id": "op_225384c449b3860b9e12a87133e8a38f3304c8c52077c1f4090cb11372665aedd551bf9cf9e7d4ff2a08fc926d35d2b58c",
+   "number": "OP08-086",
+   "name": "Ginrummy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Ginrummy-OP08-086"
+  },
+  {
+   "id": "op_7b7c5569b3381f60806b744c31760508f7e5e9d3ea15ed470008a54dc22bbd29c10e020a1c0b232dc8b523eb3327f17807",
+   "number": "OP08-087",
+   "name": "Scratchmen Apoo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Scratchmen-Apoo-OP08-087"
+  },
+  {
+   "id": "op_1980194d0fe3ebafa1924078dcaa0f1050ed974726f241e0eb3f73fb560fef2d0a371cc5523b9ff193c0fd73b3d0fde00f",
+   "number": "OP08-088",
+   "name": "Duval",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Duval-OP08-088"
+  },
+  {
+   "id": "op_859b231c81f90f490642404f1b808b2d3aabd8ba86198257014b5ba0ca1a93a6c3a83b9854c86f7a3176484031b80df28e",
+   "number": "OP08-089",
+   "name": "Basil Hawkins",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Basil-Hawkins-OP08-089"
+  },
+  {
+   "id": "op_53c9bc1f3b10720e4531f81347596b215eb55d08875506d891621b49928a3262c4ecf83b1d4a0c8e347d93b8cae40bf3f7",
+   "number": "OP08-090",
+   "name": "Hamlet",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Hamlet-OP08-090"
+  },
+  {
+   "id": "op_6e4c7083b1ae552ea51f0c4933b888583147f0066d66561f789e473208d4c5c3418b2d79ed4b91abe1501e1e713982da51",
+   "number": "OP08-093",
+   "name": "X.Drake",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/XDrake-OP08-093"
+  },
+  {
+   "id": "op_2f55745843ffbad29d9c2cf1142a07555e867027db5a4142bb34c5bb54b2f4cff76ee7cd9fbc94609d9499ea07b43016db",
+   "number": "OP08-095",
+   "name": "Iron Body Fang Flash",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Iron-Body-Fang-Flash-OP08-095"
+  },
+  {
+   "id": "op_0a286ddcc41f4d796b195943d372018ccd880333987cd052fe0de9ff088b7d0a5675c0b7cd14eab828cb274ca9f2fdeb72",
+   "number": "OP08-096",
+   "name": "People's Dreams Don't Ever End!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Peoples-Dreams-Dont-Ever-End-OP08-096"
+  },
+  {
+   "id": "op_85505b61e080138b5c2e612fd9d10a6e8b86de8e0f222c72930fbd389c8713545554a667a2ece6e6d3bbbb852463a9fec6",
+   "number": "OP08-097",
+   "name": "Heliceratops",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Heliceratops-OP08-097"
+  },
+  {
+   "id": "op_f12448d0de605c8c85c69b0b5397dd948a27b7236a0ecd7c440a56152a7890f779f573e43cece7381267397611ad3ccb63",
+   "number": "OP08-099",
+   "name": "Kalgara (099)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Kalgara-OP08-099"
+  },
+  {
+   "id": "op_47c8f3aa9096b055a147b910a5c3be83bf1bfeeb33251434de8e26537956eb80f455059c845c8e8d3703a102a62914f261",
+   "number": "OP08-100",
+   "name": "South Bird",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/South-Bird-OP08-100"
+  },
+  {
+   "id": "op_e905e6c0519478e88910db0ebda1593a950d3c4c07bd424d3da402e4d8c095b06039c1f2f4a653b13727adb6232fa069e3",
+   "number": "OP08-101",
+   "name": "Charlotte Angel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Charlotte-Angel-OP08-101"
+  },
+  {
+   "id": "op_3c738994a423d9543cc8368358ca737f1c5dae333d65d739223f9444ff1e8bb814f69da449dad6a36585269509ac951d2b",
+   "number": "OP08-102",
+   "name": "Charlotte Opera",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Charlotte-Opera-OP08-102"
+  },
+  {
+   "id": "op_60012ca9456bf9d636fed9b89654915d6e6a9f3d97d491cc4e7516b66c5c135cd16fcc7e56e38d7e09a26a3c168217829e",
+   "number": "OP08-103",
+   "name": "Charlotte Custard",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Charlotte-Custard-OP08-103"
+  },
+  {
+   "id": "op_4b4cd5852baf57bfdb9a13d6edbe8d386581898621c09ace41b1889824416a3f7550b0b96b6c427880017b285d593e77d0",
+   "number": "OP08-104",
+   "name": "Charlotte Poire",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Charlotte-Poire-OP08-104"
+  },
+  {
+   "id": "op_32948cde1ca6831e7baf3e33212d0e41f4c3863e71c611562d267cb48b73ef2f509cee036f8805a88d7b3f241d9a511888",
+   "number": "OP08-107",
+   "name": "Nitro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Nitro-OP08-107"
+  },
+  {
+   "id": "op_05633e269f463f23e1561b19ae6654a971dbf4e5b547e9c770081a5633c10c5faa0365716e3bb74adcd254ef4632a9fbde",
+   "number": "OP08-108",
+   "name": "Mont Blanc Cricket",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Mont-Blanc-Cricket-OP08-108"
+  },
+  {
+   "id": "op_43fb4f0da7bf6b0743dda6c9a7c1ca59bee1a3be5a9e289e432106776e6f476fa8fdc196bb1bb64db578e5ebe22ebe717a",
+   "number": "OP08-111",
+   "name": "S-Shark",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/S-Shark-OP08-111"
+  },
+  {
+   "id": "op_22fa75a9c67bf4eadd5a39ea19551f724af3217b2e61f68463348452f10504247fad8985ab02673a7b015eff47c226bd91",
+   "number": "OP08-113",
+   "name": "S-Bear",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/S-Bear-OP08-113"
+  },
+  {
+   "id": "op_74468f106005fb17e7ad53355a6a9aa05004d789cd227e74b05920d30efd74938500315dc1bf41e5a5dfce94217405e22d",
+   "number": "OP08-116",
+   "name": "Burn Bazooka",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Burn-Bazooka-OP08-116"
+  },
+  {
+   "id": "op_9d6cda343aae3bdfd86ca85680ad44a483cb3482ee48d530c7d106337b9bb11e9d42ffcf70306ca691491d8a4f4ec2bec1",
+   "number": "OP08-117",
+   "name": "Burn Blade",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Two-Legends/Burn-Blade-OP08-117"
+  }
+ ]
+}

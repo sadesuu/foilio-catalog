@@ -1,0 +1,153 @@
+{
+ "set": {
+  "id": "ST-04",
+  "name": "Starter Deck 4: Animal Kingdom Pirates",
+  "releaseDate": "2022-12-02"
+ },
+ "cards": [
+  {
+   "id": "op_1c88b7d551bea574872f230e25b1f2131d78699fb8158653d2461af694d502935ff9acc3b2d6f103c2ec4135dfc1bb89",
+   "number": "ST04-001",
+   "name": "Kaido (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Kaido-ST04-001-V1"
+  },
+  {
+   "id": "op_d24d454d69f152bd4add9b7f881a23f78abc5fb9bc0386b3d4bf381a54c681750bcce28e4011bed697f7ffcd6affaa5f",
+   "number": "ST04-002",
+   "name": "Ulti",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Ulti-ST04-002-V1"
+  },
+  {
+   "id": "op_b529751282d38657c8f8252d7f83da58f3e9aed2225e09b755276021ccf877ef28dabbf9808e4ff9a0b62ecad1634218a740492fb304c0",
+   "number": "ST04-003",
+   "name": "Kaido (003)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Kaido-ST04-003-V1"
+  },
+  {
+   "id": "op_c8c7f0819bfe2d353afb7fb19909d9a18e3e4bfeeff037d94cc19b2e4862f7dd5717583130466f6c9aa2fc3dd35ce262",
+   "number": "ST04-003",
+   "name": "Kaido (003)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Kaido-ST04-003-V1"
+  },
+  {
+   "id": "op_cea60196c2f1dcadfd7380b2b0acca1d6fb27d0dcf093ce383dacfe9903db007f7a86b4875624b58c3066418248158b8",
+   "number": "ST04-004",
+   "name": "King",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/King-ST04-004-V1"
+  },
+  {
+   "id": "op_a573a8dc52d3cda2f8100eabcf0940a385e9846ef958d30feb37039669bfe17a123e4268ead30ec56ff7d142a3b9a17c",
+   "number": "ST04-005",
+   "name": "Queen",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Queen-ST04-005-V1"
+  },
+  {
+   "id": "op_9ecd392690e4c146a49938f318c7b0210c11cadf57b25fd1d740064094a32d461927762c6bd76a6f586a777120072f0f",
+   "number": "ST04-006",
+   "name": "Sasaki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Sasaki-ST04-006-V1"
+  },
+  {
+   "id": "op_d804754627717ad61b08dabaaeab4e92acccb70a3f2538d9400dc247ba040fbfd658b7bf10b223c515013b45f081fec0",
+   "number": "ST04-007",
+   "name": "Sheepshead",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Sheepshead-ST04-007-V1"
+  },
+  {
+   "id": "op_e322fa0e6e8e320b9489bfd34ab7f45f205954c74fdfb27a34e25ff4e71c11c777355801a25096223e82155084148922",
+   "number": "ST04-008",
+   "name": "Jack",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Jack-ST04-008-V1"
+  },
+  {
+   "id": "op_c1259fe8689740e1a6bbaaccee1719d0cf8002d2c402d4272246a234d805f5cfdea0a5187c33f48295e86cb359bf5016",
+   "number": "ST04-009",
+   "name": "Ginrummy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Ginrummy-ST04-009-V1"
+  },
+  {
+   "id": "op_82427e4aa5df7eef94f67bc4129d30b8e40a8865dce98f448a2e2a364fd00b5a3e8c31d896dd1c044e73eac7a8b2193a",
+   "number": "ST04-010",
+   "name": "Who's.Who",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/WhosWho-ST04-010-V1"
+  },
+  {
+   "id": "op_dd4c049df49ee0794afd2da0e2b03ed0602835297e915a6b4fcf9125d20293e2a080148b21d760f04fd2cbf8f6a796eb",
+   "number": "ST04-011",
+   "name": "Black Maria",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Black-Maria-ST04-011-V1"
+  },
+  {
+   "id": "op_8de94ad04feed65956f485bd79d108a08781dee912d7d51485cd9a3c50a360257dd95432d36c6168da43463ebd5b1cba",
+   "number": "ST04-012",
+   "name": "Page One",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Page-One-ST04-012-V1"
+  },
+  {
+   "id": "op_86ffeeed5f0eb4fb46d51f5690beff2e47d6e8e8da42f444413e8b84492590fad61abca3e1c448259e96c46c41941cfa",
+   "number": "ST04-013",
+   "name": "X.Drake",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/XDrake-ST04-013-V1"
+  },
+  {
+   "id": "op_486872f770a73d3055676f72624a857bb3f608069fe20b131d23d1ce73ee1a518fab3d4661940072e384b6ca181ef3a7",
+   "number": "ST04-014",
+   "name": "Lead Performer \"Disaster\"",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Lead-Performer-Disaster-ST04-014-V1"
+  },
+  {
+   "id": "op_f2d32b149b04660cb851da04a44f6dd9bd2b6fb1de139315be3d14efd7d1612f2e2c0f8cac739d7d7d64eb05f8d8cc47",
+   "number": "ST04-015",
+   "name": "Brachio Bomber",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Brachio-Bomber-ST04-015-V1"
+  },
+  {
+   "id": "op_6a2618337709575eca20293d07afe3840a4023b8f148165c3164aad47b1f1cdd410db1877be2092c75851eeb953f9e8c",
+   "number": "ST04-016",
+   "name": "Blast Breath",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Blast-Breath-ST04-016-V1"
+  },
+  {
+   "id": "op_f28ef281df4053e30bfb5e42ecab0aef8948dad5c967d4805f0d89232fbf11946cdc4bd65ddc288e5e0e164741343e68",
+   "number": "ST04-017",
+   "name": "Onigashima Island",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Animal-Kingdom-Pirates/Onigashima-Island-ST04-017-V1"
+  }
+ ]
+}

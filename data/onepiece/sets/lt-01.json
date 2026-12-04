@@ -1,0 +1,412 @@
+{
+ "set": {
+  "id": "LT-01",
+  "name": "Learn Together Deck Set",
+  "releaseDate": "2025-10-03"
+ },
+ "cards": [
+  {
+   "id": "op_010e857cef0bd7b35fcbc06b6f0164fb1cdbbc4c7efdc863799261068ce03702822fb15a355697819e5beb9950455b1f41",
+   "number": "EB01-003",
+   "name": "Kid & Killer - EB01-003",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Kid-Killer-EB01-003"
+  },
+  {
+   "id": "op_368c74168acc859943c1d462bd7ce8546d5cedf7c976804c7997fa27aedb4d6c2a5d7e7344e0b3118158f079fc76252189",
+   "number": "EB01-012",
+   "name": "Cavendish (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Cavendish-EB01-012"
+  },
+  {
+   "id": "op_bdfbf777848a62470bb182fd5dbf142ff029f4341c3f760cb9df30130f0d303da168efbe4c21437229d29b6b706a5812ce",
+   "number": "EB02-019",
+   "name": "Roronoa Zoro - EB02-019 (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Roronoa-Zoro-EB02-019"
+  },
+  {
+   "id": "op_4fa6902d31c18652a08784663fb099b45a91d9fb11fcdfc729e3963604ad8107495d62718f6d769dd5dfba88fd2d9bf34f",
+   "number": "EB02-022",
+   "name": "Usopp - EB02-022 (Nami Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Usopp-EB02-022"
+  },
+  {
+   "id": "op_e5278332d25900c61375e06f14cd25e3ad573979f06be538ac1227c59c2248e6d4ad63fbc9770d9fa217d513589434c46e",
+   "number": "OP01-016",
+   "name": "Nami - OP01-016 (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Nami-OP01-016"
+  },
+  {
+   "id": "op_0739918533b69bbfe78b94e3cee984b9920d72196b60fecc8c3fc8c3ee9311df4662a20de8032bf8e5796b524112146670",
+   "number": "OP06-018",
+   "name": "Gum-Gum King Kong Gatling (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Gum-Gum-King-Kong-Gatling-OP06-018"
+  },
+  {
+   "id": "op_ff644bdd79a82b68d9fb78f8377ae7f95ea138fb6053f8d35fc131aab9879b2c87534ece4f048c82c589423ee97ddbb725",
+   "number": "OP06-023",
+   "name": "Arlong - OP06-023",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Arlong-OP06-023"
+  },
+  {
+   "id": "op_b058b6324f614c5e73ae2ff7c342c242e8a6a1ff1e35ffe74c0f807cde97142f882d76b452883c3f6b1f62af33a6d0f514",
+   "number": "OP06-036",
+   "name": "Ryuma (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Ryuma-OP06-036"
+  },
+  {
+   "id": "op_f6e6097db45fa2d19071e242b15ae5d13cbed3a656e1b6728a306d43521f62b381bd7a83029d15f23abae9da28f76f1e08",
+   "number": "OP06-038",
+   "name": "The Billion-fold World Trichiliocosm (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/The-Billion-fold-World-Trichiliocosm-OP06-038"
+  },
+  {
+   "id": "op_9780985aca1cac77de262d58658e22ad73af7fbeeb8145280e029a3cf07a5c54802a874f71285da9f8ba65c0f76911d9ce",
+   "number": "OP07-015",
+   "name": "Monkey.D.Dragon - OP07-015",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/MonkeyDDragon-OP07-015"
+  },
+  {
+   "id": "op_9abf407c5098c0c3788ac920d9dfc738ac55b6407ce5ff8e0266e6093d7b45ed958be8664cc8d1ca466dc56c4521d46710",
+   "number": "OP07-044",
+   "name": "Dracule Mihawk - OP07-044",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_73db77b871b484b0b80a711211d44ea9e78df04d8effa8271e6f5051b5fa3617c10e68e5f7651be6432614c488856502c5",
+   "number": "OP08-028",
+   "name": "Nekomamushi - OP08-028",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_273eeb6176c526ff3bc7bb2111f586f4989d7f4a00dc3a9126cf63d4b3216ff7f3b41e84d7c6f5bad66c1e8743c06ff0a0",
+   "number": "OP09-005",
+   "name": "Silvers Rayleigh (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Silvers-Rayleigh-OP09-005"
+  },
+  {
+   "id": "op_3dc679869ca9572ef0ada45956361dd1d31140f66eb8afc8543848c80964d8456e66c16e1bea1d1be8ac331e6fa8de2700",
+   "number": "OP09-107",
+   "name": "Nico Robin - OP09-107 (Nami Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Nico-Robin-OP09-107"
+  },
+  {
+   "id": "op_658afc1b4a1ab9a86132e72fa527645a5abdfe9ade8c761394763a97659573b7c6862dcdeac4e1a1dffa052b0f0632cf11",
+   "number": "OP10-011",
+   "name": "Tony Tony.Chopper - OP10-011 (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Tony-TonyChopper-OP10-011"
+  },
+  {
+   "id": "op_9a28c292e7231c31951197601567aca29b4cefb63f3e7f623c057f9232ef4745e1988c497cb1db034742ce1400d5dff50c",
+   "number": "OP10-013",
+   "name": "Nami - OP10-013 (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Nami-OP10-013"
+  },
+  {
+   "id": "op_46c1ec9c556be007ae9e1e26762e00857160de0a32e5cd549d3e13706618748e5709f9f0254b8638d9c74f0967622bff2f",
+   "number": "OP10-019",
+   "name": "Divine Departure (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Divine-Departure-OP10-019"
+  },
+  {
+   "id": "op_1f3cb906bce6320eb9efdc7730d1aa9d0552294a979dae2a6e3d6bc2b5f7efda7096412e7f06a20b3b4cdac78c68b40939",
+   "number": "OP10-020",
+   "name": "Gum-Gum UFO - OP10-020",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Gum-Gum-UFO-OP10-020"
+  },
+  {
+   "id": "op_4e3f481ebce718ed9e2a4ecd3fe6d70f8cbb76b548230c4fae0b1ea6daa5530b37be42cd4ace0ed8a7cd09a0322bf9a080",
+   "number": "OP10-030",
+   "name": "Smoker (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Smoker-OP10-030"
+  },
+  {
+   "id": "op_9162233585014c0aeca06c9220bec81c7b5cb99a5dea2680934c1e75950ff87ebfc68c1de59338cfed8cf5eb30da880d02",
+   "number": "OP11-003",
+   "name": "Usopp - OP11-003 (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Usopp-OP11-003"
+  },
+  {
+   "id": "op_0da76d772a9bd708d06a68a170378a7ac3f8b6139a69f5ec557007ca5c96c291bf6e8639330ee3fde8816ec75a29adb9f8",
+   "number": "OP11-016",
+   "name": "Roronoa Zoro - OP11-016 (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Roronoa-Zoro-OP11-016"
+  },
+  {
+   "id": "op_8b338f19ae53f3665c1665ffdf2244bdee9044aaff3abec20c86e14b133ef1ad252258b986027808e5a70d01c3da6243b8",
+   "number": "OP11-041",
+   "name": "Nami - OP11-041 (Nami Deck)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Nami-OP11-041"
+  },
+  {
+   "id": "op_6e7bcadd936d0eff39fbc574421bfe6c19cadaa521d98da4dc03beaf2e971ee886be0e3d02e5cc0b7aa29d190d79c25308",
+   "number": "OP11-048",
+   "name": "Capone\"Gang\"Bege (Nami Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/CaponeGangBege-OP11-048"
+  },
+  {
+   "id": "op_8b9026ab861f322c7f2b71562d1e6900a27ebd3e1f4e1ff3656aaf36bf7a04aeeedbdc0d741c84dfce00ad2df77c17a905",
+   "number": "OP11-051",
+   "name": "Sanji - OP11-051 (Nami Deck)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Sanji-OP11-051"
+  },
+  {
+   "id": "op_884c1f9de399cdb5f79a7db18c909787bec7c9cadd41cc696e6ab1955f0a7b3e44afbbb43f85a59e770841873104ed2ce0",
+   "number": "OP11-054",
+   "name": "Nami - OP11-054",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Nami-OP11-054"
+  },
+  {
+   "id": "op_cd15e233a8fed8328c1d2c23daf417dc0e97d3c3f1eb78aa231a592077238a360f615f934e11253b4df6220b0b535f3bb7",
+   "number": "OP11-056",
+   "name": "Brook (Nami Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Brook-OP11-056"
+  },
+  {
+   "id": "op_052bae44cd3e59d9217d883c37114994a6f80dc7f271b01e1b46db9701fd5985ae7b2f9944045e313da3a1d7099682a916",
+   "number": "OP11-060",
+   "name": "Let's Crash This Wedding!!! (Nami Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Lets-Crash-This-Wedding-OP11-060"
+  },
+  {
+   "id": "op_5eab53ba64027ee8f7f0d2a517821705cbb2e29ffd8f7418e8bddbb1a323bc67d3382952b65c1ae95becfebcbef2ffd538",
+   "number": "OP11-114",
+   "name": "Gum-Gum Fire-Fist Pistol Red Hawk (Nami Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Gum-Gum-Fire-Fist-Pistol-Red-Hawk-OP11-114"
+  },
+  {
+   "id": "op_437327e5645229feb472793c551ec1e2478a679b15755e7f44deadb8040055984ad72aaa48e85a9accd64861a4874f3aaf",
+   "number": "OP11-118",
+   "name": "Monkey.D.Luffy - OP11-118 (Nami Deck)",
+   "subType": "Normal",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/MonkeyDLuffy-OP11-118"
+  },
+  {
+   "id": "op_d47d638b8a4344cb3b808434647cd7b13d5df322c575b8963213a2d8b4964bd7848017e0dc7d58768dc2fca41ae5690b21",
+   "number": "OP12-020",
+   "name": "Roronoa Zoro - OP12-020 (Zoro Deck)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Roronoa-Zoro-OP12-020"
+  },
+  {
+   "id": "op_a0fbd49bd4d8797db7abdce4ca12ea8219e0135b0942ed9bd998be57fe26f77ee965a6042f92b5056823282ad0553d43af",
+   "number": "OP12-023",
+   "name": "Kawamatsu (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Kawamatsu-OP12-023"
+  },
+  {
+   "id": "op_3a6d8bd4ecb8ddcc6677e65e0489deae3a5d26a71f6b5723f3650928a6ff7153e561529867eec8a912744cb56743ef168d",
+   "number": "OP12-025",
+   "name": "Kin'emon (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Kinemon-OP12-025"
+  },
+  {
+   "id": "op_f2865ac9b93b6ab71a35f7356148dfd4e7f371ae1fbd6a2edbd804631062be54814617d27124d5d03d35813309ef161eb6",
+   "number": "OP12-027",
+   "name": "Koushirou (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Koushirou-OP12-027"
+  },
+  {
+   "id": "op_14dc8751c281465a82f22c388922d0b16c7c3e029ff73e10ab3efefd2e241bc580306fbfb5bd90e16b0dece609d8c0d453",
+   "number": "OP12-028",
+   "name": "Kouzuki Hiyori (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Kouzuki-Hiyori-OP12-028"
+  },
+  {
+   "id": "op_544cdcf106a6976bcbcfcc251c0aa5cc2b553c1ee1347fa4010e7f7a9e825fdc3a59eba7db72ef522d0498cecbc8456e69",
+   "number": "OP12-029",
+   "name": "Shimotsuki Kouzaburou (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Shimotsuki-Kouzaburou-OP12-029"
+  },
+  {
+   "id": "op_c14f3a7507c4b8af6dac747ba322ad9ce38068652db523b4003a3d5a54aa11775e08b50c8736f9a1c6b542232720e8c87a",
+   "number": "OP12-031",
+   "name": "Tashigi (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Tashigi-OP12-031"
+  },
+  {
+   "id": "op_1efd0cbdcadefbe3b2ae874b1a17d31ab2d5a8318c1b233c1d68c24ac57f00952962f9cc4d70a62d1820b0ca8a2304f118",
+   "number": "OP12-032",
+   "name": "Nekomamushi (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Nekomamushi-OP12-032"
+  },
+  {
+   "id": "op_99775c64b53d4bf0ac26f50025570a7dbda599d3799f6347b3c6bd832d92ef3ec0c19a79b93f15f00443d6657cdecf0491",
+   "number": "OP12-036",
+   "name": "Roronoa Zoro - OP12-036 (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Roronoa-Zoro-OP12-036"
+  },
+  {
+   "id": "op_5cb87763a2181de762ceb3c0a282f7fdbb5750de7923f997ab2b827b23a1d5774e3408c10a6a723244533ad490d7613c9b",
+   "number": "OP12-039",
+   "name": "Luffy Is the Man Who Will Become the King of Pirates!!! (Zoro Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Luffy-Is-the-Man-Who-Will-Become-the-King-of-Pirates-OP12-039"
+  },
+  {
+   "id": "op_7da159e63c705dd5f51724b07f0be9d5e3407b5c6151399ff2a0b9911a3032e27c72787ae1cfffbfcde1ee7b9ac6",
+   "number": "P-053",
+   "name": "Nami - P-053 (Nami Deck)",
+   "subType": "Normal",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_051d27c15eb46c4b840cfe5957a2246535e2639057f9bcb8d06d867377b7696c686fdbae8f228de208996c095449",
+   "number": "P-056",
+   "name": "Roronoa Zoro - P-056 (Nami Deck)",
+   "subType": "Normal",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_11129c5a8b6d02c4d551749387a31375830ad4ec87eded8cde65614178a09ddd1d9f1ce9143220fab8beab388f72",
+   "number": "P-069",
+   "name": "Koala (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Koala-P-069"
+  },
+  {
+   "id": "op_78a2df14563cae32d542787a0de364fd5afe8ee9c235b452d33b1889b9bf3edeb21e0730b9f06e5c343c374dcb502c7d59",
+   "number": "ST10-004",
+   "name": "Sanji - ST10-004",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Sanji-ST10-004"
+  },
+  {
+   "id": "op_31a22b22614cbd8f115262e4da9cdadc4d3af4d76d9b1e83289571b2cfb80f6960b08fda60f810165dabb5541f2bade191",
+   "number": "ST12-008",
+   "name": "Roronoa Zoro - ST12-008",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_bff70510b76c40459a2b1ff69d8800eaedc785a8e02cb92df0117bb84b4c10e4e1240c9b33d7baf6a198247cd563429f53",
+   "number": "ST21-001",
+   "name": "Monkey.D.Luffy - ST21-001 (Luffy Deck)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/MonkeyDLuffy-ST21-001-V1"
+  },
+  {
+   "id": "op_2e0a120018a0d71be79f5993e3f0e00665f8a5245f07547d22bc55cb5321ff7a2fe2ee065714ce5186da5acfa6ab33dc1e",
+   "number": "ST21-003",
+   "name": "Sanji - ST21-003 (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Sanji-ST21-003"
+  },
+  {
+   "id": "op_d39bf7701354b78397d4d7e269c07bdadce43ad588a1098b824735594119a975c9388229a33a2254ea4de0196558b7e0cd",
+   "number": "ST21-008",
+   "name": "Tony Tony.Chopper - ST21-008 (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Tony-TonyChopper-ST21-008"
+  },
+  {
+   "id": "op_ab15847cd003ce4f9106c7ec8d29ab760d324e1a534227efa35405a1b17a4ac77b6799162e04cd3e5d85dc0dcb417178e4",
+   "number": "ST21-010",
+   "name": "Nico Robin - ST21-010 (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Nico-Robin-ST21-010"
+  },
+  {
+   "id": "op_032f37f1ec028e21bf9ddc74dc3b4f32e6083562216a5367d5daa9e62cc6b9bc771bcf57b4109985ef5cc54bcdca8ded73",
+   "number": "ST21-014",
+   "name": "Monkey.D.Luffy - ST21-014 (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/MonkeyDLuffy-ST21-014"
+  },
+  {
+   "id": "op_4ba511ec2be335f8498ac900d480c11f7602b2a3887752a16097f2e7360b00e9e236e6ec88a67a6943a8ab21e8f75e49b3",
+   "number": "ST21-015",
+   "name": "Roronoa Zoro - ST21-015 (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Roronoa-Zoro-ST21-015"
+  },
+  {
+   "id": "op_3dd1851466a2c35b7590ac5a5e187db454f0bfd601b4e12efc805ea03bb2bdcde183babd747ba935bcac77393fb848cd7f",
+   "number": "ST21-017",
+   "name": "Gum-Gum Mole Pistol (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Learn-Together-Deck-Set-01/Gum-Gum-Mole-Pistol-ST21-017"
+  }
+ ]
+}

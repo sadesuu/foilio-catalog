@@ -1,0 +1,129 @@
+{
+ "set": {
+  "id": "ST-25",
+  "name": "Starter Deck 25: BLUE Buggy",
+  "releaseDate": "2025-06-06"
+ },
+ "cards": [
+  {
+   "id": "op_43144cf9b0302b6c933699a794e0fc506cbc8ec24fa6340e8b41e0402426937fe1567f2e701c5273aae7801ffce1f35fcf",
+   "number": "OP09-042",
+   "name": "Buggy (OP09-042)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Buggy-OP09-042"
+  },
+  {
+   "id": "op_b146139d530f450d951bc64bd4d6b85d152a3fe193a3bc168748f366f5c2514a4c2e67f53843d318003863314068e6274c",
+   "number": "OP09-043",
+   "name": "Alvida (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Alvida-OP09-043"
+  },
+  {
+   "id": "op_413549e9a3741f3f6deb63b8948dcd59c9539f6595d6ec9e72ca68ebf5151b8e32f459d9186c6ffab6af0b18dfd1eb4530",
+   "number": "OP09-045",
+   "name": "Cabaji (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Cabaji-OP09-045"
+  },
+  {
+   "id": "op_e65f71ed1f4345df6e559b19e57f8400cce145632003c8b0155d9de913cd7873d6be1d3f1a5ed616b4d443016754ce6b6b",
+   "number": "OP09-051",
+   "name": "Buggy (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Buggy-OP09-051"
+  },
+  {
+   "id": "op_a4006e18654dfaeda486e4a09e430a1537321febc54ff03335e715c7b2ba0f5855fa4db56bcfc719476472fe2ed7708d75",
+   "number": "OP09-053",
+   "name": "Mohji (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Mohji-OP09-053"
+  },
+  {
+   "id": "op_268aee99876538eb71455a632a9a25c427dac3b985989269c4307e2257dac22ff46e22dedbf0b5bab025af4dc8e7e6fa70",
+   "number": "OP09-054",
+   "name": "Richie (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Richie-OP09-054"
+  },
+  {
+   "id": "op_1343dabb3eb36c5e282d61a5736b4e5d51f839b599aaceb50df054353237e90faad7e692565c397ea8bc01fde0f8d1cbea",
+   "number": "OP09-055",
+   "name": "Mr.1(Daz.Bonez) (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Mr1DazBonez-OP09-055"
+  },
+  {
+   "id": "op_160e8be35986433c64d9828313015d15acd022f9c7f7a1439ea33f20a061f4b23ebe1e9535023c61373514b9e4d89781c9",
+   "number": "OP09-056",
+   "name": "Mr.3(Galdino) (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Mr3Galdino-OP09-056"
+  },
+  {
+   "id": "op_b37b2b6d5fb44d2cd22d36c67e44af3495896922e9edf9b0b0a53c13a9fc5cb5b583794511a85e8058c88da5a482749535",
+   "number": "OP09-057",
+   "name": "Cross Guild (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Cross-Guild-OP09-057"
+  },
+  {
+   "id": "op_bb94cf45ee62ccde8912d2d1f24f402ff661b2c033dff12f693d9da1ef41226001fe1859934b2c0b539566db78bb",
+   "number": "P-084",
+   "name": "Buggy (Promo Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Buggy-P-084"
+  },
+  {
+   "id": "op_f380b1352d8047d500463bea15803e4e399732bf8ddeb785df85aca80ce97d30651ff824da691e0fc189103e0fffd770a3",
+   "number": "ST25-001",
+   "name": "Alvida",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Alvida-ST25-001"
+  },
+  {
+   "id": "op_b9d5c076e044dd7d2f421c1575c0cdeb9bf4dd84a310b8bd2c8ec0c973eff4d518ff14f4a2685c7b5b4f07393a272aecc1",
+   "number": "ST25-002",
+   "name": "Cabaji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Cabaji-ST25-002"
+  },
+  {
+   "id": "op_b5e205c0a6fb9ebccd635ec48fbb48638e6ffc1d023db335132a34bbe986b096300e7ab69da9f6bb4f4904753f29d992b2",
+   "number": "ST25-003",
+   "name": "Crocodile & Mihawk",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Crocodile-Mihawk-ST25-003"
+  },
+  {
+   "id": "op_187ebe2577a86127f84c1cf656166a6bb04433c1a0df5fbf00e3b869cc90dab6d5bd31adb6f4f069ce080d6734ca5cd0ab",
+   "number": "ST25-004",
+   "name": "Buggy",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Buggy-ST25-004"
+  },
+  {
+   "id": "op_edf8acaecfee7fac46f562bf957b35c6bdff6c6527e2e7919cbfac02ea9228e3db255b146dbbde634fef22a80fc1386ef0",
+   "number": "ST25-005",
+   "name": "Mohji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Buggy/Mohji-ST25-005"
+  }
+ ]
+}

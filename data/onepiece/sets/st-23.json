@@ -1,0 +1,129 @@
+{
+ "set": {
+  "id": "ST-23",
+  "name": "Starter Deck 23: RED Shanks",
+  "releaseDate": "2025-06-06"
+ },
+ "cards": [
+  {
+   "id": "op_826fbec8c704308a24bdd4687661a67d3cc59c4058be04ff58e2dc525a03eee29c487fcffc3f7285f024ffd7b51f33e35e",
+   "number": "OP09-001",
+   "name": "Shanks (Reprint)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Shanks-OP09-001"
+  },
+  {
+   "id": "op_af9cfaec1c787c2bd12a562a1d5075798854758a44f1f5e6db0fafa6505837424f3565f0ad692ac8f30c9e033ce5c02c1b",
+   "number": "OP09-006",
+   "name": "Howling Gab (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Howling-Gab-OP09-006"
+  },
+  {
+   "id": "op_87bc6fce02b8ac26dc02b6a98d885afb4d7e0d0181a823a5b51e757c4a6c054f54b793accaf0928b749b9c1d8c82018879",
+   "number": "OP09-010",
+   "name": "Bonk Punch (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Bonk-Punch-OP09-010"
+  },
+  {
+   "id": "op_4b77cbe2021e4f668f8f7f8dac2d6edd2298b09d3346d9fb2e83ec034b78f94fc27003e19a227c3f3db11135df24f6ba51",
+   "number": "OP09-011",
+   "name": "Hongo (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Hongo-OP09-011"
+  },
+  {
+   "id": "op_fe7cef0eb36b701aa4eda85d2d4b5db922083b98660f142e3035c341122dc480db39c8886860bd78f746c17fcc1e3832a4",
+   "number": "OP09-012",
+   "name": "Monster (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Monster-OP09-012"
+  },
+  {
+   "id": "op_2e3a6f840cdb5dfe1a3a0476ad792acec998135f0e8f965dea931113453ebb271847dacef703fbbc6c430b91c71fbf95e9",
+   "number": "OP09-013",
+   "name": "Yasopp (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Yasopp-OP09-013"
+  },
+  {
+   "id": "op_3de5fb9c882339aedea79311d704ac0a365dc2ee8a917c4a864a040c13692ab47c85b299df23b53bd01e8bd56f427d75ee",
+   "number": "OP09-014",
+   "name": "Limejuice (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Limejuice-OP09-014"
+  },
+  {
+   "id": "op_7035520e1603340d3c5028636b006db8574a02d16def443418657c735f7309169128afe40e507d438c3ab530d42a9bb1a8",
+   "number": "OP09-015",
+   "name": "Lucky.Roux (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/LuckyRoux-OP09-015"
+  },
+  {
+   "id": "op_d25912bc20f81e3418a3def35b8bf79d7ec7a9d248c35afb8344dee87cb6dd26e64afb4fa0fac2bd70f01bb71fcd599f18",
+   "number": "OP09-016",
+   "name": "Rockstar (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Rockstar-OP09-016"
+  },
+  {
+   "id": "op_4ef7b90e94d01897f248986a4e7fde0e18a62eaad5b1303e631c7080e5c938f0aea4576e5c6f7e5f6fa1c9cd52ec0f7858",
+   "number": "OP09-020",
+   "name": "Come On!! We'll Fight You!! (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Come-On-Well-Fight-You-OP09-020"
+  },
+  {
+   "id": "op_a3282c1a8ea7960eb1400afb593d30b15300719090f7ea572e0d49f00632590db608d360b260fd06614327c9330f9b6fe9",
+   "number": "ST23-001",
+   "name": "Uta",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Uta-ST23-001"
+  },
+  {
+   "id": "op_d10bb0abfb1880912d5a119ae1eda2c3c47f673ca24651272c34e7d71a453b14faee64f6d5ea3779f5f1514b85853410dc",
+   "number": "ST23-002",
+   "name": "Shanks (002)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Shanks-ST23-002"
+  },
+  {
+   "id": "op_ef2d504d5b834f5b05dd0157a5c6d42ef5a2013aae034554cc85697c261eeebcb0ddde22f89c9a8b583229c41359cb99de",
+   "number": "ST23-003",
+   "name": "Benn.Beckman",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/BennBeckman-ST23-003"
+  },
+  {
+   "id": "op_2478f81c3b6f8d97a76c476084c8cc60db82059257c513ccbbf6de93c583ceec09c5f22bf85b99e942ea66b7fc6636679c",
+   "number": "ST23-004",
+   "name": "Monkey.D.Luffy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/MonkeyDLuffy-ST23-004"
+  },
+  {
+   "id": "op_487580492d9d8465c95671b7512b0219eb75b3ea271c23beffd363918deb2559cf51887f55a7ddb9c262bbd18143118c56",
+   "number": "ST23-005",
+   "name": "Yasopp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-Shanks/Yasopp-ST23-005"
+  }
+ ]
+}

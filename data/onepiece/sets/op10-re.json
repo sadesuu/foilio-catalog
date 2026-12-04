@@ -1,0 +1,608 @@
+{
+ "set": {
+  "id": "OP10 RE",
+  "name": "Royal Blood Release Event Cards",
+  "releaseDate": "2025-03-14"
+ },
+ "cards": [
+  {
+   "id": "op_8002da0e4c308acc89e1cc5b71c7882cd76739fa350ce152f0e6d23cbde0840af3fd1032ace0d7280d2d962d5a2c0da5f2",
+   "number": "OP10-006",
+   "name": "Caesar Clown (006)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Caesar-Clown-OP10-006"
+  },
+  {
+   "id": "op_dcc913f2a62346f33a87f6b39683464ed8f036241183e32c606eb9d66b105db8eb9e88b1789aa6a6a6df2dd46060a549db",
+   "number": "OP10-007",
+   "name": "Ceaser Soldier",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Ceaser-Soldier-OP10-007"
+  },
+  {
+   "id": "op_63d7afbadc0547d4b762ff928132c82e8d65cd33a0c49b6428f96996db40f566ef4c4e3df74f0005111313acf43541380f",
+   "number": "OP10-008",
+   "name": "Scotch",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Scotch-OP10-008"
+  },
+  {
+   "id": "op_15aaf35e59173d139b0fcbc65585f2d28d4e64849d37c84ced2005a992e5d7b0f88d21a58a47f2260ab2a80c7ea39709d8",
+   "number": "OP10-010",
+   "name": "Chadros.Higelyges (Brownbeard)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/ChadrosHigelyges-Brownbeard-OP10-010"
+  },
+  {
+   "id": "op_da3478d58c933ca4733581fb4b905d9eefbb9479f0fa960468df2480d0cac60679dbf654c76d05de6438cdd4f6973f0256",
+   "number": "OP10-012",
+   "name": "Dragon Number Thirteen",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Dragon-Number-Thirteen-OP10-012"
+  },
+  {
+   "id": "op_d6a20b09d48fe1b3dda20694d1c1bbb49aba0686af9fe73a077f91d0314c9df64a9ef1039ee4873e6b0e0d5a7469b936d3",
+   "number": "OP10-013",
+   "name": "Nami (013)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Nami-OP10-013"
+  },
+  {
+   "id": "op_d1e3357d7e6cff23e9a3dabea794ae169a9eacb3a1c33ccb79ee05c3503db9d0b6a3aabcd4c4b7a2ad86e0648610f10319",
+   "number": "OP10-014",
+   "name": "Franky (014)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Franky-OP10-014"
+  },
+  {
+   "id": "op_b81b9fac7bb54f550a8886faa17faec2241dc387abcb328b69ccf6bf79e58c69b3a1b1099c0e957fe8c9dd7113dfafb2cb",
+   "number": "OP10-015",
+   "name": "Mocha",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Mocha-OP10-015"
+  },
+  {
+   "id": "op_cb402d446dcc55c2a95d0a0444260b61dedbd838e200c72eec43120fda12e8c48cfe61133c52b5ad839e483ee4262bc5c7",
+   "number": "OP10-017",
+   "name": "Rock",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Rock-OP10-017"
+  },
+  {
+   "id": "op_d9323fd8d96fe37d34d9fa3346fd8462efe6661e43e8e5e3fead7c6699c009b4abd395ed959eafb3e95e62b412a510805f",
+   "number": "OP10-018",
+   "name": "Ten-Layer Igloo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Ten-Layer-Igloo-OP10-018"
+  },
+  {
+   "id": "op_faeebc28c5b0fc10d761bb4fc55275db013fbf3b86f4c91638228533493a73b416e67f5dba37b340dd2f1f13f42298c152",
+   "number": "OP10-020",
+   "name": "Gum-Gum UFO",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Gum-Gum-UFO-OP10-020"
+  },
+  {
+   "id": "op_08ab96e646a17defaf0ed22cba01892aa4eaa2a846e4aaabac69a62aac3e0e2ac5f3a66c7fabb82db32dbd41d9ba931cb8",
+   "number": "OP10-021",
+   "name": "Punk Hazard",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Punk-Hazard-OP10-021"
+  },
+  {
+   "id": "op_7ab0010395462a47488b22ee556eb11c8dfd1371a8b9fd27558b88dbc3eacb8a173570dd1d9665557624d6803dcf18f256",
+   "number": "OP10-023",
+   "name": "Issho",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Issho-OP10-023"
+  },
+  {
+   "id": "op_2537ae803c68e1271f66339fb8e5d266e3f1e3ce12138d319d9bc9843fd98e3db2c78e4aded1ca2f1cd04791b51f58d295",
+   "number": "OP10-024",
+   "name": "Edward.Newgate",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/EdwardNewgate-OP10-024"
+  },
+  {
+   "id": "op_97d7bb4ccb09ac9010919434c3ed10c517422960cdc07f9fd04a99c1d3824a509a5fe51c177200b4039fb09d3801f2310d",
+   "number": "OP10-026",
+   "name": "Kin'emon (026)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Kinemon-OP10-026"
+  },
+  {
+   "id": "op_dec8a17ceb14e93e360d1054460dbd5301eaf9b54c7db9c040535125aef1befc64eca23889e1a1fab27ab60c91c4db184d",
+   "number": "OP10-027",
+   "name": "Kin'emon (027)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Kinemon-OP10-027"
+  },
+  {
+   "id": "op_5a830d626c9ab5996b7bda9380171a70c86155ab22d6be1026223a2d551a12d40f3e46aec5b7a08b32ab4695f78315a044",
+   "number": "OP10-028",
+   "name": "Kouzuki Momonosuke (028)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Kouzuki-Momonosuke-OP10-028"
+  },
+  {
+   "id": "op_08d9abb33764e02c19cd4c2e4f824f749ed1cb2546cdea62633cadee724007fafb650e0e9b521d0f1eca7f040c5e83cfb8",
+   "number": "OP10-031",
+   "name": "Sengoku",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Sengoku-OP10-031"
+  },
+  {
+   "id": "op_78eaa2dcaf241f4aa9e5f4aa769a8df285a9bce08fac384c48d22c4f51adcb151074748cbe1a30b6e12242a83b5ef88241",
+   "number": "OP10-033",
+   "name": "Nami (033)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Nami-OP10-033"
+  },
+  {
+   "id": "op_ffc57094600ef1f6d216022b392e58cf6ec3e5271cce24f89bd9cf1be118f8a24a979997dc130666e0757842d5d2e16bc0",
+   "number": "OP10-034",
+   "name": "Franky (034)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Franky-OP10-034"
+  },
+  {
+   "id": "op_eae8954f5ac5cd036bfee3b2ef9586041d00f55b7ea6a3a02ef5eef852433ff36a9756617c4f085bbc335cf2ff237d1ba1",
+   "number": "OP10-035",
+   "name": "Brook (035)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Brook-OP10-035"
+  },
+  {
+   "id": "op_829ec3de959a7a4c207a5395efc9cd0d51e96a2ef386e20749eab6228aba9fb96251b608a1bb11cb2aa0e8e9f5cfc1daa0",
+   "number": "OP10-036",
+   "name": "Perona (036)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Perona-OP10-036"
+  },
+  {
+   "id": "op_ad26c23b30b24fe8d3ace5db7dfa5d42b288a2d636c202346a381934926be0779b60522375bb4c9b467ab21d4674c3492f",
+   "number": "OP10-038",
+   "name": "Roronoa Zoro (038)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Roronoa-Zoro-OP10-038"
+  },
+  {
+   "id": "op_5310498251dd2e24fbbf71ff74bac71d78a180a8afa277eeb6871c712a9607daacd79eebc481fecf6a9d52b157acf7c429",
+   "number": "OP10-039",
+   "name": "Gum-Gum Dragon Fire Pistol Twister Star",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Gum-Gum-Dragon-Fire-Pistol-Twister-Star-OP10-039"
+  },
+  {
+   "id": "op_a0fb265457428a594a942f2f10c429fcee2d7bbc6d7ed160141efaa520c5d011e80befdf89150bc90d62d7e779c0fb12cd",
+   "number": "OP10-040",
+   "name": "The Weak Do Not Have the Right to Choose How They Die",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/The-Weak-Do-Not-Have-the-Right-to-Choose-How-They-Die-OP10-040"
+  },
+  {
+   "id": "op_017e66078527b51d462a010b795829b511083f0533c9e085e82e8133c49701ddfdc5a2acac7f3a587ab2edb00ef430f864",
+   "number": "OP10-043",
+   "name": "Moocy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Moocy-OP10-043"
+  },
+  {
+   "id": "op_304a09df98bf7e37e69792acd1c0da87e7d7a41fd419780ae350aec9421adbe21426f24e91f9091aa9000db7814cbae056",
+   "number": "OP10-044",
+   "name": "Cub",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Cub-OP10-044"
+  },
+  {
+   "id": "op_1cd5c8ad11cc2adc63226e3401283313f14419e986ed99ac524acde2cb3503b5f7c72d3c7560ee294ab8ef095f94209dc4",
+   "number": "OP10-047",
+   "name": "Koala",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Koala-OP10-047"
+  },
+  {
+   "id": "op_ae7c9100adb12fe8806e16505fde34b48987edd65a999f4ab2a711ac58c449ffe513ef07a1cc77fa1d5f2adc787beb5f2d",
+   "number": "OP10-048",
+   "name": "Sai",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Sai-OP10-048"
+  },
+  {
+   "id": "op_ce2250f9f4902c979139e9fbd3f71e82f7fbbfe417df3f03c4e36bd2445e78ef2a4401295e3fa0ba3e1192b6c2b80949e6",
+   "number": "OP10-050",
+   "name": "Hajrudin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Hajrudin-OP10-050"
+  },
+  {
+   "id": "op_f95b1e75f1fec2a58f92a972cd4e600f865bdc4ad7ed7cf34d8beef9541ececa0d83fd17c48cc036f71beccf9b6c4d3ac0",
+   "number": "OP10-051",
+   "name": "Hack",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Hack-OP10-051"
+  },
+  {
+   "id": "op_b9e62282a738d3844f09a28025cf38a25cdae0504a3f3e87f0f519b3c11fcfbf9bc0184bdd09db6155615234c1ec59a58b",
+   "number": "OP10-052",
+   "name": "Bartolomeo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Bartolomeo-OP10-052"
+  },
+  {
+   "id": "op_11c006400d83b9e52a9d2095f4871450455577663f488f72a58419753da25e1a789b76dc26e690d0e81e119ef38a1d4614",
+   "number": "OP10-053",
+   "name": "Bian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Bian-OP10-053"
+  },
+  {
+   "id": "op_5aad4c5fca66c37ec500b632a6398dfea0e8c0575d6e2f2619a5a4f5f769e0254f67cd97135a8c0e612b2a7139f83b673c",
+   "number": "OP10-054",
+   "name": "Blue Gilly",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Blue-Gilly-OP10-054"
+  },
+  {
+   "id": "op_e7bb012b35a2b0ef991a780a6078c28d85b344930f79d8ccc7d23fcebdb083810e5bae1ff3058094367662b897d23888f3",
+   "number": "OP10-056",
+   "name": "Mansherry",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Mansherry-OP10-056"
+  },
+  {
+   "id": "op_4f425b755d58b0fcea5083d2203abefe786b87a55a2cbddf7a2edf035884977361c0d42c5e335390007f7d1fd8dfa340dd",
+   "number": "OP10-060",
+   "name": "Barrier-Barrier Pistol",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Barrier-Barrier-Pistol-OP10-060"
+  },
+  {
+   "id": "op_f36d6d5a4a4e0650af5cff54da44b60c48341a4c3411c3905707130c3627747ea891a4560948102e106761d1b9ce73dfe4",
+   "number": "OP10-061",
+   "name": "Special Long-Range Attack!! Bagworm",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Special-Long-Range-Attack-Bagworm-OP10-061"
+  },
+  {
+   "id": "op_54911bb08a43a56d325a013f8599eb4b6faf2dd9a3d444c9b7489e80a88413ea7946113f073d2bc0770a2fa1f897921863",
+   "number": "OP10-064",
+   "name": "Clone Soldier",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Clone-Soldier-OP10-064"
+  },
+  {
+   "id": "op_014a17d16b2145bb87afa92a8d46680e4de426c46ecb9f9dd06d17a705883ac6700991b6f9b6855af0ef03593091f604aa",
+   "number": "OP10-066",
+   "name": "Giolla",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Giolla-OP10-066"
+  },
+  {
+   "id": "op_6ac8075c057808537807df7f6dd6f5b74578cec849d97579eac0fc7857c88be543ae3ac9ef21a267e81f9fb90fa8a54d17",
+   "number": "OP10-068",
+   "name": "Diamante",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Diamante-OP10-068"
+  },
+  {
+   "id": "op_2cd4ef23bee1e2d7fdbca0e8d3cc363514f374ddbf1254a1de5ec02446534e70f25e59716ca83f4b612dc8dbd7b69fb743",
+   "number": "OP10-069",
+   "name": "Fighting Fish",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Fighting-Fish-OP10-069"
+  },
+  {
+   "id": "op_f8805b88384077c4b9133e0cf44404342494224933578f60759e23509f27b1b9d99623b993f0b2a0db65291b68292cfdca",
+   "number": "OP10-070",
+   "name": "Trebol",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Trebol-OP10-070"
+  },
+  {
+   "id": "op_07ff9b2b50c076343800d041fe59ff32ea516b600761bec66e741bb98dfe45583bc343ea62271a06868eb3f052d89d10e3",
+   "number": "OP10-073",
+   "name": "Buffalo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Buffalo-OP10-073"
+  },
+  {
+   "id": "op_08b60be547fd69e3916d18bdbdf068091c9ff35fe2e8187b3c2ce9ea46aca778bc0e1a61d804860be99ff0ec735830c90c",
+   "number": "OP10-074",
+   "name": "Pica",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Pica-OP10-074"
+  },
+  {
+   "id": "op_d61cf49a85c7f89d56134ea1e288ab87aea0b190751401c7e727461bc341eccdf59412d3a8418ca93db8ffcea2ea226ebf",
+   "number": "OP10-075",
+   "name": "Foxy",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Foxy-OP10-075"
+  },
+  {
+   "id": "op_10ce40cbc8c56b231d787976917516e4e5b00648143b899dd9a71897410cf34eac6cbe3133008041bee0e5ad76f5580938",
+   "number": "OP10-076",
+   "name": "Baby 5",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Baby-5-OP10-076"
+  },
+  {
+   "id": "op_b62cee395da05959e7f083431d6564b04874b69614bd23b76c4b4be1278452ceefd3ba584d46d2f7a328eb3d198878ea00",
+   "number": "OP10-077",
+   "name": "Bellamy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Bellamy-OP10-077"
+  },
+  {
+   "id": "op_4fa597c0d427f59d46941b90a425ab5b4e3f2517f46e9c33088acdbb87e8f2caf6140e5551b9a5b2a0be3dd60d0dbb4401",
+   "number": "OP10-079",
+   "name": "God Thread",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/God-Thread-OP10-079"
+  },
+  {
+   "id": "op_c439aec2118bfcfa305b6d8c8264bf6ea95e6eba5a93913c7e3e9054bc91c2f3c46f5e01c21db12c0613b21b7f7fed4d6d",
+   "number": "OP10-080",
+   "name": "Little Black Bears",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Little-Black-Bears-OP10-080"
+  },
+  {
+   "id": "op_3de50ad35adebe793461c14f1a149b23f73b76e32ec5f60d62af315b410749c15ac071a3dff2000c4ff708b85eb22dd7fc",
+   "number": "OP10-081",
+   "name": "Usopp (081)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Usopp-OP10-081"
+  },
+  {
+   "id": "op_7c4cb1f03eac33e23fb65c200dd115af37f03fea8fda6b2bc1013348204d67c622e495f1c2d706293ba48f58e7a7d984e7",
+   "number": "OP10-083",
+   "name": "Kouzuki Momonosuke (083)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Kouzuki-Momonosuke-OP10-083"
+  },
+  {
+   "id": "op_2d5629629568bf7f005da09c5094565a8e764c504eb068e73737788d28a224c2862f7261777576ce79e915a78c208b47b5",
+   "number": "OP10-084",
+   "name": "Sanjuan.Wolf",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/SanjuanWolf-OP10-084"
+  },
+  {
+   "id": "op_ac836e4238485821056bb176433a705e0868d8118008c8dc2b97ab31f65a814ff403e1f5709f9d1d39d0ea05735378531b",
+   "number": "OP10-085",
+   "name": "Jesus Burgess",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Jesus-Burgess-OP10-085"
+  },
+  {
+   "id": "op_0c0792bdbea109950e94d71a0e3d07e9b3718e5b874be3b2f462803ff15d19c93c8e8b34e71a5706244663c7a4dc4f620f",
+   "number": "OP10-087",
+   "name": "Tony Tony.Chopper (087)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Tony-TonyChopper-OP10-087"
+  },
+  {
+   "id": "op_dc05577b95ec6cfb9ff16b79b8e17e71bb3b79d40fed65e472c1e314c97e1f4b1583646406324e99831126b429f3554ffe",
+   "number": "OP10-088",
+   "name": "Nami (088)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Nami-OP10-088"
+  },
+  {
+   "id": "op_0986be96ed714c3afc1166a3fb49e969a9f93663875f237e2c6b9e1fde0e03225fa2b110bf9c84298959d871b3dbe7048c",
+   "number": "OP10-089",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Nico-Robin-OP10-089"
+  },
+  {
+   "id": "op_ec2e95d3aae20f2ba1bce1d4aaec7b2679b2a8db483485054533a882f485c709813c42dff096d057c5e13dd433dac1e5ee",
+   "number": "OP10-091",
+   "name": "Brook (091)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Brook-OP10-091"
+  },
+  {
+   "id": "op_5d04e4efb0d611da380ea8acfa5410fc92ebc9a220ed126f2991addce36a96c70328157898aefb9c43c4e7846e1ec3b4e4",
+   "number": "OP10-092",
+   "name": "Perona (092)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Perona-OP10-092"
+  },
+  {
+   "id": "op_604e36bba02f55d846c61d0e2914280d7331952fcfd088184f6832b58ca3c0bdd4f41b6ec41729374a42eef16380ede86c",
+   "number": "OP10-093",
+   "name": "Saint Homing",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Saint-Homing-OP10-093"
+  },
+  {
+   "id": "op_b8dd40614f29b3f7501e5fbeb2a247ee5d4a8e11fc9228396dd3681abce4bd417142cc24205bc4714a53c166620c783c1b",
+   "number": "OP10-094",
+   "name": "Ryuma",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Ryuma-OP10-094"
+  },
+  {
+   "id": "op_8e6cf19f81cade735c3e3343db7e4151e3c47e68a5a23f7d9dd4313dab1d6656c347d31921e82aa554aad9ce56c19a1cee",
+   "number": "OP10-096",
+   "name": "There's No Longer Any Need for the Seven Warlords of the Sea!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Theres-No-Longer-Any-Need-for-the-Seven-Warlords-of-the-Sea-OP10-096"
+  },
+  {
+   "id": "op_b89e3ce894394851031ed4dbb7838e868716b454214f973a02a9f0e8b932077284fa83263b2747048eb3d2cc73de6ef49a",
+   "number": "OP10-097",
+   "name": "Gum-Gum Rhino Schneider",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Gum-Gum-Rhino-Schneider-OP10-097"
+  },
+  {
+   "id": "op_82813ac5c2001a9e83559782843067677f107b0decd44eb55dc174ad45cde8d39749202340f68d5a93883e234b028aa568",
+   "number": "OP10-100",
+   "name": "Inazuma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Inazuma-OP10-100"
+  },
+  {
+   "id": "op_ffc1bdce246ca47e5bf5f785b47d37ae6bf83681a134a206850b4387afae269df84469671018efa75fe4c6866fc2c6b875",
+   "number": "OP10-101",
+   "name": "Urouge",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Urouge-OP10-101"
+  },
+  {
+   "id": "op_c96c4205edea795ce9d4da7d4b3a0592ea40dffe708b1885d3a164a5075c82373da7b801a50cef92228c1e9ebb48cc4351",
+   "number": "OP10-102",
+   "name": "Emporio.Ivankov",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/EmporioIvankov-OP10-102"
+  },
+  {
+   "id": "op_7f333469057a51fdd74b3616f577cb771c2a86a7175ff34b1bad1cc5efe43bde568e888b999803aa75927b38bbda2b566b",
+   "number": "OP10-104",
+   "name": "Caribou",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Caribou-OP10-104"
+  },
+  {
+   "id": "op_04b375171eff3c2dcfc802f42b194fb95a0cb163e242881e40226170dfe71b3707307f7fe374bb8827627ecb1eb06acb3a",
+   "number": "OP10-105",
+   "name": "Cavendish (105)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Cavendish-OP10-105"
+  },
+  {
+   "id": "op_5243206a8131d64d9ac660f10a8e29b82846aa0265f8f3ba4bce3c5bf5860b1ac3af7ea7f199eace2ccf25dea0914725ed",
+   "number": "OP10-106",
+   "name": "Killer",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Killer-OP10-106"
+  },
+  {
+   "id": "op_febf6aafa22ee3b605479b65b77afce0beca5177eb33293ddf3c56b0e596010be100f7142cf08bb6a9f8557d9bf6df40fa",
+   "number": "OP10-107",
+   "name": "Jewelry Bonney",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Jewelry-Bonney-OP10-107"
+  },
+  {
+   "id": "op_6dccd25d57920236156ad9a5473e57ec98af7d4181f6d6837afb0326965c01d1b714794bc18a9540a45c7153b3760577cf",
+   "number": "OP10-108",
+   "name": "Scratchmen Apoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Scratchmen-Apoo-OP10-108"
+  },
+  {
+   "id": "op_d7b93e3ae16add69d6aae5b0f106df4d8289b9bdc7a50d154e6879c835400a6dbd526705d5deb3c6605748a00d2ab88a14",
+   "number": "OP10-110",
+   "name": "Heat & Wire",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Heat-Wire-OP10-110"
+  },
+  {
+   "id": "op_54ee94c272f2b7eb45f521b9f7f6778149bfa512cac10c538d9699d7872471571508040b47fd3a458ba0cb8f5e00dea6f8",
+   "number": "OP10-113",
+   "name": "Roronoa Zoro (113)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Roronoa-Zoro-OP10-113"
+  },
+  {
+   "id": "op_cb2b3c7e47531edc4b378e618233a1f03bb5afde549645d597c290aaa52ab06af14996cd61eb096c39beb4e2d5e141d1af",
+   "number": "OP10-114",
+   "name": "X.Drake",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/XDrake-OP10-114"
+  },
+  {
+   "id": "op_95990de3c5841c1e8d05a46f4b1c23ff033ba91f15a5a6e6877244fde725a58be0f48ee088e91f05cf114743c43574b468",
+   "number": "OP10-115",
+   "name": "Let's Meet Again in the New World",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/Lets-Meet-Again-in-the-New-World-OP10-115"
+  },
+  {
+   "id": "op_305d6818d3e9306b427eb3c777b5b2b4b70c9f4b614466caa5b9e4832c2b73d63ebf7170ab88ac8311f584e5d889706be7",
+   "number": "OP10-117",
+   "name": "ROOM",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Royal-Blood/ROOM-OP10-117"
+  }
+ ]
+}

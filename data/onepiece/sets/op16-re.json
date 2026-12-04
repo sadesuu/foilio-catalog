@@ -1,0 +1,609 @@
+{
+ "set": {
+  "id": "OP16 RE",
+  "name": "The Time of Battle Release Event Cards",
+  "releaseDate": "2026-06-05"
+ },
+ "cards": [
+  {
+   "id": "op_1561cfe31cd4137d3e94622310b4ea70cd89cc4df36a16acfa40f671f6d7978e43837fae561d4afa59eb36ece253737525",
+   "number": "OP16-002",
+   "name": "Izo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Izo-OP16-002"
+  },
+  {
+   "id": "op_311274b59c7d5619bf5f5600ce198f69a8ec95510c8ea8857463a957baf16ed177867bc2be66f4b4523592d03faab9214b",
+   "number": "OP16-004",
+   "name": "Curiel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Curiel-OP16-004"
+  },
+  {
+   "id": "op_4e685a139165c65a42ac41883f7c096c450ed969a06c6761ad54cc32777c11b34455d9711035fb4cccc2e70e1f0cb38f65",
+   "number": "OP16-005",
+   "name": "Thatch",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Thatch-OP16-005"
+  },
+  {
+   "id": "op_5964a9aa29d5328f55597e8382225ab644c3ff13af10835fd269628e59868f16cb423623c75859692ba2a66281e92d647b",
+   "number": "OP16-006",
+   "name": "Shanks",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Shanks-OP16-006"
+  },
+  {
+   "id": "op_fd08b8ea98f4ac21f0b1ba21b52b22bd2919e33661e0fafbd37fddac60f4d119e8d931d7c6baef7779f777ef289a658284",
+   "number": "OP16-007",
+   "name": "Jozu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Jozu-OP16-007"
+  },
+  {
+   "id": "op_326886259f35daf3cda8cd9f4ee3a1873d6373f0e90467dac1acb745e241d5f115f325b32076686c2a66efe3e4143e2416",
+   "number": "OP16-008",
+   "name": "Squard",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Squard-OP16-008"
+  },
+  {
+   "id": "op_9e1f0cb8c03ac4265972d73bf69a1cd417072005df577ce02bc24d15ca15c1411a8f95bcd8c844eafc04201633cde57f4d",
+   "number": "OP16-009",
+   "name": "Speed Jil",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Speed-Jil-OP16-009"
+  },
+  {
+   "id": "op_b88621be59d5af0b77ab13f5ae251da79e9b38a84cd45f3c142f3326688cf5c5bc257fb11c4f9c9d3773041e80c9932055",
+   "number": "OP16-010",
+   "name": "Namule",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Namule-OP16-010"
+  },
+  {
+   "id": "op_d38b99541502839bf3c9b284979b0780b4188487c4077a2f16a91e392dd0ac457f48f91916d3536125a4e232cf9426941c",
+   "number": "OP16-013",
+   "name": "McGuy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/McGuy-OP16-013"
+  },
+  {
+   "id": "op_64f8719898dec871645721502abd209dcb6faadd1140847cc45aa5fcfee59ead8a0df241b30fd9acdd18bdfbc6269d764b",
+   "number": "OP16-016",
+   "name": "Ramba",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Ramba-OP16-016"
+  },
+  {
+   "id": "op_3cf2a73b4b09e63eeda477618dd8eea81f129752f44a70e42633f7ba744be9408e8333d5a66c705814e98feadff8549d91",
+   "number": "OP16-018",
+   "name": "Rockstar",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Rockstar-OP16-018"
+  },
+  {
+   "id": "op_eae95dba8b6d52a02602194b471e07375d7bd23aa7283df35955209c4fd14c2ea87f63b13f0804297e0d162069af7181b7",
+   "number": "OP16-019",
+   "name": "Let's Show 'Em What We're Made Of!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Lets-Show-Em-What-Were-Made-Of-OP16-019"
+  },
+  {
+   "id": "op_23f5ce90eaa04a038fa62207300db7ee5387b96c884b75e4c0716f7366cabf3038684394c04849f550ad650775a76e00d1",
+   "number": "OP16-020",
+   "name": "If You're Coming with Me...Kiss Your Lives Goodbye!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/If-Youre-Coming-with-Me-Kiss-Your-Lives-Goodbye-OP16-020"
+  },
+  {
+   "id": "op_36bd64b45d8467dd5c7a34828003cb6fca1a9f83d96d67067f87d36c0510fd7a355df34d36bdcf9125000f985caabffce7",
+   "number": "OP16-023",
+   "name": "Arlong",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Arlong-OP16-023"
+  },
+  {
+   "id": "op_88694da3a470602dde897335f8ced6a7957f42a269b791cacad12e906002220c6d2d7f8804dbf207bb9aea607c233d3ee1",
+   "number": "OP16-024",
+   "name": "Inazuma",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Inazuma-OP16-024"
+  },
+  {
+   "id": "op_7862655f847cc0e51f12019addc3b9e43452e8260b5a32c534c45c312802205e4731241d017d48e0558c6f2fdac9931f0b",
+   "number": "OP16-025",
+   "name": "Bunkov",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Bunkov-OP16-025"
+  },
+  {
+   "id": "op_9d7a3c79aac1d1c90760fb297cbb0e4b93cd04abb6e0ec433fd05ab56a059a72425223ba0c953660bdcb08c5abe00956c8",
+   "number": "OP16-028",
+   "name": "Smoker",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Smoker-OP16-028"
+  },
+  {
+   "id": "op_61b5c171b73d574a9c1b8c8a7e53cf63effd70d4489fd5f4d7a9943437b173cba460c4bb1353d3670020532fe932676bb1",
+   "number": "OP16-029",
+   "name": "Antlerkov",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Antlerkov-OP16-029"
+  },
+  {
+   "id": "op_f2bb011566533b068fd6b7df8360477717d6306efb96e4b8d910a5e9179db9beda4cb8df9383c663e473d78d7894117dd7",
+   "number": "OP16-031",
+   "name": "Buggy (031)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Buggy-OP16-031"
+  },
+  {
+   "id": "op_50017a5d2a0de1656a68e31b4e25ab34c0c5bbc2636f9d9cef63be722380b2da169edb0a29a0374a2feef41cb79cdc2d8d",
+   "number": "OP16-033",
+   "name": "Morley",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Morley-OP16-033"
+  },
+  {
+   "id": "op_e6a19f8b7b9388728d1f51b9813cc3e3357692c643f2a2bf47da7aaae378fef739b1151d2642b2202a0e5be951319ca263",
+   "number": "OP16-035",
+   "name": "Roronoa Zoro (035)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Roronoa-Zoro-OP16-035"
+  },
+  {
+   "id": "op_6bc60185e07a55c12610f4b3785b6d7ffa9bd8cb9090d7c802c212e0754f025912e69b9a374af24c5cdc97de141d3307a9",
+   "number": "OP16-036",
+   "name": "Mr.2.Bon.Kurei(Bentham) (036)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Mr2BonKureiBentham-OP16-036"
+  },
+  {
+   "id": "op_5f0f188aca1149c8025837cd30997aa1c22c77bef295be455d990288a0f7792089d8c0c0ae3290711020d69671118e3534",
+   "number": "OP16-037",
+   "name": "Mr.3(Galdino) (037)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Mr3Galdino-OP16-037"
+  },
+  {
+   "id": "op_b10dfc08b5705b6401cc70a671ffa7e86dcf34595cb13842d981d97fed5c79e25f6bbc7488e82dfd72c2916a1f521aa9bf",
+   "number": "OP16-039",
+   "name": "Gum-Gum Twin Jet Pistol",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Gum-Gum-Twin-Jet-Pistol-OP16-039"
+  },
+  {
+   "id": "op_4f5f6a5974dc00789b06dfaca587d087e541f2cae864100ac9d9eba14f84bfd827b1a9ac13cd59af3f84ae4e20f1f51cb9",
+   "number": "OP16-040",
+   "name": "Gum-Gum Hammer Rifle",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Gum-Gum-Hammer-Rifle-OP16-040"
+  },
+  {
+   "id": "op_5786977ced04dd83a8091c9bc84cdec005f39bb292d9c5c4970bf7b04e23e3590ee6187d9d0ad21c735818e6d0fa4e4ece",
+   "number": "OP16-043",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Usopp-OP16-043"
+  },
+  {
+   "id": "op_17efbce2e02a012acac61ca7a9f2de0c0c347ffd81b2cdc8eeaf46cece5fabfe721468ac66a3bb1089eaea21003d29b545",
+   "number": "OP16-044",
+   "name": "Emporio.Ivankov (044)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/EmporioIvankov-OP16-044"
+  },
+  {
+   "id": "op_77335b6f3df35df0e4b47c388865bb807f63739307e6a18a12e7ad796007c3bdbd83c7a0f6c67b9aec04eae007e5fcedda",
+   "number": "OP16-045",
+   "name": "Crocodile",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Crocodile-OP16-045"
+  },
+  {
+   "id": "op_c71606a6a5b8e152433ea7073edaa26bbec0f039d3c0ccd0e5bf95e0ceb333345cfd15892064939c59071ab18cb88aa576",
+   "number": "OP16-046",
+   "name": "Jinbe (046)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Jinbe-OP16-046"
+  },
+  {
+   "id": "op_0dc9802c685556bc90f5c2af307c0bf91d6e1297fde976e4bf82c5ec2319eecaca785bae7344d956d1d8755be36c90644a",
+   "number": "OP16-047",
+   "name": "Donquixote Doflamingo (047)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Donquixote-Doflamingo-OP16-047"
+  },
+  {
+   "id": "op_80c5ab654c032938618acad926d636949c2090b79dcffcf6211a02beefd14f2aef620a314ea86db93c934d17d31dd9a774",
+   "number": "OP16-049",
+   "name": "Portgas.D.Ace (049)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/PortgasDAce-OP16-049"
+  },
+  {
+   "id": "op_9b934d83fcf602594997d78a36e8735cd6eff7473ec96b327e2ca371791e4c8af8c1448452218aea3fd9d012d3b1dbf1e8",
+   "number": "OP16-050",
+   "name": "Miss Olive",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Miss-Olive-OP16-050"
+  },
+  {
+   "id": "op_ea9301b45658a6436dae613661a8f82ada09db806d8acf9db3a2c0e6f2e99051945de416e0943a353ef8e26faa64f8340e",
+   "number": "OP16-051",
+   "name": "Mohji & Cabaji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Mohji-Cabaji-OP16-051"
+  },
+  {
+   "id": "op_8073f09ab9c44d2efb8fb2e8beb214a2e34e86f54bc1478b9fe517dffff11f8665684a700f1b23ad6eabb6c35d85e58694",
+   "number": "OP16-052",
+   "name": "Monkey.D.Luffy (052)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/MonkeyDLuffy-OP16-052"
+  },
+  {
+   "id": "op_91dc82f7bd14d64e12bb256db69e3eb9bceff333824b4fb5bfd8daa7743379666c41c1b3d218dc731dd666644b84a9a35b",
+   "number": "OP16-053",
+   "name": "Roronoa Zoro (053)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Roronoa-Zoro-OP16-053"
+  },
+  {
+   "id": "op_bd76d86adb4b0bafabaf1774abaf9e680c788b225a08c971f0b81f07aabd18b903469eb1e7da926df9b576b7eae5269ebf",
+   "number": "OP16-057",
+   "name": "Captain Buggy's Our Savior!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Captain-Buggys-Our-Savior-OP16-057"
+  },
+  {
+   "id": "op_a6edae533e6722c75e94cf2d5c0ea2deb172d680736d49713b365fa962f189a2ac21b347b5e4b634ce2364cdfd780fac3e",
+   "number": "OP16-059",
+   "name": "We'll Change This Mission from Sneaky to Flashy!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Well-Change-This-Mission-from-Sneaky-to-Flashy-OP16-059"
+  },
+  {
+   "id": "op_5e6f5685d8d9f7a5f6f1eb59ba32faab2c435c0520c8a681af4053326c66e86ff9be16c626f1e17abd4b5672cdeb7c2946",
+   "number": "OP16-061",
+   "name": "Older Brother Marine",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Older-Brother-Marine-OP16-061"
+  },
+  {
+   "id": "op_c42e51470293c8b7ff685b7425800c05321ecda4ceba305a79593317e308a00758e6ebd678a7c7312c7bc44d503a00231b",
+   "number": "OP16-062",
+   "name": "Younger Brother Marine",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Younger-Brother-Marine-OP16-062"
+  },
+  {
+   "id": "op_bba3bb2ef89de99bd4b9ad306614c2d6455d22c7cf4b095b26f5190fe2041bfede867d12772b89b813b0b532a6304fb39a",
+   "number": "OP16-066",
+   "name": "Sengoku (066)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Sengoku-OP16-066"
+  },
+  {
+   "id": "op_42e7dba64329088b659bcf4b591001568072075b382a0c0d5440639a940db73febbc6193c80c1a2741f481f978d8879a07",
+   "number": "OP16-067",
+   "name": "Tsuru",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Tsuru-OP16-067"
+  },
+  {
+   "id": "op_151dfd6750c6e57272241ed8b778fde5e83e262746d67b8440771fd9314baa5dc33cf47b849a164f8b9e1cf82a5590753e",
+   "number": "OP16-068",
+   "name": "Trafalgar Law (068)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Trafalgar-Law-OP16-068"
+  },
+  {
+   "id": "op_d58edbf6219c53de50d4bc43efcd71ae332a4445a1ee7c4e3f656be7a67711993d55c15afb5d4e3e54202931b461b8ed70",
+   "number": "OP16-069",
+   "name": "Donquixote Doflamingo (069)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Donquixote-Doflamingo-OP16-069"
+  },
+  {
+   "id": "op_1cdca35dd0b8ed23bbb8a6d33958982e6d1ab2789a60f2d7dcbe314e9c64d8fda612ae72b6943754995f85c17457ab4756",
+   "number": "OP16-070",
+   "name": "Donquixote Rosinante",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Donquixote-Rosinante-OP16-070"
+  },
+  {
+   "id": "op_ee277a5e4b2614e54f431be4f87276e99f1edd8a5e31d9ca2a35be74e7493a11864c9279727c4592e0723a078c07c7c034",
+   "number": "OP16-071",
+   "name": "Benevolent King of the Waves",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Benevolent-King-of-the-Waves-OP16-071"
+  },
+  {
+   "id": "op_0108da93fd8296dde0ba66fb378cf899a1060008b516a2512f7c21f3ec90d905972e2576f0b4eabe21551fdd3dcaf8eee7",
+   "number": "OP16-072",
+   "name": "Hannyabal",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Hannyabal-OP16-072"
+  },
+  {
+   "id": "op_b6cf9f6edf333490dcb249db21d2fddd05600c72c1a5a461ef881153c04219ceda438cf737d14f69e2bc74c80535ed1bc8",
+   "number": "OP16-074",
+   "name": "Magellan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Magellan-OP16-074"
+  },
+  {
+   "id": "op_046b030894403a774d51d2c8fb6bf3f856650a196ead34e62052f09d465d1919c70c14a3fd585dab0e9258c730c71b7abd",
+   "number": "OP16-075",
+   "name": "Monkey.D.Garp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/MonkeyDGarp-OP16-075"
+  },
+  {
+   "id": "op_d054dcd0291eb71fb8d00d5d00fc02a24b1c0446eab815e27634ea8dc467a68d7950f934e79f128fa3353f216005bf828a",
+   "number": "OP16-076",
+   "name": "The Three Admirals!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/The-Three-Admirals-OP16-076"
+  },
+  {
+   "id": "op_d67074c4f8877c1ee7dfd6bcd5e2a80dca2aef21120b67eb18ee6b9ce826e2fbd0529dcc9b943501bfdc2604d1e34a3f75",
+   "number": "OP16-078",
+   "name": "Marineford",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Marineford-OP16-078"
+  },
+  {
+   "id": "op_f0ba85e471ac8ad855cd7ff63f94921f2756bbe00d97b45ab973ffe253c86196370c861c801deaf37ef03aece8833ee3bd",
+   "number": "OP16-081",
+   "name": "Otama",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Otama-OP16-081"
+  },
+  {
+   "id": "op_b69c65407b40f798d6b15187cce0120c1e4b0d43b4a7bac5ba9f62e2ba9e8a29b311d3611b43efb12fbcf60c2bf420ecca",
+   "number": "OP16-083",
+   "name": "Kouzuki Oden",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Kouzuki-Oden-OP16-083"
+  },
+  {
+   "id": "op_9da6147aacd0175899ab8eea0b1309676fdc8d0e3a216746021e8b1b9f833978ae5c82a56e8dfa611023afac046b3e3b23",
+   "number": "OP16-084",
+   "name": "Kouzuki Momonosuke (084)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Kouzuki-Momonosuke-OP16-084"
+  },
+  {
+   "id": "op_f8e50f1bac804be7c52aec18effc32912732c27c314e570968f6211a55feeb558f02cad534060eb3a9621561cc67221d83",
+   "number": "OP16-086",
+   "name": "Sanji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Sanji-OP16-086"
+  },
+  {
+   "id": "op_f21e201c2f89d86497cbead788b2239330cf24c593471c01f64280009ce3b575025e74b263bbafa5d4db71fcae03e83476",
+   "number": "OP16-087",
+   "name": "Shinobu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Shinobu-OP16-087"
+  },
+  {
+   "id": "op_d02d06914cbd25aa4df2dfa4acccae9797fe186db2a0004262ad7f67089bc71a1e632a7405de2f87aad8645a58d0079ef5",
+   "number": "OP16-088",
+   "name": "Shimotsuki Ushimaru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Shimotsuki-Ushimaru-OP16-088"
+  },
+  {
+   "id": "op_577c19a08a0eac87226fcbbdfbf1ec31e7db5eb3eb546f6cfb9a967987ef190096afccc35bf8e2be33a37bcf2b2bac9409",
+   "number": "OP16-089",
+   "name": "Dracule Mihawk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Dracule-Mihawk-OP16-089"
+  },
+  {
+   "id": "op_c701a008b842da379430a35aa5b2b081043bc32d3ed8b82b1ae4640c276a91e8daeac04c5271a8e5ead6aa32149917a3ce",
+   "number": "OP16-090",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Tony-TonyChopper-OP16-090"
+  },
+  {
+   "id": "op_d4bf5df787dd34818853fd53900fd938a52009d0a939a474fabd60e706efc265ba8ae9e6b826c35abadc5f302ddc7748eb",
+   "number": "OP16-092",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Nico-Robin-OP16-092"
+  },
+  {
+   "id": "op_7ab5d6b1a4fb9e7af635174931bdb9fafc766f719c05dc78b9adc65c680dd47a49478c3646d8db7c7c57a4347a61c09335",
+   "number": "OP16-093",
+   "name": "Bartholomew Kuma (093)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Bartholomew-Kuma-OP16-093"
+  },
+  {
+   "id": "op_a7f81f92d89221accf0c9c3f20d115b82659a5724e9581d1d6713377a285759a02cdbfcce748f15c9206d3bd7a84db3130",
+   "number": "OP16-094",
+   "name": "Portgas.D.Ace (094)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/PortgasDAce-OP16-094"
+  },
+  {
+   "id": "op_4d03497bffb188b3eeb1f1c976aa71708ed613ed4a96de115d3223b508ad30ef67a02acfe3297378d26ac6a997b49610ac",
+   "number": "OP16-099",
+   "name": "I've Come Here... To Cut Those Chains!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Ive-Come-Here-To-Cut-Those-Chains-OP16-099"
+  },
+  {
+   "id": "op_e12dbcebeeef9e9857dcf1de20c3dd2c6861f3362c6c073ca92ee433c1d1a08e83023464aa7f3392c3e5a4efd8d256fe9a",
+   "number": "OP16-100",
+   "name": "Hallowed Glacier Slash",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Hallowed-Glacier-Slash-OP16-100"
+  },
+  {
+   "id": "op_4366f922bcdb3fbee4983e88aa1aa997a9105caef16f8ea820cca7e97c62f6d34664c4cff9221ce3e8c8bee54054ff2516",
+   "number": "OP16-101",
+   "name": "Mahoroba",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Mahoroba-OP16-101"
+  },
+  {
+   "id": "op_31c798b6f32acc7da1eec005667f21ca1d4e05f445eec6cc00486b27c850981d08c8fe0e2ee35b418ee5885b1dfe6ae99b",
+   "number": "OP16-102",
+   "name": "Avalo Pizarro",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Avalo-Pizarro-OP16-102"
+  },
+  {
+   "id": "op_31ccca211020bff394bf55ca22f31c133e9bf5c2e33ec3fd27cd56ac93bf888e8e92cdf414a128a69a5e5679189034d918",
+   "number": "OP16-103",
+   "name": "Van Augur",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Van-Augur-OP16-103"
+  },
+  {
+   "id": "op_3cb84974773e69eef209d945d1e55b762445e329dc91e878216ea18766d01db3be2094e11172f8469b6629f2c29344cd9c",
+   "number": "OP16-105",
+   "name": "Gecko Moria",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Gecko-Moria-OP16-105"
+  },
+  {
+   "id": "op_7b63e7a13238077ae6f217d722e1c751c78f804190cb34ebc9b81a4d438b7774bd0a394d26f6414bdbd8c150bf5d362e3f",
+   "number": "OP16-107",
+   "name": "Jesus Burgess",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Jesus-Burgess-OP16-107"
+  },
+  {
+   "id": "op_1b62ef2159deba318f69b6d37f2c31681378b3a141d1deb32de7b19d3a76dc052b0ce83f90976426d532d0e558e64ff229",
+   "number": "OP16-109",
+   "name": "Doc Q",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Doc-Q-OP16-109"
+  },
+  {
+   "id": "op_d986cdb4382c76cdfa20c02158ce89910e2c8041f5158c25039f34f68da69a2809ed416c5b3feb54558f7e031c938e7dac",
+   "number": "OP16-111",
+   "name": "Boa Sandersonia",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Boa-Sandersonia-OP16-111"
+  },
+  {
+   "id": "op_0ed8d84b14277278860cd68735ef26edcc90985c4eeacdab60cd0ac0ea8a9157cb107d1ed6d3e7d15c5de8f4dc1b0894b9",
+   "number": "OP16-112",
+   "name": "Boa Hancock (112)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Boa-Hancock-OP16-112"
+  },
+  {
+   "id": "op_8c10267a7363e03258d519f04d7263d17b2aa75d4613d3bb89a628ad30d29b6a054531a4d570a6df24cfee95254b5e7737",
+   "number": "OP16-113",
+   "name": "Boa Marigold",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Boa-Marigold-OP16-113"
+  },
+  {
+   "id": "op_832e51c3008e956303c7aff1e7fdc0b86c5cbe790d359cdf43e405ff7d6ea114ec35c99291b11d6ed513d2a8d30bec5128",
+   "number": "OP16-114",
+   "name": "Laffitte",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Laffitte-OP16-114"
+  },
+  {
+   "id": "op_c30b7e4f9f0c03ab72c7f5f71615e2e9db87045f5769a0abbb3a8386a6fc75c95623ef1976e0ac830d0a3c201fa697995e",
+   "number": "OP16-115",
+   "name": "Black Vortex",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Black-Vortex-OP16-115"
+  },
+  {
+   "id": "op_d30f83923284eacce98c461bbbe9c161909c407cd08371034d138c13d50906ac6a0fcfc5254c409efe58e36bcb04325391",
+   "number": "OP16-117",
+   "name": "Black Hole",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Time-of-Battle/Black-Hole-OP16-117"
+  }
+ ]
+}

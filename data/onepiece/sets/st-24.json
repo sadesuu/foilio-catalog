@@ -1,0 +1,129 @@
+{
+ "set": {
+  "id": "ST-24",
+  "name": "Starter Deck 24: GREEN Jewelry Bonney",
+  "releaseDate": "2025-06-06"
+ },
+ "cards": [
+  {
+   "id": "op_af7ccac2676fcafa35bad4cbb65e754a7126dc3d83a3f7412558a3f3a99f4c7a0a9da94be04cb06ab245cc4410c4c48bf2",
+   "number": "EB01-015",
+   "name": "Scratchmen Apoo (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Scratchmen-Apoo-EB01-015"
+  },
+  {
+   "id": "op_774c728f9b25a52b7abf5375584b8afc15d3c3b0985faf46bf9f6fbc4c2ee6f51e10c0e1bb20827540eacc63fea558f3cb",
+   "number": "OP07-019",
+   "name": "Jewelry Bonney (OP07-019)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Jewelry-Bonney-OP07-019"
+  },
+  {
+   "id": "op_bbbd4b2895dd3e5a8586093b2adf06d08b806d76a993f0772b0b9218fed063db6069fa5db11385d3a0c235570e4b0c0eb4",
+   "number": "OP07-021",
+   "name": "Urouge (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Urouge-OP07-021"
+  },
+  {
+   "id": "op_c671b6fe3b0715d9f6319ac3856f55ccb8273ca73c19027d34b9fd55bbb60fb20f086df54649311ed31762a3b3ea40a9d3",
+   "number": "OP07-023",
+   "name": "Caribou (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Caribou-OP07-023"
+  },
+  {
+   "id": "op_bdd75a38680c9e0c808860ae1f53ed1df91aadc7d176a70b36032ce39d34445bfa070e90911e150aec38bed5e7930b12d8",
+   "number": "OP07-025",
+   "name": "Coribou (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Coribou-OP07-025"
+  },
+  {
+   "id": "op_3593e53f8be1a41c84f249aba9fce8de6fd75096f804b366c33c40d9ed8cf9dd0bd9d4f8cd570ffe8305700981dfacb97c",
+   "number": "OP07-031",
+   "name": "Bartolomeo (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Bartolomeo-OP07-031"
+  },
+  {
+   "id": "op_408527dee4dabb542feffbb5b80dc3a5bc1a075887ff0da9b87d9d3288e524fe1852dde79d20db631e5357674cc5ffed79",
+   "number": "OP07-033",
+   "name": "Monkey.D.Luffy (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/MonkeyDLuffy-OP07-033"
+  },
+  {
+   "id": "op_4f8f27378d635b3ecfcae2d5d9dc8f910df8bb84a4e12e2e1631fb63c9d010983b16eee05b4f66b0d45b2c88141a97bfe0",
+   "number": "OP07-034",
+   "name": "Roronoa Zoro (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Roronoa-Zoro-OP07-034"
+  },
+  {
+   "id": "op_b37178ab360e666348178e3d0446665665d5cff0df4b5a1af7ceecb6410777da5630fdafe3e3f39b8950713fd8a9f17e67",
+   "number": "OP07-036",
+   "name": "Demonic Aura Nine-Sword Style Asura Demon Nine Flash (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Demonic-Aura-Nine-Sword-Style-Asura-Demon-Nine-Flash-OP07-036"
+  },
+  {
+   "id": "op_acbbec779d8c7292e8bc09edf0fccb00f5bb7c34a0a0b7787e2b8587c8d968868f73036326fd0def5764a8a3cf73a05d1c",
+   "number": "OP07-037",
+   "name": "More Pizza!! (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/More-Pizza-OP07-037"
+  },
+  {
+   "id": "op_440f8b4c58dddcd3e035d6e6b53591c4bdc5838b608c04907e0ff92f3df34be54a2d15b0d90cc6a88d2b5e4e3adcc978c4",
+   "number": "ST24-001",
+   "name": "Capone\"Gang\"Bege",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/CaponeGangBege-ST24-001"
+  },
+  {
+   "id": "op_dea4001b5254fbebb3e7da2ef65e15fa8c966204d7eb4f20f6fc78bacc4fbc44ee274c35d92d4c34b4d7a442bf34fde724",
+   "number": "ST24-002",
+   "name": "Kid & Killer",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Kid-Killer-ST24-002"
+  },
+  {
+   "id": "op_e9d061b129e8e0bd36e702fa170cff83bc41eddcafe11fec96f9ff342c952a272802c392905832e50a7b34ac4b3220ef57",
+   "number": "ST24-003",
+   "name": "Basil Hawkins",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Basil-Hawkins-ST24-003"
+  },
+  {
+   "id": "op_50f005613be41f5b110512ae1efea62ef4a576f83f766963f30a7aef75e49504cd5944161ccc89bbc9cce58300c2d70fd4",
+   "number": "ST24-004",
+   "name": "Law & Bepo",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/Law-Bepo-ST24-004"
+  },
+  {
+   "id": "op_fdc097e9b896d7e6ac95aafd59c6b07f578ee1321d7bf9ae91b639947db06d0a2bf063df06a04988f17f183d48404df25a",
+   "number": "ST24-005",
+   "name": "X.Drake",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Jewlery-Bonney/XDrake-ST24-005"
+  }
+ ]
+}

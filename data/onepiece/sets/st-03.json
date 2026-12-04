@@ -1,0 +1,145 @@
+{
+ "set": {
+  "id": "ST-03",
+  "name": "Starter Deck 3: The Seven Warlords of The Sea",
+  "releaseDate": "2022-12-02"
+ },
+ "cards": [
+  {
+   "id": "op_7ffdc802b6dfef55d48c208df95b9657103d60293ebd6188ed08a5a7874e25f7a453d6ded38a052d17150e0e0a99db52",
+   "number": "ST03-001",
+   "name": "Crocodile (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Crocodile-ST03-001-V3"
+  },
+  {
+   "id": "op_dc1ff3020aef42c4f39c855435efeb87df45f8b2f0ab1d64c091bf66d40e370a097a5be2fe212bd1eb2d21d4daa1000c",
+   "number": "ST03-002",
+   "name": "Edward Weevil",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Edward-Weevil-ST03-002-V1"
+  },
+  {
+   "id": "op_bb81ad571f93bba1977d69150f7cbc277ba542bce9d1989c57ceea1a2ae3d50dd3d534a0daeb9b4cc60283fb3b958878",
+   "number": "ST03-003",
+   "name": "Crocodile (003)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Crocodile-ST03-003-V1"
+  },
+  {
+   "id": "op_973ab81dbcb22a9da17818cb3013733e25ea7901ff17d0e6bb3b507bc520e163cabf21cee3add5887a4f327f01987a04",
+   "number": "ST03-004",
+   "name": "Gecko Moria",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Gecko-Moria-ST03-004-V1"
+  },
+  {
+   "id": "op_9c1e4b264d3f45714db8304194b63cfed44c25840824b092b7e796b806a17e21595926786006eb7db446a813037a0e78",
+   "number": "ST03-005",
+   "name": "Dracule Mihawk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Dracule-Mihawk-ST03-005-V1"
+  },
+  {
+   "id": "op_e55f65710a0a3d5362c4465b4c5254fc2aed20fd99cf449c64655403d0bafdb10fa750017c353f19713813e0ab319396",
+   "number": "ST03-006",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Jinbe-ST03-006-V1"
+  },
+  {
+   "id": "op_2ab82088d60b185c2e08c8ff364021b85ca41f89c3274d86daa7a61622a08ace5ef5a0e722d610d40c0f5c15d4a6d38c",
+   "number": "ST03-007",
+   "name": "Sentomaru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Sentomaru-ST03-007-V1"
+  },
+  {
+   "id": "op_bcaa07f4f90d804491c20dee6d77d4393a5d8b06cde298eb9bbc848476d9f78c86710e2961f9d272a41e20bf310ae2fb",
+   "number": "ST03-008",
+   "name": "Trafalgar Law",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Trafalgar-Law-ST03-008-V1"
+  },
+  {
+   "id": "op_91d39d49b5835010280a19b198cdd87c28da5b472886bd637ea9675691c7fb7d8d94918ff49de0950f64af17572b0cc3",
+   "number": "ST03-009",
+   "name": "Donquixote Doflamingo",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Donquixote-Doflamingo-ST03-009-V1"
+  },
+  {
+   "id": "op_683b332bd9252f31d1e9fe80e4fe9c7b3b484ff4fc67e9c41fdc00de6e708e799042b317dd704edd14c9b4e6fed2d58e",
+   "number": "ST03-010",
+   "name": "Bartholomew Kuma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Bartholomew-Kuma-ST03-010-V1"
+  },
+  {
+   "id": "op_ab1ca79212dc1969921af877864fe8c6168099eb5542d148fb9b125a43d2556e9f4de44d2aa593559a12c23c35aec26f",
+   "number": "ST03-011",
+   "name": "Buggy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Buggy-ST03-011-V1"
+  },
+  {
+   "id": "op_61a960a24362f35aa5e6514edd279a8668d60a7e9871ac261f0bd360f8fb7255b7e2b6117cf7a9d60e5bcf74e646d86a",
+   "number": "ST03-012",
+   "name": "Pacifista",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Pacifista-ST03-012-V1"
+  },
+  {
+   "id": "op_252d7803d0565fc8b33e5970aafe4b8bc75cc7add61acc99f0729781376409f08b6847412aaaaa792f832d4232bc9c2a",
+   "number": "ST03-013",
+   "name": "Boa Hancock",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Boa-Hancock-ST03-013-V1"
+  },
+  {
+   "id": "op_205bcb81e7a97a3d6041267b3abcc107d0ab2ea88efc00a3eb15e3c6c1b0babad876f2fc6ef760cd3e2460dd6435c3be",
+   "number": "ST03-014",
+   "name": "Marshall.D.Teach",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/MarshallDTeach-ST03-014-V1"
+  },
+  {
+   "id": "op_4a945b5ef8fddde2da93ca8f410df64daab182b6f18a1fc981826b81384e31dd3c87470249f46f24fa8d50c8a30f2480",
+   "number": "ST03-015",
+   "name": "Sables",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Sables-ST03-015-V1"
+  },
+  {
+   "id": "op_ef634b965d69fea17162696f11dc5a678dc68b71fa642a7e2d9e5bb3f563b257f799988a4bcae60613843fd101a3143f",
+   "number": "ST03-016",
+   "name": "Thrust Pad Cannon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Thrust-Pad-Cannon-ST03-016-V1"
+  },
+  {
+   "id": "op_df971f885931cd23c5ac871844d4e89c70c1f4d8239c5072d6580ed0fa2733ac5c6ef0b35ce805991c3f2968e6fed5e8",
+   "number": "ST03-017",
+   "name": "Love-Love Mellow",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Love-Love-Mellow-ST03-017-V1"
+  }
+ ]
+}

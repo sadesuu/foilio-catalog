@@ -1,0 +1,89 @@
+{
+ "set": {
+  "id": "ST-34",
+  "name": "Starter Deck 34: PURPLE Charlotte Katakuri",
+  "releaseDate": "2026-07-31"
+ },
+ "cards": [
+  {
+   "id": "op_b9bc41d1255c379736163e7b11aedaa42da841388ed7020f5d2c30d8c2015386621f192e11c24d6057775162612e7a481d",
+   "number": "EB03-035",
+   "name": "Charlotte Pudding",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Purple-Charlotte-Katakuri/Charlotte-Pudding-EB03-035"
+  },
+  {
+   "id": "op_0bc98ee45dff5fe027bfb5ca271253e9f482fac5bbe99756cde9031e5d53a5155b317813031ad7d73f9734f103c4102c96",
+   "number": "OP11-062",
+   "name": "Charlotte Katakuri (OP11-062)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Purple-Charlotte-Katakuri/Charlotte-Katakuri-OP11-062"
+  },
+  {
+   "id": "op_ece4ac755b93fa8f71eadaae19eaa492d4e88a7c9bfda9000ba4b07d1203a3b71176f20a1aeb9ce19f9b94d87cf3c3a80a",
+   "number": "OP11-066",
+   "name": "Charlotte Oven",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Purple-Charlotte-Katakuri/Charlotte-Oven-OP11-066"
+  },
+  {
+   "id": "op_850bb77dbb504924d97c90de37bf8bf36e7945a4d9ff41c4ecf238820e7ab6d33d1d2ebe55f91e554ac9981dfbd6009a5b",
+   "number": "OP11-071",
+   "name": "Charlotte Perospero",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Purple-Charlotte-Katakuri/Charlotte-Perospero-OP11-071"
+  },
+  {
+   "id": "op_4c944a661fe91796aa12a5621157f5af88a4eb6fa6ad2fb7fda3e67c772ee0916da6100b57b53dac795811e5d556",
+   "number": "P-090",
+   "name": "Charlotte Smoothie",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Purple-Charlotte-Katakuri/Charlotte-Smoothie-P-090"
+  },
+  {
+   "id": "op_fdf849905aab95aa074df352da09d33e818af5761d441beb417702c83e1eebf2b90c3eca4bda00d335b474367dd8a68fdb",
+   "number": "ST34-001",
+   "name": "Charlotte Katakuri (ST34-001)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Purple-Charlotte-Katakuri/Charlotte-Katakuri-ST34-001"
+  },
+  {
+   "id": "op_2fb51f9f2423618deb8fb49567aaf851d868bb9e5092088b68f2c22b0e28e518468950452aff9990f352eccc06105c22a8",
+   "number": "ST34-002",
+   "name": "Charlotte Cracker",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Purple-Charlotte-Katakuri/Charlotte-Cracker-ST34-002"
+  },
+  {
+   "id": "op_1a96bd0b87c97890985f9c00ae9cdeb6dae12104b6adae070fd2dd373c225e3d92edf7270d4a676cb7efc76631d1a152ec",
+   "number": "ST34-003",
+   "name": "Charlotte Brulee",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Purple-Charlotte-Katakuri/Charlotte-Brulee-ST34-003"
+  },
+  {
+   "id": "op_60e0b27ccab672f8479c0ae106ae050b36447c40445a52ae12ecaecc69b4c7b54efac09c7c4fd3bc676452c72b0328efd1",
+   "number": "ST34-004",
+   "name": "Charlotte Linlin",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Purple-Charlotte-Katakuri/Charlotte-Linlin-ST34-004"
+  },
+  {
+   "id": "op_2fe72543ff9b2f5a361295d4cc8eac761f8864fe1b208fc2108f99ff9cb5fc449b6e7ac6e0902eb60130b2b39d0a77c675",
+   "number": "ST34-005",
+   "name": "Baron Tamago & Pekoms",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Purple-Charlotte-Katakuri/Baron-Tamago-Pekoms-ST34-005"
+  }
+ ]
+}

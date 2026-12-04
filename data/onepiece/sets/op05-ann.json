@@ -1,0 +1,608 @@
+{
+ "set": {
+  "id": "OP05 ANN",
+  "name": "Awakening of the New Era: 1st Anniversary Tournament Cards",
+  "releaseDate": "2023-12-08"
+ },
+ "cards": [
+  {
+   "id": "op_20c34bebee9b997ec56ab459b4491821b6c1ef89e2809731fad95e98f172235db258c4baa5adad753b48864310317756a4",
+   "number": "OP05-003",
+   "name": "Inazuma",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Inazuma-OP05-003"
+  },
+  {
+   "id": "op_e29cd96ba8085b372da59fbd279d015ae640d1747446ef1430e6cff69e102a9f5e1ea29e1d69e53de786441a515e856810",
+   "number": "OP05-004",
+   "name": "Emporio.Ivankov",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/EmporioIvankov-OP05-004"
+  },
+  {
+   "id": "op_e9231097aa37cd8cb6b363394a1450579ff3a9d9bed4e7d9f297c444d7c48098dce2a4d92b0cab6eaad8978b43363fe4cc",
+   "number": "OP05-008",
+   "name": "Chaka",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Chaka-OP05-008"
+  },
+  {
+   "id": "op_0322f8ceb1239c74a1ac39dc699f8dad96b025edc9a7b6379fa00b799fe0812968d5b7b62b954a859527140ec4968520d2",
+   "number": "OP05-009",
+   "name": "Toh-Toh",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Toh-Toh-OP05-009"
+  },
+  {
+   "id": "op_ecdb93092e85e023ce40efd8879fffb9c1f27b76f3f06db75da6a88fac5e8fa42dcd280caf14ef3adc5882a2bddd4a6429",
+   "number": "OP05-010",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Nico-Robin-OP05-010"
+  },
+  {
+   "id": "op_8f3ff34d493ecf0b41235e72514c491da7374e01acba60117327520ced6ff5f52fd33e8efb9dbc13fc1bb7ad1f78bcaeef",
+   "number": "OP05-011",
+   "name": "Bartholomew Kuma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Bartholomew-Kuma-OP05-011"
+  },
+  {
+   "id": "op_355ae471a93ff221cc841af475fff527e88b65ea8c359e0a79f334cc52381e2ff550dafe8a839a5f11e40e392213b13c5a",
+   "number": "OP05-012",
+   "name": "Hack",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Hack-OP05-012"
+  },
+  {
+   "id": "op_d8cfc00e6bf5f316f5b0a7f4a8bfcc17c968862d9fd8f8d2c70544df7927d399b9373b49962b493380d50d705889c9bd36",
+   "number": "OP05-013",
+   "name": "Bunny Joe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Bunny-Joe-OP05-013"
+  },
+  {
+   "id": "op_0aed2eecf2bf0a9f01fda3aa7be48227ad893c88e037552777edd3d8094431113e7bd3aefee4da2b865c68da8aec1736fe",
+   "number": "OP05-014",
+   "name": "Pell",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Pell-OP05-014"
+  },
+  {
+   "id": "op_bf5435e444d3714e59dae3fef8c6bf2b59df2ab49edcb0a0f816705ae6db1a9c86963a2ad03ddbeaedeab0de4c4cf41f83",
+   "number": "OP05-018",
+   "name": "Emporio Energy Hormone",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Emporio-Energy-Hormone-OP05-018"
+  },
+  {
+   "id": "op_3bc1a861a9e3616a0a1fb03b54d1dbde978715b90e92f5cff9889fe718d2104ad132997fac79fd799b053cae0aa2d9752b",
+   "number": "OP05-020",
+   "name": "Four Thousand-Brick Fist",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Four-Thousand-Brick-Fist-OP05-020"
+  },
+  {
+   "id": "op_42c9e09079752eddf294db276a8f82d189f7485ad7b3534290e4a92d67e5c17900bbe34dc20aa539acf6e4cf9f6f51f2b6",
+   "number": "OP05-021",
+   "name": "Revolutionary Army HQ",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Revolutionary-Army-HQ-OP05-021"
+  },
+  {
+   "id": "op_56976e81ffba59a51dda4ee6c137b815f18a405f64cd4dce706d9b97316680bc7a57bfc74c01aeb3fc76b52f86d8b67b45",
+   "number": "OP05-024",
+   "name": "Kuween",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Kuween-OP05-024"
+  },
+  {
+   "id": "op_ed33562512683de619e1acf72eb82ff05fa6ba65cd4d2fc11b5cb2412d9c382b04d78de1ae008c81ecb78c75ef06abb5b7",
+   "number": "OP05-025",
+   "name": "Gladius",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Gladius-OP05-025"
+  },
+  {
+   "id": "op_12c4a9965762ac0a2c00b65e90f6a5589e68d934428e8f988a3120fc27d1c269358e2af0e6c689958ceeb78ca01ccb2159",
+   "number": "OP05-026",
+   "name": "Sarquiss",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Sarquiss-OP05-026"
+  },
+  {
+   "id": "op_a1bc0035cdae9eb326fb810ae0fbbd96ba4b10d9cb97d573ac1776280c29bf03135954f341f1073953171cfcb79b5606bd",
+   "number": "OP05-027",
+   "name": "Trafalgar Law (027)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Trafalgar-Law-OP05-027"
+  },
+  {
+   "id": "op_38460370334478f57c3866e2a99d6b2bef914a34c19530387b3bdbeeb45a0b56621eec86e1211f797f9d27617ba0649985",
+   "number": "OP05-028",
+   "name": "Donquixote Doflamingo (028)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Donquixote-Doflamingo-OP05-028"
+  },
+  {
+   "id": "op_caae90b614cfa7973054e227b26f945af3eb86578fcef6c8e239fd9285182752adc4e7bb2e46df95c92f6e249401fc71eb",
+   "number": "OP05-029",
+   "name": "Donquixote Doflamingo (029)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Donquixote-Doflamingo-OP05-029"
+  },
+  {
+   "id": "op_85f674dc2df92bf84902801a83470cfb6c491eee2ba7ba3c789af860ddfad4cfc49839a971be879e160a913e77dde57098",
+   "number": "OP05-031",
+   "name": "Buffalo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Buffalo-OP05-031"
+  },
+  {
+   "id": "op_34dac4236580398f0c931a0ad53af87ad614046f1bae811cfd9b248b55830ff3fcc750b425aab38c64a496468cbcc6a287",
+   "number": "OP05-033",
+   "name": "Baby 5 (033)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Baby-5-OP05-033"
+  },
+  {
+   "id": "op_448ca9c5a389d3d2ba7b00ec60ac8c5802745cf073ce0080f227a25df6a78611b39a87f04edbd3811c93dfefa2a45e346e",
+   "number": "OP05-035",
+   "name": "Bellamy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Bellamy-OP05-035"
+  },
+  {
+   "id": "op_f91cfe6c27cea0b38d103e105344d0680079ad0741c0b5bfff3d29c8881e51b133fac903679124d19766a9ee8d177e0e07",
+   "number": "OP05-036",
+   "name": "Monet",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Monet-OP05-036"
+  },
+  {
+   "id": "op_fd7f85bd1a3e5c28feac9b7f7b3a007922fece643580dcf5372527b996328a904877b2e245a6e593204e66f39b255181e9",
+   "number": "OP05-038",
+   "name": "Charlestone",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Charlestone-OP05-038"
+  },
+  {
+   "id": "op_08993e11133f7fc3502db00122e4d1d406550111fd7de3f801d3e818d66356ed52b19c0f5f77daef0a0f4e09aff342b64e",
+   "number": "OP05-039",
+   "name": "Stick-Stickem Meteora",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Stick-Stickem-Meteora-OP05-039"
+  },
+  {
+   "id": "op_bba5890539effed3950cb9d213354b098db3c59ddb837d4dd5f626594b0793647c578490d7901bb4b1b7f9c19774246599",
+   "number": "OP05-040",
+   "name": "Birdcage",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Birdcage-OP05-040"
+  },
+  {
+   "id": "op_35201c1fc3de48299a55e0af8b89f4de45871812583c3c571557b4b5aa865cbeaffa22c6316a4328ea6933edd2250cd369",
+   "number": "OP05-044",
+   "name": "John Giant",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/John-Giant-OP05-044"
+  },
+  {
+   "id": "op_68ec7446cfc816cdcc7f339c80fa44eb71a47235cbdd7d3abdccf777d899801d00e637cbbd87fa4423f67117a7baa597d3",
+   "number": "OP05-045",
+   "name": "Stainless",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Stainless-OP05-045"
+  },
+  {
+   "id": "op_f11155c6132f4031b634893448792ffa8473a7a0b78e593baf62ea2a7ce3d101c1a05a1a58a59f7bec519b8a9b37af30bd",
+   "number": "OP05-046",
+   "name": "Dalmatian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Dalmatian-OP05-046"
+  },
+  {
+   "id": "op_0c9e38e21ac743e6dc03ef896e17de82c3863511f44476db718c01900fc2789ee2f563ecf909689c88c7764c453bd38a20",
+   "number": "OP05-047",
+   "name": "Basil Hawkins",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Basil-Hawkins-OP05-047"
+  },
+  {
+   "id": "op_a51799f4c0c52ce4a1dcc82b6cd6f457b3cf51dc9cda469c893551cc5cfa497e614df366766b589b1a8cea7a0e7dc482bb",
+   "number": "OP05-048",
+   "name": "Bastille",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Bastille-OP05-048"
+  },
+  {
+   "id": "op_0ca9addc469a334e306f604095f86f6188155214c4165d2efe68512754ae631ff565ccf7444ae8c7a228022f22298cfa54",
+   "number": "OP05-049",
+   "name": "Haccha",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Haccha-OP05-049"
+  },
+  {
+   "id": "op_ae47190dace7f0d9cd1484a00fc53ce9de5ef4f848794efc7bc229a40972de5c65b675abb99f319903d56027e48e419eca",
+   "number": "OP05-052",
+   "name": "Maynard",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Maynard-OP05-052"
+  },
+  {
+   "id": "op_1d042de3fe45f56b1dacacf262ade974653b3db362a3a87890d0fdb6cfb7291fe8766bfa65390aecb0182d8205acc73377",
+   "number": "OP05-053",
+   "name": "Mozambia",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Mozambia-OP05-053"
+  },
+  {
+   "id": "op_9d1cde82fad6a7b5d1c91a385e54bbd4d8701c0d4f2f7d142d7cc2644cf6afedc667292e739b11a046f937e3110004ecc2",
+   "number": "OP05-054",
+   "name": "Monkey.D.Garp",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/MonkeyDGarp-OP05-054"
+  },
+  {
+   "id": "op_2ba20966b7dc56051aaa6ae2d770894ad880c867b5ae70bd0c4b02e0333ec4b7a55d7d4129b7bc69696eb85b491e5a1a23",
+   "number": "OP05-056",
+   "name": "X.Barrels",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/XBarrels-OP05-056"
+  },
+  {
+   "id": "op_bb72c806fb8da4079954405f2f35409b98f782fa0a21bb2e709001f6fe46cda6d0178a2ae3f68c5f300ebc01340446a2ff",
+   "number": "OP05-058",
+   "name": "It's a Waste of Human Life!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Its-a-Waste-of-Human-Life-OP05-058"
+  },
+  {
+   "id": "op_29c7144982f13f694fc22a8060e60de01fd3c8f3fad94ebef0b3733783799e0f662169ce5cd408f6c0f73b5a2d95ff1ea6",
+   "number": "OP05-059",
+   "name": "Let Us Begin the World of Violence!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Let-Us-Begin-the-World-of-Violence-OP05-059"
+  },
+  {
+   "id": "op_f333b51f8826085eec7708c8925b6ae4fe08cbee2d7e971989e8bd7d92285b249cadb78feb646468b243f1ae4303c311d8",
+   "number": "OP05-061",
+   "name": "Uso-Hachi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Uso-Hachi-OP05-061"
+  },
+  {
+   "id": "op_935854f04c2ff08902193bd5daaf68f0515561cf0b52164460db26f79265ed4d37c3700b5859f74aac7f0e75c5bd8f6119",
+   "number": "OP05-062",
+   "name": "O-Nami",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/O-Nami-OP05-062"
+  },
+  {
+   "id": "op_774b0e27170390fbcd4b94104435b8c8037d31983fa51c1e24b0c544dd569ad3eac460fe6a6531e8fb91fc46821d954e59",
+   "number": "OP05-063",
+   "name": "O-Robi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/O-Robi-OP05-063"
+  },
+  {
+   "id": "op_d189a1af5a70d8e472d86f3e43717801d5d55fae5e0262a010d7e79689b914ac96d282865b92fa0bf437eadbdc1b9d4d5f",
+   "number": "OP05-065",
+   "name": "San-Gorou",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/San-Gorou-OP05-065"
+  },
+  {
+   "id": "op_e6d139c0ada7b3ed3e29b7410594193d141434109392480635b29caee4a9d611c2ef4b9e449ceb9c1f0d2ed735f640c711",
+   "number": "OP05-066",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Jinbe-OP05-066"
+  },
+  {
+   "id": "op_d3ffd18e489400fc9fec1060994f3c4a19f30e84a79ebd775dcfe1d296330b3ea4254e02ed826bd1bfac01f48bdfdf7099",
+   "number": "OP05-068",
+   "name": "Chopa-Emon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Chopa-Emon-OP05-068"
+  },
+  {
+   "id": "op_d3a3ed6d46f58b5879e83d063bbc1f0dcb8fda7d69428f5d55ead63c906fc5e5a0ae50c43668c7c16a60d5be171802dd49",
+   "number": "OP05-070",
+   "name": "Fra-Nosuke",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Fra-Nosuke-OP05-070"
+  },
+  {
+   "id": "op_513b443c13d7df9fd624d8249291340de637d0fb1ec127d6796bbe543ad53e6e0d9a2d80bc37243fe8fb142c804b6124a1",
+   "number": "OP05-072",
+   "name": "Hone-Kichi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Hone-Kichi-OP05-072"
+  },
+  {
+   "id": "op_1dff9b1e983945cbb02380642834ab830b0674c6ada34fc0ab28dbe8307d8e061f6a190ef768ba6182ef112c8dea45d2be",
+   "number": "OP05-073",
+   "name": "Miss Doublefinger(Zala)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Miss-DoublefingerZala-OP05-073"
+  },
+  {
+   "id": "op_68e44e7c5f4c1a4f6a0f145d665e6949893de373810f5a956223fde15375649832fbd9b23e33a7e86a698fdcd50e29620c",
+   "number": "OP05-075",
+   "name": "Mr.1 (Daz.Bonez)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Mr1DazBonez-OP05-075"
+  },
+  {
+   "id": "op_919041f162e3c353e2bdae39c41aedba1e996bfa0ef8c30e9685707f1105176fa1ae267e584f9b85ae70936baf4ffb1147",
+   "number": "OP05-077",
+   "name": "Gamma Knife",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Gamma-Knife-OP05-077"
+  },
+  {
+   "id": "op_e666079d823b567b0f012e3043195228cde619c4587eda9b1f92cd490d49a6181dd07d48ecf8248babc1bda6c540e41315",
+   "number": "OP05-078",
+   "name": "Punk Rotten",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Punk-Rotten-OP05-078"
+  },
+  {
+   "id": "op_d55ffac2e1f91a0871bf78c5447fbdde85c09051043f16608e6be6517469fb883e5497b6eae43cd7af9b59c40619d5ad5d",
+   "number": "OP05-079",
+   "name": "Viola",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Viola-OP05-079"
+  },
+  {
+   "id": "op_06ee2653a8516625a8897fe3eee1b18f52d0c713a4936d9e3a59e35af0cc47c44e6bf2ce064354737d9b4fe6af803b29cb",
+   "number": "OP05-080",
+   "name": "Elizabello II",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Elizabello-II-OP05-080"
+  },
+  {
+   "id": "op_502e154681d43f1db7a1dbfe4db2e945f5dd8ca2fd76b5bd40a71d750e535215eaa64e8edc0aa67e6844a4b740eb318d81",
+   "number": "OP05-081",
+   "name": "One-Legged Toy Soldier",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/One-Legged-Toy-Soldier-OP05-081"
+  },
+  {
+   "id": "op_db7e3ea2b2cafec75c3d748b162c5c956997412394df99975669d4d7b412074e160b31808ad3e6afeec6ab482c1722afef",
+   "number": "OP05-083",
+   "name": "Sterry",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Sterry-OP05-083"
+  },
+  {
+   "id": "op_14ad1d2162c90bbe5d54b05117ea3e2d712b5959b7602c484ae6e8480bb2a91ea9b0c35a04d3f449126c1d4a97f5c981a8",
+   "number": "OP05-084",
+   "name": "Saint Charlos",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Saint-Charlos-OP05-084"
+  },
+  {
+   "id": "op_11a4d7c87832c5819e21c92d239d1f39db85f7bff29e373e5d0ad94bb92acabe86c3773ac48c6d5a1ee00b1fe0f3ccabfb",
+   "number": "OP05-085",
+   "name": "Nefeltari Cobra",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Nefeltari-Cobra-OP05-085"
+  },
+  {
+   "id": "op_b5093d61ec53b2dd9a24c8bd0408d370fd371d5a8f655aa74347ac5ff1e573ad0ee4943dc49107138543bfc7b2604d3f6f",
+   "number": "OP05-087",
+   "name": "Hakuba",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Hakuba-OP05-087"
+  },
+  {
+   "id": "op_386800fca140f45705a42039bb6dc516a17c45dec865e46f4e30b95d3942ad256711cbf4dc2c2b83bc800168cdac54a679",
+   "number": "OP05-089",
+   "name": "Saint Mjosgard",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Saint-Mjosgard-OP05-089"
+  },
+  {
+   "id": "op_6466a5a7d950a10692b618d90e210aec9b9b9a00c20e1572be1af89ac32d856c117bfeba13d72b3dbe502dc389613eb0b2",
+   "number": "OP05-090",
+   "name": "Riku Doldo III",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Riku-Doldo-III-OP05-090"
+  },
+  {
+   "id": "op_52eaf1320af1a80941925d13f2d0572396ce2eaa236e6593a1adfa2016fc4fe90296a0b813e563e35c97623ab90e161896",
+   "number": "OP05-092",
+   "name": "Saint Rosward",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Saint-Rosward-OP05-092"
+  },
+  {
+   "id": "op_1744bb4826e6c828cd982904a7ebae905363a413d92db522e580b7f6a3193fe75f4c52d23675c4ca85a2e48da2d8a96f21",
+   "number": "OP05-095",
+   "name": "Dragon Claw",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Dragon-Claw-OP05-095"
+  },
+  {
+   "id": "op_fc2bd42810dcd85b1d846e0436010afc389e89ca23c1963c21d6cee48041db37923dd81f2dacbf65f67b811a535c9b290e",
+   "number": "OP05-096",
+   "name": "I Bid 500 Million!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/I-Bid-500-Million-OP05-096"
+  },
+  {
+   "id": "op_09bd5b7e97836df0afe67f082af703d5e96d06dbce99e2bed004c0661d420bbde5da5e314d6272039a2bb8ef45dcad4f0a",
+   "number": "OP05-097",
+   "name": "Mary Geoise",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Mary-Geoise-OP05-097"
+  },
+  {
+   "id": "op_96d668e80326b40bdfbc25a26348a460ab536db72e48dbb8c69850ec418cf67e78e13c68b1f03eaed77ede7b781a4e0a30",
+   "number": "OP05-099",
+   "name": "Amazon",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Amazon-OP05-099"
+  },
+  {
+   "id": "op_c7a294378c38d6ab4b9d310bd68cec69a25e43994b93947c7cbeab291619f38e55480681ee5af558101176a97a78eb5e59",
+   "number": "OP05-103",
+   "name": "Kotori",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Kotori-OP05-103"
+  },
+  {
+   "id": "op_5b33c983f594e8b5d6ada3f0ebb8934a33a7877bb344738dfe12d7663abec0ef346577d36111d8269b4b3ba41c1683564c",
+   "number": "OP05-104",
+   "name": "Conis",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Conis-OP05-104"
+  },
+  {
+   "id": "op_acfb77421d208cbd951e62fde09380b648ce7e7538829102b09b8a9fef316b1e16f0c94bab4058912b6926e79a23d3410f",
+   "number": "OP05-107",
+   "name": "Lieutenant Spacey",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Lieutenant-Spacey-OP05-107"
+  },
+  {
+   "id": "op_9b2d173efd7ad4f8ba502c27e1d8ad13aacd3cf9b65abcccaf4bfa32228bc9e084edcb075ce54a8ecd6e3439a33a174fc4",
+   "number": "OP05-108",
+   "name": "Nola",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Nola-OP05-108"
+  },
+  {
+   "id": "op_6d7c3578592c6a8e2cb34d74f6e8d7fdc2a5bf0f7c7a99221fb9b19bb6578f082499162f88288ce03d2fc032ef53f67ea6",
+   "number": "OP05-109",
+   "name": "Pagaya",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Pagaya-OP05-109"
+  },
+  {
+   "id": "op_19a020a3d4cabdf31a148a97cf9ba6e2615a9a53259b802fcef7921bdc6851d2e2c08fea79a9b2ffb0d9a2c50c47712c6c",
+   "number": "OP05-110",
+   "name": "Holly",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Holly-OP05-110"
+  },
+  {
+   "id": "op_e5ec5d828eb9e84d9e1531b7122bd8b040882abc5c8354b0b1e1314591205d2267a98fc77f8078e4d2dce8dcff58c99af7",
+   "number": "OP05-111",
+   "name": "Hotori",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Hotori-OP05-111"
+  },
+  {
+   "id": "op_2804a234a01188b08c6ebb49b0ae8524adc06f7d2e1015230d18151b2ff5445d8502ba7c22b7cf0752cec261a4d358737b",
+   "number": "OP05-112",
+   "name": "Captain McKinley",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Captain-McKinley-OP05-112"
+  },
+  {
+   "id": "op_085c8721df1ac92a65e1df9a220102aa72c3a2fe4da8ed8a778cc1c3a472fb3a50ad4e6ee5f0df6bedcb9bd593e42aabe5",
+   "number": "OP05-113",
+   "name": "Yama",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Yama-OP05-113"
+  },
+  {
+   "id": "op_2e8aa3dd75a28c0617f50f3848c35577805d4230408ee96d1b28047e5c4a7c787e9466a28978f76dd97a4629230345b705",
+   "number": "OP05-114",
+   "name": "El Thor",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/El-Thor-OP05-114"
+  },
+  {
+   "id": "op_fc1fcc9368137535ff092143483cbc785782328f4305ff893007286cc37bc49745b61cb51ae1b642e01cea8850a8a5ed51",
+   "number": "OP05-116",
+   "name": "Hino Bird Zap",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Hino-Bird-Zap-OP05-116"
+  },
+  {
+   "id": "op_fd774b72ecc564e1c756882ffc453fe347fcf595222b24453d4b74ea6d785adea3329fa19ce7b1e4ffca0eda75ad7a85ec",
+   "number": "OP05-117",
+   "name": "Upper Yard",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Awakening-of-the-New-Era/Upper-Yard-OP05-117"
+  }
+ ]
+}

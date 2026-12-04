@@ -1,0 +1,145 @@
+{
+ "set": {
+  "id": "ST-05",
+  "name": "Starter Deck 5: Film Edition",
+  "releaseDate": "2023-02-03"
+ },
+ "cards": [
+  {
+   "id": "op_52a0669f868cd97c5652f4db9c23365a6ccb9de5906e31aa9bb7649ceedd1f38a309929d7a474e34fcb8244f4b2b79d473",
+   "number": "ST05-001",
+   "name": "Shanks",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Shanks-ST05-001"
+  },
+  {
+   "id": "op_4a6156324c5a81a70f8d303a0c5075219eab2208eba92818a7b5bc610e9e81dea39443b863b0d6eb1b9b9f8a08c6bc4482",
+   "number": "ST05-002",
+   "name": "Ain",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Ain-ST05-002"
+  },
+  {
+   "id": "op_61234487a93c90e4d884e613e6edc2a9d7cf5eca34bbe502a70b2fb0523bca2c25c5b0bbc6425806c38d75126b6b9e8350",
+   "number": "ST05-003",
+   "name": "Ann",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Ann-ST05-003"
+  },
+  {
+   "id": "op_6b65e4462f62f9fa39b56eb20b7e98e1268881b3bd8e183e785fbd27c3eeea9fa55f068f4016bd94e3c817698e83b18ead",
+   "number": "ST05-004",
+   "name": "Uta",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Uta-ST05-004"
+  },
+  {
+   "id": "op_791dd6519925528b6225f8a33f99d2c60ba571875cfcba05018ae8f13cc4603debdb9a389811f6ee3f0b8c74045a5008db",
+   "number": "ST05-005",
+   "name": "Carina",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Carina-ST05-005"
+  },
+  {
+   "id": "op_7e05923f0c94204b5e610831f9ea8fe143e2db50917cc2a60dc7ba3600e9a23dd25424e7f5d309a8b3026931c15e19fdf6",
+   "number": "ST05-006",
+   "name": "Gild Tesoro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Gild-Tesoro-ST05-006"
+  },
+  {
+   "id": "op_2f729ed8a18c36bbbaba9c3016abfe1a3868284f890a4eb4864f6bb9b3a4ea601771fc08d306ab3630f92ff854ff562c1a",
+   "number": "ST05-007",
+   "name": "Gordon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Gordon-ST05-007"
+  },
+  {
+   "id": "op_054ce86d3735bc07c35ec8a29858f943eb43fa1ab26cdf969b23d02e8223bc11702f57998f21f8ebab5b512b21c30efd26",
+   "number": "ST05-008",
+   "name": "Shiki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Shiki-ST05-008"
+  },
+  {
+   "id": "op_ef9705bea64f5247ed7210534c95a4e8f7233785a028ac88afe1a85e3c2c40d86e410cc755d4e14458f8310c6496ab479e",
+   "number": "ST05-009",
+   "name": "Scarlet",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Scarlet-ST05-009"
+  },
+  {
+   "id": "op_d6fd5f989d34bea2d7356a0a21bfd3712f7d6266f0a8694445097cc020b513ca078418b03c7f8e02baaf4124ae2e77a673",
+   "number": "ST05-010",
+   "name": "Zephyr",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Zephyr-ST05-010"
+  },
+  {
+   "id": "op_e8e191f9fafa666bff70d04f992e85c6fb194de66ee5007bb451ac4a9125adecd14d2341562ba9a7663bd02471c8c6175d",
+   "number": "ST05-011",
+   "name": "Douglas Bullet",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Douglas-Bullet-ST05-011"
+  },
+  {
+   "id": "op_b8ee3b8b7e1c68e310face789e513b4c506858e4c01f3e918a72d95b03a2b6bf1504854ab104a3186462043605de924562",
+   "number": "ST05-012",
+   "name": "Baccarat",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Baccarat-ST05-012"
+  },
+  {
+   "id": "op_f500f28de769699fdd25a37861327b9d8b0a6b76403ff065da6fd3e69853b1212ca7a590c9841e2001672d1984f8a03e2c",
+   "number": "ST05-013",
+   "name": "Bins",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Bins-ST05-013"
+  },
+  {
+   "id": "op_4a25245929932376c08eb47b1fce2933f18668c9cbbc3e0f4bfb40e9554089906cf507abe5335d011cbf44d45644ab92dd",
+   "number": "ST05-014",
+   "name": "Buena Festa",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Buena-Festa-ST05-014"
+  },
+  {
+   "id": "op_cc0ef1445b8c5fead60aee5403872abc79a7af38f9f78b5b057e2c3d88d6c0c6e72a958ba0eac2922b0c45e0519c5289c8",
+   "number": "ST05-015",
+   "name": "Dr. Indigo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Dr-Indigo-ST05-015"
+  },
+  {
+   "id": "op_d1b3b336c79abf83c14d48cf1270568148b87409f6f251c940a82900123fb1c3c24edf322bb9219ca2ceef84ebd0a9c3b6",
+   "number": "ST05-016",
+   "name": "Lion's Threat Imperial Earth Bind",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Lions-Threat-Imperial-Earth-Bind-ST05-016"
+  },
+  {
+   "id": "op_313c2433fe565d0842d0e0e42c2a2fb17f2cb6fa40c4750b7120153f302066b68275534425d5140b7163a0a80e6d3f289b",
+   "number": "ST05-017",
+   "name": "Union Armada",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-ONE-PIECE-FILM-edition/Union-Armada-ST05-017"
+  }
+ ]
+}

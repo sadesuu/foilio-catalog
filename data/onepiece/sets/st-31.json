@@ -1,0 +1,89 @@
+{
+ "set": {
+  "id": "ST-31",
+  "name": "Starter Deck 31: RED Monkey.D.Luffy",
+  "releaseDate": "2026-07-31"
+ },
+ "cards": [
+  {
+   "id": "op_62951f2586d56937afc1ec562348ad94e6c854e254cb3fc5fbb37637ada01e102757748f6d8a2a1283837e2952df507fe3",
+   "number": "OP01-016",
+   "name": "Nami",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Nami-OP01-016"
+  },
+  {
+   "id": "op_ec4a6f5795cd94bb02101d04768065be056ed0cb62dc561a04c01866cd4ab25e5baa2076c28b4f63cd8ad36eb6bbed5590",
+   "number": "OP04-016",
+   "name": "Bad Manners Kick Course",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Bad-Manners-Kick-Course-OP04-016"
+  },
+  {
+   "id": "op_b4d2c4c253215c55f3ae9eb0988db5f194eb41dc7ed417f76957e806cb6ab71ffd261427f75893a888df8eb1c1e2927c1c",
+   "number": "OP14-015",
+   "name": "Roronoa Zoro",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Roronoa-Zoro-OP14-015"
+  },
+  {
+   "id": "op_adae514601609825c5fa9c5327dfba064e32c89875abb27445aa361158436a2aa6534326811332b3ff46f3d46e6d",
+   "number": "P-101",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Tony-TonyChopper-P-101"
+  },
+  {
+   "id": "op_cd375c40c2b821ea2ef1e39068fba93c9499f3601641e8aca375a4fe55539cdd8ff00f1d12b35361a94bcb4a5a25056c65",
+   "number": "ST21-001",
+   "name": "Monkey.D.Luffy (ST21-001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/MonkeyDLuffy-ST21-001"
+  },
+  {
+   "id": "op_f7ea493adb76c29a29652e8978458d1ae411abcb6d967778f19d7e37f97056b7dbe066f491d2d4cb9c104ffa0e8bc93d5f",
+   "number": "ST31-001",
+   "name": "Sanji",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Sanji-ST31-001"
+  },
+  {
+   "id": "op_f98c70d001b939b6c1db230596488636dec089e479075a1ee0e9055aef48585217ca0566670521b0791c1a20b9bdc73c10",
+   "number": "ST31-002",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Jinbe-ST31-002"
+  },
+  {
+   "id": "op_9e12077c33ac582b7bf98e92d3005a02f9da0e5469495f4420b46f7fa436b053d19a839e083478d691f83e53e995f40149",
+   "number": "ST31-003",
+   "name": "Brook",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Brook-ST31-003"
+  },
+  {
+   "id": "op_1642dee7ca88e4d96834ec032d749e5a7c5904b9e3d0294348ddd46c010c659fd46b7e99d3ec395255e9a36ff6d62c95de",
+   "number": "ST31-004",
+   "name": "Monkey.D.Luffy (ST31-004)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/MonkeyDLuffy-ST31-004"
+  },
+  {
+   "id": "op_819cda7e5e71c00f1f18f9752c3e2fbe3e0252e9be114ba277c9e41d6a5e913dfd08a720678e3872d96efc174a7af313da",
+   "number": "ST31-005",
+   "name": "Thousand Sunny",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Thousand-Sunny-ST31-005"
+  }
+ ]
+}

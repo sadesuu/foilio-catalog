@@ -1,0 +1,848 @@
+{
+ "set": {
+  "id": "EB-02",
+  "name": "Extra Booster: Anime 25th Collection",
+  "releaseDate": "2025-05-09"
+ },
+ "cards": [
+  {
+   "id": "op_0cbf4e53949d0237fbc224ab9a5305692db97501bf543407d63195b703d79e5b3229579ef7da21c477534508dd62d17d31",
+   "number": "EB01-001",
+   "name": "Kouzuki Oden (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Kouzuki-Oden-EB01-001"
+  },
+  {
+   "id": "op_5fa5164a428787876590d4bd5c6b2548b00ee097a121f4d30d8d01b059ff3062b63d33cb916c36f0ed3b0abf7ad9fd0bb7",
+   "number": "EB01-021",
+   "name": "Hannyabal (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Hannyabal-EB01-021"
+  },
+  {
+   "id": "op_f20de9087034b5527eab548166d722e3093b5b5ae8eeb8080d109b4fd61058d31d91c5229c7e163a20b3d6530398eec273",
+   "number": "EB01-040",
+   "name": "Kyros (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Kyros-EB01-040"
+  },
+  {
+   "id": "op_2cc45279f876f44e882c5190dc5b1e54365ed8b07eab38288985d1436fb1df9bbe6eedca4c4742fdf7e2b1267a8f05722e",
+   "number": "EB02-001",
+   "name": "Karoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Karoo-EB02-001"
+  },
+  {
+   "id": "op_f392c5eed44298d86f9aec29ef8541b9f9923e48038f47c186519007ac1ba445b6781a62a0c2b1c6edac36d1dd986e5c91",
+   "number": "EB02-002",
+   "name": "Sabo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Sabo-EB02-002"
+  },
+  {
+   "id": "op_76a7c2f9d2902b4469b8ac27ceee7c7715a79fc92926d1d2db96818952ad90f826807fa9e4cf8b5374cf4256487887feca",
+   "number": "EB02-003",
+   "name": "Tony Tony.Chopper",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Tony-TonyChopper-EB02-003-V1"
+  },
+  {
+   "id": "op_f82bfd35d29ace2b7a7544041e8261287dd98c3a75c45a7225e16aa33270bbfe13b522a797b2c76f8b00ff465e05283b7d",
+   "number": "EB02-003",
+   "name": "Tony Tony.Chopper (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Tony-TonyChopper-EB02-003-V2"
+  },
+  {
+   "id": "op_c1afad7efe07a59b1a73934d76a2fb57f8cfe10f2d2e65db99a91488d514fbc5bf421ca3ad9cc982bd0ab6eb08fce3af04",
+   "number": "EB02-004",
+   "name": "Don Accino",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Don-Accino-EB02-004"
+  },
+  {
+   "id": "op_f69eded110cf000448334ad351c3c2cdec6ef75d6945de372cac2a0850bfd6042c135c1d347d117bf0805e60f075e3e0b5",
+   "number": "EB02-005",
+   "name": "Fake Straw Hat Crew",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Fake-Straw-Hat-Crew-EB02-005"
+  },
+  {
+   "id": "op_4ab45f1807d8f7efdb16aeeaf6c4ad1ec79645cc6f70caf53449e35e665468567e389f23f718c983e63da6ae739ad7beff",
+   "number": "EB02-006",
+   "name": "Yamato",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Yamato-EB02-006-V1"
+  },
+  {
+   "id": "op_f7a4366a3483482d686c5fa3c8a4cf3f05148c90498ff83f2982bbd99af74a921ba2832b9927a6fa437dafb2b17be71c2f",
+   "number": "EB02-006",
+   "name": "Yamato (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Yamato-EB02-006-V2"
+  },
+  {
+   "id": "op_5cb4a97c39aa978f937825ae4f254db18ef2c57e42c7976418b3fe41c84fc09dc9518116f67be79d87b2001de56813c8af",
+   "number": "EB02-007",
+   "name": "Cloven Rose Blizzard",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Cloven-Rose-Blizzard-EB02-007"
+  },
+  {
+   "id": "op_8ced96420fd17eb2a94b9023af1c13612cd5d312f09fbb6a8bd318440c4c70c42acaabd07f068a834bec06b75f5ad00464",
+   "number": "EB02-008",
+   "name": "The Peak",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/The-Peak-EB02-008"
+  },
+  {
+   "id": "op_fcaa0d3daf4c885a5822c3dbadf8cd16f4fe639ef0c6ae6a00634b350c4a51c15e1dbece4afb9b9890c44fb24d37cc3636",
+   "number": "EB02-009",
+   "name": "Thousand Sunny",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Thousand-Sunny-EB02-009"
+  },
+  {
+   "id": "op_7741219cfea79705f54befe5fe18fbbf7d7d5b865337ff9ba27558e4b91081168a82f5d225d75597616c1cdadcc8a83fde",
+   "number": "EB02-010",
+   "name": "Monkey.D.Luffy (010) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/MonkeyDLuffy-EB02-010-V2"
+  },
+  {
+   "id": "op_e65b239491966122f9c6b6848cab9e57a1826b2d5f94d14e8174079b88dd0ef90517cb3dcaf6473c8e788e8af6b90d6bd7",
+   "number": "EB02-010",
+   "name": "Monkey.D.Luffy (010)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/MonkeyDLuffy-EB02-010-V1"
+  },
+  {
+   "id": "op_9e2f165650a9bc6979183c9437f8af84ba222560dd78eade17b2bb7d87a584b726e4b4324503f59826766d8f683ed16b72",
+   "number": "EB02-011",
+   "name": "Arlong",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Arlong-EB02-011-V1"
+  },
+  {
+   "id": "op_ec2d0da756a416e4987e99b2656cdf9ca6f8462e28eea733a334c0ec728556a30d9b2cfb6358b91c211a7536ac698ec4d5",
+   "number": "EB02-011",
+   "name": "Arlong (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Arlong-EB02-011-V2"
+  },
+  {
+   "id": "op_f42c61191d1efb10623620fe6f29e8efc7531551f2614bb5689303e5df1022877d49802f664b2730343b85989f1613d456",
+   "number": "EB02-012",
+   "name": "Gaimon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Gaimon-EB02-012"
+  },
+  {
+   "id": "op_2946af1adc41a0c391b87cf760ad47f6763dd190bc3cf5238f31c88696b67c45290d56176c2b73b9e35e1fa7c19272d1e9",
+   "number": "EB02-013",
+   "name": "Carrot",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Carrot-EB02-013"
+  },
+  {
+   "id": "op_4731a9f3e6c432b076fbb78d42e286713a40a5cd1d97e97ebccc5fb7907082decf4db9334d45e74c5a06f3eaa72382f478",
+   "number": "EB02-014",
+   "name": "Sarfunkel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Sarfunkel-EB02-014"
+  },
+  {
+   "id": "op_a28fe7648222328b8986f5feba13696fd733a0ebe2b242e660b3a3f13170bb8c162dbdfa0f69a9aeb66d1d674a2ee0ed8e",
+   "number": "EB02-015",
+   "name": "Jewelry Bonney",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Jewelry-Bonney-EB02-015-V1"
+  },
+  {
+   "id": "op_f42f7fe72adc36480402675330fc0ae1047cb893558cfc5d3646cfaef079999775ee7071c038c0f762108e016a2eb8056b",
+   "number": "EB02-015",
+   "name": "Jewelry Bonney (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Jewelry-Bonney-EB02-015-V2"
+  },
+  {
+   "id": "op_3167a39d03255f8744826b0782399229420ad348e85eae4e4ed985712a3916aebfa0cd2fe86c599a2c987e4173d31671a3",
+   "number": "EB02-016",
+   "name": "Chopperman",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Chopperman-EB02-016"
+  },
+  {
+   "id": "op_9c85284cbca575f5a07b9605dbc25657d639f73c519b2cca2d098b4f4f073f264b83516e601500b6a9e649d0d1a875ea3a",
+   "number": "EB02-017",
+   "name": "Nami",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Nami-EB02-017-V1"
+  },
+  {
+   "id": "op_b944bdfddcc34d3e4f2519828f099fe3725a9234553d6d9a71f937f26591b5398f00413641712660ef2079676d3a0dc9f0",
+   "number": "EB02-017",
+   "name": "Nami (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Nami-EB02-017-V2"
+  },
+  {
+   "id": "op_3f351a1409d5d6853bae1ad31df653333bc7bfc122a29fe58baab938b807a226b4e93946181d6f27371dba6a506e549ab5",
+   "number": "EB02-018",
+   "name": "Buggy",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Buggy-EB02-018"
+  },
+  {
+   "id": "op_16fe18f974e0d4a89afae386bd9e6271c2d59b69b9af203b661253960da5a0905625a09524f8ee34b91b30122731cbce57",
+   "number": "EB02-019",
+   "name": "Roronoa Zoro",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Roronoa-Zoro-EB02-019"
+  },
+  {
+   "id": "op_07341e1e13f089b0a311b9a75b2481baae3c3f1095a55d200c49a41b934641f7d5f4d58ca479c8ce3b2080dea11eee43c7",
+   "number": "EB02-020",
+   "name": "We Are!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/We-Are-EB02-020"
+  },
+  {
+   "id": "op_d9350e28ec639f1621f5c9db74181337bcae69b48b3246f72c4356d0459ab0121c593d6ec7aae15f9811e3028e502d68e2",
+   "number": "EB02-021",
+   "name": "Gum-Gum Giant Pistol",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Gum-Gum-Giant-Pistol-EB02-021"
+  },
+  {
+   "id": "op_6ec0a22fc2323174a870cd20e547c253130d694c92d66261c1bfba3432c48960e1fa1ef6c9741c70926e60f5b41430593b",
+   "number": "EB02-022",
+   "name": "Usopp",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Usopp-EB02-022-V1"
+  },
+  {
+   "id": "op_b00eb7b5084bde05392ac3ca987dbd432f8352869f8b0eefd6d4db8c6f7e77856de0a6dc3a785c2b5ba373800e3708256a",
+   "number": "EB02-022",
+   "name": "Usopp (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Usopp-EB02-022-V2"
+  },
+  {
+   "id": "op_ab848c66a5f056a83c1fa97c871daa7ec1bb63d36b04af914655bab5fde99074ea90fec70abe79c31d19e31c4bed7b4578",
+   "number": "EB02-023",
+   "name": "Crocodile",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Crocodile-EB02-023"
+  },
+  {
+   "id": "op_6b1b0547e9543e48439c3abb96d57193cecf44d61b7f95137d2082fc6915fc55ec644e17cf693eac2bec0a8b0a6f22ebcb",
+   "number": "EB02-024",
+   "name": "Sogeking",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Sogeking-EB02-024"
+  },
+  {
+   "id": "op_0d9e50309331aea04214a22ab88471fd8ffc17e3b5aaa8d85b40a2bfc45789f0aff149d5fa4d7d7906a2d01a1cbf91f0e1",
+   "number": "EB02-025",
+   "name": "Donquixote Rosinante",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Donquixote-Rosinante-EB02-025"
+  },
+  {
+   "id": "op_88ab6affc1f51f727abb9364c5f1d66ee0816ca1ec1c0749678ca0496f2c08c86990dcc98d647c336954d50f56e78f48f8",
+   "number": "EB02-026",
+   "name": "Nefeltari Vivi",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Nefeltari-Vivi-EB02-026-V1"
+  },
+  {
+   "id": "op_aba4affdb49c41b2eb16e3130e8ab333c6b02f75d41a2f842fa1cb9a22e232c8e1a653d21f4edba4649256e2cffd6d38d5",
+   "number": "EB02-026",
+   "name": "Nefeltari Vivi (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Nefeltari-Vivi-EB02-026-V2"
+  },
+  {
+   "id": "op_5cd5c8f42d7217cd7b005f6857ff9b3de2708f73768c2bec52bc8d49ed19b11498ab6de0fe0fb194d1da9cdd12cd84b34f",
+   "number": "EB02-027",
+   "name": "Vista",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Vista-EB02-027"
+  },
+  {
+   "id": "op_0710505cfc0399e1fcf7dee153ed1bb29b9d892907f20aa91b5b6102fdddc5aab490af12e994aa714ce54bd574514f11c2",
+   "number": "EB02-028",
+   "name": "Portgas.D.Ace",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/PortgasDAce-EB02-028"
+  },
+  {
+   "id": "op_bf23a24023674457f1771f153d1bcaabee73ff20ae60d28b98e5ba62813d0cdc387fe2acaac0046f109b71c92623dff878",
+   "number": "EB02-029",
+   "name": "Grandpa Ryu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Grandpa-Ryu-EB02-029"
+  },
+  {
+   "id": "op_6d13c1d36443ddf3750df7f7bc9742f84d1c07975ca076101eb9ab0b627b544bb998bc11258254c0eeac6568526ae44e46",
+   "number": "EB02-030",
+   "name": "And That's When Somebody Makes Fun of Their Friend's Dream!!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/And-Thats-When-Somebody-Makes-Fun-of-Their-Friends-Dream-EB02-030"
+  },
+  {
+   "id": "op_db16d939acb699af9c5b6b1496b5dcbcb8b775defc4b48e85486a003aec50a7e3e9c72294d3c31b23783a92ecf990e6a83",
+   "number": "EB02-031",
+   "name": "Hope",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Hope-EB02-031"
+  },
+  {
+   "id": "op_1b68b4b6091cd8063cc80e737ebd7051d0979779f09ad6c41ef8d82e8d3f51cae90d9ee694950b864979112d252565c372",
+   "number": "EB02-032",
+   "name": "Iceburg",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Iceburg-EB02-032"
+  },
+  {
+   "id": "op_b9ac12c8ae8f9c475f0555a753eb86169d3c16d1354983e5215e96e1503b46cdc68d4626e418a0cd690ce71663af07e2f6",
+   "number": "EB02-033",
+   "name": "Klabautermann",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Klabautermann-EB02-033"
+  },
+  {
+   "id": "op_dc3c21024ad2c7a9cb54ff4ca486d1148a6d0920e147ec6105cb12e440dc742029eebdbdc6f0743300227391ded70b18f7",
+   "number": "EB02-034",
+   "name": "Komei",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Komei-EB02-034"
+  },
+  {
+   "id": "op_25362cc656239f41bb016c8dbdcea180305c2703529fe1b0d62e3c16990b94e91abbd3b862de7265fe27e03eeccd08e125",
+   "number": "EB02-035",
+   "name": "Sanji & Pudding",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Sanji-Pudding-EB02-035-V1"
+  },
+  {
+   "id": "op_62bb109c74df3907206f04816eb0a4e7c32c2a660c9b1c090b94932dfe2333d232524b2c9fe7f7add3bfa8874eeb1cc1b4",
+   "number": "EB02-035",
+   "name": "Sanji & Pudding (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Sanji-Pudding-EB02-035-V2"
+  },
+  {
+   "id": "op_17658f372edf975dd7797f60bee3d77d18d67efd07b56283bd9932f5ecd568c4ac940de2944ec859f86b56507956cc14ad",
+   "number": "EB02-036",
+   "name": "Nico Robin (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Nico-Robin-EB02-036-V2"
+  },
+  {
+   "id": "op_b599120e4ee3f062212a9860148f320ea8aa02d130ffb88fe21686ef6ea1b9455a6fee739932c8a5a6c87527190fad789d",
+   "number": "EB02-036",
+   "name": "Nico Robin",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Nico-Robin-EB02-036-V1"
+  },
+  {
+   "id": "op_fb5c735f0910555cb2a48918b8a3fd15aa4d73b194cedf01f80ec61382e01ca56347414bce2f20ca8f976284e5d5c10cdc",
+   "number": "EB02-037",
+   "name": "Franky",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Franky-EB02-037"
+  },
+  {
+   "id": "op_f29361fd7aea5b138c10e3a3697f4b014f8e275b7d5e8e5e59dd8e78c513a81f3e33f700d8f8b1418da33a91a646ec8dae",
+   "number": "EB02-038",
+   "name": "Magellan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Magellan-EB02-038"
+  },
+  {
+   "id": "op_35a502bcfa869e438ec6c42671eb644487aaaca5b0e611c29a42200ea2326175cc4da392f57e2782ba867d8861ef7fceba",
+   "number": "EB02-039",
+   "name": "GERMA 66",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/GERMA-66-EB02-039"
+  },
+  {
+   "id": "op_b5093adbe20dfd6396d13289c120b99be198cc23ad08a34acdc8f0d096a963d9174c932165b120e39a9dcad57a92afbea6",
+   "number": "EB02-040",
+   "name": "BRAND NEW WORLD",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/BRAND-NEW-WORLD-EB02-040"
+  },
+  {
+   "id": "op_e84bae9c08be925df26406a90667b3a70cf48a6982b43bb27bd94ae50e0aa1133e341e3372154572e04467c8e9efc76fc9",
+   "number": "EB02-041",
+   "name": "Merry Go (041)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Merry-Go-EB02-041"
+  },
+  {
+   "id": "op_c5df249a2ec040df3fc15a23a62d30c38e147639ced08ed2a2c462631fb64a133e130aa79af3149cffd639665fdd373c84",
+   "number": "EB02-042",
+   "name": "All-Hunt Grount",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/All-Hunt-Grount-EB02-042"
+  },
+  {
+   "id": "op_93d45bf5bd1ba069177b3437ca92d28942c9b472a0c4f1b2b5e49c9c60a113b725b0600bcea5ece875d05cb0d183779835",
+   "number": "EB02-043",
+   "name": "Jonathan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Jonathan-EB02-043"
+  },
+  {
+   "id": "op_80aa303158ba5bcbbc50b9ecd8d4cfd186995d7799c006d5a985eec02a76032b88af1e3d79291e9a2e770c58946868a6b1",
+   "number": "EB02-044",
+   "name": "Sengoku (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Sengoku-EB02-044-V2"
+  },
+  {
+   "id": "op_f9c457c375fe7fa354d2d3b744d7841c0c0e78019ede1c528262611a0d1e6950821a451e1e6c65e2b236e60e09d23435e4",
+   "number": "EB02-044",
+   "name": "Sengoku",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Sengoku-EB02-044-V1"
+  },
+  {
+   "id": "op_165289fc720617b238366b23404783d6fd12d7cbe35ae992ef15ed127f8008fbf6b75a3eaa51d26884e668b6838c68f022",
+   "number": "EB02-045",
+   "name": "Trafalgar Law",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Trafalgar-Law-EB02-045-V1"
+  },
+  {
+   "id": "op_e74309d6ba1b249b5bea06addf979cf61af61f1198b6a19f43aa33e1b0c51aa385dba89ed558db409ab85cdaa8d84ed00b",
+   "number": "EB02-045",
+   "name": "Trafalgar Law (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Trafalgar-Law-EB02-045-V2"
+  },
+  {
+   "id": "op_32bf0187953041afb32baf9e1bd074b0790e1b00e9f4b631f2b4c91060883d0487cdf5481746b0eb208f580af46a2a2c84",
+   "number": "EB02-046",
+   "name": "Hildon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Hildon-EB02-046"
+  },
+  {
+   "id": "op_6520a4ef12d58e51e2fb5473faaf74659ecb6aa2b011b5a8b337146d1dd155b0d5495c0e57af336d6f58db73aa6fab78b5",
+   "number": "EB02-047",
+   "name": "Blueno",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Blueno-EB02-047"
+  },
+  {
+   "id": "op_68b742f653b78111fb2689899cdb9a39824aa16db143f6ab05554f271253e19e054246604f0be1e31825550624ccd502c6",
+   "number": "EB02-048",
+   "name": "Brook (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Brook-EB02-048-V2"
+  },
+  {
+   "id": "op_f72442cae4c886460da6de557c4c13036ff69ce478f53888cf5832a7396874549fafda9946270fe8f6bca42e69b756a5c7",
+   "number": "EB02-048",
+   "name": "Brook",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Brook-EB02-048-V1"
+  },
+  {
+   "id": "op_eb76158ebec9bf4348860bf7f2c2a9c333ba414dddd71d4e244444e60029694a1f97d22a13df56ba9282de64c54c057ca5",
+   "number": "EB02-049",
+   "name": "Monkey.D.Garp",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/MonkeyDGarp-EB02-049"
+  },
+  {
+   "id": "op_eff8653520c8f60a58f0545a514532d259f2303eb2d5df32916924a593c4ad6818b612f1f178eee0e780401b05d24a122c",
+   "number": "EB02-050",
+   "name": "Kokoro no Chizu",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Kokoro-no-Chizu-EB02-050"
+  },
+  {
+   "id": "op_15dfd4d962b547ded43f956de4a89437454b895881bfa3b8aed3fc65b9b3c1b2c9e96bd11f668cb9e1c255ca70d2925e81",
+   "number": "EB02-051",
+   "name": "Three-Pace Hum Soul Notch Slash",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Three-Pace-Hum-Soul-Notch-Slash-EB02-051"
+  },
+  {
+   "id": "op_9e6aabaa7e739221559501b8da958e3deb38eae988211875505281554a2df80a722addc967dcc7d4105b2a4873ad4f784f",
+   "number": "EB02-052",
+   "name": "Enel (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Enel-EB02-052-V2"
+  },
+  {
+   "id": "op_cade2e55199ee145c5599262e78728248d44d8827c44c4b618ee813aafa943902cef9461ab749c65bf8d92ed3f87d707ec",
+   "number": "EB02-052",
+   "name": "Enel",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Enel-EB02-052-V1"
+  },
+  {
+   "id": "op_cbd0a1475419fcaf992be7e25631960ab770cd67a3b550358af40f810445f3d9f304f5879c84bdf57d73b704512d8b51b1",
+   "number": "EB02-053",
+   "name": "Myskina Olga",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Myskina-Olga-EB02-053"
+  },
+  {
+   "id": "op_3df4770862e097cb7459e8df3f0ab5a2b211e8c8893e9e64bccd8ca0cf4254efce921986edd35da0f0b1165ff2bddde53e",
+   "number": "EB02-054",
+   "name": "Sanji",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Sanji-EB02-054-V1"
+  },
+  {
+   "id": "op_e64262c8d9f3a2b83997aa47785b986864b522d25061bab98823bed625779f7c2c1e64dec471407b050d4a26c479890ebe",
+   "number": "EB02-054",
+   "name": "Sanji (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Sanji-EB02-054-V2"
+  },
+  {
+   "id": "op_a126bb6800211d215f739a4498915972ff301d7a1c4d505ae381d8da662c1b97b48a19702db270c11e63156451cf8714d3",
+   "number": "EB02-055",
+   "name": "Jinbe",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Jinbe-EB02-055"
+  },
+  {
+   "id": "op_9626034ee76dcf97fd249d0e0d3e135041816d10b78003d5c7b4dcc631d9d1c7b3cbe54474fc439c871a153c3202c94ddd",
+   "number": "EB02-056",
+   "name": "Vegapunk (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Vegapunk-EB02-056-V2"
+  },
+  {
+   "id": "op_b7f0896ef32c01d44cef349a663abccd662d860304c523dc3b268302a77abbdc29f58e1d622f0ec5946510018922c8419c",
+   "number": "EB02-056",
+   "name": "Vegapunk",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Vegapunk-EB02-056-V1"
+  },
+  {
+   "id": "op_8cdb1867c0982adedd57eead8faea84fb91ec486283ada8b4697bdb5f83798b12a66948cf47a86b2cbf9b0380cb8ca1674",
+   "number": "EB02-057",
+   "name": "Mad Treasure",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Mad-Treasure-EB02-057"
+  },
+  {
+   "id": "op_3b9516e689d36c690917cb1a7231a9546f83d80ee8abca93bc6528f23fa96f2b4cee3638cf2730d5b8484e0358fe184a61",
+   "number": "EB02-058",
+   "name": "UUUUUS!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/UUUUUS-EB02-058"
+  },
+  {
+   "id": "op_fe3e3918e3aac1af5dc8d24fa2e12d3a609b2468db104e878a4d12a09a964a23eefa79599cc1d756893874c476a844c7ee",
+   "number": "EB02-059",
+   "name": "Without Your Help I Can't Become the King of the Pirates!!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Without-Your-Help-I-Cant-Become-the-King-of-the-Pirates-EB02-059"
+  },
+  {
+   "id": "op_21d7865d328ae17afb737af9f2fa5b38822ed97006093e7a1fbbce7f59808e260aa8c393f768f8cae94fd38d82631a3e1e",
+   "number": "EB02-060",
+   "name": "Merry Go (060)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Merry-Go-EB02-060"
+  },
+  {
+   "id": "op_4963f30abfbd1433d3c941ef608cd47c58354c9fabf53b185bc9b7c9d3acabbf2c529f0d05da71df87411a0cac3bf8b7fd",
+   "number": "EB02-061",
+   "name": "Monkey.D.Luffy (061) (Manga)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/MonkeyDLuffy-EB02-061-V3"
+  },
+  {
+   "id": "op_5ec8b6789569a548cbd9421183ecb7b9aca03bbe35ab2507ce16afa5c62af9206dea079c3e50a55e939aa204d5ac20091b",
+   "number": "EB02-061",
+   "name": "Monkey.D.Luffy (061)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/MonkeyDLuffy-EB02-061-V1"
+  },
+  {
+   "id": "op_78d6b86e4b60cb1d657485c822f31ceadd4add72592c645f6f9147b3b66e4db26d9a2378fc12ce7966943883d20da87644",
+   "number": "EB02-061",
+   "name": "Monkey.D.Luffy (061) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/MonkeyDLuffy-EB02-061-V2"
+  },
+  {
+   "id": "op_30dcc8f17f4d82bea60af0eb36113673f664043c4ad59de6f17c051033ef2bd85eb548f6403c51e7352dab18da429e26eb",
+   "number": "OP05-001",
+   "name": "Sabo (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Sabo-OP05-001"
+  },
+  {
+   "id": "op_5a611e7c29e60439c6923e7ae314f3ee128b3c4279cae8ba0ee7051e79be8e916cba22fa37b345ba7294832219fa756e97",
+   "number": "OP05-002",
+   "name": "Belo Betty (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Belo-Betty-OP05-002"
+  },
+  {
+   "id": "op_f6900450740d5ecd90f193dcaefd2f460e36bc5ecde4286b76f4bb60f2102447b72c595c9cb0a9bdb37422f7970b947869",
+   "number": "OP05-022",
+   "name": "Donquixote Rosinante (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Donquixote-Rosinante-OP05-022"
+  },
+  {
+   "id": "op_27213f0ce6b21ea42d5d032148dfa3f53c510c3608116c8e617a0bf5682178980e7030f43d57d61ecb2ebdf6708626c0ad",
+   "number": "OP05-060",
+   "name": "Monkey.D.Luffy (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/MonkeyDLuffy-OP05-060"
+  },
+  {
+   "id": "op_f19fb80801e432c79398a35d2d4bf7f8dce8f6ce7d890408b6c50f9415d37d694b03e2267162694e639b2503fdb092aa27",
+   "number": "OP05-098",
+   "name": "Enel (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Enel-OP05-098"
+  },
+  {
+   "id": "op_f9c40090d9ae3b98853e3701f65d602b4c36ba86bdf2857276ef54a9727e81ee9df3d5fa19e738068bf3b8ee5697c2508e",
+   "number": "OP06-001",
+   "name": "Uta (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Uta-OP06-001"
+  },
+  {
+   "id": "op_898a1d4c8626f718417a838196e6f01b61b8676c3739da55181687ce2ec7533536a633faee765d2e9ff6061a83f1cf38c7",
+   "number": "OP06-020",
+   "name": "Hody Jones (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Hody-Jones-OP06-020"
+  },
+  {
+   "id": "op_e59a755534f3d3667ca1f1383ee696083439b8dc2cb64ebba4c436c39b03f3a9a885940eabc04a3c2ba9e51df342164f74",
+   "number": "OP06-021",
+   "name": "Perona (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Perona-OP06-021"
+  },
+  {
+   "id": "op_5ebc8e10d2bb2084cc2930aea4bd688b1dc6799c8d513b8970e3f4f0a186bea6c6be49d8b521366921cc500a62aa0f3b13",
+   "number": "OP06-022",
+   "name": "Yamato (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Yamato-OP06-022"
+  },
+  {
+   "id": "op_16e7f8a7a77720e94bd1fc8e018178fd3c2ab9a43e993a4c097d5ff686640462a3d491b64c9d2e34f4be69effa17b1de2f",
+   "number": "OP06-042",
+   "name": "Vinsmoke Reiju (SP)",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Vinsmoke-Reiju-OP06-042"
+  },
+  {
+   "id": "op_0c736242332573f179b37886658c491701724fe39a70912252ed07f9878982019458a75ae96d552b186d26a0115734aaed",
+   "number": "OP06-080",
+   "name": "Gecko Moria (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Gecko-Moria-OP06-080"
+  },
+  {
+   "id": "op_41ae3e499cb1259f19c1f6f1665a0747c55c16548a75dc5b1f9630ef187fbd7c0147ee44b2a1f941988baed63801ce758e",
+   "number": "OP07-001",
+   "name": "Monkey.D.Dragon (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/MonkeyDDragon-OP07-001"
+  },
+  {
+   "id": "op_d0d0d10d7fcdaefbcf71b0378668f5aa8266357fc99b1538db7445ec4d6146bf2bc07e24ace9e5b7f9f337883a1c31c636",
+   "number": "OP07-019",
+   "name": "Jewelry Bonney (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Jewelry-Bonney-OP07-019"
+  },
+  {
+   "id": "op_a1125d0b4c1075303df3561e46b2112dce45e6dada1e34835a46c75f624a7fa257983bc7d3a9636ad02ff2c87088ab50e2",
+   "number": "OP07-038",
+   "name": "Boa Hancock (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Boa-Hancock-OP07-038"
+  },
+  {
+   "id": "op_a319568404f2c4b9ad099c53b9c65909445b04af6ab080436fe78f4b18ecd95c009196aacb3500e3ac814222b7386e3147",
+   "number": "OP07-059",
+   "name": "Foxy (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Foxy-OP07-059"
+  },
+  {
+   "id": "op_79001d64011377c7afa1d53975a9cc7c4152a4f7c991067f9fcecdca269ca050a43d090e87fa03f78638f078a1ce67f7d6",
+   "number": "OP07-079",
+   "name": "Rob Lucci (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Rob-Lucci-OP07-079"
+  },
+  {
+   "id": "op_4ea31954b5b33cafacd3fb7acd39acba6beb0432c4b8f93e5c8842d9c5d12a1116e0dfa3c077864f2887b18398bf8f4e5f",
+   "number": "OP07-097",
+   "name": "Vegapunk (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Vegapunk-OP07-097"
+  },
+  {
+   "id": "op_1c042d2c10e0a65749e58a9f2809bb95a5fd50237746833002d2198ff7d1ae25bff8e967f28e83005728f231ea2507e2c4",
+   "number": "OP08-001",
+   "name": "Tony Tony.Chopper (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Tony-TonyChopper-OP08-001"
+  },
+  {
+   "id": "op_e7af82e24dcde51079509f51de923d1a1bb6ed59b50ece89831a73fbf75107df266b8eb7dba16b6a66f7d5d62c4f7661cb",
+   "number": "OP08-002",
+   "name": "Marco (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Marco-OP08-002"
+  },
+  {
+   "id": "op_c16f35ed1397ec541e013cd67aeafc26760a2cf14d1f4d383a1d2e7d2a370c062a8c5f6c824a313bc958cf4d6f1f5519cc",
+   "number": "OP08-021",
+   "name": "Carrot (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Carrot-OP08-021"
+  },
+  {
+   "id": "op_ddfe3f7030baf4b05140b79660e004576fc3e31a68e139aae52421b3c4c36ed787d08b5c385c24c7bbfce7148a704dec8d",
+   "number": "OP08-057",
+   "name": "King (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/King-OP08-057"
+  },
+  {
+   "id": "op_63dcbbab92db646efdd4f8314ed85702fba355a11895a6295d3c166da51d65374b9657d401d3bc77e68f64aedef7ff2889",
+   "number": "OP08-058",
+   "name": "Charlotte Pudding (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Charlotte-Pudding-OP08-058"
+  },
+  {
+   "id": "op_a008c598e33e017b1bb19d0ca1726bdc2bedcab2e2c14dac80f555769df53c7d578a522989d84fc4d79a6d83b33c691218",
+   "number": "OP08-098",
+   "name": "Kalgara (SP)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Anime-25th-Collection/Kalgara-OP08-098"
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "set": {
+  "id": "ST-36",
+  "name": "Starter Deck 36: YELLOW Eustass\"Captain\"Kid",
+  "releaseDate": "2026-07-31"
+ },
+ "cards": [
+  {
+   "id": "op_f09b6ac74dd4af4e229c4423e5c526d0a17eb4935b96905a1bc6b972d153a6c66c87d080241eefbe591798299204a057b4",
+   "number": "OP10-099",
+   "name": "Eustass\"Captain\"Kid (OP10-099)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/EustassCaptainKid-OP10-099"
+  },
+  {
+   "id": "op_b440a056a0aca4bd952c430bea9ae7b6e36c8b55f32dd531380295ff40f51438cc9f0e7ffa32a003e56e5cf646cbb3775e",
+   "number": "OP10-103",
+   "name": "Capone\"Gang\"Bege",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/CaponeGangBege-OP10-103"
+  },
+  {
+   "id": "op_f17d3289f16b55d4b24a19e1babbd504ed7a416744192d12ba8f9058e4cd98dbaf5dd3b10be3a53b25a1f9de041dbb6479",
+   "number": "OP10-109",
+   "name": "Basil Hawkins",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/Basil-Hawkins-OP10-109"
+  },
+  {
+   "id": "op_9381a37654ad0e9f30c73c6653aef7ce85d78857b196b50febf500683c97c85f0940cf1a018c75b29cbdfc660ad41fdbf6",
+   "number": "OP10-111",
+   "name": "Monkey.D.Luffy",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/MonkeyDLuffy-OP10-111"
+  },
+  {
+   "id": "op_a085728cf4fb7c488352ff9b4bf427788658380a6d98723010cc6948a4a790f7e59de10dc750c4b9c856f7d75ae8",
+   "number": "P-085",
+   "name": "Jewelry Bonney",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/Jewelry-Bonney-P-085"
+  },
+  {
+   "id": "op_2c31d4b38e421612913bc8f6570ebbb5eba9c7ecf981ba06c935d9287b9393557a8e7d48c802f33ed13a1d002a95",
+   "number": "P-088",
+   "name": "Trafalgar Law",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/Trafalgar-Law-P-088"
+  },
+  {
+   "id": "op_e1a5f05ac98f344190e1118d0a241bd1533fb34d602d394cbe2c4b88410eb39d5632bbc1b6b837025928ab9feed67df2ff",
+   "number": "ST36-001",
+   "name": "Cavendish",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/Cavendish-ST36-001"
+  },
+  {
+   "id": "op_3367664d2b2cc4cbdb467853fe430739bc3fe9539a600ca805b05b2a21af92bda081c84942f69ebe511edc39e1075bd66a",
+   "number": "ST36-002",
+   "name": "Killer",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/Killer-ST36-002"
+  },
+  {
+   "id": "op_9a33db596fb5b0371fcfdfde3e62f41dbe1d186bca1f67aabe5581d90f8f1fd80d11855b6b517d10782b3cb52697dc9d0a",
+   "number": "ST36-003",
+   "name": "Scratchmen Apoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/Scratchmen-Apoo-ST36-003"
+  },
+  {
+   "id": "op_9978f2d56a89dc8aa0e781b93f49908210a01f62f185a2c87d0d28829b53a28a0b2e9b51451b2af7485661d5b87d9f784f",
+   "number": "ST36-004",
+   "name": "Bartolomeo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/Bartolomeo-ST36-004"
+  },
+  {
+   "id": "op_6dfe1be35f35fbfa9beab7c15d429d9f6f73f489d21b4044bcd611ac4eb4686c890f3b7f9ca8ce795cf652f82e96fc7fc4",
+   "number": "ST36-005",
+   "name": "Eustass\"Captain\"Kid (ST36-005)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/EustassCaptainKid-ST36-005"
+  }
+ ]
+}

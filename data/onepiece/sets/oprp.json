@@ -1,0 +1,324 @@
+{
+ "set": {
+  "id": "OPRP",
+  "name": "Revision Pack Cards",
+  "releaseDate": "2024-11-26"
+ },
+ "cards": [
+  {
+   "id": "op_3dc7388b24b77a57baee9f27be077319835cb207786ec9ae99161b0fb01f0e69972154f4490ea26fb89f8ec3aa15f4de4f08b831fb3fc263",
+   "number": "ST01-001",
+   "name": "Monkey.D.Luffy",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/MonkeyDLuffy-ST01-001"
+  },
+  {
+   "id": "op_ab2248d3d0a759c58bae58dd81cf5e49705f567450f1dd4a4a71ea4121383f7a549bde3f029665e7c19cf383bc84ae0967",
+   "number": "ST01-001",
+   "name": "Monkey.D.Luffy",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/MonkeyDLuffy-ST01-001"
+  },
+  {
+   "id": "op_98307816933774a2f0b847f7dd37133ff400ecc5dd40504202e28312e4502fc16169df5d401be1f397dfa9d6920493e674",
+   "number": "ST01-005",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Jinbe-ST01-005"
+  },
+  {
+   "id": "op_e1738ca17f22d1cb66b5d8d60bda13281903fcba0c7b1ef4650b80d82406eaed03661919778000d459adf81f984b174daf",
+   "number": "ST01-007",
+   "name": "Nami",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Nami-ST01-007"
+  },
+  {
+   "id": "op_5645007b43a3437602339dcbd75fa3f5b297e824c75af1bb88f47675be33dd7a84d14a464bec5768c8276e40b114a67696",
+   "number": "ST01-014",
+   "name": "Guard Point",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_e9aa677de32414012c2f8ecec557b12f081332761c1b7f4bdad408ad73a7e432f84f72e5a2f0f30b6dd1982d196ae4ba5d",
+   "number": "ST01-015",
+   "name": "Gum-Gum Jet Pistol",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_925920a0bcde5e5cee5ba706b29c807c99132e83b31f6ecf8645df65cbb07511193483f912f5c49a6d88c858a6156410ae",
+   "number": "ST01-016",
+   "name": "Diable Jambe",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_45245ad060e009d5819f732d88096dd064a190669de53cff7c355c7e930e1a1df5a291ae7b195bcec1f2f506e09ca33757",
+   "number": "ST01-017",
+   "name": "Thousand Sunny",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_607cd0ea07ae35ca4c9a434e2d4a9719125c960205bb8a999b7183d3309ad49f546bdea3fa7f5f2b8e04d94e53047a9387",
+   "number": "ST02-005",
+   "name": "Killer",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Killer-ST02-005"
+  },
+  {
+   "id": "op_c0f7b538270d2fbc2386283e9350786de7eb3af4ae63d6cd1459f469bd357f5666b65f47f2404ccc5a80f1843b60fde2a4",
+   "number": "ST02-007",
+   "name": "Jewelry Bonney",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_4db4ff9d833f9bde347be4207ee76386e7372a822f935997c1e813ee56e733ef8899d468df103e664b4b86df739fbbae81",
+   "number": "ST02-008",
+   "name": "Scratchmen Apoo",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_0b6812866f24eb6e3e212aa6fc9a70f55845f6e256287d79ba76faed567362407e4edbd209a2465fc0f01750782eec4396",
+   "number": "ST02-009",
+   "name": "Trafalgar Law",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Trafalgar-Law-ST02-009"
+  },
+  {
+   "id": "op_c91334acfe6b0c9a059bcdbaad22ffb225724b748ac57c7cfa224d12cb64553f9d21bf022642271c52b2ed4b33e8afc0133af1415ae6",
+   "number": "ST02-009",
+   "name": "Trafalgar Law",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Trafalgar-Law-ST02-009"
+  },
+  {
+   "id": "op_f350adc857cfe6243ba2abca3da04197d79e067601921bf048853540d9b250b9dd0fae2a0393179aa3dd9dc3a575ee25cc",
+   "number": "ST02-015",
+   "name": "Scalpel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Scalpel-ST02-015"
+  },
+  {
+   "id": "op_f10eb6e3e2d5599b2d62c55964d50524705785aa5782c83390e9ba14ae0867b6678a231f2846be4c5ca14b999399e6ec2c",
+   "number": "ST02-016",
+   "name": "Repel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Repel-ST02-016"
+  },
+  {
+   "id": "op_a06a74158b342a61c2baf95722b61d7acec377d64b262e0abff44c2126ac051b0e468b62c39e7b1c96dcdb421b426aa4a9",
+   "number": "ST02-017",
+   "name": "Straw Sword",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_7515dbb50f555fbc5372e17a154094ab6aea58e0bd643bc9b34f4a52d7364db3a71e484ed7cbb6f54ba59ffd91bdcc667e9f58e2bcfcda9b",
+   "number": "ST03-001",
+   "name": "Crocodile (001)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Crocodile-ST03-001"
+  },
+  {
+   "id": "op_adb50ee6fba6dd960acbc0c5791f5e600c6fad681590be3e44851d6b38688869aaa5d0f2b7ffbd7d532abc268debfd258e",
+   "number": "ST03-001",
+   "name": "Crocodile (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Crocodile-ST03-001"
+  },
+  {
+   "id": "op_3c18959b5a1e995b8880137ed0171c9e40d9c98929134d3c887545bdd17d3f0b829dd5c7708565834705bfdcd195a8328c8690e4c70f81ea",
+   "number": "ST03-003",
+   "name": "Crocodile (003)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Crocodile-ST03-003"
+  },
+  {
+   "id": "op_8fa517898c2dc47303da025edaaa0982480270931889203b2a55ff7f4d4f70673d66d487eb331a6fc389f8c5b7a6f32762",
+   "number": "ST03-003",
+   "name": "Crocodile (003)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Crocodile-ST03-003"
+  },
+  {
+   "id": "op_680f57608458092bc3a7414901a826be0757568530214788e8d1972e216f82e003fc721e457c014402f0785773b0081a7c",
+   "number": "ST03-004",
+   "name": "Gecko Moria",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_7f309e65b69313ebeafb01b9aa2504bb3818039a0fc80599af69af74252e0f6b462cee972989ce474af38704d7a6298209",
+   "number": "ST03-007",
+   "name": "Sentomaru",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_70f237703a179f16e1dca2a6fa6871306dad883e5e3019dbd35593ce70be773b1a4b5669c176ffef56d614836945a364fe",
+   "number": "ST03-009",
+   "name": "Donquixote Doflamingo",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Donquixote-Doflamingo-ST03-009"
+  },
+  {
+   "id": "op_f8275dc378553ca6b943d261f2a346e166ad881ac59d23ce445a6ae127ec41791f0a877de39ecc9345cf6326d6b49f57f3e18860acab",
+   "number": "ST03-009",
+   "name": "Donquixote Doflamingo",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Donquixote-Doflamingo-ST03-009"
+  },
+  {
+   "id": "op_8b4cb448adf492fded31906bde29658700d89d915809e462c73dcb1ce235a377f11eab3cfadd929ecf5ab9f5b6738612d6",
+   "number": "ST03-014",
+   "name": "Marshall.D.Teach",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/MarshallDTeach-ST03-014"
+  },
+  {
+   "id": "op_4776656a52c23e73e5df7e344013e397f4d048073cc5b11602b9ba35cb4092bcce08f8a534ec457d698d7180c7f11fb007",
+   "number": "ST03-015",
+   "name": "Sables",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Sables-ST03-015"
+  },
+  {
+   "id": "op_b5c4233c1496da00b86e96a0d107422d277829f9f4ab3e91ca6acc4dfd5a82e83a957837fe7c037100efef7837eacde303",
+   "number": "ST03-016",
+   "name": "Thrust Pad Cannon",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_ce15cad92fd9579894cbed802b2a309e1f0f3960c269d605c2a1d4e6c1a81a8493c91aa0420d3846c050d77a4bf713bb38",
+   "number": "ST03-017",
+   "name": "Love-Love Mellow",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Love-Love-Mellow-ST03-017"
+  },
+  {
+   "id": "op_6001e0ac0947eb62fc1758ceba7d22be33871b41ae525c5d425d5486ca3fd76c929033117910da9dd127dcc68360f10dc9",
+   "number": "ST04-001",
+   "name": "Kaido (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Kaido-ST04-001"
+  },
+  {
+   "id": "op_a098ea1209e76ec10245aeeaec67d07951882ad37885d7bad2aeff821e52ecb3d0791d60836576055b8537d778120f2c4533a598d3cc01e7",
+   "number": "ST04-001",
+   "name": "Kaido (001)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Kaido-ST04-001"
+  },
+  {
+   "id": "op_7c19a227ee86e7ec6faa6514c19722fb2dbcff0180fccf13217ac8a11d499329ed5d45deb2c124859fba2a72a920b751de",
+   "number": "ST04-002",
+   "name": "Ulti",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Ulti-ST04-002"
+  },
+  {
+   "id": "op_7f39ec6625c9a66aa1108456589379ea54a326d2ac3a0d136a6c357ee0054fc6e8c48a92d14d692d61d6e492656f47cc78",
+   "number": "ST04-003",
+   "name": "Kaido (003)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Kaido-ST04-003"
+  },
+  {
+   "id": "op_e6114d87db7f7812a8991a956a9861ab9df737a56ae3e914efcaf440f7aad5515cb9c07bd794c2f5b9e9d7f268694f85034bdeb949b0",
+   "number": "ST04-003",
+   "name": "Kaido (003)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Kaido-ST04-003"
+  },
+  {
+   "id": "op_138715c47f745bf682cd154c2c0ee99a9420a80a5e7b2c800d7ea71122db14f45e8cf33675b57e2e7bc9a9b0a4443b1ea0",
+   "number": "ST04-004",
+   "name": "King",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/King-ST04-004"
+  },
+  {
+   "id": "op_d92d3b1203779b693ac2561292c97d2020048f97da12edcc8bf3d8f0855a17be5ac71a2f0ce207104d34b1f1817f40648e2e873b1dbd",
+   "number": "ST04-004",
+   "name": "King",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/King-ST04-004"
+  },
+  {
+   "id": "op_7d5d73068c3925edd109750c5961ed7340b1b5aa0f6f61cbfb5b2b9bdbdc8d3e22570e0c21b9d165d70ce5489d009bfb84",
+   "number": "ST04-008",
+   "name": "Jack",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_90a8c9d42332d1729d80a76c4c8fa58488e7384660a8c14ce3d668b98f07905c75d7035e8eef83d2daee47931132e447f3",
+   "number": "ST04-010",
+   "name": "Who's.Who",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_f71734eed98d8dfa9b5e9d2041cb075c1efe57c93c924572a4a727e93ea5d2ee8b7b990afd3077f2e32d1f8a59104e39c2",
+   "number": "ST04-014",
+   "name": "Lead Performer \"Disaster\"",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Lead-Performer-Disaster-ST04-014"
+  },
+  {
+   "id": "op_919f2d525c9aaf913d29b4ff88aa944f4625b6eb691a36985949ba9bdcd888b8a58f5cc5813e295d5b9fa44809fdbedc75",
+   "number": "ST04-015",
+   "name": "Brachio Bomber",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_40670559caf8b1dd4f43bbe78b8b110d4c3c7b4042950fe4e713bbcee5d37b9188359c2eca15990984a9a78c0d1c78cd01",
+   "number": "ST04-016",
+   "name": "Blast Breath",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Blast-Breath-ST04-016"
+  },
+  {
+   "id": "op_15de4872d6917cb36263a7f85860b593a97de5c0bebc171427800b808a21d5dfb93a030601a4df22860e45f62a0b231f78",
+   "number": "ST04-017",
+   "name": "Onigashima Island",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Onigashima-Island-ST04-017"
+  }
+ ]
+}

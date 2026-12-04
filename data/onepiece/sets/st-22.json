@@ -1,0 +1,257 @@
+{
+ "set": {
+  "id": "ST-22",
+  "name": "Starter Deck 22: Ace & Newgate",
+  "releaseDate": "2025-09-05"
+ },
+ "cards": [
+  {
+   "id": "op_c9f627ac855d4f8edad9b476c2fcbcecd24857de1ae2419d7d76770be58935ef2f0700c7bffb7965ff27e85b4e01f7f981",
+   "number": "ST22-001",
+   "name": "Ace & Newgate",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Ace-Newgate-ST22-001-V1"
+  },
+  {
+   "id": "op_ec5a26a5c4fb4b943f8d45838e56615c6a31e1715be100a10829131aa71c072c6fc63b62af648a35c271f61004efbe2a31",
+   "number": "ST22-001",
+   "name": "Ace & Newgate (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Ace-Newgate-ST22-001-V2"
+  },
+  {
+   "id": "op_b948d3b9937798d90063f827435420f567b1906481dc163259b09cdb820b3cf2e4a9fe4e97773a3fd2a547d0e4ffc42400",
+   "number": "ST22-002",
+   "name": "Izo (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Izo-ST22-002-V2"
+  },
+  {
+   "id": "op_c9acb615da507bbbfb073e57eb4dc33d135f4c07339ea2439250c1ea43270469b2b6bf74cadce7b6494e732eb3b5b3cba3",
+   "number": "ST22-002",
+   "name": "Izo",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Izo-ST22-002-V1"
+  },
+  {
+   "id": "op_1add64ad55a3e4b4b5749891150edd982d0f949cdfb44bbd8cbaf4a707ae56f3033e16a6105afe4f793de7c1cc1182d90b",
+   "number": "ST22-003",
+   "name": "Edward.Newgate (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/EdwardNewgate-ST22-003-V2"
+  },
+  {
+   "id": "op_457e0841bcbb8c8c3cfc8082aebe0fd60bc2923fe08b829c0fcb4732d6532bc5a8d4fb1e04e603c3e7992ea004b15e39b3",
+   "number": "ST22-003",
+   "name": "Edward.Newgate",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/EdwardNewgate-ST22-003-V1"
+  },
+  {
+   "id": "op_90971e5ab1a66ff968daf63bd84171478cd5a035c53b01a9b3534020d9e740ec72650e21d1bc1501bebef3b5911d40fcec",
+   "number": "ST22-004",
+   "name": "Elmy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Elmy-ST22-004-V1"
+  },
+  {
+   "id": "op_ef614ec54cc1c89c8ae4d04bdde382c4a0fd3403ccee74eb769c1ba673b24b91fdc1341c68beb1405b399fc82479061b1c",
+   "number": "ST22-004",
+   "name": "Elmy (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Elmy-ST22-004-V2"
+  },
+  {
+   "id": "op_5b261e47461a2873120a3c465d9ced67ed0dc091cbfa8f4fd2f97f4b9ef940be22bb59874272b0f84adb9013b16108e725",
+   "number": "ST22-005",
+   "name": "Kouzuki Oden",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Kouzuki-Oden-ST22-005-V1"
+  },
+  {
+   "id": "op_7df57f9eba5470be798b263be4356be088543d89bbe17270621c974e6e10baec1a4e7df1952b6b7cf49cf80cd31e669957",
+   "number": "ST22-005",
+   "name": "Kouzuki Oden (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Kouzuki-Oden-ST22-005-V2"
+  },
+  {
+   "id": "op_175d8b7152f596fe9f932633337848ba0110ee48bef3cf5378650c4ecce3d00c641eb85ef6e3eaa8f51c020005cb908bf1",
+   "number": "ST22-006",
+   "name": "Jozu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Jozu-ST22-006-V1"
+  },
+  {
+   "id": "op_dfd9ed4ad37559d4185e08cec3740af42798651387570880905a5f05437e456cb68afc9c94e82734a8a5729a029b83f731",
+   "number": "ST22-006",
+   "name": "Jozu (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Jozu-ST22-006-V2"
+  },
+  {
+   "id": "op_0e90a1ecaa847dd79f14a2beb5ad5839177dbdf7b79d1c53a448e158ca9a80820d1efe613d3fc808e6bcdb4ecd3d870f76",
+   "number": "ST22-007",
+   "name": "Squard (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Squard-ST22-007-V2"
+  },
+  {
+   "id": "op_975fdf7f6b70dfd61210efb8bbfac7941ef12da4b7461fc55fc13dd7f0baccb4f182543b8df7c1452be5ca7ca520479d23",
+   "number": "ST22-007",
+   "name": "Squard",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Squard-ST22-007-V1"
+  },
+  {
+   "id": "op_2fb69a63d2eae7d168c644e8d7c27c143d86c1430c713b672c057cc49c56f6feec72e8fbaa40ea765ae9a65c9cd7629fd7",
+   "number": "ST22-008",
+   "name": "Decalvan Brothers (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Decalvan-Brothers-ST22-008-V2"
+  },
+  {
+   "id": "op_8f624ad944d844fd496a1bf145022765682b14272f1315f160af8712abeda75bdb7001b63df2c9bd11d5395ffd789f4f64",
+   "number": "ST22-008",
+   "name": "Decalvan Brothers",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Decalvan-Brothers-ST22-008-V1"
+  },
+  {
+   "id": "op_a625f90a4fff0f6df03f2fac4fa5b248a4ed0e98aeab8bf5b8c407a1457ecd09b02da47bcc25fdfe81c7da827f1e93a33c",
+   "number": "ST22-009",
+   "name": "Vista (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Vista-ST22-009-V2"
+  },
+  {
+   "id": "op_f99fa9ab51a49a712c15ee329a1f09854c08b8df65c241aed108e6ea7d6debd00d5b1624c5bb3ea82946acee69ab8ff8e2",
+   "number": "ST22-009",
+   "name": "Vista",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Vista-ST22-009-V1"
+  },
+  {
+   "id": "op_9c1817b7fae3818c83b7822c5995a5ec152bdf2941b516612163b27232f3f86fde82f46a3c7def4e960cc1d685638e9ce5",
+   "number": "ST22-010",
+   "name": "Portgas.D.Ace",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/PortgasDAce-ST22-010-V1"
+  },
+  {
+   "id": "op_a1726591a3d37278546ccbdf132434a0dd382ed190bc465aa40c9b1d4ee10820a85fb59967f217476f74d0d323b2bcdd32",
+   "number": "ST22-010",
+   "name": "Portgas.D.Ace (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/PortgasDAce-ST22-010-V2"
+  },
+  {
+   "id": "op_9e0baaea6c58070b79e62f00d80545e8ef9042c0a08cb6a59bd026d5d18a0c4abfa6b6f8d5fc71f3e115c98b922a1d1882",
+   "number": "ST22-011",
+   "name": "Whitey Bay (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Whitey-Bay-ST22-011-V2"
+  },
+  {
+   "id": "op_9fb040e5b5c5b0bedfea5fd4fec2260759888a603447694166921ca97f226694ba75e1ce587abc39a256ad5f1c7a3dec22",
+   "number": "ST22-011",
+   "name": "Whitey Bay",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Whitey-Bay-ST22-011-V1"
+  },
+  {
+   "id": "op_29dc4024965cd07b30b5b6e9150f43677858c0a13fdd140d6da0071b79c8e2f8940926a401030e720366be668178a0f5f4",
+   "number": "ST22-012",
+   "name": "Marco",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Marco-ST22-012-V1"
+  },
+  {
+   "id": "op_f34cbed41ed6bd294998ce4d701e0bc97c307c2e0a9bb0178e61b922f3f457760bedcb789bfdafa5c2cd35f254fde3f07b",
+   "number": "ST22-012",
+   "name": "Marco (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Marco-ST22-012-V2"
+  },
+  {
+   "id": "op_90c817a4991e0f9b06d6edaa4edd872a75e71398665b87732d4660918a9d07ce671e26a92a49f1d13ffc599cb1e421e134",
+   "number": "ST22-013",
+   "name": "LittleOars Jr.",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/LittleOars-Jr-ST22-013-V1"
+  },
+  {
+   "id": "op_b125d26302c0e4a5b617c1a4d47f00ab8da1a0a59cbebc1de903a5913f105c93297baf290a05e4e332b56a4c5df6d3de7e",
+   "number": "ST22-013",
+   "name": "LittleOars Jr. (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/LittleOars-Jr-ST22-013-V2"
+  },
+  {
+   "id": "op_becc9b306a1c40766e40d6be18ef82911af190b819ef2c5c0d9e4356ca386f8aab609816e037f9dd42544a99ae76f9cd34",
+   "number": "ST22-014",
+   "name": "A.O.",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/AO-ST22-014-V1"
+  },
+  {
+   "id": "op_c7b8203956a63a24d97505728224dedbb0f15c1ad5bdd5e53b3e0b7c47870bf58625167c1affc0928b7a7c02ca0e764a14",
+   "number": "ST22-014",
+   "name": "A.O. (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/AO-ST22-014-V2"
+  },
+  {
+   "id": "op_30b0f450f7dc70aa0b7185c98dbd103010aef389850f65abcceb91e9745a646800bff4ebe8d4e1ca4264f77118425a1be3",
+   "number": "ST22-015",
+   "name": "I Am Whitebeard!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/I-Am-Whitebeard-ST22-015"
+  },
+  {
+   "id": "op_71c3876bda892f50312fe4fecf0f483af770c4719a3be1ce0c3f399fc3deff0ec1215f06b3e4cae216c91bd1b9ca8c2b4b",
+   "number": "ST22-016",
+   "name": "Take That Back!! Take Back What You Said!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Take-That-Back-Take-Back-What-You-Said-ST22-016"
+  },
+  {
+   "id": "op_6929de96892bf767311e33b32813c864d2c62c2861b5e56b34943b6bf0b549d1819a792002ed2aa75405512aa872fabcaf",
+   "number": "ST22-017",
+   "name": "Fire Fist",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EX-Ace-Newgate/Fire-Fist-ST22-017"
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "set": {
+  "id": "OP04 PRE",
+  "name": "Kingdoms of Intrigue Pre-Release Cards",
+  "releaseDate": "2023-09-15"
+ },
+ "cards": [
+  {
+   "id": "op_96bdda017b2be4754ad15a7fac9e5077ce6666ea549c3646ea4df4411dc46cbbab29fbb9cf2df2f7413c3d43bc698fddc6",
+   "number": "OP04-003",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Usopp-OP04-003"
+  },
+  {
+   "id": "op_8184300596597e5631d97044890929d48f7a4284fcf2534328ebe181c6b0677b5b3a4aa102d26f6567ffea0b53ce22983d",
+   "number": "OP04-004",
+   "name": "Karoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Karoo-OP04-004"
+  },
+  {
+   "id": "op_441ea52dd9614363ee0175a52b23a02637fd25f7a87e865c643e3ca1d83a61448fcdc6240ee292629553653125723732c4",
+   "number": "OP04-005",
+   "name": "Kung Fu Jugon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Kung-Fu-Jugon-OP04-005"
+  },
+  {
+   "id": "op_e3a5dd880d2a91c140caacdb7b203373c4647a07ead2232f728574860400cfb676f7c1470139de4121cbd51dc336ef04f5",
+   "number": "OP04-006",
+   "name": "Koza",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Koza-OP04-006"
+  },
+  {
+   "id": "op_ca9169e9078ac97ad903660a9b3b32d61f7fc1b2f886298932ef2147cf9ace02ecd3330320a65850a24e217d4ca3ba2524",
+   "number": "OP04-007",
+   "name": "Sanji (007)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Sanji-OP04-007"
+  },
+  {
+   "id": "op_f30a736472ee4909c065149ff7595fc16ce5e0feb5cb604488b37d9ef9d3eae2ef631b5abae3d598f8f529a2b33588dfd7",
+   "number": "OP04-009",
+   "name": "Super Spot-Billed Duck Troops",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Super-Spot-Billed-Duck-Troops-OP04-009"
+  },
+  {
+   "id": "op_0c4574e946208be76829124870b28ce2746d11ee3d0444bdcb31913974e1e88c0f7efa5e1c609877e978eeb3c44f808a7c",
+   "number": "OP04-010",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Tony-TonyChopper-OP04-010"
+  },
+  {
+   "id": "op_fa87f6c249fbf07ec926145177027af0331b720fc3b90b8513abd639b084113dc48c1b71e1e9121cab39b39232faf6773e",
+   "number": "OP04-011",
+   "name": "Nami",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Nami-OP04-011"
+  },
+  {
+   "id": "op_5b8f8d95a35d6a691f0a998a168343f3d1c2a656f0d2a31a6753bf5ba806bcab533a531373838994d01d067f57b890520f",
+   "number": "OP04-012",
+   "name": "Nefeltari Cobra",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Nefeltari-Cobra-OP04-012"
+  },
+  {
+   "id": "op_27770b1c554ccac52b2b9f1a2160b1caa9e616906da3410932954f65c42146c0798632023addff816e010e634f1ed7a951",
+   "number": "OP04-014",
+   "name": "Monkey.D.Luffy",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/MonkeyDLuffy-OP04-014"
+  },
+  {
+   "id": "op_c9b685ab1bac4a4e1f39770de213822adf080e22894dd5a95521779d35b9ef9ea4565d2eb58c3b55fd324d6f72144a40c1",
+   "number": "OP04-017",
+   "name": "Happiness Punch",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Happiness-Punch-OP04-017"
+  },
+  {
+   "id": "op_ffa24664d2504f8090d4927313b4fcb3b77185895d72e663136d658ae4a7106b22b3590cda77b4087ed8f22263820380c2",
+   "number": "OP04-018",
+   "name": "Enchanting Vertigo Dance",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Enchanting-Vertigo-Dance-OP04-018"
+  },
+  {
+   "id": "op_05b75950bdf255416ca617409155126b735c4682b137fbafc6ca485430a7656c4d003df927afbc5bd219e1387c91249e10",
+   "number": "OP04-021",
+   "name": "Viola",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Viola-OP04-021"
+  },
+  {
+   "id": "op_184ac7da04fc7842f2471f8f0349e2170652b744bf454046e26d4b07ee88cb70dbbc62d0434dfe3131bbb5329eda280ab5",
+   "number": "OP04-022",
+   "name": "Eric",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Eric-OP04-022"
+  },
+  {
+   "id": "op_df230b69fdfb6cfd7d65ca6211347a63debd9219628f120140367a8e358a0efc3590f9a1f33790512031eece4af7e5d91e",
+   "number": "OP04-023",
+   "name": "Kuro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Kuro-OP04-023"
+  },
+  {
+   "id": "op_be4d93fb14fa1147d7db4b89fb6dbdb5ee3407cac1cf37cea02f91aac2f5bc6630e7cbd0f4313b5cb039dde2e065e539ed",
+   "number": "OP04-025",
+   "name": "Giolla",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Giolla-OP04-025"
+  },
+  {
+   "id": "op_af7b3716a77457249f9c9b9e425527051c2480a442a55c05c3d9c8cc48d3b79274af2d2aa5ee5baac6e50cea47b1f73bdb",
+   "number": "OP04-027",
+   "name": "Daddy Masterson",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Daddy-Masterson-OP04-027"
+  },
+  {
+   "id": "op_a22c82e6a87cfa879b98222e489dbd757e853f1782f489d667fadfe236a7189a95796385cc0578c231c7701b61ec360fa4",
+   "number": "OP04-029",
+   "name": "Dellinger",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Dellinger-OP04-029"
+  },
+  {
+   "id": "op_ee0f9f36e794f606f38e7eed6f042f3e0349bc324a381ce7a1bbff137ad74e37dcca0bb2873c5dea0a0070b1079673a4e7",
+   "number": "OP04-032",
+   "name": "Baby 5",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Baby-5-OP04-032"
+  },
+  {
+   "id": "op_eaef864692f5a4bfb132f36c62af548711932d0ad62c1825be2c3c10b4e5b46dccd7cf5bdf1cec374ab2b65f90736ad51c",
+   "number": "OP04-033",
+   "name": "Machvise",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Machvise-OP04-033"
+  },
+  {
+   "id": "op_09281c0c707fbd948d4de034ed8756c04a20165656d0e0d6fdc17fa58d3ad0bfad3a78f28cb7feb157aa697077147869c8",
+   "number": "OP04-034",
+   "name": "Lao.G",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/LaoG-OP04-034"
+  },
+  {
+   "id": "op_901303db78eacd0c5f149d687c40fcb2c334e610890ea4c4d317af2a2dbd091a75b1cd5d1f23312b5b7344dc7ef323a063",
+   "number": "OP04-036",
+   "name": "Donquixote Family",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Donquixote-Family-OP04-036"
+  },
+  {
+   "id": "op_1cdeb71a5e183a37ca033f6214f89e4aef92f77643209a4fe43715f1f89c29b3b8eb7bbe8a36cf3252e0f112e0037646c2",
+   "number": "OP04-037",
+   "name": "Flapping Thread",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Flapping-Thread-OP04-037"
+  },
+  {
+   "id": "op_546589823e018471b9bb105fd36071bd1f212233b0fc72ba5f77e9add7c80cf97b817444d481fbd34328776d23eb7f89c7",
+   "number": "OP04-038",
+   "name": "The Weak Do Not Have the Right to Choose How They Die!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/The-Weak-Do-Not-Have-the-Right-to-Choose-How-They-Die-OP04-038"
+  },
+  {
+   "id": "op_f09c38ce599c06d09a0903ad887fabe1df491ed82df8356e31c87019a412d2b5b707223354a6c6323c49104653efaeada2",
+   "number": "OP04-041",
+   "name": "Apis",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Apis-OP04-041"
+  },
+  {
+   "id": "op_1c6573e27d381aea67de78172bb39546ac58881123d7fd02fa476f38279f74d1c090ff92957a1f0d22e163a5e92fbb2ed3",
+   "number": "OP04-042",
+   "name": "Ipponmatsu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Ipponmatsu-OP04-042"
+  },
+  {
+   "id": "op_3e533c013f971195b1df632098e1966ef67096faa5b954f8e8355578072ff2b361115bdbe63352024bd21d7453f5eff661",
+   "number": "OP04-046",
+   "name": "Queen",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Queen-OP04-046"
+  },
+  {
+   "id": "op_e5264d4fa01e9294d96ebab2f01053cbed89cac284918c5d1e614d134e552dc16161e3b7787ab7be543939cf3743f2ee67",
+   "number": "OP04-047",
+   "name": "Ice Oni",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Ice-Oni-OP04-047"
+  },
+  {
+   "id": "op_245b5fc264375f9d8737e0f21a114717c88325b9e9d58e0cc02cc4222e6b492221cd8cf0de5d272c631701ac8dee072383",
+   "number": "OP04-048",
+   "name": "Sasaki",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Sasaki-OP04-048"
+  },
+  {
+   "id": "op_0343e46c82507dc71c2ef8dead97f0052142f9f6b1c2f4041f83e26f88c608338ed6bacf6d2968f313d22f581c7386fb35",
+   "number": "OP04-049",
+   "name": "Jack",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Jack-OP04-049"
+  },
+  {
+   "id": "op_5b3eaff4a2b21fc0c36a6f4f05d2dbb25878a616b3b6c18fbafc985272b66b76138801bab76557d638f8e731b5f79aa451",
+   "number": "OP04-050",
+   "name": "Hanger",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Hanger-OP04-050"
+  },
+  {
+   "id": "op_3e8a5c6db796486eec695f51feeb018a82308aa48f026ac51973975818386fe7f066705db9226c28cbcb5668047242afb3",
+   "number": "OP04-052",
+   "name": "Black Maria",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Black-Maria-OP04-052"
+  },
+  {
+   "id": "op_3acc6804c84ec63f4662ff541935612b6e4dbf1c22481247fed2da0fe18fd919bd6fb755ac6f52b071d4f83a3b000b2bbd",
+   "number": "OP04-053",
+   "name": "Page One",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Page-One-OP04-053"
+  },
+  {
+   "id": "op_76950e1af29a4bddcc32c373742a37aa30df12051bc6df37170e48569adec8543a64954d6e5aa51ac9b5895ff58c395347",
+   "number": "OP04-054",
+   "name": "Rokki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Rokki-OP04-054"
+  },
+  {
+   "id": "op_692196d791b0064893dd9e785375e3288eb318a350511cf9899d5937c5a326524831279bfbe799546064f9a4d0e88f8031",
+   "number": "OP04-055",
+   "name": "Plague Rounds",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Plague-Rounds-OP04-055"
+  },
+  {
+   "id": "op_61ca41024bd7219e2708c177625e9dfb1cc54e98c10722293309e237e392229c24ba7b7b09368e727f19fcc90dc80f1904",
+   "number": "OP04-057",
+   "name": "Dragon Twister Demolition Breath",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Dragon-Twister-Demolition-Breath-OP04-057"
+  },
+  {
+   "id": "op_446b46eedab9abb74f9dad2b4bd9468bd25deda7016f7b32dd55dcbf05700af38e05cc336af079850d1dcd9e5b35b4a66d",
+   "number": "OP04-059",
+   "name": "Iceburg",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Iceburg-OP04-059"
+  },
+  {
+   "id": "op_689caac169b956529acbadcfe5d7757aa287c0288af0fc0b0f4c66a0c3e64df0fb885145da42339658cfacbbde8d809e58",
+   "number": "OP04-061",
+   "name": "Tom",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Tom-OP04-061"
+  },
+  {
+   "id": "op_8369181f1a06dc786482368f908be31c1b126fd33805185aef7b959c63bd5053e464b27827bc6cd838c4b8f4fb854a6cfe",
+   "number": "OP04-062",
+   "name": "Bananagator",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Bananagator-OP04-062"
+  },
+  {
+   "id": "op_f193c9f85830401c0f144a1508cabffbf110f072b84e309a8ad933a2978a90216bae391949e7854a7e541a20262272a6b5",
+   "number": "OP04-065",
+   "name": "Miss.Goldenweek(Marianne)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/MissGoldenweekMarianne-OP04-065"
+  },
+  {
+   "id": "op_da3301a247f95b0c95515270ae7e6333d4171fc1d81a56730843d13b22c56febf19afc7740ee16f85c9de4e7ebd0868903",
+   "number": "OP04-067",
+   "name": "Miss.MerryChristmas(Drophy)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/MissMerryChristmasDrophy-OP04-067"
+  },
+  {
+   "id": "op_0ce55e3ae3a0166531f4f0689eb8bebdaa3246b5f9f846909f9f99a518fdae66441b5d41f6bbf15fd2539390a6c46f7e18",
+   "number": "OP04-068",
+   "name": "Yokozuna",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Yokozuna-OP04-068"
+  },
+  {
+   "id": "op_7dd14bde86b67792cf02f0324dbb0e9c81c3fdf9a104727265f6d492a271fd958abfcddafa836182b8cc47dab8118d32f3",
+   "number": "OP04-069",
+   "name": "Mr.2.Bon.Kurei (Bentham)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Mr2BonKureiBentham-OP04-069"
+  },
+  {
+   "id": "op_abff1226b7167fa6ad4eca6e180576ec9c47748f582b5b084a739c5e0f6e09126a9d297d130d65e38c97391972c83e5cff",
+   "number": "OP04-070",
+   "name": "Mr.3 (Galdino)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Mr3Galdino-OP04-070"
+  },
+  {
+   "id": "op_374bbdd59f01117fc3afc34a100ed939762f892966229d6fcd2cc5b4788666ac89155aa06f9c170cf4f658d50d6e693880",
+   "number": "OP04-071",
+   "name": "Mr.4 (Babe)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Mr4Babe-OP04-071"
+  },
+  {
+   "id": "op_0d9a1417effc66eab370f5a8ffcf6750fff67bb4d9ffd9261cd50cd17a3465571e2b7034309396b88b71e332661c5ca361",
+   "number": "OP04-073",
+   "name": "Mr.13 & Ms.Friday",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Mr13-MsFriday-OP04-073"
+  },
+  {
+   "id": "op_3b719c7b55b86e4f340b3f1fd9209578989f588999cda531b13b3976ce02aceb15a1fa81723c5ea4b946e1915cf41bcb30",
+   "number": "OP04-075",
+   "name": "Nez-Palm Cannon",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Nez-Palm-Cannon-OP04-075"
+  },
+  {
+   "id": "op_0ce93103f5d95e4cda4c4e912055ad982e89f1edb01fb1048f0c55be816991aa62c4ab5584a09cd3bc4b44347a57bde4f0",
+   "number": "OP04-076",
+   "name": "Weakness...Is an Unforgivable Sin.",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/WeaknessIs-an-Unforgivable-Sin-OP04-076"
+  },
+  {
+   "id": "op_fb9210ace88e95296859f928cd322b96034b6e4f3c7728ac0061b2f7d504a3045ba2b8cfc7ad69349348c1f54176196204",
+   "number": "OP04-077",
+   "name": "Ideo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Ideo-OP04-077"
+  },
+  {
+   "id": "op_1a579dbda9903a007e5914a0301e894d3e9f0ce967e01bfcdae86f10006a8dc7f4324d775d74ff253e71f909ed3e8c7465",
+   "number": "OP04-078",
+   "name": "Oimo & Kashii",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Oimo-Kashii-OP04-078"
+  },
+  {
+   "id": "op_e4e098bd80b2ac0b2453e42e27de24c2da5fdcd46629961ab9e8b91c00dba074d393e1f80b2944db562bbbcea932fc035b",
+   "number": "OP04-079",
+   "name": "Orlumbus",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Orlumbus-OP04-079"
+  },
+  {
+   "id": "op_f266ebe2429b3d8be179a5e3d95834fff07732882aa3519b3116d8c2b92adc4233955b27e88d046161da1d4d51dfcfa85b",
+   "number": "OP04-080",
+   "name": "Gyats",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Gyats-OP04-080"
+  },
+  {
+   "id": "op_c8a9fda85546f6cdd3ad629d096a81899660f161e3e674a9532542bdff9a213704ad142b2f2e6bfbb1a157e4b409acd015",
+   "number": "OP04-084",
+   "name": "Stussy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Stussy-OP04-084"
+  },
+  {
+   "id": "op_358dc36ad391d11a74c3729cdcd35d1c2e053397c945a24c7b5e22b01993741ca1d3f28507ac460703df9e1d7bef3229af",
+   "number": "OP04-085",
+   "name": "Suleiman",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Suleiman-OP04-085"
+  },
+  {
+   "id": "op_dec19bfc60b108e5130e074139f89ce634f6d86d0130732038cfa3c3fbfc8f16334e674ab6716054477658d7d477bb5518",
+   "number": "OP04-086",
+   "name": "Chinjao",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Chinjao-OP04-086"
+  },
+  {
+   "id": "op_d45f931522f4ff7b435bab7d157ab5b87cccc79f996109d80ac19a1ea0b647409502ea66150dd71efd7dc0c8875e55c47c",
+   "number": "OP04-087",
+   "name": "Trafalgar Law",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Trafalgar-Law-OP04-087"
+  },
+  {
+   "id": "op_a97cf8324631361aff46cc7d381b82ec03e0163abe942c820a184dc6cbd5009d6f8d661d22bea78d9b11dc30eb090bdf4a",
+   "number": "OP04-088",
+   "name": "Hajrudin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Hajrudin-OP04-088"
+  },
+  {
+   "id": "op_469f30164b19a598e0ae2b2f8cefd4ddd2da61a53da12ceadae0bc43e440382a7dd7e68126a747ddd523d7fc50ba1ededa",
+   "number": "OP04-091",
+   "name": "Leo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Leo-OP04-091"
+  },
+  {
+   "id": "op_14961b9f3b346999d86d67166ec7dab5c55eb5af6e0ea9f04c74e6212b4ccbc745853c1ee3459e2a454312d4afc3cca3e8",
+   "number": "OP04-093",
+   "name": "Gum-Gum King Kong Gun",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Gum-Gum-King-Kong-Gun-OP04-093"
+  },
+  {
+   "id": "op_3024b5a4495ab20537b27aa4b4d49d274e06bbc7a980146514866139093a65ccad97c8f370aa92300d2ab021cb77d73e8e",
+   "number": "OP04-095",
+   "name": "Barrier!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Barrier-OP04-095"
+  },
+  {
+   "id": "op_21d5c56c0618d9402d8e8a95baf1315557c16eac0560bc8d8ad937d7666ce7b35520ca7b1fccbf29d370480bff85d0afe7",
+   "number": "OP04-096",
+   "name": "Corrida Coliseum",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Corrida-Coliseum-OP04-096"
+  },
+  {
+   "id": "op_96539a146905efe9c01032aa58258d28abbcf1f244a102dfca3d535fa689b93d747779bc79d2238103fd33a82f16b0c7f2",
+   "number": "OP04-097",
+   "name": "Otama",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Otama-OP04-097"
+  },
+  {
+   "id": "op_ab20fe3d43beb104e7e928656fc9fe7c49db62243c437b25a87f15271ad92d7ca71a47c9769f5fdc99d78581e93260a5dd",
+   "number": "OP04-098",
+   "name": "Toko",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Toko-OP04-098"
+  },
+  {
+   "id": "op_59ec4e098a3f3c7f7359aa6f94bb602f8bb26786696f8ff5664601fce685be41b3d46b92d5c837c3ccae536a5f08a31243",
+   "number": "OP04-101",
+   "name": "Carmel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Carmel-OP04-101"
+  },
+  {
+   "id": "op_dc59f2663dfbf1f92ca7bda3a39e043222bdcaa422c3c4f379b8c575158e9c60dd7a14f5a9e54894d153d0ca246692f87b",
+   "number": "OP04-103",
+   "name": "Kouzuki Hiyori",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Kouzuki-Hiyori-OP04-103"
+  },
+  {
+   "id": "op_8f4244f252fa4d327d563d591f6a4d439e5748ee43d1251c532bfd6387df51cf8e0d6c558b1c7f7e87c3f1e4ba6ef2bc20",
+   "number": "OP04-106",
+   "name": "Charlotte Bavarois",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Charlotte-Bavarois-OP04-106"
+  },
+  {
+   "id": "op_dde78dc8df51ae8182fdefb3a4b4e85fb01418e5a0503fa8b03f025b8b8c179675005ba798d73141d70a4a6b98cf7a30f7",
+   "number": "OP04-107",
+   "name": "Charlotte Perospero",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Charlotte-Perospero-OP04-107"
+  },
+  {
+   "id": "op_68505e828a16d2a65a09213ccc02acc33b267ec7d77d87dd544a5a240675fda50c21665d1d7c732449e94c10e7ca032f0f",
+   "number": "OP04-108",
+   "name": "Charlotte Moscato",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Charlotte-Moscato-OP04-108"
+  },
+  {
+   "id": "op_e227de3b405d112a975820197756b1b92c945e8a1ae502dab77366eaa092ab33257cdf33f939ed198aa06af7d11f9085f2",
+   "number": "OP04-109",
+   "name": "Tonoyasu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Tonoyasu-OP04-109"
+  },
+  {
+   "id": "op_da2be6240943b96db8529d1149ec29bc7a9aaf2b43db2e91daa2d7e39705943ca9a4fec8f64b3cc03ea536af4acaa9ca91",
+   "number": "OP04-110",
+   "name": "Pound",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Pound-OP04-110"
+  },
+  {
+   "id": "op_40164a437568d8e5431483a1b22fd3a63394ba2f0420c2243f48bf78a49b7ac2cd8f47e7cdfe2979b311fa6a2872855a56",
+   "number": "OP04-111",
+   "name": "Hera",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Hera-OP04-111"
+  },
+  {
+   "id": "op_38fca4ec2bb637ffd7b23e03b6d0e74c7699da9f40460a27f779f05138d585611b8ddeca5e2859cc6af5dcc79abce4df40",
+   "number": "OP04-113",
+   "name": "Rabiyan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Rabiyan-OP04-113"
+  },
+  {
+   "id": "op_b24fa821ee5768ff822dd97ff92f6f7db20a99bffeb127ce2b2ad448a4dfd3a1b6c94b2d32fddacc39546835cfd9fdc80c",
+   "number": "OP04-114",
+   "name": "Randolph",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Randolph-OP04-114"
+  },
+  {
+   "id": "op_d8c46847fd7778ecf2edf55ea0efef21ea9a33401695f864e6f29e8324cb8309b0f7ebe2aa8356891c3d60589f75a885da",
+   "number": "OP04-115",
+   "name": "Gun Modoki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Gun-Modoki-OP04-115"
+  },
+  {
+   "id": "op_1345bd18de49e1e4b87ef067022a12fdc6fde46ada583abf1ba39ad52c35b5d45bc15b55c234bbe9f391682b17267f4c2d",
+   "number": "OP04-116",
+   "name": "Diable Jambe Joue Shot",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Kingdoms-of-Intrigue/Diable-Jambe-Joue-Shot-OP04-116"
+  }
+ ]
+}

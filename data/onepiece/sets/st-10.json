@@ -1,0 +1,145 @@
+{
+ "set": {
+  "id": "ST-10",
+  "name": "Ultra Deck: The Three Captains",
+  "releaseDate": "2023-11-10"
+ },
+ "cards": [
+  {
+   "id": "op_4b68ca99d4b35c64f4fe27ea6d658862208bd0d52b143dcb83bb5e4b3b367a00616d45ae6298bede764eed499a668b3cd5",
+   "number": "ST10-001",
+   "name": "Trafalgar Law (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Trafalgar-Law-ST10-001"
+  },
+  {
+   "id": "op_e16e72b358a994dcfc9f8157100f23bfa63ef51ff677c78697275dc26f763e9e922f10ece536bf8e3240f0e8c7285e99d4",
+   "number": "ST10-002",
+   "name": "Monkey.D.Luffy (002)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/MonkeyDLuffy-ST10-002"
+  },
+  {
+   "id": "op_4c6c9c9b663b3e2ffd289f7a96b15cb3a421925b9f751efc3fe070b775d4a4f8477cd99e74fdcf0d79d4a9423a3e91246f",
+   "number": "ST10-003",
+   "name": "Eustass\"Captain\"Kid (003)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/EustassCaptainKid-ST10-003"
+  },
+  {
+   "id": "op_2db2692db4fcf2bb9470fd644b62174a2ba543a0bdfbf81a7d8514ea5d036c5e84531903d49a06c71c3c34c729f7628b3f",
+   "number": "ST10-004",
+   "name": "Sanji",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Sanji-ST10-004"
+  },
+  {
+   "id": "op_e2d71742391ccc0d00ab3f8af3490d00cf6db17989c3095b65fc0b1e6c5e4d430a7a6ce54f453bda094b128316d8c585aa",
+   "number": "ST10-005",
+   "name": "Jinbe",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Jinbe-ST10-005"
+  },
+  {
+   "id": "op_a8aaed70ac62a337c3bbbd98d02a9602093075fa2b6d768c120aad33f16e7f4d2665b9acf9a26991ffb7905bb818d49aa9",
+   "number": "ST10-006",
+   "name": "Monkey.D.Luffy (006)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/MonkeyDLuffy-ST10-006"
+  },
+  {
+   "id": "op_62f3b76b04300d7710973892f5e9cd06b47811ee2a56ca65820f925ca6e9e06adc67e5f5a5145dcdc960638889d0dd4c48",
+   "number": "ST10-007",
+   "name": "Killer",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Killer-ST10-007"
+  },
+  {
+   "id": "op_1c4a56fcd3fae97c3f04a6ce3657dc8d5ac32d6c5f4149012de181f53445ab3393484d920a3f3ff05ce9732f54ab65e434",
+   "number": "ST10-008",
+   "name": "Shachi & Penguin",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Shachi-Penguin-ST10-008"
+  },
+  {
+   "id": "op_1eb9200a0f2e5de39740816070fd31042bcd47a36fcaf1fb8fb3cd48029c21c0d99776cce7bf6f6d7bf39c8c5c68a4eccf",
+   "number": "ST10-009",
+   "name": "Jean Bart",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Jean-Bart-ST10-009"
+  },
+  {
+   "id": "op_45c140a9d7fcfaef898ab94cb3ef6fe2b2c1d3d4d36e5e7911f494726731e04d0901a65efa0106f52f348c7006f04a0556",
+   "number": "ST10-010",
+   "name": "Trafalgar Law (010)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Trafalgar-Law-ST10-010"
+  },
+  {
+   "id": "op_d392cb1046f4f8b1f4139f1aac9e0197a0c9e19ce88b6c8c84f29b2a2b71fe5ebf21a5420620d313e8b2ffee8fb5bbbf88",
+   "number": "ST10-011",
+   "name": "Heat",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Heat-ST10-011"
+  },
+  {
+   "id": "op_eb8558a14cbf5925711f6b4350a4cb55a2337555bb84f02f345d420df70a239ff07548d238c92f1b4b55019ddd7e48c657",
+   "number": "ST10-012",
+   "name": "Bepo",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Bepo-ST10-012"
+  },
+  {
+   "id": "op_fe60bf2bb72d2648ab79e5ef8aa9b2cee0cda59b5f2bc1b0f0c7c3af6adeffe1b0505be0c3dc6e062e04a937829f253ad0",
+   "number": "ST10-013",
+   "name": "Eustass\"Captain\"Kid (013)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/EustassCaptainKid-ST10-013"
+  },
+  {
+   "id": "op_e79f8c8cbc4beffb3a4dbe2b419da79a08b4dbee5528b8ef481f78093e923f48ac4a925a4fd7e4eb22d2a7349c1f15673a",
+   "number": "ST10-014",
+   "name": "Wire",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Wire-ST10-014"
+  },
+  {
+   "id": "op_02830abee8368b2e241d717a799255e27ed2519fdb1c2d3e16ccf703508714716588c914485e00714bb28862965250705d",
+   "number": "ST10-015",
+   "name": "Gum-Gum Giant Sumo Slap",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Gum-Gum-Giant-Sumo-Slap-ST10-015"
+  },
+  {
+   "id": "op_d381cfa04d899822783c526e5a8324f96b41b0760a1296b8e3c23586ee56faaff5c8bd6fdff0ddeeee9de10b2df1f72113",
+   "number": "ST10-016",
+   "name": "Gum-Gum Kong Gatling",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Gum-Gum-Kong-Gatling-ST10-016"
+  },
+  {
+   "id": "op_169e7ac17a13fed9fa57d5acd2eba154e5121ec31aa0370bb457b43b10b69a0875074050b74b98f8e2338d240d72840841",
+   "number": "ST10-017",
+   "name": "Punk Vise",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-The-Three-Captains/Punk-Vise-ST10-017"
+  }
+ ]
+}

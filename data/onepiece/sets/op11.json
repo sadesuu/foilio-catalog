@@ -1,0 +1,1257 @@
+{
+ "set": {
+  "id": "OP11",
+  "name": "A Fist of Divine Speed",
+  "releaseDate": "2025-06-06"
+ },
+ "cards": [
+  {
+   "id": "op_819496c1523ec1d65c5e75d033a58eeae67847c8dfd51606e1ba8a0c6ad9cf1d986dd0dd10102685c543f78fa331b07162",
+   "number": "EB01-057",
+   "name": "Shirahoshi (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Shirahoshi-EB01-057"
+  },
+  {
+   "id": "op_4efc83a71371699af41ffc592c2c1c2076567bcff30c224518260e7ad036150f0156f916c677e9abc3804cefaaf233c9c9",
+   "number": "OP05-119",
+   "name": "Monkey.D.Luffy (119) (SP) (Gold)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/MonkeyDLuffy-OP05-119-V2"
+  },
+  {
+   "id": "op_65979128ffd754c37bfb5b037b85154f7a0a195de0c6f55a20d627d224ff8152c855c25e3354faf7c89128858506587d15",
+   "number": "OP05-119",
+   "name": "Monkey.D.Luffy (119) (SP)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/MonkeyDLuffy-OP05-119-V1"
+  },
+  {
+   "id": "op_df7fa057beaf38924b9eb1a61d0cbe694ddfb25f35f3db88c3c4664b0736b5571dac82810891cc0b19c62e70215c2a5dc8",
+   "number": "OP06-119",
+   "name": "Sanji (SP)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Sanji-OP06-119"
+  },
+  {
+   "id": "op_c07035649470eab20a43ddc527e3ba580e5a45e7d2075aec860f643762850fc17af9f5c7e331c340b075fa1957f1a65704",
+   "number": "OP07-085",
+   "name": "Stussy (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Stussy-OP07-085"
+  },
+  {
+   "id": "op_929ef971e045ed2a8e2932d93b5dc7b218a86cda612627b4461604e5347f141c7590fb4da7902e44a110dbbe21f09b170d",
+   "number": "OP09-005",
+   "name": "Silvers Rayleigh (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Silvers-Rayleigh-OP09-005"
+  },
+  {
+   "id": "op_7477f7653d4ad73872ae1606d13b30389bd1b4fb3dbff83e538e4be98c6eb7c1c9fe4a6a60ea0944134d8b43555e7310e0",
+   "number": "OP09-015",
+   "name": "Lucky.Roux (TR)",
+   "subType": "Foil",
+   "rarity": "TR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/LuckyRoux-OP09-015"
+  },
+  {
+   "id": "op_34f402d4a37de1f4ffe32206f0760424ec3474dde331e9eec1169a27f733219919de6de8e0a8120557eadc4b1922d20a68",
+   "number": "OP11-001",
+   "name": "Koby (001)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Koby-OP11-001-V1"
+  },
+  {
+   "id": "op_3d0ea7ba755d6bfaaa6afce01b405f881305e5126f5a80e6eb6e9317cf55c5c96e070bd6c381d2d969aebc97bfe4b202ae",
+   "number": "OP11-001",
+   "name": "Koby (001) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Koby-OP11-001-V2"
+  },
+  {
+   "id": "op_ce79c46921410e6ffd0e437b17a598e9ea272727d3a0508bbab1fbc60db4621582988be0738a534ab5e9c54e5c3a75082a",
+   "number": "OP11-002",
+   "name": "Ain",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Ain-OP11-002"
+  },
+  {
+   "id": "op_8536355194951e1e6e68f5c63d86cc03c24d39039deaab7f19c5a82624caba584a6c6162ebeed591073fa2a695b586abce",
+   "number": "OP11-003",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Usopp-OP11-003"
+  },
+  {
+   "id": "op_703970a91df2d9b3c1a8fe797730d1ecdffa4b91e447b46c914020f3d3e8d5dc1e72fec6f2c021d9d308ef0350a62ca862",
+   "number": "OP11-004",
+   "name": "Kujyaku",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Kujyaku-OP11-004-V1"
+  },
+  {
+   "id": "op_8fa3fa7d78da872a42f7e95030f675ae644e4ba2f1abb413e5f84a17f1ba955941633f186651d030f6e25d544d0bf13205",
+   "number": "OP11-004",
+   "name": "Kujyaku (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Kujyaku-OP11-004-V2"
+  },
+  {
+   "id": "op_2f65cba571f41f8528a41430f039156ea19217c9a5f1d8cbf53b62bc7fb9ea00697ecf1fa6bb0c6fc54a5428df617f6721",
+   "number": "OP11-005",
+   "name": "Smoker",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Smoker-OP11-005"
+  },
+  {
+   "id": "op_9a9241cfb66dcefb4c0ccbee39407c75ab8140f80bbec736e39788a0fd361da77ac177a8357872f350ae094279a200d73d",
+   "number": "OP11-006",
+   "name": "Zephyr",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Zephyr-OP11-006"
+  },
+  {
+   "id": "op_d7204321490128fe48cb60209def7faf34938eddc4830d3bb463bc2c38e7a1e054c48de1306f83159ea1d14c7ebdb059dc",
+   "number": "OP11-007",
+   "name": "Tashigi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Tashigi-OP11-007"
+  },
+  {
+   "id": "op_796f49f0ce104eeb4ae640345e95d00e4d7f1a1e138ab2bc4e26e4ec3b2a0565d7f4c3bcf6e05abd2f3c9bc5b677fee2c8",
+   "number": "OP11-008",
+   "name": "Doll (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Doll-OP11-008-V2"
+  },
+  {
+   "id": "op_ed8c850f888426c4217215e5951ff2f9dc7faddad3d8c72efca7aa7ecd10171af1b447e247f972c857afcf76afed0284f2",
+   "number": "OP11-008",
+   "name": "Doll",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Doll-OP11-008-V1"
+  },
+  {
+   "id": "op_7cba2dcd99e25adba7e840c816a782287a261bec03816bd2e22deabaa85964ec85c3c25ff5b6270c3f9630d53cf7bf2c82",
+   "number": "OP11-009",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Nico-Robin-OP11-009"
+  },
+  {
+   "id": "op_51a2425e885d426f221625a31e5e64cbab251ecb4c39bbc082f9b5e6842730e5f0d524e718eb6741033ae45a2bf5208136",
+   "number": "OP11-010",
+   "name": "Hibari",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Hibari-OP11-010-V1"
+  },
+  {
+   "id": "op_c3b015e02c4b9f793669e2d510453989439d33ce1a6d0d86dec1bdfaacf53ef792e35b6158b0b9a92757aa978347b04ed5",
+   "number": "OP11-010",
+   "name": "Hibari (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Hibari-OP11-010-V2"
+  },
+  {
+   "id": "op_f38a03de8a1e4139cfaf261a446068cd93363a4f9e8e0b0cfc0f16b12271209cc132bb9b1715c5bd426972d2963bfddf64",
+   "number": "OP11-011",
+   "name": "Bins",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Bins-OP11-011"
+  },
+  {
+   "id": "op_08796c04d6002e93f2732d1b1aa30e2ecc0b51f3d6d89c15cc96ff0f555d68a8f8b40e8d1dfd8517f1ee4710727ac3b57f",
+   "number": "OP11-012",
+   "name": "Franky",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Franky-OP11-012"
+  },
+  {
+   "id": "op_97172a3cb437eb8068eca43c551271df3fa63702d09bb5372644528f541d5ab58472bd8badc43cfa2d2ae346a46892a843",
+   "number": "OP11-013",
+   "name": "Prince Grus",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Prince-Grus-OP11-013"
+  },
+  {
+   "id": "op_095fe61cb8874294076789281212082281d39ae117da0ff281b028fe0fa90c9c392529fce50f9efa86b3041cce534eb5da",
+   "number": "OP11-014",
+   "name": "Borsalino",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Borsalino-OP11-014"
+  },
+  {
+   "id": "op_cca302b190fa2c11446cbe9c9dd4778702e5db91f06e7e92e14e460f3988a3a12c54c1daf22a78f17d6ac90fd40ed5bb36",
+   "number": "OP11-015",
+   "name": "Mocha",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Mocha-OP11-015"
+  },
+  {
+   "id": "op_68c1a814499524121eee87edec721a15231f69182b603c3641f518927fd45c7a6b2f232509d0666fa092b622194e02cf09",
+   "number": "OP11-016",
+   "name": "Roronoa Zoro",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Roronoa-Zoro-OP11-016"
+  },
+  {
+   "id": "op_e73fcf661c1a6ff61057077832c51b311ff9c8f22976cd872e8e32d35a25d8ab2a3ee2e555e985dfebd91af29bf09b26df",
+   "number": "OP11-017",
+   "name": "X.Drake",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/XDrake-OP11-017"
+  },
+  {
+   "id": "op_360d43a29bdfd2d53b4a4ce3e865106ea51b6b53028e4964890e907367bc353243c6849b877d7469f5fc7bb312d667ebc4",
+   "number": "OP11-018",
+   "name": "Honesty Impact",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Honesty-Impact-OP11-018-V1"
+  },
+  {
+   "id": "op_b07214824a079b7bc988f7c592b488dc7c81f1b255e7f29fef25308a645c63b4b6a444d53153637fbd552431492be389c9",
+   "number": "OP11-018",
+   "name": "Honesty Impact (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Honesty-Impact-OP11-018-V2"
+  },
+  {
+   "id": "op_f2e6a1dbce4b36bd1b15dca7f87dde1f1853cddbe152fd74ca6dcf7a15b7f8400a83e32689747ed7e92e66ac97a74d9897",
+   "number": "OP11-019",
+   "name": "Glorp Web!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Glorp-Web-OP11-019"
+  },
+  {
+   "id": "op_2142ca40044b22db1a830853c8d836309be8200db9944def3dcf226662fecbb1f309f7728123e2a37147c20c5f89da3fca",
+   "number": "OP11-020",
+   "name": "X Calibur",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/X-Calibur-OP11-020"
+  },
+  {
+   "id": "op_3088bec8484cd8854fdbee5df718f203d1bda30bcc688ddab795969a0d14bfb87c0ef02dbc9f7f43189fb9256262db0448",
+   "number": "OP11-021",
+   "name": "Jinbe (021)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Jinbe-OP11-021-V1"
+  },
+  {
+   "id": "op_85c30211ab116de82eed146974dd1164762e9da094583fb96b5f5d8e4fa21d452542080e353ae3c811690edf8100d52635",
+   "number": "OP11-021",
+   "name": "Jinbe (021) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Jinbe-OP11-021-V2"
+  },
+  {
+   "id": "op_29c76751abbc6a1752c3d65b3aca49bf2e8d5a8dcd19b3af32dab7b279a58652491f1e7b211c6dd7042d364ce4998734cc",
+   "number": "OP11-022",
+   "name": "Shirahoshi (022)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Shirahoshi-OP11-022-V1"
+  },
+  {
+   "id": "op_a12ac9cf4222e9eacfa3dd56534325d530d23aa9c8e318a91a1a1b6dd09e01478d07b04ea7773a01329ae48254767b2eb4",
+   "number": "OP11-022",
+   "name": "Shirahoshi (022) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Shirahoshi-OP11-022-V2"
+  },
+  {
+   "id": "op_4bcea01affbb1ab8df1f8872d48bc8dc78db11b7b7756eaa5c91db702faf723c8c8f1bda509f99c86cec0aaf552c5bb92b",
+   "number": "OP11-023",
+   "name": "Arlong",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Arlong-OP11-023-V1"
+  },
+  {
+   "id": "op_59cc94e5739b983a62347fc0017b6f85fa96711711ef4f8bd0782ca568b5cfb7e49bc31df96aceb92f777f484ecfc5608e",
+   "number": "OP11-023",
+   "name": "Arlong (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Arlong-OP11-023-V2"
+  },
+  {
+   "id": "op_6d2a69b02256811651d4d7eaff9e32d8eedb68f8751568c8db51a4486e4be628affc0185f4e485006f6dc6ca068476e511",
+   "number": "OP11-024",
+   "name": "Aladine",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Aladine-OP11-024"
+  },
+  {
+   "id": "op_6ec027090d88e24c7736023f22d491495f8884df687dadbe28ebd7d00350ccc848bba63febadb569c12d8d6ddddef69338",
+   "number": "OP11-025",
+   "name": "Ishilly",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Ishilly-OP11-025"
+  },
+  {
+   "id": "op_750727cacd94ca4c9cfc3e56269856e8556bc2a90e13c33f2c8c9ce0404e12e58ec4fedc01c621ac666fcca57b1914d5a3",
+   "number": "OP11-026",
+   "name": "Scaled Neptunian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Scaled-Neptunian-OP11-026"
+  },
+  {
+   "id": "op_27865af65a21d1881c81eaa826950331849232b6e3142c24f34fb8a288ea49a595e8563422a186c3fbc078a941de0c84a4",
+   "number": "OP11-027",
+   "name": "Bulge-Eyed Neptunian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Bulge-Eyed-Neptunian-OP11-027"
+  },
+  {
+   "id": "op_71dbc653779908ce2994f7b5106328bdf647c18e1105f723600e384818cabc950f2276ecf808c145897c211181e9063357",
+   "number": "OP11-028",
+   "name": "Lord of the Coast",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Lord-of-the-Coast-OP11-028"
+  },
+  {
+   "id": "op_add2ab9e2fd265569961bb63d4dd2dbb839473880c92f9db780ad00b31e4a1b565c2d2d1dae3c9ea984cc4a05545ae37c5",
+   "number": "OP11-029",
+   "name": "Charlotte Praline",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Praline-OP11-029"
+  },
+  {
+   "id": "op_c3b98db241ae223cd1f74c3cd0bd6ca6efc5937e8bb05913e58eba8943fe5550126fb5f7288a567e4ccaa5e450da078199",
+   "number": "OP11-030",
+   "name": "Shirahoshi (030)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Shirahoshi-OP11-030"
+  },
+  {
+   "id": "op_945f1ed375f6fedda311683e8cfa5b6a7fc2347e790f15f54bf8dfc1b4bd5f57c0dcde5b6b595ccf3c8d8e10c4b97ed8c7",
+   "number": "OP11-031",
+   "name": "Jinbe (031)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Jinbe-OP11-031-V1"
+  },
+  {
+   "id": "op_daae953deb2fbf40a407f407cb05886bc28a406dc284300ff6d861e3a040cbfd7505066443637637f16988b3e906123025",
+   "number": "OP11-031",
+   "name": "Jinbe (031) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Jinbe-OP11-031-V2"
+  },
+  {
+   "id": "op_8401516c4537c34dc212c5dc0797d2e80b02820ec60f6739e81b306e26878028bc88d9913c798081fc9d33051397adfa7c",
+   "number": "OP11-032",
+   "name": "Surume",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Surume-OP11-032"
+  },
+  {
+   "id": "op_0204d4c61bf514c5baed6f7774801945de3d5b62a23624ae724d3e2c616cbad936ba1ea01f2a22df72369b36931a1ac042",
+   "number": "OP11-033",
+   "name": "Bird Neptunian",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Bird-Neptunian-OP11-033"
+  },
+  {
+   "id": "op_d5f3c7764ba78b684d7b0916c8d8c88163b762a3c876eab70336adca7716e92d1a15cfc3c33e334069713e402c558af926",
+   "number": "OP11-034",
+   "name": "Hatchan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Hatchan-OP11-034"
+  },
+  {
+   "id": "op_0dd38f5ab5a10e08b9e767e105205c8009a4351125f7094d60e05738c13b990c551a9618e787f5db70ecad75eb53c84844",
+   "number": "OP11-035",
+   "name": "Fisher Tiger",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Fisher-Tiger-OP11-035"
+  },
+  {
+   "id": "op_7b6b6eee0ee90691569af489d76ad9232012a52cf0815c93c3ad840f1b1dc5ec1c3103f7244f68d9721adadbf08f0e920a",
+   "number": "OP11-036",
+   "name": "Spotted Neptunian",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Spotted-Neptunian-OP11-036"
+  },
+  {
+   "id": "op_639e73754334e0cd0476d760a1d7d327102e4a6f77d1028f4a517e58b44c20d6cb8cdd1eb7493ef68758135f0f46f6e3bf",
+   "number": "OP11-037",
+   "name": "Ancient Weapon Poseidon",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Ancient-Weapon-Poseidon-OP11-037"
+  },
+  {
+   "id": "op_dafdddddb119b3334d6ec95048eb25c06628282cf8dace6feaa445132092a4207f63b9eaf6e0567bb60c413d182143b85a",
+   "number": "OP11-038",
+   "name": "Gum-Gum Elephant Gatling",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Gum-Gum-Elephant-Gatling-OP11-038"
+  },
+  {
+   "id": "op_b610fc1e318d3931763a8775352438e1ff2083c248c33851e90e6894407fcc5df3b6af82cd99aa4b79901fbea60be44a2a",
+   "number": "OP11-039",
+   "name": "Vagabond Drill",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Vagabond-Drill-OP11-039"
+  },
+  {
+   "id": "op_4d24770bcdac4549e53951c6016044a900761619b04c9b86a09afcd2e8698494a30da56b2d43fa4b348ca26a0e57133d3f",
+   "number": "OP11-040",
+   "name": "Monkey.D.Luffy (040) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/MonkeyDLuffy-OP11-040-V2"
+  },
+  {
+   "id": "op_827b0a9b29bc205ee32d82a221e4ba1133cc8b65a9a77c31304edeeb905dd086b50e4790663965390cc77df82b997ec1b0",
+   "number": "OP11-040",
+   "name": "Monkey.D.Luffy (040)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/MonkeyDLuffy-OP11-040-V1"
+  },
+  {
+   "id": "op_8871e1c5303e6b86301d6064e5825d31f54d49dacac31619e1eff1f8167d2ad980ec892d073738f31fc02b721ce55ce4b1",
+   "number": "OP11-041",
+   "name": "Nami (041)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Nami-OP11-041-V1"
+  },
+  {
+   "id": "op_e3bb6e3e8ae6eb67f33253ad32804c907e363bdb3bc2af8ffa5a4ac3bc4d5858dde8f3c30ca25662e3a18258a952f4b071",
+   "number": "OP11-041",
+   "name": "Nami (041) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Nami-OP11-041-V2"
+  },
+  {
+   "id": "op_dcbf115a82d989f77b22f31536141ebd3acf9bfb8d423367842c8b1fb21cd865059a7890f0a93d7a8492dcc445e3bb9e32",
+   "number": "OP11-042",
+   "name": "Vito",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Vito-OP11-042"
+  },
+  {
+   "id": "op_908558b925b44916438e151aa59aa8ffa1bc1071da3a71ac0efa8acd69fc4e972673b8acd138fc8c064dd55cb2d0d20d51",
+   "number": "OP11-043",
+   "name": "Vinsmoke Ichiji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Vinsmoke-Ichiji-OP11-043"
+  },
+  {
+   "id": "op_78d4aaf53ef1008f05edb82fa4a4a8c1cd35a1f495d6884cfe1085357a6adafb119ed7f2644bc1b5a917af6a8cae19f3e3",
+   "number": "OP11-044",
+   "name": "Vinsmoke Judge",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Vinsmoke-Judge-OP11-044"
+  },
+  {
+   "id": "op_fdb4bf794f3010a1f34d47f1e7f3659e77d0da4a7f0e06cc66155d35007748a660f000ca3e878a401879b8ad5b38047e9a",
+   "number": "OP11-045",
+   "name": "Vinsmoke Niji",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Vinsmoke-Niji-OP11-045"
+  },
+  {
+   "id": "op_25e114eab873ba8f003d27196d2b2089978caa742299b0bc2d83b8fc61801264dfb5095ac0c421286d03aae104b24e70d3",
+   "number": "OP11-046",
+   "name": "Vinsmoke Yonji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Vinsmoke-Yonji-OP11-046"
+  },
+  {
+   "id": "op_529921a825566949906d283328441e642ee05aa31b5f4fd49635412ca251bb72290739f6dbe1f0aa9480fd8be1ccc42226",
+   "number": "OP11-047",
+   "name": "Vinsmoke Reiju (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Vinsmoke-Reiju-OP11-047-V2"
+  },
+  {
+   "id": "op_bd842031883fda274de71d46c293744e1258573c74f9d292d01999ac99ba1e971c84a616365d7c557f29d44cf437190e88",
+   "number": "OP11-047",
+   "name": "Vinsmoke Reiju",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Vinsmoke-Reiju-OP11-047-V1"
+  },
+  {
+   "id": "op_64aa3b878fd4c47b3efdb9e11186c0186adf387c81b5b346e5570989fb32caff30ae2b95c89e69c4acb1881b7e0f9e0aba",
+   "number": "OP11-048",
+   "name": "Capone\"Gang\"Bege (048)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/CaponeGangBege-OP11-048"
+  },
+  {
+   "id": "op_b30141175967b85c0e9625703fa2534ad2dda18930370b1fe19d19cf03a30ed26bdb0610c63996b544083f773c87ab34e5",
+   "number": "OP11-049",
+   "name": "Carrot",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Carrot-OP11-049"
+  },
+  {
+   "id": "op_7297926ab26e179d87f0961e3bd3b207eb3b0ad022bdad0b6b3eb65f02ff47a84afab87150f3d8f73a4b4b9cae5bd396bb",
+   "number": "OP11-050",
+   "name": "Gotti",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Gotti-OP11-050"
+  },
+  {
+   "id": "op_3a7aa364eaabf8ad4e0ca7cd8dd8472efc7bdb174074866e62bff32d4a480aea7d15fee91ab8eb1f6a38566aeb7c5281c4",
+   "number": "OP11-051",
+   "name": "Sanji (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Sanji-OP11-051-V2"
+  },
+  {
+   "id": "op_a7c09b30cc91734fcdea0751d6fa756512ec71f2e247b11aced556b30ce8e04c3bb8e4146a9ba1f3c5e1c156fb21add562",
+   "number": "OP11-051",
+   "name": "Sanji",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Sanji-OP11-051-V1"
+  },
+  {
+   "id": "op_8861e5211137c53d2638bc3364a406b42ef2f4b6009a85649eaffafc137ee3b933749bf2c3d347f3c7d9aa0f521b52535e",
+   "number": "OP11-052",
+   "name": "Charlotte Lola",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Lola-OP11-052"
+  },
+  {
+   "id": "op_489ef73acff63615873c6d0438220acf6c40a3e779dc055faf50c30246dc2bb2ec132bae2df3bf89fd61d76f2ffb0ed7a4",
+   "number": "OP11-053",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Tony-TonyChopper-OP11-053"
+  },
+  {
+   "id": "op_86a231eb97e1a2c72ecc6f4475a936b3a0c793b649cb1b52249c64040ae89b7f4827a7a6c41aedeb6041ec3c64f4f69cbc",
+   "number": "OP11-054",
+   "name": "Nami (054)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Nami-OP11-054-V1"
+  },
+  {
+   "id": "op_8c941f5d643b7b7178dc02d3c674ee9ba32f1b5b3764e67889f466306fcc6ceb6f1d7a931496b0166b21946f39d2e8e631",
+   "number": "OP11-054",
+   "name": "Nami (054) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Nami-OP11-054-V2"
+  },
+  {
+   "id": "op_612886166efae96724d0aa326bd9f9431221d3d619fc4d1ee7a0b74cbe72297157c8d78b0623c3875763d98c127f853e43",
+   "number": "OP11-055",
+   "name": "Bartolomeo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Bartolomeo-OP11-055"
+  },
+  {
+   "id": "op_cd98c879e2dc80abfc48f59b0bbc8aa4371cba95a11b36039ba3f8fdda2d628bdc53e919b8f3346ee09e722e96b1f119fa",
+   "number": "OP11-056",
+   "name": "Brook",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Brook-OP11-056"
+  },
+  {
+   "id": "op_5ec941b235f62508c0adbb6e8e83ba9445b3fa3577a6a7b9de10cd7bdc81c18553925826d930e011d4d53111e8471ae656",
+   "number": "OP11-057",
+   "name": "Pedro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Pedro-OP11-057"
+  },
+  {
+   "id": "op_37f5a931531dd9c4c727369970d5129da686d4008115b9cbf46e7e0083a2ea3e1bc0cc8f1a4a94eec00d5496bb06033b21",
+   "number": "OP11-058",
+   "name": "Monkey.D.Luffy (058)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/MonkeyDLuffy-OP11-058"
+  },
+  {
+   "id": "op_bcb17868307f9127c90ba7e45f2ff2675c40acf998bf7d22f13ab649c465c7c5ac4e589f3228a6fd53ee67d346e29b57ad",
+   "number": "OP11-059",
+   "name": "Gum-Gum King Cobra",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Gum-Gum-King-Cobra-OP11-059"
+  },
+  {
+   "id": "op_1dc1bb374e75e35b62d22324dea6f972a67460e88c407d90b8e174b74e54ec559861bc8aa1d2d12d03a89727c3079cdd80",
+   "number": "OP11-060",
+   "name": "Let's Crash This Wedding!!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Lets-Crash-This-Wedding-OP11-060"
+  },
+  {
+   "id": "op_bf2551e3c28869fcb40efc727a8b38022eec8cb9efaf68c8ea5b48945586843f00ef15e741bda2afa6974283e8495e396d",
+   "number": "OP11-061",
+   "name": "Gum-Gum Jet Culverin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Gum-Gum-Jet-Culverin-OP11-061"
+  },
+  {
+   "id": "op_129a88c8ebd6eb3f5af9b36ebd2807784259d550475580682f0839faf6634c804509e6bc26254defb71611d932d3996311",
+   "number": "OP11-062",
+   "name": "Charlotte Katakuri (062) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Katakuri-OP11-062-V2"
+  },
+  {
+   "id": "op_56b575343811da97d5ebd7e1eb86e8dc296bd4bbdb677448a1a87fa8fa1b0c9cfd71658be4341ac49fb61754017d933f67",
+   "number": "OP11-062",
+   "name": "Charlotte Katakuri (062)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Katakuri-OP11-062-V1"
+  },
+  {
+   "id": "op_b68421d5d4f2c4ed5a5ce2bc03ac9b266bcce977f3ea077bef7de269e8439c8ed41d569bb2a321dc41ae3fc96dc2796328",
+   "number": "OP11-063",
+   "name": "Little Sadi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Little-Sadi-OP11-063"
+  },
+  {
+   "id": "op_d7591d3547afdcae093a3158be9df075227c36978d8c837f3e633375351dc8f64fc91f32ecde40a7e12a06b88a055c7a76",
+   "number": "OP11-064",
+   "name": "Saldeath",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Saldeath-OP11-064"
+  },
+  {
+   "id": "op_318475eb5f53fd3918a78b3e1e26d52f15faf2f6a96fb45dcf6b1d641911cfd8aea32511262a25cda67d2bc7880a156c04",
+   "number": "OP11-065",
+   "name": "Charlotte Anana",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Anana-OP11-065"
+  },
+  {
+   "id": "op_e3255141119e049964f90dae95dc0075a3c55c164eb24f6f2059fc9f4e4bb26bbe28486a0588afdf131e5bfb6ab4f794d7",
+   "number": "OP11-066",
+   "name": "Charlotte Oven",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Oven-OP11-066"
+  },
+  {
+   "id": "op_0c5cd39ce8df86cff88d27850b59a373a756de2d75be8c313c3aecc29ee3399aae7e71b29510ec4d42a8427889b9e66e94",
+   "number": "OP11-067",
+   "name": "Charlotte Katakuri (067) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Katakuri-OP11-067-V2"
+  },
+  {
+   "id": "op_0d8ff2b308551e6254b68ee7fa7ac7e6dd32e0ea495b0e29d80f897fd0e70c1e440bfa0bd16a03088cca778be3558640fb",
+   "number": "OP11-067",
+   "name": "Charlotte Katakuri (067)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Katakuri-OP11-067-V1"
+  },
+  {
+   "id": "op_cf7df9deaea8e7c7410a8fcb55091ab5f9d40c74918a1195638b8eaab0e15faab319b8e14cb55b0db1475c9712df4774c8",
+   "number": "OP11-068",
+   "name": "Charlotte Daifuku",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Daifuku-OP11-068"
+  },
+  {
+   "id": "op_d178250de0da2583b6a56cccf7a34ae0f5d432fe29f24575fc2ac701ddfed17296d6d0db3577ab21b4eeee518fcf51c912",
+   "number": "OP11-069",
+   "name": "Charlotte Brulee",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Brulee-OP11-069"
+  },
+  {
+   "id": "op_a1fb31341e3c0d5217599ea61c7a55ea0376f7c482bfd09a32818a44a17645b2d3125d6084569996ad159841c4f10a9d21",
+   "number": "OP11-070",
+   "name": "Charlotte Pudding",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Pudding-OP11-070-V1"
+  },
+  {
+   "id": "op_cab464204e10b44eea1de1edb9cfe3499dc6c0cc00b2bb563c6d7e7f94b76269da8963073985cacb68aa931b8565014dc5",
+   "number": "OP11-070",
+   "name": "Charlotte Pudding (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Pudding-OP11-070-V2"
+  },
+  {
+   "id": "op_5936d381b5a6d4754cbefe31976ba32982df6247c41355104dc190a2979cb60b8dfb9d5ce23d2f444c02f9e922af3952e6",
+   "number": "OP11-071",
+   "name": "Charlotte Perospero",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Perospero-OP11-071"
+  },
+  {
+   "id": "op_bd3262d0d0e27362517f94bceda524a7f3532a54ab512efcbea67199018d27b2eca2ab8dbb1e38452526c0bb039745fd55",
+   "number": "OP11-072",
+   "name": "Charlotte Mont-d'or",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Mont-dor-OP11-072"
+  },
+  {
+   "id": "op_d798c1769f9f739f2f8b34c428b1102aa7387d4dd4d3e65b86d963a09f80852a0ede4dc6c151e219683bad486b3c564e03",
+   "number": "OP11-073",
+   "name": "Charlotte Linlin",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Linlin-OP11-073-V1"
+  },
+  {
+   "id": "op_e7dd49828f455b450dd372ffe710a7fbe6df6736e26435f379022f49db4592141a9194278adee455b621ed92cb9c6123a3",
+   "number": "OP11-073",
+   "name": "Charlotte Linlin (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Linlin-OP11-073-V2"
+  },
+  {
+   "id": "op_88997909590996a0abd54d300641c4ec7c1afe99450f09783741455a280feca5aaa2856cf101059cca944080922c366364",
+   "number": "OP11-074",
+   "name": "Streusen",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Streusen-OP11-074"
+  },
+  {
+   "id": "op_084e7e8e6f2d6cc1ed778c2167732b211e015f4a5d2ed278b1c4f9033d4c58d31dab5d8e388f9a5ba8c7368c13b0e6d4bf",
+   "number": "OP11-075",
+   "name": "Jaguar.D.Saul",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/JaguarDSaul-OP11-075"
+  },
+  {
+   "id": "op_f9882ac60e8ff795f9ad58be3bc280322aeecc399a60809a8191836de340c8b3b93a379a0d56a5e2920df45c26f5af07f4",
+   "number": "OP11-076",
+   "name": "Hannyabal",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Hannyabal-OP11-076"
+  },
+  {
+   "id": "op_b14c069f51e34d727d8ebcc9bf35c16d2b954310817a827977e5091f4befd7e04be76a7e1aa79519cb7e440b9103e0ff93",
+   "number": "OP11-077",
+   "name": "Randolph",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Randolph-OP11-077"
+  },
+  {
+   "id": "op_15a35ed2229c4626bb74870fae1e08639d0cecbe3a8e126cdda71c09695f93f7e32bfb78f564cf1a6100c185ff238bb6c3",
+   "number": "OP11-078",
+   "name": "Decuplets",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Decuplets-OP11-078"
+  },
+  {
+   "id": "op_f55dad40b854f67ee11d0767c75e419a8199a550646ad41ab79370f1a72483574c72090accf39a2844f83f618c584a1cd8",
+   "number": "OP11-079",
+   "name": "When Two Men Are Fighting the Last Thing I Need Is Some Half-Hearted Assistance!!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/When-Two-Men-Are-Fighting-the-Last-Thing-I-Need-Is-Some-Half-Hearted-Assistance-OP11-079"
+  },
+  {
+   "id": "op_2fa625e945af816fdd875ae6a3e6395cf8bd92691f332f4ab0730f6e3aeb2f22432889fa0a0233c21fa2e5103330fa489c",
+   "number": "OP11-080",
+   "name": "Gear Two (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Gear-Two-OP11-080-V2"
+  },
+  {
+   "id": "op_a0b28ff5c599e52256cd61ba94f27d5a70e3599adfad26eea94ee4cef39b9bf94c5c481a45d9332670475dc58bed90052e",
+   "number": "OP11-080",
+   "name": "Gear Two",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Gear-Two-OP11-080-V1"
+  },
+  {
+   "id": "op_9eec4373c4dc8fcfb5ec920a17eb124eb615eb31aa7c3d14784bb3d1039a78bfb673d89f54c73bca890b15062221f6cecb",
+   "number": "OP11-081",
+   "name": "Cognac Mama-Mash",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Cognac-Mama-Mash-OP11-081"
+  },
+  {
+   "id": "op_a5f38bea0df4dfaa02b3c8c18cc383714a472d67e2d93ad6187029a8165818225350eb7fba5aed946ebbbd8940a1d0d8c6",
+   "number": "OP11-082",
+   "name": "Aramaki",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Aramaki-OP11-082"
+  },
+  {
+   "id": "op_d0872220b8a343482f835bbc307c902d5a63ee434be640e1f2dfc633d3f6492598e67d15b542e715cd657a347e59268f8b",
+   "number": "OP11-083",
+   "name": "Caribou",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Caribou-OP11-083"
+  },
+  {
+   "id": "op_65d0ab311b0b85a9461e6b29638b58317440a5f35931a60cc1b20e8ca3452555c5b614bf76313542e8b833499f6db4a911",
+   "number": "OP11-084",
+   "name": "Kuzan",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Kuzan-OP11-084-V1"
+  },
+  {
+   "id": "op_c55977b313b2f2dab63621f93390228673a72e961ecd854cff7fccc4a529dfad901b48ef8b8a63b7b2cd194eee8885bfd0",
+   "number": "OP11-084",
+   "name": "Kuzan (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Kuzan-OP11-084-V2"
+  },
+  {
+   "id": "op_f5677a5c1b893c4eaee6cbaf6141d5e5d8b2ba58ef22c1a96f5a558f78893707b14e4341b4d3413e0e113290fa06a56c85",
+   "number": "OP11-085",
+   "name": "Kurozumi Orochi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Kurozumi-Orochi-OP11-085"
+  },
+  {
+   "id": "op_4f7035113532f48bfeced3f07125c9587344d46bc09e343ee93b0dca3292e0146e6a7670467a207ec771a4ed3a76e9f315",
+   "number": "OP11-086",
+   "name": "Coribou",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Coribou-OP11-086"
+  },
+  {
+   "id": "op_11008c3127d478d53b218fb05b39c183a118edc25b3a125454d3e6db8abcc5dda4420a283af13184301035e07d7b04fd64",
+   "number": "OP11-087",
+   "name": "Miss Sarahebi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Miss-Sarahebi-OP11-087"
+  },
+  {
+   "id": "op_7bbe8087ccb0b1208e4db23914aa1eb236c7b8d4d66513aa5e648000e7418921adcf8d172130c5fb13b3e3437138ecfce2",
+   "number": "OP11-088",
+   "name": "Shu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Shu-OP11-088"
+  },
+  {
+   "id": "op_d8c27191a04c48a9956d83a137efaaa812bea1f7d5ce968904b56afadf4f8997d2244bfc041dd1912506b0fcce5b1c53af",
+   "number": "OP11-089",
+   "name": "Black Maria",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Black-Maria-OP11-089"
+  },
+  {
+   "id": "op_0d263aaf7099f2f73c8d46ab7747c05d52ca56e64ca3792dd2432ce7e254674eee8bf488e54fe188f24dc13c0e19990e5d",
+   "number": "OP11-090",
+   "name": "Briscola",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Briscola-OP11-090"
+  },
+  {
+   "id": "op_418eb90777ea81e2fbef3beb0d0e86d5da47ea6f8b6d45020ed71ffa72b0b800ec6fc66d5d013409872d697f91b48f715c",
+   "number": "OP11-091",
+   "name": "Berry Good",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Berry-Good-OP11-091"
+  },
+  {
+   "id": "op_9b9405b915953b990f7bd095db5587f12850848f7477de2cde3705a158ce636f8e91e72506f26a4a9fae1d5764f5d66d21",
+   "number": "OP11-092",
+   "name": "Helmeppo",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Helmeppo-OP11-092-V1"
+  },
+  {
+   "id": "op_a56391ed49416760c4b85426c6dfd5ae855e4f151361294f658c1d851dcb4321b9e8bc6c6a7359cafec1dc72b5db4366ea",
+   "number": "OP11-092",
+   "name": "Helmeppo (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Helmeppo-OP11-092-V2"
+  },
+  {
+   "id": "op_76cbede2a2826ddedfb9af992ce38140a2b004694c63d71cda953cf7583e50cb4edaaae688b7c93272ba95f0d797b55552",
+   "number": "OP11-093",
+   "name": "Bogard",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Bogard-OP11-093"
+  },
+  {
+   "id": "op_a9fa806eeeddafac6f8bfdc533fd7faebed8d5be091e4ac3d6bac5bf4e74bec95aaa7b567b5810f95a3eb9958504bdadbb",
+   "number": "OP11-094",
+   "name": "Morgan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Morgan-OP11-094"
+  },
+  {
+   "id": "op_390f52911dd27555f5b3297021bb9d14bc7582caa5879a22750eb47c377734da896e4e4d0b7743a9e1dbc7f6e35249800c",
+   "number": "OP11-095",
+   "name": "Monkey.D.Garp",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/MonkeyDGarp-OP11-095-V1"
+  },
+  {
+   "id": "op_5c9c6f42318d3ad2acb1dc1fdd510312c9401b430067f0e8dcf7e0c15fa73f42ce5304c16af1a7c34cefc4acae0d9c7939",
+   "number": "OP11-095",
+   "name": "Monkey.D.Garp (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/MonkeyDGarp-OP11-095-V2"
+  },
+  {
+   "id": "op_18763952d460b4ae9c6aae46f8e0d7044bf6ea1bdda4b1bd272c1b5b3858deb133f2f80974ceb37214925a0575073064e5",
+   "number": "OP11-096",
+   "name": "Ripper",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Ripper-OP11-096"
+  },
+  {
+   "id": "op_66751ff6f189658aaf0bfbdd76aeab42c325a71d5503a26cfb133ef39858701bf5341a87e0bed9e7aa98b84f23f60ab81e",
+   "number": "OP11-097",
+   "name": "After All These Years I'm Losing My Edge!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/After-All-These-Years-Im-Losing-My-Edge-OP11-097"
+  },
+  {
+   "id": "op_7ae5b33887865062d141ec5e90ec3bebc2cf7472bf6faf4d93969ad35387f5b60f89ddd62d75dff7823432340a2a9852d9",
+   "number": "OP11-098",
+   "name": "Blue Hole",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Blue-Hole-OP11-098"
+  },
+  {
+   "id": "op_146e4e02b40b5e32d9662941112c05af302adf05b8fbd14fa4e3a1bbc42a15f361ac79d9c34a7f5dc452e84425372302d5",
+   "number": "OP11-099",
+   "name": "I'm Gonna Be a Navy Officer!!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Im-Gonna-Be-a-Navy-Officer-OP11-099"
+  },
+  {
+   "id": "op_a1dd6ee59beeba2864ced2614d6f8ffab1e628dc363f3b3b4c8a4bbad038ed893b21398000381cb157816779de1f33a17a",
+   "number": "OP11-100",
+   "name": "Otohime",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Otohime-OP11-100"
+  },
+  {
+   "id": "op_9aaabd7e34854ea68b4ec8fb89c3f2f34e8689cbd47c9d5c88a8c15667f26047145da5b8166a7399ca676bee81cf487c27",
+   "number": "OP11-101",
+   "name": "Capone\"Gang\"Bege (101) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/CaponeGangBege-OP11-101-V2"
+  },
+  {
+   "id": "op_f33eec8ae0d08cd183f9efbb1d2c509e842ef8cf1323a17eb7403bc1850d2ea861d94b6c3ea3067d358eac7efe14a40a8b",
+   "number": "OP11-101",
+   "name": "Capone\"Gang\"Bege (101)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/CaponeGangBege-OP11-101-V1"
+  },
+  {
+   "id": "op_b82cfbc13d9e19c295206ec6a45da91ccef4841c24dd54e837211589e4fc1006d32fdf6ff534f5b547aa741bfadc858078",
+   "number": "OP11-102",
+   "name": "Camie",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Camie-OP11-102"
+  },
+  {
+   "id": "op_fc4c28d8fed668760657ed63a13896026f8e3b92bd4aa7905758fe2c4ec0e6219224350fb69ed01b68c6c3262cc6df2f6c",
+   "number": "OP11-103",
+   "name": "Long-Jaw Neptunian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Long-Jaw-Neptunian-OP11-103"
+  },
+  {
+   "id": "op_bfffeac4d90384912349177b11dff111a8b99622fd21d157a259f0577a1e5329d60289555ef25e98afc23d17df3a681326",
+   "number": "OP11-104",
+   "name": "Shirley",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Shirley-OP11-104"
+  },
+  {
+   "id": "op_fc17243274f1951fb61bb035e1a98155255cadd7b57b3b7c7925e3c7c422620cd72608968e54f14ec83187a62ca5deabfa",
+   "number": "OP11-105",
+   "name": "Charlotte Chiffon",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Charlotte-Chiffon-OP11-105"
+  },
+  {
+   "id": "op_c04176049443876e257735641adfdb595c8b3fb8368952a23a63baad7106271f8922cc64d917a970c7eb0d4db7efee3986",
+   "number": "OP11-106",
+   "name": "Zeus (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Zeus-OP11-106-V2"
+  },
+  {
+   "id": "op_c49c0b43b41110463f94fbd12f7aa3553be1f22f10fa931ee422c07638f9a66c385645695dab23c6e63a29e263dc7364a4",
+   "number": "OP11-106",
+   "name": "Zeus",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Zeus-OP11-106-V1"
+  },
+  {
+   "id": "op_48f8e7ff59a44e9c0a87d0b79d59c4ee2d84bced78804ce190bdc0cc1aee0dc9cacb84b126323b6298715156ff9a810f8f",
+   "number": "OP11-107",
+   "name": "Topknot Neptunian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Topknot-Neptunian-OP11-107"
+  },
+  {
+   "id": "op_afd5ec8741199fde0fe3124b021091b4cbd997e5a183c30fab163e952410de64cb3cbccef75d37c964cea0f09ce45df0c7",
+   "number": "OP11-108",
+   "name": "Neptune",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Neptune-OP11-108"
+  },
+  {
+   "id": "op_edbb9b61d06bfd657b81eb625b9454869bd2011081f11a794c4244fb5220fed746633b094d5a68dbda6315af7e70f7307d",
+   "number": "OP11-109",
+   "name": "Pappag",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Pappag-OP11-109"
+  },
+  {
+   "id": "op_32aefe452691de72639338333ed8c90d9a6591e6ae42a5d40c68b0c3205816729465c615890c713abb6b9f0e2426a0ec50",
+   "number": "OP11-110",
+   "name": "Fukaboshi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Fukaboshi-OP11-110"
+  },
+  {
+   "id": "op_86327fa427a8eeb9a5ec70088ff9de20266b79d47e452b6fe9a56d9a5750b6516b6d98784280beb136016cd3a04d0c1728",
+   "number": "OP11-111",
+   "name": "Mamboshi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Mamboshi-OP11-111"
+  },
+  {
+   "id": "op_c788bc0857419eaf3f6c29fe690d1863b56e2182bfcf6c7154db36f3dd85e09c4ee949c617e5ae9418283f380bf0769d70",
+   "number": "OP11-112",
+   "name": "Megalo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Megalo-OP11-112"
+  },
+  {
+   "id": "op_aee701a2e22df18b9206758b64341125d3b798dcb7886698a3adaab592eb3ff96999da21a8f1fd1b0eed2d6063f629c231",
+   "number": "OP11-113",
+   "name": "Ryuboshi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Ryuboshi-OP11-113"
+  },
+  {
+   "id": "op_0885dfa70bd751261411a22b49a5b8dfb3115d2eb8d42e9cfaf93f31bb5470a0aa28986fa95ad6408d24e09e73d8203220",
+   "number": "OP11-114",
+   "name": "Gum-Gum Fire-Fist Pistol Red Hawk (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Gum-Gum-Fire-Fist-Pistol-Red-Hawk-OP11-114-V2"
+  },
+  {
+   "id": "op_d077c2c40db70aad635a1949da94b9668ec9a44337535d4e70555fe4cc0a28ca288ff78290a8be7e9bf12f841c013ff9ac",
+   "number": "OP11-114",
+   "name": "Gum-Gum Fire-Fist Pistol Red Hawk",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Gum-Gum-Fire-Fist-Pistol-Red-Hawk-OP11-114-V1"
+  },
+  {
+   "id": "op_194ad489a618d1f972a6469d163f8c1d578417ef595f1071e950951402b0ccfad8d6a417aae5612e138b44d90e65dd8a6f",
+   "number": "OP11-115",
+   "name": "You're Just Not My Type!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Youre-Just-Not-My-Type-OP11-115"
+  },
+  {
+   "id": "op_f4d3e89496f78c934e556957931d5a994ae01176b9471f43e0a72a779fd080ca0fbc016b1c51feabd1e3741d71cc7f747a",
+   "number": "OP11-116",
+   "name": "Merman Combat Ultramarine",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Merman-Combat-Ultramarine-OP11-116"
+  },
+  {
+   "id": "op_78b47b716c2b5cf6eacba81cec043e26e4138e42e2ddf0c4105923d006667604ccde20342543e31a0ed55a513a0689d3d2",
+   "number": "OP11-117",
+   "name": "Fish-Man Island",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Fish-Man-Island-OP11-117"
+  },
+  {
+   "id": "op_69afba2cba424ba1cc2150a4f508828eadda6f3f7bbd177ff01446c1a81abdade6ebfed6e702f92ab16d54b9197b86117d",
+   "number": "OP11-118",
+   "name": "Monkey.D.Luffy (118) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/MonkeyDLuffy-OP11-118-V2"
+  },
+  {
+   "id": "op_8b3631276ca7586562daaa08358d88bedd12c1d8f115868cf3c1d2d090a7b155e40697bb6219e6b48a6d374be838a873a2",
+   "number": "OP11-118",
+   "name": "Monkey.D.Luffy (118)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/MonkeyDLuffy-OP11-118-V1"
+  },
+  {
+   "id": "op_e5ebdb71c3fec54d50a111a251b8402506a7ad66b53922e8526e3ca9e70b4da660761de70310ecd00986588695ba902faa",
+   "number": "OP11-118",
+   "name": "Monkey.D.Luffy (118) (Manga)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/MonkeyDLuffy-OP11-118-V3"
+  },
+  {
+   "id": "op_42193404fa8762fc57d25f174511fb74466dee0c55ddeb1995014a06e10e38ecde17a6700e69f4c6431e796849bd8d51e5",
+   "number": "OP11-119",
+   "name": "Koby (119) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Koby-OP11-119-V2"
+  },
+  {
+   "id": "op_8fe3f2ccb34eaf9464a6c28f6785df56e48e3286fe10eaca3c906488966973ea7b3d475e8e3072313e473594943a4d4503",
+   "number": "OP11-119",
+   "name": "Koby (119)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Koby-OP11-119-V1"
+  },
+  {
+   "id": "op_3012a967c676493b32136d2144d7e663058c208d04ae975c476a5baa8b52cf59597a2defdebf2133e915a9278dd6b8564f",
+   "number": "ST16-004",
+   "name": "Shanks (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Shanks-ST16-004"
+  },
+  {
+   "id": "op_9312a271c5980f3195ac87a28ed9a6b11fbdff5c5a2ea09b7695e809e6a84fdc1dcbe3fb9095a9dee9bcbc68854095aad9",
+   "number": "ST18-005",
+   "name": "Luffy-Tarou (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/A-Fist-of-Divine-Speed/Luffy-Tarou-ST18-005"
+  }
+ ]
+}

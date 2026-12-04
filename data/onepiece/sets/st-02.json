@@ -1,0 +1,145 @@
+{
+ "set": {
+  "id": "ST-02",
+  "name": "Starter Deck 2: Worst Generation",
+  "releaseDate": "2022-12-02"
+ },
+ "cards": [
+  {
+   "id": "op_4b94ca05e37980fb358d33122dfaab1ae3ef70ecee3f358c5bb01ececa40811cb2db36111a10d1ec09b69bd0a5662b45",
+   "number": "ST02-001",
+   "name": "Eustass\"Captain\"Kid (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/EustassCaptainKid-ST02-001-V1"
+  },
+  {
+   "id": "op_be3fffcdda6a97f457476f4d7c728c58481e144da0a6382fcab6f923aa210af88e16d53d3723d447b6718d48f1eb13b0",
+   "number": "ST02-002",
+   "name": "Vito",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Vito-ST02-002-V1"
+  },
+  {
+   "id": "op_4f674b48e66c626d5b0ff43681c280a1d8ec6aee57eac33a8911a4e354bfde1f856c21920f619bd12169271a4263b867",
+   "number": "ST02-003",
+   "name": "Urouge",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Urouge-ST02-003-V1"
+  },
+  {
+   "id": "op_b5c9b8dff98fe4ffa12dae2c48469ea26e195cd947a7737f73acdbe3dd83c7985c119bb0e43967e60db1bb75073c760b",
+   "number": "ST02-004",
+   "name": "Capone\"Gang\"Bege",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/CaponeGangBege-ST02-004-V1"
+  },
+  {
+   "id": "op_5e12fdc146312f1cdf9b58313357ab387bc8596b0c730f790d3e0d1d0c721077b64733810c33950faa8e57e8fb481996",
+   "number": "ST02-005",
+   "name": "Killer",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Killer-ST02-005-V1"
+  },
+  {
+   "id": "op_6513b142faa946b9c38187b041d0675fcf2f0d21a2854c9b6cd2a6fa7a71895faec315e3c9f413930c54b4f40e2ff022",
+   "number": "ST02-006",
+   "name": "Koby",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Koby-ST02-006-V1"
+  },
+  {
+   "id": "op_31f51ebf02758740e68cddf86b9bc12979c776fa9ffed9efad2efcf2d5ce7d4e9028794e90857b8ebb05c6336969c986",
+   "number": "ST02-007",
+   "name": "Jewelry Bonney",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Jewelry-Bonney-ST02-007-V1"
+  },
+  {
+   "id": "op_3872a843d1173f6ed074350a1e65feb15909e4d11e044ab4b86911bd975b56ff489a9bc9d251587f81f126fb84360697",
+   "number": "ST02-008",
+   "name": "Scratchmen Apoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Scratchmen-Apoo-ST02-008-V1"
+  },
+  {
+   "id": "op_20fd4a9b373c889c581407b372caea29779f9b4184adecac230e4257a5ac73262fe86e903b9ee3b9148abf32c7fcd3f1",
+   "number": "ST02-009",
+   "name": "Trafalgar Law",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Trafalgar-Law-ST02-009-V1"
+  },
+  {
+   "id": "op_6ce46d6592cb66aeb249d3a8dd35a8893ca5d8aed7d4ca43cb325fb008d0e417faae09fa9c5be9c0e768003ae545e70d",
+   "number": "ST02-010",
+   "name": "Basil Hawkins",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Basil-Hawkins-ST02-010-V1"
+  },
+  {
+   "id": "op_8120026d94cb2d4f3e771a52ec0dcbb2d35b7503a69847dfcceba0463a0373a838e350d93b0ec82696204c99f288a5f3",
+   "number": "ST02-011",
+   "name": "Heat",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Heat-ST02-011-V1"
+  },
+  {
+   "id": "op_05e5e6088db742b4c2230ac52e1165f3333f4d08ae054d6da486748f8494f725cea47e4b8e77520e828d6ff1945ab7fc",
+   "number": "ST02-012",
+   "name": "Bepo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Bepo-ST02-012-V1"
+  },
+  {
+   "id": "op_508480c18cd971b1eefdde305af1a2aa92d1813593ad3b28edd3ae59b1cc62d8ddef55b54971d6103eb56b8a4b8388af",
+   "number": "ST02-013",
+   "name": "Eustass\"Captain\"Kid (013)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/EustassCaptainKid-ST02-013-V1"
+  },
+  {
+   "id": "op_87c797e121a46f62f36d222242f8fbc971efa9d25297d200b64e505e19c9b49ded26ee050aa1545e279bbffcf21979eb",
+   "number": "ST02-014",
+   "name": "X.Drake",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/XDrake-ST02-014-V1"
+  },
+  {
+   "id": "op_52412b2d20cd0f5d6cbd632ef8d4c3a76d956a74cc09ab9e9b9159d447f41356fa70b74db94e5619bac09e4b42a94047",
+   "number": "ST02-015",
+   "name": "Scalpel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Scalpel-ST02-015-V1"
+  },
+  {
+   "id": "op_322d395acf59f77e9ca66d2131a90add4d8400fd420bb94b202d2b30d89b92c2e0a4d7acf696225a6b502ea8723ebdb1",
+   "number": "ST02-016",
+   "name": "Repel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Repel-ST02-016-V1"
+  },
+  {
+   "id": "op_3c99458168bc71cf5918fced64e072d470a0d56dc7ba51e22dea18747f6a506e3f4f30b3c1e80e56af9b7ebd336ea943",
+   "number": "ST02-017",
+   "name": "Straw Sword",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Worst-Generation/Straw-Sword-ST02-017-V1"
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "set": {
+  "id": "OP11 RE",
+  "name": "A Fist of Divine Speed Release Event Cards",
+  "releaseDate": "2025-05-30"
+ },
+ "cards": [
+  {
+   "id": "op_32d829da6afa02f8d35a6e50bfb7e9cb6fb747663740283f331b677faa18c4af7ad98557d67ab7338a13499a012f8b37d0",
+   "number": "OP11-002",
+   "name": "Ain",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Ain-OP11-002"
+  },
+  {
+   "id": "op_44f01aa6fb930c211c991a589336c16b5ef25b4b5e10e5d10888bf3091be921ecf007c093147c36031fe9d824bdd711014",
+   "number": "OP11-003",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Usopp-OP11-003"
+  },
+  {
+   "id": "op_287e1a9a6cdaeab8cc49bf9f51d5f7979acd7f56ef031f62a4815dfe8c0b1bf15946bec233f644b6582b4b42a9e8a1aa16",
+   "number": "OP11-005",
+   "name": "Smoker",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Smoker-OP11-005"
+  },
+  {
+   "id": "op_87fdc19fda5ad1ed951f1d88352b74d4fad2b31881d6a66dacdfa2940523f4593207f1c13e9e9171c6146a58e087b3a8d6",
+   "number": "OP11-006",
+   "name": "Zephyr",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Zephyr-OP11-006"
+  },
+  {
+   "id": "op_094c9cfcd759247821be4f9437b7b76008803c8fcf5cceb9bf4dd07c1ec0b9b773f4c7818d215667f2697707b8a23659af",
+   "number": "OP11-007",
+   "name": "Tashigi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Tashigi-OP11-007"
+  },
+  {
+   "id": "op_3c2f76501c70216c4fc4253d122a018de978091eb586d13be76da26a25165d737472a8d0ccbd08e26f2afcf19c8f441c14",
+   "number": "OP11-009",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Nico-Robin-OP11-009"
+  },
+  {
+   "id": "op_9951ef2229afd12599bd07cd1c9f8ddd7b4dcae54e2cc8f376c77403e63ea599ebae0354805ce2be437d6eb321cf24e7be",
+   "number": "OP11-011",
+   "name": "Bins",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Bins-OP11-011"
+  },
+  {
+   "id": "op_5b0e0ca05dea332b2b3d7200f2791a612e49d1ab6146a68ff305de0dec979aa828e7d48c2a02cbabf51eb09455d24b3fef",
+   "number": "OP11-012",
+   "name": "Franky",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Franky-OP11-012"
+  },
+  {
+   "id": "op_d77a34c70066d7e95011d1e0da04c685b8394c06ecf6347c5ed5f56eab743d747bfe5b4ec26e4e2aef2b31b13d1d4796f9",
+   "number": "OP11-015",
+   "name": "Mocha",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Mocha-OP11-015"
+  },
+  {
+   "id": "op_6457cb7576d8aea64daa296e2efa56a21d2f0d7bc0faf1853567baca01187042e2a7639409bb414ec7d55cccef76b57c7a",
+   "number": "OP11-016",
+   "name": "Roronoa Zoro",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Roronoa-Zoro-OP11-016"
+  },
+  {
+   "id": "op_64a4902c751f1786bf52969fd92e5b4bb91243b663eb23a67da3a20c057c320c2a4019e4e4822d821193ff5f588063d266",
+   "number": "OP11-017",
+   "name": "X.Drake",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/XDrake-OP11-017"
+  },
+  {
+   "id": "op_b22b0d4bdd70e6dd36fe5c5d1b3e431bd8627bf1da96a9d4b43768112f9c2532f11a20ff344c6ef4e8efbe7b94364a876b",
+   "number": "OP11-019",
+   "name": "Glorp Web!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Glorp-Web-OP11-019"
+  },
+  {
+   "id": "op_8770b4b7c5e4135d1bf10d3d04fa3aa55ce212e42b6a82767b5cb963ee722f2849db172ae053879723718ddb6905895c73",
+   "number": "OP11-020",
+   "name": "X Calibur",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/X-Calibur-OP11-020"
+  },
+  {
+   "id": "op_61059f1830d494d3266ee377803eda42efeba9a6bc8ad66827fa073ec64bc27ac216c7eef807bfa96c06415e4576383bcc",
+   "number": "OP11-024",
+   "name": "Aladine",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Aladine-OP11-024"
+  },
+  {
+   "id": "op_b5374009ec462e8d4640582623a7e9ef64fd962f9ffc03c2b23fadf8500b33066ecf0e9e20996c733ac1052e88014df653",
+   "number": "OP11-025",
+   "name": "Ishilly",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Ishilly-OP11-025"
+  },
+  {
+   "id": "op_6b049e09ea2029ac95f84e7236800d1fdd139b0e041e6fc5da183ce83626b01e4fe29e7754c7a2f89eef52470d34b1560c",
+   "number": "OP11-026",
+   "name": "Scaled Neptunian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Scaled-Neptunian-OP11-026"
+  },
+  {
+   "id": "op_51a0ddd29ead5ff4f6b4e34d34de4c94538b8e342612f32a773786fab5926d76b6c6441a12202c27caa9602e5c3372bbc4",
+   "number": "OP11-027",
+   "name": "Bulge-Eyed Neptunian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Bulge-Eyed-Neptunian-OP11-027"
+  },
+  {
+   "id": "op_1a477310c5ea48b84d993acec3c83954e48aee1e631a47983968b3b1ab46f9566621c7670edcce568c35018a1abb25b83c",
+   "number": "OP11-029",
+   "name": "Charlotte Praline",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Charlotte-Praline-OP11-029"
+  },
+  {
+   "id": "op_7dcc5a86ae7090f8d00945783ea52af5593ccb4584729ba713c4ee76e237ec6cb17834d51c0f04c3b03d194fd99ddcdcb7",
+   "number": "OP11-032",
+   "name": "Surume",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Surume-OP11-032"
+  },
+  {
+   "id": "op_047bc870a247aecdd8b3159e49d4bd7c06c570000dc2170e239635a8b1dcc6c45641358c6dff325e87d3cdae54f5bed4e3",
+   "number": "OP11-033",
+   "name": "Bird Neptunian",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Bird-Neptunian-OP11-033"
+  },
+  {
+   "id": "op_eae13209159f1be2e84bc3c11f718acf1b9c59396006a20f058745b5bde80e398e6dcfd0645f30dd2c00693447bf467682",
+   "number": "OP11-034",
+   "name": "Hatchan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Hatchan-OP11-034"
+  },
+  {
+   "id": "op_9bcaf26d069baeda3572caa3746edb0c89fe3f2cf7dc2956d9f9558f95171a67a60387c4dae0054efa428db46599a8fe74",
+   "number": "OP11-035",
+   "name": "Fisher Tiger",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Fisher-Tiger-OP11-035"
+  },
+  {
+   "id": "op_1baad6864f7a665878b807c002e060a5edbc8deaf569929bb28f7c91c4f1812c56d5ece59237da16a50041efcc3f278e53",
+   "number": "OP11-036",
+   "name": "Spotted Neptunian",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Spotted-Neptunian-OP11-036"
+  },
+  {
+   "id": "op_f461179b71b2cdb20d5046e66dda4f3dda3322a3785a76cc87f460ef58ac47211457caefa261e8c2aa11ce3e2d0bac2041",
+   "number": "OP11-037",
+   "name": "Ancient Weapon Poseidon",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Ancient-Weapon-Poseidon-OP11-037"
+  },
+  {
+   "id": "op_49bf4a27f530058d9e3857cd4d93e3e4281a87265d78cb7573dfa244a9422384fff17b219916a0b8dbc32a4881fdd55f50",
+   "number": "OP11-039",
+   "name": "Vagabond Drill",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Vagabond-Drill-OP11-039"
+  },
+  {
+   "id": "op_3d29e6013854c8df430b44f0c62598ab77f9044b1850209ce8587887f65ef94b2b627846c0c3a69a6bf7a0c4cb4859c01f",
+   "number": "OP11-042",
+   "name": "Vito",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Vito-OP11-042"
+  },
+  {
+   "id": "op_948d668eacc03999dbdc0b2b02eeb089c070df4146d8f2401c77fb6ec36b9bfc6730d3a892dbb306977d362e3462dbbfd4",
+   "number": "OP11-043",
+   "name": "Vinsmoke Ichiji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Vinsmoke-Ichiji-OP11-043"
+  },
+  {
+   "id": "op_a250b3e5186defcd4886b260590b91dcd6b05cf3b1d844cbd03ed1fcb84ea8faf8d9d166c6ab9ea03b0f1e1c13b17c4c07",
+   "number": "OP11-044",
+   "name": "Vinsmoke Judge",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Vinsmoke-Judge-OP11-044"
+  },
+  {
+   "id": "op_df850aa96b9715eb03a8d040c86f8aea0be3878f7b25fda868d3c253b2398de4ecfda80a51da849aa68cd5f87d0cdfad20",
+   "number": "OP11-045",
+   "name": "Vinsmoke Niji",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Vinsmoke-Niji-OP11-045"
+  },
+  {
+   "id": "op_6dba663a056f15c278c46d789e85a136ebb3921dd6db2e2fe9b89ae2a34b9e43534ac0f3c2c5cd29bec0718ff3b53ee33b",
+   "number": "OP11-046",
+   "name": "Vinsmoke Yonji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Vinsmoke-Yonji-OP11-046"
+  },
+  {
+   "id": "op_bd6e9ba87c0ab6afc6feabc90ef7590ab63c5c3212bd76db8fccd464e9a7935afe9fc7755af22a9a27a1ebc3bf60d65896",
+   "number": "OP11-050",
+   "name": "Gotti",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Gotti-OP11-050"
+  },
+  {
+   "id": "op_fc0e4203d3d5deece14bb610c83074cab31b7f7f799063065bb38b593371f4401bccc9a974de3ede74d3959b65aed0f7f3",
+   "number": "OP11-052",
+   "name": "Charlotte Lola",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Charlotte-Lola-OP11-052"
+  },
+  {
+   "id": "op_156da93a2536bc2cd0e21eb179fc54fb388de91dc4e204176c2e4f91068e66548efb28b4bb2a238148737c19a59ba75c88",
+   "number": "OP11-053",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Tony-TonyChopper-OP11-053"
+  },
+  {
+   "id": "op_51e2ed2ddc47e6c5d30ca17f0ee9548051b61d3682556e1f86769dbeb26bef62eae218705905654e81e253ccf421c91720",
+   "number": "OP11-055",
+   "name": "Bartolomeo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Bartolomeo-OP11-055"
+  },
+  {
+   "id": "op_edbc1dbf28b1970ebd313e22118d03ca9ce6bac11eb98589bbf6582fd2fe8661333213ccd9a85480a4047d0f04d15e17a2",
+   "number": "OP11-057",
+   "name": "Pedro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Pedro-OP11-057"
+  },
+  {
+   "id": "op_a056e07a1d0416edbd04d3b19a404906f956027e9a9b80d900b25ddf10fda78a0a2a07748ca133141e8b4ff92136aacbf2",
+   "number": "OP11-058",
+   "name": "Monkey.D.Luffy (058)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/MonkeyDLuffy-OP11-058"
+  },
+  {
+   "id": "op_c4e8895f93a5ae319a6e0776f4a163b2789ba0fa79e4f0db172453388eee7d0b7ea635b660f3dc40dec599469c8f28ec1f",
+   "number": "OP11-059",
+   "name": "Gum-Gum King Cobra",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Gum-Gum-King-Cobra-OP11-059"
+  },
+  {
+   "id": "op_3764ac237ba37a8648fa0efaf1819ce4bfcbc3970adaa183eb9f1257d9b29da67c11b36a0c9163b4083df7643c7beb7d3a",
+   "number": "OP11-061",
+   "name": "Gum-Gum Jet Culverin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Gum-Gum-Jet-Culverin-OP11-061"
+  },
+  {
+   "id": "op_e28698a40c3425842cf1891db43ae7f2de683c3c4401e939aba2c35e35e30d23e3e1484b4f6ee97e6a9fd2c995508b9183",
+   "number": "OP11-063",
+   "name": "Little Sadi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Little-Sadi-OP11-063"
+  },
+  {
+   "id": "op_1b342dd7dafd16e730c3dd91a1c10ef93f22dd13e238cd1e25ad1579f93340672715992666467ccd1ad4e3018831ff2621",
+   "number": "OP11-064",
+   "name": "Saldeath",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Saldeath-OP11-064"
+  },
+  {
+   "id": "op_7a9a2cc5ac886e1447c7fd9d78b0fba5a0a561c36ca374ea322fc1a4749c154fff0c68a5bee76b8b5262af16375b93aade",
+   "number": "OP11-065",
+   "name": "Charlotte Anana",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Charlotte-Anana-OP11-065"
+  },
+  {
+   "id": "op_1d8e67670ef8f319132f42bf19ab577db089b7788b60b7453b761321e1443cffe4a783d9d11ac5472eacfcade783a756a9",
+   "number": "OP11-068",
+   "name": "Charlotte Daifuku",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Charlotte-Daifuku-OP11-068"
+  },
+  {
+   "id": "op_2ae9e0d4936882715085c30cb7ee795f62fd63f41a6154fb6047151944b278e48daa286face2f331ca9af3f3427b174bd1",
+   "number": "OP11-072",
+   "name": "Charlotte Mont-d'or",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Charlotte-Mont-dor-OP11-072"
+  },
+  {
+   "id": "op_91f0bcc8c44d4808fccd2e856342d8eb3e1cf65e12ae11157a7636603f9972320a522d908bed1b868d10ccc109e115834f",
+   "number": "OP11-074",
+   "name": "Streusen",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Streusen-OP11-074"
+  },
+  {
+   "id": "op_9c158b45f5f4acfe0a6f136705d44201eb27d10545136cd97e26dca080d894523c9d331c274616e85eac09f93ec076d246",
+   "number": "OP11-075",
+   "name": "Jaguar.D.Saul",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/JaguarDSaul-OP11-075"
+  },
+  {
+   "id": "op_44fc8ad3eb35ca645da4232b519100942ebfbbe4a6a8a2a6f8ae2e406bb34d70f1c7106522859f04c65a34a026103b6af2",
+   "number": "OP11-076",
+   "name": "Hannyabal",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Hannyabal-OP11-076"
+  },
+  {
+   "id": "op_1a89435bbd55d56689b54bdd8bac5290618e333c4957fe02aa40e30fb5fb3efdf801579dd96aedb227dfb9ec0560ce2191",
+   "number": "OP11-077",
+   "name": "Randolph",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Randolph-OP11-077"
+  },
+  {
+   "id": "op_b29e8597016eae1d2ccd51e021b77ea11ce7bd6f83070709bf31dcc8d5ebba991397ec09bee52f62a33293be09376b8bd6",
+   "number": "OP11-078",
+   "name": "Decuplets",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Decuplets-OP11-078"
+  },
+  {
+   "id": "op_169d3bc46e76e0705ae450bfe68919da15063a557fd8d3b73cb86823e61445d15bd8be4c4bccb45c5e792f3d69d60562d5",
+   "number": "OP11-079",
+   "name": "When Two Men Are Fighting the Last Thing I Need Is Some Half-Hearted Assistance!!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/When-Two-Men-Are-Fighting-the-Last-Thing-I-Need-Is-Some-Half-Hearted-Assistance-OP11-079"
+  },
+  {
+   "id": "op_74feb0b3dca00aa301ef2ae515c7e0bdb91d23df8fe490e440f8eb14a30af36036be9078a663ac5995668e96fb5d6f8519",
+   "number": "OP11-081",
+   "name": "Cognac Mama-Mash",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Cognac-Mama-Mash-OP11-081"
+  },
+  {
+   "id": "op_4462cabfa1e6a0aa81f8a785ac7582d00bd07af8307cf270838335b9df3eb7ca8b9aef45469a27c44c165d2f6f32a86ed3",
+   "number": "OP11-085",
+   "name": "Kurozumi Orochi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Kurozumi-Orochi-OP11-085"
+  },
+  {
+   "id": "op_650d7a7e2e1e4fdbc54d9a71847ef592e3c15238edbe1325d4c7690fc6d841651fea500c9bf1cdf9585852f4b5040880d2",
+   "number": "OP11-086",
+   "name": "Coribou",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Coribou-OP11-086"
+  },
+  {
+   "id": "op_20d3e721beaae064752a8487a8f6455e2086bee14fe6218007c372c5aec3b45f2d9132672fecb154b0db45e7d18239d23b",
+   "number": "OP11-087",
+   "name": "Miss Sarahebi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Miss-Sarahebi-OP11-087"
+  },
+  {
+   "id": "op_d5a0f2af3fca64c66daeb9841122b884fa91703470bc7f9d3d59b81268dd274f390b9ee73f64f321f01bb7e1813a59b4b7",
+   "number": "OP11-088",
+   "name": "Shu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Shu-OP11-088"
+  },
+  {
+   "id": "op_eee16fcf83f6dac9e7ae42d1a89bf6bd03e91b7e2c2df2e94a27f0acacf5c6b9f97998563ca548dcf228de206a2716fed3",
+   "number": "OP11-089",
+   "name": "Black Maria",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Black-Maria-OP11-089"
+  },
+  {
+   "id": "op_c626bd453e60927a40860c27d0ad7d9440dc7845b02f09a108cdd8bb40c354f09975e55f4ff6a3c0d36c3d102e145c6bd7",
+   "number": "OP11-090",
+   "name": "Briscola",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Briscola-OP11-090"
+  },
+  {
+   "id": "op_9aed028798cfa71950dfb3e03d53742407f14f711a5b288cc834ee69a960ac4cfa468a66764b65a9eec825fffe20ec33d5",
+   "number": "OP11-091",
+   "name": "Berry Good",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Berry-Good-OP11-091"
+  },
+  {
+   "id": "op_dfd3fa7e1e3e91273270bac7d82f32fe01d3506f7a53b29e30301dd8633e59c2808c1b04f6444378b44c1a3a68043eb787",
+   "number": "OP11-093",
+   "name": "Bogard",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Bogard-OP11-093"
+  },
+  {
+   "id": "op_1922c9c87db74d9032eb1201af1665304458f82c006a40816e4501320036e0455a101f8c981ec1a7b4be30860d5be48c1a",
+   "number": "OP11-094",
+   "name": "Morgan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Morgan-OP11-094"
+  },
+  {
+   "id": "op_1afb4f27f1cee1e4bd893ffb5a18c03b048328855fd4f324821999a10e668e9a6e12bf50e533171cacffac0f5d81127e13",
+   "number": "OP11-096",
+   "name": "Ripper",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Ripper-OP11-096"
+  },
+  {
+   "id": "op_cd07ad441a862e078bc989d9de26966cb7a81b39600f0d7e57c3c84190bfb0468f5be835d54099fe2b16c4d87fe66541e9",
+   "number": "OP11-097",
+   "name": "After All These Years I'm Losing My Edge!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/After-All-These-Years-Im-Losing-My-Edge-OP11-097"
+  },
+  {
+   "id": "op_5daf22a5233918bbfe98e6654435d328ec0d6eddb934f4a7890be93f62d9403af1f546e02b64890225a55173dbe3c5ad09",
+   "number": "OP11-098",
+   "name": "Blue Hole",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Blue-Hole-OP11-098"
+  },
+  {
+   "id": "op_8e7ac08ad5fc37e684ebabff08043e3a38723c09464492762f2014ea7d6a0418f4a24c80b1eacc08c34331cdc601a0b909",
+   "number": "OP11-100",
+   "name": "Otohime",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Otohime-OP11-100"
+  },
+  {
+   "id": "op_9c35482e653338d418017bed7da3dafe1458ebc53924520b806857ebbafc4626abf49373d60bc81743657be002d70b16b8",
+   "number": "OP11-102",
+   "name": "Camie",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Camie-OP11-102"
+  },
+  {
+   "id": "op_7a77b6a2a9dc8a4d5761d1c94a3029eba3b14f7281298f4253b477a1f0090564cf6704b95835e9d1ba3c2e18e34306940b",
+   "number": "OP11-103",
+   "name": "Long-Jaw Neptunian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Long-Jaw-Neptunian-OP11-103"
+  },
+  {
+   "id": "op_b613c609916ea9b092376073d43e5c27176f0123d4396ac01e8a41492e8adac4be6af0ffe446ff27943309048165201496",
+   "number": "OP11-105",
+   "name": "Charlotte Chiffon",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Charlotte-Chiffon-OP11-105"
+  },
+  {
+   "id": "op_98b6c60b0555607de6d4a012ea1e58c42e8c105ab248deceb022df35c32f60f14c85ca12d99b659b9b6b6411400d8d2f72",
+   "number": "OP11-107",
+   "name": "Topknot Neptunian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Topknot-Neptunian-OP11-107"
+  },
+  {
+   "id": "op_987de175c52feed6ca6f95aba41faca24072136f154b39931186ab18bdb4e6f704c146c5f448fdeb8688021c1ffd6bd866",
+   "number": "OP11-109",
+   "name": "Pappag",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Pappag-OP11-109"
+  },
+  {
+   "id": "op_b9c0d71522a67333c96b92c9a7d02cede0e87f716d0626fed068cee43e08ef103c6461aa753dec699a92d64c5b95cc4739",
+   "number": "OP11-110",
+   "name": "Fukaboshi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Fukaboshi-OP11-110"
+  },
+  {
+   "id": "op_b798f686cedd961b44cd60624dd8019f8be101e4965b7100db666e0f18dd6f4adf51ccc77d9e6a30f3685bcfcea183508c",
+   "number": "OP11-111",
+   "name": "Mamboshi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Mamboshi-OP11-111"
+  },
+  {
+   "id": "op_4c095102f49f8683127e93a74a3a8eb0b31043f576fcd7a1f4c46675b34e736c8cf14fd9944e4c7b527099ff5150afe3b6",
+   "number": "OP11-112",
+   "name": "Megalo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Megalo-OP11-112"
+  },
+  {
+   "id": "op_a0f78a8239a7de1af3f1380f3bcc9dc5aba2a07a97176f792bbbcd2c51c9a6c5b6a46ff13e837cf0d7b8a54000dc3e2add",
+   "number": "OP11-113",
+   "name": "Ryuboshi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Ryuboshi-OP11-113"
+  },
+  {
+   "id": "op_8e63e50942c179aae44ec32e7ae8c25ef98a75135dd73b6f699f12d4731ff59ec41883f166b26f99815d69459deba7b09b",
+   "number": "OP11-115",
+   "name": "You're Just Not My Type!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Youre-Just-Not-My-Type-OP11-115"
+  },
+  {
+   "id": "op_7a362f84de0c093fa7eb3c7318f550710ba41e2794b0f372667c8754efa93d128ce0e13de450b2bc9e0e561786df2edc2f",
+   "number": "OP11-116",
+   "name": "Merman Combat Ultramarine",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Merman-Combat-Ultramarine-OP11-116"
+  },
+  {
+   "id": "op_21ad09570bf8ee703b125842e38ebcaa1b8830fb2a28fe0a681895eb383cbf51771f1848c835791c277fd6c9d26337bfdf",
+   "number": "OP11-117",
+   "name": "Fish-Man Island",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-A-Fist-of-Divine-Speed/Fish-Man-Island-OP11-117"
+  }
+ ]
+}

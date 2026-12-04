@@ -1,0 +1,289 @@
+{
+ "set": {
+  "id": "ST-13",
+  "name": "Ultra Deck: The Three Brothers",
+  "releaseDate": "2024-04-19"
+ },
+ "cards": [
+  {
+   "id": "op_6385510775e1bce811cc8c9ae8a1006246d99d38aa38e0ecd3c5be8d2d6a0c8b59f7871ec0cf354a4bb2319e8ff0a477e3",
+   "number": "ST13-001",
+   "name": "Sabo (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Sabo-ST13-001-V1"
+  },
+  {
+   "id": "op_c1619e5a2ece3a07b2fea881be93994659e77804161dfb0647a8f166275a97d8df14f3bc6a40305fc23e8c3d7fb81e3281",
+   "number": "ST13-001",
+   "name": "Sabo (001) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Sabo-ST13-001-V2"
+  },
+  {
+   "id": "op_2d276432a525a38a5141e8dd7b9a2003f8e53e96f56917626753619da80ed84314d869438534783bb6532ca542f7db4b0b",
+   "number": "ST13-002",
+   "name": "Portgas.D.Ace (002)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/PortgasDAce-ST13-002-V1"
+  },
+  {
+   "id": "op_89eae52ee83837fea5b21b20d1861363298edb1f4864a245a77fec5d5833871cf7a84deedb284283ca1382496be9abd691",
+   "number": "ST13-002",
+   "name": "Portgas.D.Ace (002) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/PortgasDAce-ST13-002-V2"
+  },
+  {
+   "id": "op_2e005a413b627159a47c9cbda7ca3fefb4ae55c5891846d653a964b8fa6587a4279dd88994c6af22b5a049d92d057883c5",
+   "number": "ST13-003",
+   "name": "Monkey.D.Luffy (003) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/MonkeyDLuffy-ST13-003-V2"
+  },
+  {
+   "id": "op_fedc0c1a6e78f1b21bdd7910859cbcde7aee5304de8456f32e8b296d239bea71ea95afd3ceef34bb30976eb2e93901d9b0",
+   "number": "ST13-003",
+   "name": "Monkey.D.Luffy (003)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/MonkeyDLuffy-ST13-003-V1"
+  },
+  {
+   "id": "op_9f152d65f70ff1a2f257a983b72e836e5d515cb965f06469e19b7b81857e68e65906fa2fe10daec312748851a2672da37a",
+   "number": "ST13-004",
+   "name": "Edward.Newgate (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/EdwardNewgate-ST13-004-V2"
+  },
+  {
+   "id": "op_ec54fa882930a579c6730a45a80ee2e9f32aa1951df5bb99158e23b891996dca5e0817cadad33b2afd545ab647de4619dc",
+   "number": "ST13-004",
+   "name": "Edward.Newgate",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/EdwardNewgate-ST13-004-V1"
+  },
+  {
+   "id": "op_15f7ecda3f4597907ec9761d3db1e19c98a45a58fa5879847a2e920105088cc49aef01ada78dfaf9ff3c0867cf306add07",
+   "number": "ST13-005",
+   "name": "Emporio.Ivankov (Parallel)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/EmporioIvankov-ST13-005-V2"
+  },
+  {
+   "id": "op_dd556409a24d36cedc712c99fad4f9db92ca348573f9f34508dfc375970acd007dbb51deefc8947774aad9f7d62b526295",
+   "number": "ST13-005",
+   "name": "Emporio.Ivankov",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/EmporioIvankov-ST13-005-V1"
+  },
+  {
+   "id": "op_226e6ef55d8ceccb18770b90e1509199be49bc1c4aef1644c150f35e0475642000023e3421a6a691fe0468ccf34a31ae49",
+   "number": "ST13-006",
+   "name": "Curly.Dadan",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/CurlyDadan-ST13-006-V1"
+  },
+  {
+   "id": "op_cca681bea1419bc2f6ea33cefd08eaefc595cacb006eeac09253016879121c2c15aa3076fafe23ba82e9ad1faa0e9e0ad6",
+   "number": "ST13-006",
+   "name": "Curly.Dadan (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/CurlyDadan-ST13-006-V2"
+  },
+  {
+   "id": "op_7ced61848402a47be6522bd42f8203148c2aecc3ca272462d0e3d306664c7a133070e445970d24fadf6a79535c4cdd7a0e",
+   "number": "ST13-007",
+   "name": "Sabo (007)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Sabo-ST13-007-V1"
+  },
+  {
+   "id": "op_a343ca339eaa0fd4583bb9ef1ce6e7e65f2f58675bff25ef727861b222b5e5ec657d9e3884217fce1efad8286c807978af",
+   "number": "ST13-007",
+   "name": "Sabo (007) (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Sabo-ST13-007-V2"
+  },
+  {
+   "id": "op_abb5d1e15769f1b020c6ea1f5c31094bfddd70435cf22a43d6c69f21200e32ee66007f9c1078d72fe810b55449845c07fc",
+   "number": "ST13-008",
+   "name": "Sabo (008) (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Sabo-ST13-008-V2"
+  },
+  {
+   "id": "op_d83d84315706fbe0a90b1dc23503f2e7bd92e325a2552ef84b9db09c709e915f3656da4f75930a56a8d243ec0c985a1798",
+   "number": "ST13-008",
+   "name": "Sabo (008)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Sabo-ST13-008-V1"
+  },
+  {
+   "id": "op_d17dcef29ff2e48fa4919f22fb0f48656481e1337143b28c404358cf07e7123cf285a7af4fe97e08dc2cc993d7281b96bd",
+   "number": "ST13-009",
+   "name": "Shanks",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Shanks-ST13-009-V1"
+  },
+  {
+   "id": "op_f1662b65a11c5b4ae15b1b804842e379ddd1bf048998c65d15ad5a666d562f6457f63fa86cbdcf259b726d564eb99aa638",
+   "number": "ST13-009",
+   "name": "Shanks (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Shanks-ST13-009-V2"
+  },
+  {
+   "id": "op_2b1efada66c88caeb18cb4f2d4a1528d5056dadaabebd3b805594dad5983cd9c0fadcd82f053c2bc17a8394e45f2c76a20",
+   "number": "ST13-010",
+   "name": "Portgas.D.Ace (010) (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/PortgasDAce-ST13-010-V2"
+  },
+  {
+   "id": "op_679c94f09b71c9b4f7920489c8954fee0d503329715f26981acd0dcd3b12a61c28df8f8821f9857996e86cd7b7b5e2d6c1",
+   "number": "ST13-010",
+   "name": "Portgas.D.Ace (010)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/PortgasDAce-ST13-010-V1"
+  },
+  {
+   "id": "op_bcf8c4e80018225e523aeb919660a4afd0332117902482d8bb9617abc14b1165b23576296816975d505ef477b8f7cc4d4c",
+   "number": "ST13-011",
+   "name": "Portgas.D.Ace (011) (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/PortgasDAce-ST13-011-V2"
+  },
+  {
+   "id": "op_f51aea9215d1719fbf12f3c8f3b3a0a8ca6c40db654e39b31efe5ab55aee96ad5dcc76285c6df56a20f97cf1267adc57b2",
+   "number": "ST13-011",
+   "name": "Portgas.D.Ace (011)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/PortgasDAce-ST13-011-V1"
+  },
+  {
+   "id": "op_84fcb10e50cbf052f537ba9f6f8119b35c64e404f28f87ebaacdb6415c58e3b8a1ebedbb3df539f87e33ddcd9788f0a506",
+   "number": "ST13-012",
+   "name": "Makino",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Makino-ST13-012-V1"
+  },
+  {
+   "id": "op_ce81f2d421af08658eb8fa95e287778fbe4afc96e59bca57c5b9e60f7b7a75885a7eb901cd0c55904ca53bd59899ca7e4e",
+   "number": "ST13-012",
+   "name": "Makino (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Makino-ST13-012-V2"
+  },
+  {
+   "id": "op_62fa5d25fa9f05937efc3bf8e27bd159f7685795c8f216daf8a3690b0c9a974c5d07f962efc950ce2f5c9a89963609ba7e",
+   "number": "ST13-013",
+   "name": "Monkey.D.Garp",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/MonkeyDGarp-ST13-013-V1"
+  },
+  {
+   "id": "op_de0e3b576aa69d4aeaa51b32a524fc558b3856034e9604207a6e8130ba704eb8b59bdad3bc254981c6729e08bff0fccc6b",
+   "number": "ST13-013",
+   "name": "Monkey.D.Garp (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/MonkeyDGarp-ST13-013-V2"
+  },
+  {
+   "id": "op_5a363f4b4606d4acb526f36b96621afde166b422e017e4777d8161b9ae12d1b29e4f50712e6ff920f135bc8180eaba0885",
+   "number": "ST13-014",
+   "name": "Monkey.D.Luffy (014)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/MonkeyDLuffy-ST13-014-V1"
+  },
+  {
+   "id": "op_8cde0e17ee3674f7c85006d3190f4ab7f9de6624ad74f065972c8393a542da7be45d7716da7f1095243b63994c356e11bf",
+   "number": "ST13-014",
+   "name": "Monkey.D.Luffy (014) (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/MonkeyDLuffy-ST13-014-V2"
+  },
+  {
+   "id": "op_0fa538fc3c8f782ee4c571f504efacc2df6a13f96b287145ebd81f43810e0f9e72ec9dd96d04a20ab4a891bc2a84a9802a",
+   "number": "ST13-015",
+   "name": "Monkey.D.Luffy (015)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/MonkeyDLuffy-ST13-015-V1"
+  },
+  {
+   "id": "op_f89c1abb8b1edb0b795ffaff609f80162c17456602aef756731bff28565de63cbd0dd225c50c1a7e27f7763bbd1900a32d",
+   "number": "ST13-015",
+   "name": "Monkey.D.Luffy (015) (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/MonkeyDLuffy-ST13-015-V2"
+  },
+  {
+   "id": "op_633229ab5664bd1b18c8a395d04dc6d05fd8ba76fe770beefee1103d694f534a239e6154a6dd04760d2cba07cb50dc37fc",
+   "number": "ST13-016",
+   "name": "Yamato",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Yamato-ST13-016-V1"
+  },
+  {
+   "id": "op_d9f51423959e5954984c2cdfe066b18a2ce39e0ac8cf6cf21ea98dbe22b7c1ee0f25242d47a841b8fdcd3d07c04e7d06e8",
+   "number": "ST13-016",
+   "name": "Yamato (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Yamato-ST13-016-V2"
+  },
+  {
+   "id": "op_3013b824b5ed54bd0cb4844170fd61a309d209587c4f3728b503a0f0f020645145a524a79f6060ae0ab07072a16d42feea",
+   "number": "ST13-017",
+   "name": "Flame Dragon King",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Flame-Dragon-King-ST13-017"
+  },
+  {
+   "id": "op_3aa17267ae944648ff3bab342cc77e112a0cf0f6e8135b67adb164dc7b08724853c5a05f0ca089c4de30832a00e8bfc38c",
+   "number": "ST13-018",
+   "name": "Gum-Gum Jet Spear",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/Gum-Gum-Jet-Spear-ST13-018"
+  },
+  {
+   "id": "op_9ec4091ca7372630ce4e94209e0a8b0edc0dd504d3b2b24cfb019511722f1574e5a2212a068c57449708552354a416f230",
+   "number": "ST13-019",
+   "name": "The Three Brothers' Bond",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultimate-Deck-The-Three-Brothers/The-Three-Brothers-Bond-ST13-019"
+  }
+ ]
+}

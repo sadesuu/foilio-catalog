@@ -1,0 +1,729 @@
+{
+ "set": {
+  "id": "OP15 RE",
+  "name": "Adventure on Kami's Island Release Event Cards",
+  "releaseDate": "2026-03-27"
+ },
+ "cards": [
+  {
+   "id": "op_b01f79d19b0172abff8e0226317bce6e59fc0cbb335355864b9f8df9bf295991d025c2bd5010c53563f218b17d62f8b2cd",
+   "number": "EB04-004",
+   "name": "Zeff",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Zeff-EB04-004"
+  },
+  {
+   "id": "op_fa7188519baa58c68b890d31e34c6d03d95e3f1169def9f14aadbd6815760a654fdb92072db5bfc38a2a60a2015f30c7a1",
+   "number": "EB04-005",
+   "name": "Trafalgar Law",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Trafalgar-Law-EB04-005"
+  },
+  {
+   "id": "op_967a471f3a3ebbdacb0377c3a5ad7c5395a81a4e633abb8d86a5e2b3325af0a982692dcab04a6329b2729af46c5ee4dba2",
+   "number": "EB04-006",
+   "name": "Moda",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Moda-EB04-006"
+  },
+  {
+   "id": "op_f2c0b191ed37a1670913284ceb6f72baec4443d8ed00a56295c184514a469f49d3279554175ebf1b87b06d39a6a183cfde",
+   "number": "EB04-009",
+   "name": "It's My Student's Farewell. I Want It to Be Proper.",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Its-My-Students-Farewell-I-Want-It-to-Be-Proper-EB04-009"
+  },
+  {
+   "id": "op_e595e9c413f1a34823fd922ce5d8e08bf85ec06116f173d2c7db5fa495df75c2bb54d771b807f703f8d5f321b57674a80b",
+   "number": "EB04-010",
+   "name": "Lulucia Kingdom",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Lulucia-Kingdom-EB04-010"
+  },
+  {
+   "id": "op_669ed115e5afd5ae915c9dab8c4cb1f08b22e2052f71f882d3cc65c8fda75d830662ce988278a1ca2cd924f588d8dea2a3",
+   "number": "EB04-042",
+   "name": "Alpha",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Alpha-EB04-042"
+  },
+  {
+   "id": "op_5dc85c16eff0bb317d920d1227e602e0c9e733f598f28ec28242e7ac0e3c4b64c258a12b15fddd46c0a7f47513b9761ad6",
+   "number": "EB04-045",
+   "name": "Ginny",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Ginny-EB04-045"
+  },
+  {
+   "id": "op_b481bd56ccc8bc2dccbc6d8e696dbba630938c7af598509647f198593eacfce12832d80389400c25dff08e40ac65223feb",
+   "number": "EB04-046",
+   "name": "Doll",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Doll-EB04-046"
+  },
+  {
+   "id": "op_2f5dd59cdb2817fb49f08442d750d3cd2937e820e9387b889d8962f8ebe4b0b419d09626cfd54ec39527215b098a3bd5c5",
+   "number": "EB04-049",
+   "name": "Finger Pistol Yellow Lotus",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Finger-Pistol-Yellow-Lotus-EB04-049"
+  },
+  {
+   "id": "op_a91c7aa468974e45b2bbf109383886ae9e273a95bf18d399db81c64d0637d943b8946c9c7fe5ac94318fad9e6b9803f5f8",
+   "number": "EB04-051",
+   "name": "Emet",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Emet-EB04-051"
+  },
+  {
+   "id": "op_62b59aa312bec343d6536ef923c29dd8a5075215d91baa3ba352777f93cb94f3b6a748cd6c7591a7be979a09381a391e51",
+   "number": "EB04-053",
+   "name": "Sentomaru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Sentomaru-EB04-053"
+  },
+  {
+   "id": "op_8b868312bee36742500256bb49df3bd8235fcf78b87dcf3c73dd0e9b602bf37f7f0c5e6f13f7f2aea432f000a9506b927f",
+   "number": "EB04-055",
+   "name": "Bartholomew Kuma (EB04-055)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Bartholomew-Kuma-EB04-055"
+  },
+  {
+   "id": "op_6990a47e8116a94e9e49b9c371a7c98e3d4f2d4eed9e4c9424efa7191a70c49529c66376dbbfbd18531022b424c9d0eee1",
+   "number": "EB04-056",
+   "name": "Pacifista",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Pacifista-EB04-056"
+  },
+  {
+   "id": "op_47a264d6443b72b98f1112cf48ae4b0d8e125f50f5364e8f68f4137e0eeba8485d0159b02327a64704c7cbde1e4a5003c5",
+   "number": "EB04-057",
+   "name": "Vegapunk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Vegapunk-EB04-057"
+  },
+  {
+   "id": "op_b42605dc414bd49a0dcf7458e9eb092b80b060ef8525d609fe9ab4762d9a8f7c4a1dd5924deb3b6fb14fe8646a04615c47",
+   "number": "EB04-060",
+   "name": "Gum-Gum Hawk Gatling",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Gum-Gum-Hawk-Gatling-EB04-060"
+  },
+  {
+   "id": "op_7f0a06d710c5233d21f155906d4c80a4011ffb6982ffc06607abbbf68dfaf5a6605249e3ad367da7f2c0328844da0ca30c",
+   "number": "OP15-004",
+   "name": "Sea Cat",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Sea-Cat-OP15-004"
+  },
+  {
+   "id": "op_51e3bfef86d25a92c5a37c28c0b42dce425fe315fb674f9e2e4a871ee03241df54460637feaaf21d1208f5e835149f74ab",
+   "number": "OP15-005",
+   "name": "Cabaji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Cabaji-OP15-005"
+  },
+  {
+   "id": "op_876e24262980629d56d81c2966ac0da8b2da396c8ba85b5f29b28a12da8213ae9bca9410a28258e4d9ce17b16b9d66b20f",
+   "number": "OP15-006",
+   "name": "Cavendish",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Cavendish-OP15-006"
+  },
+  {
+   "id": "op_9b068b490c687de1ab603559f9797c2d123ffb8c108af1edb90842aa9d816adead1dfdbfc4618ac8e13aede25ebb03ff1d",
+   "number": "OP15-009",
+   "name": "Koby (OP15-009)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Koby-OP15-009"
+  },
+  {
+   "id": "op_61c06d73ab49ddcbb8be68b0c93828e3e023aca1f888a9cbe574c0b9a6bb63b6b79a67fcd1fb99318ae7d261f840d91e51",
+   "number": "OP15-010",
+   "name": "Nezumi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Nezumi-OP15-010"
+  },
+  {
+   "id": "op_5a923f0b1884ef6e23e0155595b283440411610728dcf8a8031193be0dc157bee47aeb6d75518b4c87e81300982fda02c8",
+   "number": "OP15-012",
+   "name": "Buggy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Buggy-OP15-012"
+  },
+  {
+   "id": "op_02884e057b1f912f1ab92514d3d930dfd70e333ca80c9dbcc6155e557a90c1b06057f745047b2cbbb47ae2ea9e59000052",
+   "number": "OP15-013",
+   "name": "Pincers",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Pincers-OP15-013"
+  },
+  {
+   "id": "op_0e82469eab479b28d8fae011297fcabdf71cb0ca42964fec3c3f63de706af4db7695e51e78c27d0e594da9268749ce12b7",
+   "number": "OP15-015",
+   "name": "Higuma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Higuma-OP15-015"
+  },
+  {
+   "id": "op_57c2dce71bef840b3d487a88582fd450df9e24c597f6fac2e3867644558da0448323cf6c89249311f7588114eed8b0eadb",
+   "number": "OP15-016",
+   "name": "Fullbody",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Fullbody-OP15-016"
+  },
+  {
+   "id": "op_b0539872b1cd1daa780983793897a332d6036390e9087692f72f5999132a4867d19966861f50b4123c5ea6bbe6e7390e1a",
+   "number": "OP15-017",
+   "name": "Morgan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Morgan-OP15-017"
+  },
+  {
+   "id": "op_4b1ef2a6bc4b92c056edd981ab2297524467d9203492f9412429c6391893bbce90c20c5846eeb9380e205b0332e724ebaa",
+   "number": "OP15-018",
+   "name": "Mohji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Mohji-OP15-018"
+  },
+  {
+   "id": "op_736df90b8499e221c2d259aa82cca4cb63922a2aac88c554245612475c0629b090a3c3725e84e9fb5b16e3a0a632e9486c",
+   "number": "OP15-019",
+   "name": "Barrier Bulls",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Barrier-Bulls-OP15-019"
+  },
+  {
+   "id": "op_637c42540085ee53427db7af01112f870aa6c8b4bae145f7adcc4f702fd3bfd962c12ef8a943b2fd3aa9a705bb023b92aa",
+   "number": "OP15-021",
+   "name": "Just Watch Me, Ace!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Just-Watch-Me-Ace-OP15-021"
+  },
+  {
+   "id": "op_b6707876d50d88e67ad3378bb203bf5912d21b4b7cbd78f509f45c0b4d087b6486f97726fda9c32a6adef3ec8adb8aa105",
+   "number": "OP15-026",
+   "name": "Jango",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Jango-OP15-026"
+  },
+  {
+   "id": "op_e14654f76a25f0b3708d3658e3e91a8fcecc1545fb1cd741d538393da9aeb5db09ad47d57458915861ff06c995eb1e961f",
+   "number": "OP15-027",
+   "name": "Dracule Mihawk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Dracule-Mihawk-OP15-027"
+  },
+  {
+   "id": "op_4f13ef181950e6d81edbbf7cc688303b818901979620493bd1654abb52f2338e0be7c444507e8e645acd7fc5c497b7ff3b",
+   "number": "OP15-028",
+   "name": "Meowban Brothers",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Meowban-Brothers-OP15-028"
+  },
+  {
+   "id": "op_af7b3a01cd988e61c40a39117050008cd2069ce53bce28c2dd79cb27e56b97edb2c3f619d8e08ba658aff8c0b2addf48d2",
+   "number": "OP15-029",
+   "name": "Bartholomew Kuma (OP15-029)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Bartholomew-Kuma-OP15-029"
+  },
+  {
+   "id": "op_5bf642bf2e29fe356d204b11fe1cace5c16d3b35d6005ea893047f750f2ae3470511be0de1790bb8049a7bb843859ac6b9",
+   "number": "OP15-030",
+   "name": "Hyouzou",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Hyouzou-OP15-030"
+  },
+  {
+   "id": "op_e816a1d20e39852038862e54bad2c7fe80d74bfd0137abfee8e9ab41c9a430f7366734a380e001870a6cc3bc2c519d3e44",
+   "number": "OP15-031",
+   "name": "Purinpurin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Purinpurin-OP15-031"
+  },
+  {
+   "id": "op_444a12ddb612e33684d7658db5fc82abc7aa9e6d0cb0226042854bdfe2cb9869c34980db1b9346a693ca4317f239a9c3b9",
+   "number": "OP15-033",
+   "name": "Hody Jones",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Hody-Jones-OP15-033"
+  },
+  {
+   "id": "op_05a2b35f6a174b2ff2e6d89e4ebb2f830ff3b42362e5b366984e80e284bc75adf314e06752120d2504711be67db5fa94e8",
+   "number": "OP15-034",
+   "name": "Yorki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Yorki-OP15-034"
+  },
+  {
+   "id": "op_70b6bc57ecb8d572f0dacfd6862faca3cbb661a04d85c66d9a88a2e1ff69efb734c39189147560e5ac019fbdfc9c281883",
+   "number": "OP15-035",
+   "name": "Laboon",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Laboon-OP15-035"
+  },
+  {
+   "id": "op_05685eee2e83dde6552a6736c17e4e9665a3f96cbe7dab662009ea3b471f2c383f0b769bb736a7b76d73502532df4d8edf",
+   "number": "OP15-036",
+   "name": "Ryuma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Ryuma-OP15-036"
+  },
+  {
+   "id": "op_6fdaca77a27ed0239ce2e28dc579e8596790a3b21348ec1e06778803c2412aa7f39e8d5a96569cb332be1ca84e2f8ee15a",
+   "number": "OP15-037",
+   "name": "The Outcome Will Tell Us Who's Strong and Who's Weak",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/The-Outcome-Will-Tell-Us-Whos-Strong-and-Whos-Weak-OP15-037"
+  },
+  {
+   "id": "op_89f99be1bd8d562b787b4207b8db8b341fc2b484815af45bb5b6d7d4066ce712d60792ac68499e670804c92b2b86d9cec5",
+   "number": "OP15-041",
+   "name": "Orlumbus",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Orlumbus-OP15-041"
+  },
+  {
+   "id": "op_b55e7b6bb95e173e3c4d0ac92d60eb681799969058fea252bd048fb49f33cb1a9c3aa50c46a82fc56dd1aff337b11f808d",
+   "number": "OP15-043",
+   "name": "Kelly Funk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Kelly-Funk-OP15-043"
+  },
+  {
+   "id": "op_38250de89edb9de3b3ecd5a9e3f402de5fce79dc69a1bbb837e9a53b842f2998cb08c26ec483385397ff080502b8d8deab",
+   "number": "OP15-044",
+   "name": "Koala",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Koala-OP15-044"
+  },
+  {
+   "id": "op_15ea75a269e49b7c8c4048b07b4d959c6e539316cd98495a4cb3d2470ec0c75b8180aea5f94b41e6e77e8b838fb6a327e7",
+   "number": "OP15-045",
+   "name": "Sai",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Sai-OP15-045"
+  },
+  {
+   "id": "op_f4c125e9db42fbb16cec3edf2c3bf2a793f28d40f6c7398c5bfc89915bd1a579ddd5c93e97203f962dad1e4c51f6659f83",
+   "number": "OP15-048",
+   "name": "Chinjao",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Chinjao-OP15-048"
+  },
+  {
+   "id": "op_81b336adf19392ab24c2a5ca3e7fed55344aa942b8afceec6251774d8a6444435f6f5966885c341228d309e4920732485c",
+   "number": "OP15-049",
+   "name": "Hajrudin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Hajrudin-OP15-049"
+  },
+  {
+   "id": "op_b621a9799f32d970732a706cba6ec1586c909ac6d75afb164221d00d3b491d2602d704f69aff660b86c1c19dd771e32be6",
+   "number": "OP15-050",
+   "name": "Bobby Funk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Bobby-Funk-OP15-050"
+  },
+  {
+   "id": "op_8214a56231a72f95ebb48fcb144e9503484bc354d477f07e8248f2f8b5d523de45982c4020de4d55af533b9bdafca0322a",
+   "number": "OP15-051",
+   "name": "Monkey.D.Luffy (OP15-051)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/MonkeyDLuffy-OP15-051"
+  },
+  {
+   "id": "op_ad2e9d2af0e9456e39da267da9c8e422875e66c1fe5d39de66aee7565cd2c8af3f7fa64391e376ac8493fc3803a5be0f51",
+   "number": "OP15-052",
+   "name": "Leo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Leo-OP15-052"
+  },
+  {
+   "id": "op_093ff4e62e49c71c200608a9ab657d526b67b6c4b1d8fea5419c0e23644dd6d9f9a5d15dd417ce34a29b1d45c97f691fe9",
+   "number": "OP15-054",
+   "name": "And No One Else Can Have It! It's Our Memento of Him",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/And-No-One-Else-Can-Have-It-Its-Our-Memento-of-Him-OP15-054"
+  },
+  {
+   "id": "op_8400f0ae7466660a25ab33acd93f662ecfa10a8b62a2f2b95bea07ce4965f8501b42a0368ceb04c9b9ef1f84f8a0d62582",
+   "number": "OP15-056",
+   "name": "Would You Let Me Eat the Flame-Flame Fruit?",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Would-You-Let-Me-Eat-the-Flame-Flame-Fruit-OP15-056"
+  },
+  {
+   "id": "op_eaf7159049ba93298555ca643759e8e54cea5b077e798e844926ce5c14645faa3de452c1e2eb615b0b71551dc853563005",
+   "number": "OP15-057",
+   "name": "Dressrosa Kingdom",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Dressrosa-Kingdom-OP15-057"
+  },
+  {
+   "id": "op_302040bf06abb7d1fba4f8934cbd70c5c3262d571cb99f157fecbf03383b17d5c483a543a08e4bd161e8061bdb96448e10",
+   "number": "OP15-059",
+   "name": "Amazon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Amazon-OP15-059"
+  },
+  {
+   "id": "op_de0c325567552ab232cd4120c8a4fd8b1f9afd7b493d00b49d17300abd660f55abc348a02fc1eb295eeef50420a25ea9b2",
+   "number": "OP15-062",
+   "name": "Captain Seamars",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Captain-Seamars-OP15-062"
+  },
+  {
+   "id": "op_d78bac00910671ec472d396804d5a1a60911c532fe85722ae81c8ecf2697e2004c44b5a720f24738a880f94bde4fdbb97d",
+   "number": "OP15-064",
+   "name": "Kotori",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Kotori-OP15-064"
+  },
+  {
+   "id": "op_ae3c081bff0126258bdfe59ce320fb37d5d7c1418343103695c7d2fd6ce29ed476332b4ddcf25afd1608c8a1656b7d531b",
+   "number": "OP15-065",
+   "name": "Goro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Goro-OP15-065"
+  },
+  {
+   "id": "op_e3fe1e05cf4f6b3b189b6a3ea5b02ac3748f3b74b4b258b86fc60f8cc3ada30c25ace1b31b5e4079028220c1cd8f1b6e29",
+   "number": "OP15-068",
+   "name": "Heavenly Warriors",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Heavenly-Warriors-OP15-068"
+  },
+  {
+   "id": "op_eb3f625f34a5280483f136fe269cd3999c0d159b9d91c5e30d9d312f0f2718c184fa0e5e92ff4d2fc8ede0b093511b4746",
+   "number": "OP15-069",
+   "name": "Nola",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Nola-OP15-069"
+  },
+  {
+   "id": "op_e7854f7fc0d34ba956405c1a4508981a9ceee0f9e22aaab0d80d411687fa9d426b53e58de4361f00de420c967a5219a03c",
+   "number": "OP15-070",
+   "name": "Fuza",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Fuza-OP15-070"
+  },
+  {
+   "id": "op_0783479463cfbd738b70b175889c7f106f3a13190067b553be1bd99be22306c7e16d81ed71581b2743958294224f478bc7",
+   "number": "OP15-071",
+   "name": "Holly",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Holly-OP15-071"
+  },
+  {
+   "id": "op_8ff07bcd49ed59786e068964fc0ce202bcac318d74ad0da852d6d9ea09bdd1aadc9707288c421a7f1268684f0b76021c6f",
+   "number": "OP15-072",
+   "name": "Hotori",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Hotori-OP15-072"
+  },
+  {
+   "id": "op_cfcc7401c371d1ceab7c93775894be4c11f699a932a8fd5873d0a55ff26c9027ee1091186a4d055867e23b06ebf4093770",
+   "number": "OP15-073",
+   "name": "Yama",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Yama-OP15-073"
+  },
+  {
+   "id": "op_0b0e1cdf2b0adefcfec64429abdebb2e4a9e302a6ac0f3abf44314c960a91a5347b950b128c46182a5c27933657b7c270d",
+   "number": "OP15-074",
+   "name": "Varie",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Varie-OP15-074"
+  },
+  {
+   "id": "op_e1407a19eb2079785257f13f84ea752c936c2ed1db7abf230d7e3f955932b0471b681410a70726ab1ef401fb67f869dab2",
+   "number": "OP15-075",
+   "name": "El Thor",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/El-Thor-OP15-075"
+  },
+  {
+   "id": "op_cdcadc5e6b930e94afaba5bb3af5a56e0ac7efbe35f15ee55e770a96c941e26642b9b51cc02322f0143d3b25edeb3d3384",
+   "number": "OP15-076",
+   "name": "Lightning Beast Kiten",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Lightning-Beast-Kiten-OP15-076"
+  },
+  {
+   "id": "op_f2e5c3a7628ab6cbab9dc1e85ff50fc153e15890332e5a873c1cd8e21a5a808b427d363aa5d3ed3637ceb086bf707dd6d4",
+   "number": "OP15-079",
+   "name": "Absalom",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Absalom-OP15-079"
+  },
+  {
+   "id": "op_409f8f1321a714289eb0e6259842527c952d5e4283a0314b3b2085be7894b0e74744d047fc88f0a05608d49509dc943401",
+   "number": "OP15-081",
+   "name": "Sanji (OP15-081)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Sanji-OP15-081"
+  },
+  {
+   "id": "op_76b1b6b45a7695980f54cfb9afe94c56215552e780cf8e7fc7015c9f3452adf49b888c267ed71bc5756218c07ac07b21c2",
+   "number": "OP15-082",
+   "name": "Charlotte Lola",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Charlotte-Lola-OP15-082"
+  },
+  {
+   "id": "op_ea493c502faa9d35f0fc4b525dc9841577845fdfc505da8642dd4ca0543b6d307fea03fc979220c007717a91bfa11a44f8",
+   "number": "OP15-083",
+   "name": "Spoil",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Spoil-OP15-083"
+  },
+  {
+   "id": "op_e90fff9693d8cdf06070a951cc1c98c52d19cf805a278021191dabd2f28021cfd7f67d2e96d8901039038e6bdf07be4829",
+   "number": "OP15-084",
+   "name": "Dr. Hogback",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Dr-Hogback-OP15-084"
+  },
+  {
+   "id": "op_a319b044917435d944deefbc1bcaa9297f64c4e54ec72f9c17cdda6ca6b1455f2041543cfb61896ada46d63dd14fcf2008",
+   "number": "OP15-087",
+   "name": "Nico Robin (OP15-087)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Nico-Robin-OP15-087"
+  },
+  {
+   "id": "op_9b8a85143dd3c126cd2bf698809858fe54e5cbc2af0523d09cf9b4029151f91209ba6c228889f0f1d4b08c1f75aec2ce0f",
+   "number": "OP15-089",
+   "name": "Franky",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Franky-OP15-089"
+  },
+  {
+   "id": "op_689a20f2a3797ec689fd12722d40ed85e53dad189def7c8c624e54d47ad714f7a0c77cbc77047e6114c75d849a2fe99508",
+   "number": "OP15-090",
+   "name": "Perona",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Perona-OP15-090"
+  },
+  {
+   "id": "op_852e5c4a3bfe8c24825b794e4de1e413552d4b41cc278d736805fab9272a04e7c87d184f1d6458bebba244b530e0459e64",
+   "number": "OP15-091",
+   "name": "Margarita",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Margarita-OP15-091"
+  },
+  {
+   "id": "op_e0e271e0c6255da5ec6486eaf8c929162fb3cd0df4b9a416f20b25e54b0df5beb6281a9ae95abc647389837bb67fa924da",
+   "number": "OP15-093",
+   "name": "The Risky Brothers",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/The-Risky-Brothers-OP15-093"
+  },
+  {
+   "id": "op_10c98fcdc5801550fd6b0d6fbe5f048f078c1f5b9c98d583a4fd4766ab966cb2be721d65e56515e123200f53eca99d9531",
+   "number": "OP15-094",
+   "name": "Roronoa Zoro (OP15-094)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Roronoa-Zoro-OP15-094"
+  },
+  {
+   "id": "op_d8f8d18b3fe05c8fa4c88fbaccf765d96c8f0cffbae9d5aa7f0a709edbdb46766d891076a289f3417c4355e93486e19aa1",
+   "number": "OP15-095",
+   "name": "Gum-Gum Storm",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Gum-Gum-Storm-OP15-095"
+  },
+  {
+   "id": "op_7b32d891d881f9d164342b3d520a8391b924a6099953336894592ef83efbf1148e77fee12cf33d47c7ad148c511a20d881",
+   "number": "OP15-097",
+   "name": "I Find It Embarrassing as a Human Being",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/I-Find-It-Embarrassing-as-a-Human-Being-OP15-097"
+  },
+  {
+   "id": "op_6bae615897c3329ba9672a88c868bb4a0b8d9ea12f7278ed64e61a78154b2af0cd224631afb5d6042e7ccc99d2932f7247",
+   "number": "OP15-099",
+   "name": "Urouge",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Urouge-OP15-099"
+  },
+  {
+   "id": "op_ed74d68581423b165496e772e6da5b9d62fcc8f7851d33c2e75f8e173abfb6964e4fe7c60644e2e4361e8637880c43a6ec",
+   "number": "OP15-100",
+   "name": "Kamakiri",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Kamakiri-OP15-100"
+  },
+  {
+   "id": "op_e4699bab46fac6b1411863438a80b26cf286f9eb6083423655dff344848b0d424d5d7031caa7a88e2bbf0e65b34b145b0f",
+   "number": "OP15-101",
+   "name": "Kalgara",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Kalgara-OP15-101"
+  },
+  {
+   "id": "op_7eeeb9f0cd1b33b7b3ea1900c99699ba0d77a319053b5cad0c243b728ceceff112730cf09430f7042a9b8fe8cb52b33722",
+   "number": "OP15-103",
+   "name": "Genbo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Genbo-OP15-103"
+  },
+  {
+   "id": "op_14aefdc4e69db7d0dd52c7e7b9f06202e73c0c5d46a0c3e2992e996c3ef30e6563af60ae51ecd024f7c312baf4549428c0",
+   "number": "OP15-104",
+   "name": "Conis",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Conis-OP15-104"
+  },
+  {
+   "id": "op_0dee5cc98d06a8e84f75cc156b15cf7e9e143dbe6c60bd3e3c9b65aa32121a30c5cc35c321ab1fcb0d62566e63fdba765d",
+   "number": "OP15-105",
+   "name": "Jewelry Bonney (OP15-105)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Jewelry-Bonney-OP15-105"
+  },
+  {
+   "id": "op_3d3fb5981142d54550e346bea35d4d49f121ea4d15d44a560a46990851145e089ce06b54e3957a929788e383f2ecf01e86",
+   "number": "OP15-106",
+   "name": "Octoballoon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Octoballoon-OP15-106"
+  },
+  {
+   "id": "op_752a1496d361abfa7177d39b2f53544a9857cc72a97b653953d409d765039f0d93385b3e6511b95f17c03109fcd5d47f9f",
+   "number": "OP15-107",
+   "name": "Tony Tony.Chopper (OP15-107)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Tony-TonyChopper-OP15-107"
+  },
+  {
+   "id": "op_3d9244fbc2886dff461e847e89699a30527e561eae494847c1b62514c3e67de7606f9e5e49843774cdc37b9b80329b0093",
+   "number": "OP15-110",
+   "name": "Braham",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Braham-OP15-110"
+  },
+  {
+   "id": "op_8e328875a9e26757e15e1def5070f06e6a5152289af851e925fc1997e5bf710c09070f99a5970c90d30b2df5503b31afec",
+   "number": "OP15-111",
+   "name": "Mont Blanc Noland",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Mont-Blanc-Noland-OP15-111"
+  },
+  {
+   "id": "op_c60fc8493fc4e712f286a4f1c4f9ea87ca28f03c63601415bcb82ac0e406c3fe0e3472da651ecb99c428be21e1caddf443",
+   "number": "OP15-112",
+   "name": "Raki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Raki-OP15-112"
+  },
+  {
+   "id": "op_991aa3e055762730d1da6af23bab4ec63deb52fd1c58ef29af1311c5581ebdf82d2bdcc10c0b7658b35a40e2f10567f7ed",
+   "number": "OP15-115",
+   "name": "Impact Dial",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Impact-Dial-OP15-115"
+  },
+  {
+   "id": "op_e6b695f3438bf46ede5c87d30fce68f290a39f85667a4c7c3f408a4cf0c135a51f0127705986e87b1afe2ad34e60cb5f49",
+   "number": "OP15-117",
+   "name": "Heso!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Adventure-on-Kamis-Island/Heso-OP15-117"
+  }
+ ]
+}

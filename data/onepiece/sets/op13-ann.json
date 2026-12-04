@@ -1,0 +1,632 @@
+{
+ "set": {
+  "id": "OP13 ANN",
+  "name": "Carrying On His Will: 3rd Anniversary Tournament Cards",
+  "releaseDate": "2025-10-31"
+ },
+ "cards": [
+  {
+   "id": "op_5313e6b80b515972218957c9f33a621175317e61feb4e8a193e4bb045266e6bcf8fdd63e3afdd51f0c0a455714987dfbe3",
+   "number": "OP07-053",
+   "name": "Portgas.D.Ace - OP07-053 (3rd Anniversary Tournament 3 Brothers Pack)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/PortgasDAce-OP07-053-V4"
+  },
+  {
+   "id": "op_d4051752d0ee5e1a7e9d4671e4553b1ee1b6deea0ccba6d12815e3581aec18afbba9743dc08430ffedaefb449ac6d4554b",
+   "number": "OP09-027",
+   "name": "Sabo - OP09-027 (3rd Anniversary Tournament 3 Brothers Pack)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Sabo-OP09-027-V1"
+  },
+  {
+   "id": "op_08ad1767a7f7f4a5d55d1a73420d9a40d9b36783acab309345c860efdc6fc5895a338a82c63dbd63825443dc5d169faca6",
+   "number": "OP13-005",
+   "name": "Inazuma",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Inazuma-OP13-005"
+  },
+  {
+   "id": "op_0236c5645cc2a8567a754f122306dbb022853d6346942ca9f13fa9ede599d099fd7f7dc8deaef24519ae529b8189874d95",
+   "number": "OP13-006",
+   "name": "Woop Slap",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Woop-Slap-OP13-006"
+  },
+  {
+   "id": "op_290cd4b402ba958c7dd7a24da850aaa16239a9563779511c8f386e2c58052d241815098b673516dba1a438ab25dfb91db4",
+   "number": "OP13-008",
+   "name": "Emporio.Ivankov",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/EmporioIvankov-OP13-008"
+  },
+  {
+   "id": "op_a04c6bd74069709362ac0a8c8dfed8e3a4a15f46dfb9ff431a11c7b12e3dcb0b967e1f895e68fb281e3afe04024e9ea0c9",
+   "number": "OP13-009",
+   "name": "Curly.Dadan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/CurlyDadan-OP13-009"
+  },
+  {
+   "id": "op_f6e0c8ea4c49b993f183d8179b7cba622ad332e2a540753de924d7bc07360bb59cba78b1131ce3103b4c50bf172e8c6198",
+   "number": "OP13-010",
+   "name": "Lord of the Coast",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Lord-of-the-Coast-OP13-010"
+  },
+  {
+   "id": "op_a91909088f6af37db0e47fd96ef79aa6165a9c3e18f8fb1b31fb3faa2c9b6ba25a3d534c35f4e3d871afb7d831241ef5dc",
+   "number": "OP13-011",
+   "name": "Nefeltari Cobra",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Nefeltari-Cobra-OP13-011"
+  },
+  {
+   "id": "op_82589e4c3d9da2f76f1d36bb3fb0a7b580baf5b93375d90ac443e70bfeabb9f921eca21353479ec88d91e1286582d17bab",
+   "number": "OP13-013",
+   "name": "Higuma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Higuma-OP13-013"
+  },
+  {
+   "id": "op_f246f365f5641783abaf5be1336f852ed79945695ec97e315123d3ae3ececac808e16acdf746b25a8fbb0103d31eb9e5ba",
+   "number": "OP13-014",
+   "name": "Portgas.D.Rouge",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/PortgasDRouge-OP13-014"
+  },
+  {
+   "id": "op_73c43420f2745247d94174efb372eebb8d47284597cb162831996d0977a8eadd345c00b6dc2a8b1f82f712d99915ce79a3",
+   "number": "OP13-015",
+   "name": "Makino",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Makino-OP13-015"
+  },
+  {
+   "id": "op_43682e10ae446685561f7c7145401dbd853308c2bc08efbd01c18885ad654d83c239772fdd283bd9a91b2c1c03eb0256ad",
+   "number": "OP13-018",
+   "name": "Wapol",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Wapol-OP13-018"
+  },
+  {
+   "id": "op_0983cdfd40eabbab60d1bf2bf0faf48ddb774e6be010086791a489f0c33ce9ff023de6391fe367d422317019fede41f7a0",
+   "number": "OP13-020",
+   "name": "Meteor Fist",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Meteor-Fist-OP13-020"
+  },
+  {
+   "id": "op_6503ff54fe8f100e542c117d99f99f4250a6ea0de3ca39913a3755e0a1b3436dc2d035277727b1e76cecce9a2e4b221e33",
+   "number": "OP13-021",
+   "name": "Gum-Gum Gatling Gun",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Gum-Gum-Gatling-Gun-OP13-021"
+  },
+  {
+   "id": "op_f90a615da7f18bb8b1624ea5b9caa16f6cbc569ae956b81ffe3e8b9520cef331ee9bd442af69b302a66357529491ce05ef",
+   "number": "OP13-022",
+   "name": "Windmill Village",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Windmill-Village-OP13-022"
+  },
+  {
+   "id": "op_b3565b6b72fc7e9cbac7604fced38bb4e6f8dc9ae11e5346acca44876f5339ef69a39d53aea50c601aaf19ad422e827d51",
+   "number": "OP13-024",
+   "name": "Gordon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Gordon-OP13-024"
+  },
+  {
+   "id": "op_12b026840f49552fbdd1665a9dadc1b4eb4277fd6c97854701abe4f70367d466d7112c792b27ba9f03fb070c0a8d47cb99",
+   "number": "OP13-025",
+   "name": "Koby",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Koby-OP13-025"
+  },
+  {
+   "id": "op_f33303e64a5ec0f3ad30407fb3db23d1c183aefae38acf418ea201e5b91fc4f3e234fd7a5d8f2b750bc89f297bcac55625",
+   "number": "OP13-026",
+   "name": "Sunny-Kun",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Sunny-Kun-OP13-026"
+  },
+  {
+   "id": "op_c591de65e2f5607ac470526400f724a9432464a40c8e46344369fcb6c8cc9fffe08249f070e9c10fd1ccdac64d87e4abc2",
+   "number": "OP13-029",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Jinbe-OP13-029"
+  },
+  {
+   "id": "op_6fcdfd8234f09c77297d265a7d2ead738b03d50d3f2302285bda9ea470b942b6b87384625d47f36d69628c8e4be53ced1e",
+   "number": "OP13-030",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Tony-TonyChopper-OP13-030"
+  },
+  {
+   "id": "op_756ac18def65faa0f48621ab54a267f316e1d6377ac1daf75d6ee1bedb55baef8a495cf18058adfac48b7fc0e41210fed0",
+   "number": "OP13-032",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Nico-Robin-OP13-032"
+  },
+  {
+   "id": "op_5bda095efb58f890e0b8769fc7ae59ee3eefe9bdbdc7b638a0506bca60e51897b6c61ac4b86fb0529e7f216ccb35d85573",
+   "number": "OP13-033",
+   "name": "Franky",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Franky-OP13-033"
+  },
+  {
+   "id": "op_a93c1c44f41c7f2868597f5bcd0c7ef85f729c8958b12e1a3f554f7072480f189f0ab8a6ca7fe6a53bb80c7aa153e27323",
+   "number": "OP13-034",
+   "name": "Brook",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Brook-OP13-034"
+  },
+  {
+   "id": "op_eaee0a951c96e155d37be8e3e99dc799b3730a2730529a0d660d5b98625182ac1b5dc3308c1a0df37ea91a851a80e050cf",
+   "number": "OP13-035",
+   "name": "Bepo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Bepo-OP13-035"
+  },
+  {
+   "id": "op_a5aa707c8de721a2b986f0838d290f1e80389a5f05273b48ef9f1e57177c4744316680535615a45da731b674a92931b895",
+   "number": "OP13-036",
+   "name": "Helmeppo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Helmeppo-OP13-036"
+  },
+  {
+   "id": "op_7d9353eaf3b5d34fc4828b68aa7a513d7b61226806cb004b92d6c5a7105bae864f8ea0f28066335d41c4c3dc2757b3a026",
+   "number": "OP13-038",
+   "name": "Gum-Gum Elephant Gun",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Gum-Gum-Elephant-Gun-OP13-038"
+  },
+  {
+   "id": "op_f70e0004dcb003e6c143841e81379a59634b3b61c112f78c182a83deeb39c4389243a41b7c5d63ed1713f8ecb43438d59f",
+   "number": "OP13-039",
+   "name": "Gum-Gum Snake Shot",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Gum-Gum-Snake-Shot-OP13-039"
+  },
+  {
+   "id": "op_275760d9b66832cdd763a458db5efacc3f9286b8ada9bd73aac3947fbab8df51f17084e84b6b37fb09bae12450eed08ce7",
+   "number": "OP13-041",
+   "name": "Izo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Izo-OP13-041"
+  },
+  {
+   "id": "op_76bba9f460ed368f4c0cbc380b6cc390b29e6b1ffb339c85974d4742eee306a6bc9b19f26c0956e3ded5b12c674340a690",
+   "number": "OP13-044",
+   "name": "Curiel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Curiel-OP13-044"
+  },
+  {
+   "id": "op_29249fe9617d3aec7997143b71e5594e8a74166782c2ba9cbf787c0345d99d9c53baba26c46df5375d9d5c9fb6d89276e9",
+   "number": "OP13-045",
+   "name": "Haruta",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Haruta-OP13-045"
+  },
+  {
+   "id": "op_be0a4c01f51da7fe7ff40a8231cef86bf68b471a17ae27cb530c1303ade2c3ad4752b56dfa25a4a13f5107560a0bc58de1",
+   "number": "OP13-047",
+   "name": "Fossa",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Fossa-OP13-047"
+  },
+  {
+   "id": "op_30f4a4a77e609e5cd720521aa4acb8a3570ba43cd77a27c203c2bf6c6c3698a31e5d51aae8197fa32d6de8f133ed74c0b7",
+   "number": "OP13-048",
+   "name": "Blamenco",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Blamenco-OP13-048"
+  },
+  {
+   "id": "op_6ee455504f7b668c1da3533831ba0b0bbd6e0fb28ec4313bf0e1887b88dcae8825e23386ca75db1316ef987a074ebc2299",
+   "number": "OP13-049",
+   "name": "Blenheim",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Blenheim-OP13-049"
+  },
+  {
+   "id": "op_62087c2a35cf7c1f96704a98e1f94843a935170c11fc8ae3ea8eded1f135640964226378f2db369b8f6e41f4f9b07d82db",
+   "number": "OP13-050",
+   "name": "Boa Sandersonia",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Boa-Sandersonia-OP13-050"
+  },
+  {
+   "id": "op_ca8db0e3958a2640d43401603b137d9ad04b311038b3eed3719eb5f426110e24a30f78e8afeed95cb546eb3580c3403348",
+   "number": "OP13-052",
+   "name": "Boa Marigold",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Boa-Marigold-OP13-052"
+  },
+  {
+   "id": "op_d2579df8dd003318b8295f0291ae8376addd5233471186eb96cab3ca43d9f402e6ca106fe4728bc51a4cd62bd5bc6df73e",
+   "number": "OP13-053",
+   "name": "Marshall.D.Teach",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/MarshallDTeach-OP13-053"
+  },
+  {
+   "id": "op_22d67b38abc50fc76fc68b28ecae605d8c247e297d31164fe90b1714ac162c74e7bc7720ef544e2703ebe71e78ccbe8fba",
+   "number": "OP13-055",
+   "name": "Rakuyo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Rakuyo-OP13-055"
+  },
+  {
+   "id": "op_3b462f687faba60069ac5323161d7e6751d5f0e5daf667e8b41166cb88dc7ed7eac1d2e41802536beb4cc6f6d31c58e4b8",
+   "number": "OP13-056",
+   "name": "LittleOars Jr.",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/LittleOars-Jr-OP13-056"
+  },
+  {
+   "id": "op_4573357fb0e9418db2a10bb97d6339dbf770116e5959107fc446e12a4dc3ecd2ec7bda663c6ae4c1bd862b0dfd60a3a876",
+   "number": "OP13-058",
+   "name": "Phoenix Pyreapple",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Phoenix-Pyreapple-OP13-058"
+  },
+  {
+   "id": "op_6ebd08524a0af9c1001e9226e1a65345f9a84e2a00765671989d27d15e0993f35f99a2e5f8aae6a40a33ccc29162278b95",
+   "number": "OP13-059",
+   "name": "Brilliant Punk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Brilliant-Punk-OP13-059"
+  },
+  {
+   "id": "op_4b124d38d3bddd8231a8b1c4dd45e442eaafbf7d53dcc1e6c2d7579eaae42a7c10857b4cb0d021f58e52445f7b3051b571",
+   "number": "OP13-060",
+   "name": "Amatsuki Toki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Amatsuki-Toki-OP13-060"
+  },
+  {
+   "id": "op_87318a158a2baba24840e18fd981997e2367dedd951422e8f7b4e2f4f49dee9dd1bbbfee4781c089cba754e9a1ee02bf7c",
+   "number": "OP13-061",
+   "name": "Inuarashi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Inuarashi-OP13-061"
+  },
+  {
+   "id": "op_139c5f5d4c2fcaab052e14d50c1d5fc27c7fe1a034b514effafe06ea48abc3ccfa19536200b674cf2bf9225ab4d42e723b",
+   "number": "OP13-062",
+   "name": "Crocus",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Crocus-OP13-062"
+  },
+  {
+   "id": "op_b4aa916badf7404eb52b358cb8d509ce5253f5b3ad1aaf58bd7a1c5217896c732f7a822e9c8cd8c9136166b690029e00c6",
+   "number": "OP13-063",
+   "name": "Kouzuki Oden",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Kouzuki-Oden-OP13-063"
+  },
+  {
+   "id": "op_d458a87b851394e43989c5f9ce23529df9b212b43b5b3d4762fcefb9f9a25108757c2cb4ada7cd61ba6e31fb639119808a",
+   "number": "OP13-068",
+   "name": "Douglas Bullet",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Douglas-Bullet-OP13-068"
+  },
+  {
+   "id": "op_36c6c5f438d2f4274017bb6350c2e685154083f796da1025d158179688f089014793429db38f38383623c3c2eb5e22c072",
+   "number": "OP13-069",
+   "name": "Tom",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Tom-OP13-069"
+  },
+  {
+   "id": "op_81d1ea41c923c75d2bc73848802057667705fc10750330c5cdf4ed26efa3f6039471db4438373e87e5a494e9ccd6ea6837",
+   "number": "OP13-070",
+   "name": "Napoleon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Napoleon-OP13-070"
+  },
+  {
+   "id": "op_bb3ae6150acb17fce30bf9a7411517cebcbd7ed1e53fdacb8737a2e3b9136cb5fd5233df5be6166fafeb0f02170e91a0b1",
+   "number": "OP13-071",
+   "name": "Nekomamushi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Nekomamushi-OP13-071"
+  },
+  {
+   "id": "op_e3ddf51c7a49ba1d772e06ac38d4c97e7771fba3b8621466b420678ed3bd70fa13c7e5565aec29bba15029e2588fcb4014",
+   "number": "OP13-073",
+   "name": "Prometheus",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Prometheus-OP13-073"
+  },
+  {
+   "id": "op_5673a20b2688336186939b0d595d309f653d99fdb764df0b33613e9ddea5f88e52b34fad5616cbfdb6ce86e6e51663970c",
+   "number": "OP13-074",
+   "name": "Hera",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Hera-OP13-074"
+  },
+  {
+   "id": "op_fdfb24676946a4fdffacfb0b6b5464e8f45d74520d993a18055485003afaac31ca8bd163ba184962411798eebe613dc6dc",
+   "number": "OP13-075",
+   "name": "Guess We'll Have Another Scrap. You Can Only Risk Death While You're Still Alive!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Guess-Well-Have-Another-Scrap-You-Can-Only-Risk-Death-While-Youre-Still-Alive-OP13-075"
+  },
+  {
+   "id": "op_6f109fc294866aa7fcba004e528e0bcd6d9083c31cd7ba0e82beb40e60e8028a3044444be5862f24e8a04de5c4044e8109",
+   "number": "OP13-077",
+   "name": "Go All the Way to the Top!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Go-All-the-Way-to-the-Top-OP13-077"
+  },
+  {
+   "id": "op_d4309436f28168e584c685838957e6ac6ecb13f082957f7381080a269482af491d15074df2346c654857b1d28a946c7040",
+   "number": "OP13-078",
+   "name": "Oro Jackson",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Oro-Jackson-OP13-078"
+  },
+  {
+   "id": "op_d8026ea14024e05b4cfccdf3a04abd612a102d97a7496af9b1bed399a4d78d5d934561ab6be2b95a3bc496d6dbda2c38c5",
+   "number": "OP13-081",
+   "name": "Koala",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Koala-OP13-081"
+  },
+  {
+   "id": "op_60ce689c70dc46e0f98a6d6627a19404d616e4e4f03b3a31f76d7c44105e2a7abce69a4b6c61d8a1e3137f8cde5af76146",
+   "number": "OP13-085",
+   "name": "Saint Jalmac",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Saint-Jalmac-OP13-085"
+  },
+  {
+   "id": "op_69847cb81191b96bde7a15a8074e48e09286c01814e36469391d5b751f0df6aad19cdcb94e7cec7a7ffa730e825e3a8457",
+   "number": "OP13-086",
+   "name": "Saint Shalria",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Saint-Shalria-OP13-086"
+  },
+  {
+   "id": "op_3a41aafcc80a2225beab6a0dab209bb4e3db4a48fb2d4c362ab04b6b6048f5fd10abd2e3fbe676b42033483127ef8ab391",
+   "number": "OP13-087",
+   "name": "Saint Charlos",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Saint-Charlos-OP13-087"
+  },
+  {
+   "id": "op_9ecd5e187aefa4b0e83e4ebb7e5b64ec7159e34968bfedbdb7888d31acc9a46caaedcc50bb6dae17f0546eaf424230d269",
+   "number": "OP13-088",
+   "name": "Terry Gilteo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Terry-Gilteo-OP13-088"
+  },
+  {
+   "id": "op_62b74c6b9e4250a17acc631945bd7bc3a3b75be69b9fad8f67de136de5591f7590cac7fa101c2db2517b371f856896dde3",
+   "number": "OP13-090",
+   "name": "Hack",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Hack-OP13-090"
+  },
+  {
+   "id": "op_a2c290d2280c87dda05f2f2c5900a322e141d4e23701044195ba114a4d9627e05761f1e6133e364c80d94042e6ba0450cd",
+   "number": "OP13-092",
+   "name": "Saint Mjosgard",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Saint-Mjosgard-OP13-092"
+  },
+  {
+   "id": "op_79b733f3c37d80837c1b90ea5a399c563c9ad72c4cfb5a0540983c78afefda82dccfc67f2c3ac1da739a5a1fd419fd305d",
+   "number": "OP13-093",
+   "name": "Morgans",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Morgans-OP13-093"
+  },
+  {
+   "id": "op_ab1ec9609c7fb93295b38a3ec46d588005311a3dbedc94d0278c420fff5aa697685783cd0fd03392c0ac577bc8457986c3",
+   "number": "OP13-094",
+   "name": "York",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/York-OP13-094"
+  },
+  {
+   "id": "op_172037c87e0fe3446993b95cfbdd938689157223007d9a6bd2cd75ed793564f6b4589a881e736fea043b2527d064db96e4",
+   "number": "OP13-095",
+   "name": "Saint Rosward",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Saint-Rosward-OP13-095"
+  },
+  {
+   "id": "op_973b78f51fb9f480b9ab24b555d971343d6ba8a4409f6646cfbcf97f1eabb844e478f5a639ad46ed5b5d847492a9a19dd2",
+   "number": "OP13-097",
+   "name": "The World's Equilibrium Cannot Be Maintained Forever",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/The-Worlds-Equilibrium-Cannot-Be-Maintained-Forever-OP13-097"
+  },
+  {
+   "id": "op_b98093d401322b4426fd9dac94a51a3c13b36b1a087eba69c79919772f65e41df8c8bae3a603fc9aa1480211f9346198ac",
+   "number": "OP13-098",
+   "name": "Never Existed... in the First Place...",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Never-Existed-in-the-First-Place-OP13-098"
+  },
+  {
+   "id": "op_f97b6c19821c08660b8d533a363929ff52d3a914de58c8dfe70f1c7cd63a3020ab61e1ef89f302ed59dcfc996952f14fc6",
+   "number": "OP13-099",
+   "name": "The Empty Throne",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/The-Empty-Throne-OP13-099"
+  },
+  {
+   "id": "op_8e9ec308908760dcde16d64febe0f929fad744c63bd2783ff28d3ae67ca604171627c34c364d2b36bce147df1716f34ee3",
+   "number": "OP13-101",
+   "name": "Atlas",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Atlas-OP13-101"
+  },
+  {
+   "id": "op_451f351cb4d468728211613526440394cff37f7f84b0bbcfd441ba8e22fc27d9b8301452a0a88dc6c29d965c1a0b8efc73",
+   "number": "OP13-102",
+   "name": "Edison",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Edison-OP13-102"
+  },
+  {
+   "id": "op_1ceba75db8eb20545376db13c0717f1503739239490f53361515e29e43643a464712f850eb2503c9ccd2e6dfcc2d1cdf3c",
+   "number": "OP13-103",
+   "name": "Gyogyo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Gyogyo-OP13-103"
+  },
+  {
+   "id": "op_feeb6a04a2fa415711c8e2e4009bbad4f59f5db95f9e70e950f3479d53e2a1222c5f48b4bb979e621d949c3f2f423db2a7",
+   "number": "OP13-105",
+   "name": "Kouzuki Momonosuke",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Kouzuki-Momonosuke-OP13-105"
+  },
+  {
+   "id": "op_d1209af840fd7d531c902cea2ba96881f9bab2fa40f3bd3726345414ef43678966ea1027c38a3bfdabda3da0b8602154dd",
+   "number": "OP13-106",
+   "name": "Conney",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Conney-OP13-106"
+  },
+  {
+   "id": "op_8bf1d782b3ff67d8dcd1282c8f1288dc83c61d70c2e10952d526cfa1fc2907b0d2e7676cbfdeeb1e3e0aeef047e592e266",
+   "number": "OP13-107",
+   "name": "Shaka",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Shaka-OP13-107"
+  },
+  {
+   "id": "op_8354ed00c830ac76ae3dd760cab79fa57ae4fb3e1f6067bba7ec29c1ec0d7a572cda48080d5f5f48aa64a547ae86a62c69",
+   "number": "OP13-109",
+   "name": "Jewelry Bonney (109)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Jewelry-Bonney-OP13-109"
+  },
+  {
+   "id": "op_58b29d81fcabf7de6ee0108012cc098ebacb73c2533421023c8522a5e940f539ff6cbfe8b60e6e1f6a235081a988577c4d",
+   "number": "OP13-111",
+   "name": "Pythagoras",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Pythagoras-OP13-111"
+  },
+  {
+   "id": "op_54abe9993889127173682aca1bf381afcf87fbaa82cea4514b1dc8bfaae798a72592484450f85ac57b869df34babf21e6a",
+   "number": "OP13-112",
+   "name": "Vegapunk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Vegapunk-OP13-112"
+  },
+  {
+   "id": "op_f637e46474be5166b43596528e59e3f0481ebf5d9796675d7133d4acab8e956778f9c2221933a57feabe55e141f315ef57",
+   "number": "OP13-115",
+   "name": "Paper Art Afterimage",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/Paper-Art-Afterimage-OP13-115"
+  },
+  {
+   "id": "op_8597877164af1759453a493b6b0f7573e7035d86dd7532f8ebf9d2ae70893dc3b89472ed23812d499bef9840a21b18721f",
+   "number": "OP13-116",
+   "name": "The One Who Is the Most Free Is the Pirate King!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Carrying-on-his-Will/The-One-Who-Is-the-Most-Free-Is-the-Pirate-King-OP13-116"
+  },
+  {
+   "id": "op_4cefd958a3062c2f1d201f3b4994f374fa461ace1ffece3bdd71213551c948d1bf447f9f4259288d2bec65bd2e2b0bc11e",
+   "number": "ST01-012",
+   "name": "Monkey.D.Luffy - ST01-012 (3rd Anniversary Tournament 3 Brothers Pack)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/MonkeyDLuffy-ST01-012"
+  }
+ ]
+}

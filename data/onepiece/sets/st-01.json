@@ -1,0 +1,145 @@
+{
+ "set": {
+  "id": "ST-01",
+  "name": "Starter Deck 1: Straw Hat Crew",
+  "releaseDate": "2022-12-02"
+ },
+ "cards": [
+  {
+   "id": "op_9fc521994b52aa39c1f4e3b7ed512e8706639087390eb9c355ae6987bd544a8e5329f88f854731631eedcf2af82e0c1b",
+   "number": "ST01-001",
+   "name": "Monkey.D.Luffy (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/MonkeyDLuffy-ST01-001-V3"
+  },
+  {
+   "id": "op_7826388f1505005d25b9a52f732c71aba122ec58ab8f850749384d8f40517e5c303d54e8d36f644b4b014391aaf440a5",
+   "number": "ST01-002",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Usopp-ST01-002-V1"
+  },
+  {
+   "id": "op_1e68ce54c49f12a2b30d785036e8e4de7ffc482b0bd574f4ba6f4ddbba2525aa4fa3b89ef3d97e8e75c65bc1a83c59f5",
+   "number": "ST01-003",
+   "name": "Karoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Karoo-ST01-003-V1"
+  },
+  {
+   "id": "op_559ed6612334c427306180285a50de93b7e6a900702ca8e48f0a28ead6d6fd0d86cb5fe7168cb409da9e4472f4aa2db0",
+   "number": "ST01-004",
+   "name": "Sanji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Sanji-ST01-004-V1"
+  },
+  {
+   "id": "op_c46483e7b353c56f2174d208107dd96754e3bd7b411c92b8335f334e81dcca0c0522bd528de596fe1cd936776f616e7a",
+   "number": "ST01-005",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Jinbe-ST01-005-V1"
+  },
+  {
+   "id": "op_bb0b39c7216aefdcc724f9b591ce16f966a52de42ba1643a0c48aafaaec7146e2953ea97e458bf5a79cdf27ff1900f0a",
+   "number": "ST01-006",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Tony-TonyChopper-ST01-006-V1"
+  },
+  {
+   "id": "op_c1d129d673e8695143776eae62c47ef6354c1ad7d6ee080b2a5a867e667f3f3aafa25e647a07ef0e947f0ca5b697acb0",
+   "number": "ST01-007",
+   "name": "Nami",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Nami-ST01-007-V1"
+  },
+  {
+   "id": "op_44e8ef4cfcd139c46f65b73e3c9d87add39530ab4bd70258c30e7dd2bb0dcc197964489f6db5ae87dd2631e73ac1b305",
+   "number": "ST01-008",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Nico-Robin-ST01-008-V1"
+  },
+  {
+   "id": "op_ebb91ec04f5a3e49b3f10347be9fc2868e539d9adc7239b98b31b434e6e30a1dca7a99f93c3c0c16441ed5b928abe4a9",
+   "number": "ST01-009",
+   "name": "Nefeltari Vivi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Nefeltari-Vivi-ST01-009-V1"
+  },
+  {
+   "id": "op_18f249bd668a56ae4bb9040cd7fac6188d2090e0ddef3e526a16e0ab5f1f5c6092f80a24ca50a9672d40fb985ea2f7c2",
+   "number": "ST01-010",
+   "name": "Franky",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Franky-ST01-010-V1"
+  },
+  {
+   "id": "op_371dd9e37ab399d197fb7608f57a1c1fa3b0a8f276989ec873e174f272e2eb8f44ae67cd62d3e2a4a2505b6f59a3d512",
+   "number": "ST01-011",
+   "name": "Brook",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Brook-ST01-011-V1"
+  },
+  {
+   "id": "op_3a7941eb0cb0cb9a7c797e90d286bcba87eeec1b4048a545ebc5e9054e5a283feea7fc406c689acb2764a0af2029a9a1",
+   "number": "ST01-012",
+   "name": "Monkey.D.Luffy (012)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/MonkeyDLuffy-ST01-012-V1"
+  },
+  {
+   "id": "op_9c7f77b3c443d3cedaecf6966a99c9e511b44e67532608eb0ed25c8405d4cb98f8f6ab9cd6f1ae53630d5714b4bade5a",
+   "number": "ST01-013",
+   "name": "Roronoa Zoro",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Roronoa-Zoro-ST01-013-V1"
+  },
+  {
+   "id": "op_945ab51ab3f14bee86e4db5f7e8453d4d5eb4d526e384661f2d89feb6d3e24f0aea39abe8de42b1c71de8b909daf4bd0",
+   "number": "ST01-014",
+   "name": "Guard Point",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Guard-Point-ST01-014-V1"
+  },
+  {
+   "id": "op_a3716c96fc102d8864c8e52af23ea251ed9a6b78fc1a69c309cfd2d43b6092b4191959b1aa2903417c223d5ccfda4695",
+   "number": "ST01-015",
+   "name": "Gum-Gum Jet Pistol",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Gum-Gum-Jet-Pistol-ST01-015-V1"
+  },
+  {
+   "id": "op_bccd81404f9d0fea041892e5acc7b5bf2165f154cafd0cd3b46e7a79eef27fb724abbfa2c31a0fe3ccd8d5c14f029844",
+   "number": "ST01-016",
+   "name": "Diable Jambe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Diable-Jambe-ST01-016-V1"
+  },
+  {
+   "id": "op_304ac78bf029efb781109b2c1b5fba3c18d68217deb74aacb2287cf7aaefcf0e92de0963545ef04b45611b61516dfa33",
+   "number": "ST01-017",
+   "name": "Thousand Sunny",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/Thousand-Sunny-ST01-017-V1"
+  }
+ ]
+}

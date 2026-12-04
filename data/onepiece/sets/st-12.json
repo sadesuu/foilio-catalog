@@ -1,0 +1,145 @@
+{
+ "set": {
+  "id": "ST-12",
+  "name": "Starter Deck 12: Zoro and Sanji",
+  "releaseDate": "2024-03-15"
+ },
+ "cards": [
+  {
+   "id": "op_1c257939c6428e392a7e9e72807fa12e2947b55a4b1270814dec573cc5c2dc1da74c13cd012d934a0b15eb9a1e78e232e2",
+   "number": "ST12-001",
+   "name": "Roronoa Zoro & Sanji",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Roronoa-Zoro-Sanji-ST12-001"
+  },
+  {
+   "id": "op_5a2c1092c2a7fc752d67891658f33bd63e442bf0860373ea73ee8ac36dc8dfcca2ab6aae49bfed5805c18f7c9c9f822c9d",
+   "number": "ST12-002",
+   "name": "Kuina",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Kuina-ST12-002"
+  },
+  {
+   "id": "op_7d11eda24a021a387aefe901ef3560ac2f223c9bc8fd795d0f2083483c8521a3c4243410b387800421d87325e8076dfa4d",
+   "number": "ST12-003",
+   "name": "Dracule Mihawk",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Dracule-Mihawk-ST12-003"
+  },
+  {
+   "id": "op_fba1dc35202d5c1e9f70c12784268ad5ea4a405944a53b50c3aaa397c45afcc3b70e5d14673e47a2bfc943459419f2e79a",
+   "number": "ST12-004",
+   "name": "Humandrill",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Humandrill-ST12-004"
+  },
+  {
+   "id": "op_6b024c06ede89f726939da72bb51c468a2b72428fb3fb7fc1ff92426316d855170dcef1561591338f5ae60f2a9d0df724f",
+   "number": "ST12-005",
+   "name": "Perona",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Perona-ST12-005"
+  },
+  {
+   "id": "op_1c41782e5ad544be083ad70b45569e23d6b4fa6fe06d2397f4cb24942abed8290843397ffc11b258aa5a9adb65091e9a11",
+   "number": "ST12-006",
+   "name": "Yosaku & Johnny",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Yosaku-Johnny-ST12-006"
+  },
+  {
+   "id": "op_6f118f9db683203b8a65731349249f1d16748e67b2a06c69c1b941237f8c4774b42eddf9506d3826872bb515668ac48353",
+   "number": "ST12-007",
+   "name": "Rika",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Rika-ST12-007"
+  },
+  {
+   "id": "op_3ecf114435c0e3dbcd59d4f275074275588ceb3b4d0954593f4054fe1a42c43f315bbcd12fd9a182dd0f29d656d54b8d91",
+   "number": "ST12-008",
+   "name": "Roronoa Zoro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Roronoa-Zoro-ST12-008"
+  },
+  {
+   "id": "op_3b36c7323f74baa50a8670e81ae77d365fb05d368343d61b072a11bb2149e116f2d0561641a9a951d2fa1e99899c610792",
+   "number": "ST12-009",
+   "name": "Elephant True Bluefin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Elephant-True-Bluefin-ST12-009"
+  },
+  {
+   "id": "op_854f05d0c030588385055781367f19740f5b12820f658de0f2ae3b9ca86c52b2150199518332dbdf5078b8f694599cb1d4",
+   "number": "ST12-010",
+   "name": "Emporio.Ivankov",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/EmporioIvankov-ST12-010"
+  },
+  {
+   "id": "op_d6143a195a097e10600a35ce90e1cea2ac9cb3059d9a427cfe7488d41c528992907f985708160027e88cb11b824435cbd0",
+   "number": "ST12-011",
+   "name": "Sanji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Sanji-ST12-011"
+  },
+  {
+   "id": "op_647fb2a15bfbe06d9f33791bd85fdbc0d7e9c65a258eb157303f31ff6d92e23b26bf23f49c30d5ea70e75b531f2cc1d032",
+   "number": "ST12-012",
+   "name": "Charlotte Pudding",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Charlotte-Pudding-ST12-012"
+  },
+  {
+   "id": "op_ac04cea7ba05a57dbc202cc72392bc002274bb89592b1bd97a014d07d87e80b165bfab6bbada395334f65ab0ef9ff855b9",
+   "number": "ST12-013",
+   "name": "Zeff",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Zeff-ST12-013"
+  },
+  {
+   "id": "op_aa215be3ce317525f674ce275d6e782a67cbb428fcd4e9fc5e081842da766501b3e1f783c2123b8d5798cea19ab1d45b8e",
+   "number": "ST12-014",
+   "name": "Duval",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Duval-ST12-014"
+  },
+  {
+   "id": "op_a6d13d5afb91a982013cf82524e5b81644f38234ca2a3d5cb709ce52cb317c18543bbc97a12c04ba9608691139382e4ec5",
+   "number": "ST12-015",
+   "name": "Patty & Carne",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Patty-Carne-ST12-015"
+  },
+  {
+   "id": "op_edd7bd41246c169c792d34deddfb8424f65e22eebb5961026d9f989f69ad2a43ff756edcab7af92672bbce1a1d75559286",
+   "number": "ST12-016",
+   "name": "Lion Strike",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Lion-Strike-ST12-016"
+  },
+  {
+   "id": "op_40de640a0855e467d011c7d76e36b4230341de50a9db54cf571ef361d9f136d1fb253557b5ff9213a9bf5e38f839c612a4",
+   "number": "ST12-017",
+   "name": "Plastic Surgery Shot",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Zoro-Sanji/Plastic-Surgery-Shot-ST12-017"
+  }
+ ]
+}

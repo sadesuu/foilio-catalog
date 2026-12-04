@@ -1,0 +1,265 @@
+{
+ "set": {
+  "id": "ST-21",
+  "name": "Starter Deck EX: Gear 5",
+  "releaseDate": "2025-03-14"
+ },
+ "cards": [
+  {
+   "id": "op_7e3a03d977d4e5ba94fea3ad20412f4669803f913afb93511bcfd7fb86e2c7fa480bef54210aae31d73f17bbeb6e6b3913",
+   "number": "ST21-001",
+   "name": "Monkey.D.Luffy (001) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/MonkeyDLuffy-ST21-001-V2"
+  },
+  {
+   "id": "op_b2122391704696f0a1332862a3e19b1c77acc4801e9ee2de1e541cad03c1c21b518bdc797adc63c048d17ffa7d98444c1e",
+   "number": "ST21-001",
+   "name": "Monkey.D.Luffy (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/MonkeyDLuffy-ST21-001-V1"
+  },
+  {
+   "id": "op_20c210c08d0bf1df3ccf8c7c9a4a98fb01b7ee9de715bde5bab9b9f08509417d1725828316f7679062f6358f95bbec38a0",
+   "number": "ST21-002",
+   "name": "Usopp (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Usopp-ST21-002-V2"
+  },
+  {
+   "id": "op_8d1d436adaaf9e58fa181df368d9faa45f735439e25194d8d203fc9312a07eb5c2be8117e44ce0a281236426179ff54ec4",
+   "number": "ST21-002",
+   "name": "Usopp",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Usopp-ST21-002-V1"
+  },
+  {
+   "id": "op_1601a1b54c31452932ac9e14d1ecc61833b2fe999f24d1cfb653cd6a39ed87c21359f08b3bb5c065ead31d68171d180c87",
+   "number": "ST21-003",
+   "name": "Sanji (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Sanji-ST21-003-V2"
+  },
+  {
+   "id": "op_68e05fc3f18ac3e48bad8239e80e56183a4df60c898ba1ba859065879904aaae1b0fbdfe86ee5ce246406fd06c67df8a35",
+   "number": "ST21-003",
+   "name": "Sanji",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Sanji-ST21-003-V1"
+  },
+  {
+   "id": "op_4f4a8376783bb6bde5bb448725997437889b4ec550dcc78acb2a650c37042f734b52bc9da6058118a4902fab0e2a2d15b8",
+   "number": "ST21-004",
+   "name": "Jewelry Bonney (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Jewelry-Bonney-ST21-004-V2"
+  },
+  {
+   "id": "op_d3c9941d8767b411656f3769dd878411c76887528134d67d349bf25cec402f021a0caf66a6d2014f1c09441ed55b3b1f0d",
+   "number": "ST21-004",
+   "name": "Jewelry Bonney",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Jewelry-Bonney-ST21-004-V1"
+  },
+  {
+   "id": "op_5e89f6f8fda68f82d5af37d2915edb673de4023dce71a2d83cb15b93097500754bfbcb763b87ba43fbf6ffe320d09a2127",
+   "number": "ST21-005",
+   "name": "Jinbe",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Jinbe-ST21-005-V1"
+  },
+  {
+   "id": "op_f8222eb85aaee31727830573e083b85efa97b9d5d99dd9125d76dce4cb97e692673560398eca6b0dbbb199ca95cb81d25a",
+   "number": "ST21-005",
+   "name": "Jinbe (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Jinbe-ST21-005-V2"
+  },
+  {
+   "id": "op_7ef4fa05e29a08f46b7772dd4a6e2849810c4633f7bbea2070290d8896ea2b3a9d5b4d11bb55c5292ac2ee69759007dd38",
+   "number": "ST21-006",
+   "name": "Stussy (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Stussy-ST21-006-V2"
+  },
+  {
+   "id": "op_fa6c5ecad2f4cb5ab2d0ddc718f79babc5416a3ecb923a2bde75838e293bb778ab2cf7d221c92a416f6a93dd651a8b4d27",
+   "number": "ST21-006",
+   "name": "Stussy",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Stussy-ST21-006-V1"
+  },
+  {
+   "id": "op_c50daa2e90bae6a8b47f1f7a6ae787de071ec43004a9c460e4c51e9b752032f5a6632907bd1404689697683acf7cd86747",
+   "number": "ST21-007",
+   "name": "Sentomaru",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Sentomaru-ST21-007-V1"
+  },
+  {
+   "id": "op_e7985e6f37da87df96927e42a38b4c1b9c8b25c67249a62984e86da1faf050c8416028b99f0f0e0f7b55e7cc4a76b778c2",
+   "number": "ST21-007",
+   "name": "Sentomaru (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Sentomaru-ST21-007-V2"
+  },
+  {
+   "id": "op_3394b5ab584431bcb4e9b65fc7727fee50b1874f2de5bf32d01fd4db5905622fc75b113acae6fefb50897cf447aee546d4",
+   "number": "ST21-008",
+   "name": "Tony Tony.Chopper",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Tony-TonyChopper-ST21-008-V1"
+  },
+  {
+   "id": "op_de688236e872b15195bc8e0a8ae6a9ba4fb1e94bb346d8c451009bbc46ca6cdb1707b5978b48324df8e56ef6574c41d693",
+   "number": "ST21-008",
+   "name": "Tony Tony.Chopper (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Tony-TonyChopper-ST21-008-V2"
+  },
+  {
+   "id": "op_48220ba8abeb934f5e46d73fe6a9a952e2a0300823c97a9d9125ee9e1a969509d856197f6e81b3adf888de65f05d7a27fc",
+   "number": "ST21-009",
+   "name": "Nami",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Nami-ST21-009-V1"
+  },
+  {
+   "id": "op_c57f2effe59acc06c34978732baac9f39cbc608c7db2dc81dda5fdda463f924c805a1ec43aa6f127dd0e29df4990df2745",
+   "number": "ST21-009",
+   "name": "Nami (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Nami-ST21-009-V2"
+  },
+  {
+   "id": "op_551b34c26d169f44b414ae4c6e3a71d19a38af744bdc6b996584d5150b95363c79b6965763c506352819b9475e172cb762",
+   "number": "ST21-010",
+   "name": "Nico Robin",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Nico-Robin-ST21-010-V1"
+  },
+  {
+   "id": "op_986714292a39dc5d106ae59cde904e008b5858bc92a8990d8338d4330ce283ceaf240971fa763f4d015d18f849314cbbba",
+   "number": "ST21-010",
+   "name": "Nico Robin (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Nico-Robin-ST21-010-V2"
+  },
+  {
+   "id": "op_53bee212f2d3806572de76fb60ec37ac9653ebf9a71f98e7b06105a3e5d2cef8ad30eefd79a5e3ad1f54ce35c7e4b06c2c",
+   "number": "ST21-011",
+   "name": "Franky (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Franky-ST21-011-V2"
+  },
+  {
+   "id": "op_ae55822eba02afac96b4487634c82ce8fb086ea909aadb1a1ebc798edf835a3c4c6c934ee4490889348e2c6d790aea4137",
+   "number": "ST21-011",
+   "name": "Franky",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Franky-ST21-011-V1"
+  },
+  {
+   "id": "op_48fbb1164b831901f26009c2d294e171c9b6d1b760fe8a8814b59c44b20cb32321f8cf4e5f25c3129c3a93b5d5dd0e0968",
+   "number": "ST21-012",
+   "name": "Brook (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Brook-ST21-012-V2"
+  },
+  {
+   "id": "op_e66ef9bb029be44a9bd837eb4d394b159167e069238f95374b13c9342d6054946649e66a4d17271babfce72237d9caa2d7",
+   "number": "ST21-012",
+   "name": "Brook",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Brook-ST21-012-V1"
+  },
+  {
+   "id": "op_ae8f2cf7cd888accdf460af234943c1b200f9e2cdb7d70777503351a3b364267d27ec0d90e235fb318cc0c9698abb9de13",
+   "number": "ST21-013",
+   "name": "Vegapunk (Parallel)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Vegapunk-ST21-013-V2"
+  },
+  {
+   "id": "op_e38b29422b1c78abd2d31add31df18b80b0d8c8324f86b82559a233ca7c4a6be63683c71464e6ef0d534bc3fd0ae939e59",
+   "number": "ST21-013",
+   "name": "Vegapunk",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Vegapunk-ST21-013-V1"
+  },
+  {
+   "id": "op_bde4b17b8c1a0d2fecfd60069be20d8d76a168efb757eab824a978c1ffe8e7682e1d7d3843fa90282d635e372729b902e2",
+   "number": "ST21-014",
+   "name": "Monkey.D.Luffy (014)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/MonkeyDLuffy-ST21-014-V1"
+  },
+  {
+   "id": "op_ec8638e725c8f915ff33d5fdde696f2b786cebf70871dca462b90618399b229b980b360c0b0cfc64e3339f5cf683ba50e4",
+   "number": "ST21-014",
+   "name": "Monkey.D.Luffy (014) (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/MonkeyDLuffy-ST21-014-V2"
+  },
+  {
+   "id": "op_a3d74d00383785e48d65797d364733c0b1910f51e5262cd567046329e070d50af28b1dad0eb8a71d5b648b7363c0052ebc",
+   "number": "ST21-015",
+   "name": "Roronoa Zoro (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Roronoa-Zoro-ST21-015-V2"
+  },
+  {
+   "id": "op_b8326e43ed296fa950f682c1213c006a4ba77ca23081fef1060d4762dac184596de7b66550b2d20b57ef621ebbe6fff85d",
+   "number": "ST21-015",
+   "name": "Roronoa Zoro",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Roronoa-Zoro-ST21-015-V1"
+  },
+  {
+   "id": "op_52b1323bdf0aea6f599de90655eeb6de8d9a2d8dc7541c8275efe972eedded1dbc13962be59b069c4702241a30a89793a2",
+   "number": "ST21-016",
+   "name": "Gum-Gum Dawn Whip",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Gum-Gum-Dawn-Whip-ST21-016"
+  },
+  {
+   "id": "op_ab852d137ee3d3619512c8335e96c37bd1243c2d08be253bbbf5b45bca7d88ceefd3baebe967f380b795ed4ec7a0a0cd7c",
+   "number": "ST21-017",
+   "name": "Gum-Gum Mole Pistol",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Ultra-Deck-EX-Gear-5/Gum-Gum-Mole-Pistol-ST21-017"
+  }
+ ]
+}

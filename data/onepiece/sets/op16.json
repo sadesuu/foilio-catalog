@@ -1,0 +1,1249 @@
+{
+ "set": {
+  "id": "OP16",
+  "name": "The Time of Battle",
+  "releaseDate": "2026-06-12"
+ },
+ "cards": [
+  {
+   "id": "op_ca89a54d9b5b4e2850561ff296d0c5e2afdf51f6185b1c1a2be79bf083d84f3c2833373dce96b3f87466a2ba085df736be",
+   "number": "EB04-054",
+   "name": "Bartholomew Kuma (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Bartholomew-Kuma-EB04-054"
+  },
+  {
+   "id": "op_3d4754357e498640c870ab3aaaf5aba9cc5e69903915ebf5602a37e3a2f786f814d3fe2e67074c697210e740a0ea965dac",
+   "number": "OP10-045",
+   "name": "Cavendish (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Cavendish-OP10-045"
+  },
+  {
+   "id": "op_c9093af2e4eeb872a0c86b07ae5027befda35162bc9cf64652fac5916e3eb7454ff80f3f99e2eebd54589ab1fff98cb48e",
+   "number": "OP11-067",
+   "name": "Charlotte Katakuri (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Charlotte-Katakuri-OP11-067"
+  },
+  {
+   "id": "op_4ca3cb07c56455bd35c5d6aef8d4bced93b7e8ece3cc67d2b39f8d3fc3f0b52fc23dab74c2a5c8fc23c4df7123da5352db",
+   "number": "OP14-029",
+   "name": "Tashigi (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Tashigi-OP14-029"
+  },
+  {
+   "id": "op_d37904c61c0e288aca2537a97afe5b05597390d532f419bb37e7d0230ef91d08e04e824d7446bf6efac4a4a9ad804fb45f",
+   "number": "OP14-084",
+   "name": "Ms. All Sunday (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Ms-All-Sunday-OP14-084"
+  },
+  {
+   "id": "op_186fb6a4a50fd3397bc1eb526cf529d54af801925cc1114a033238eeda9c3f6eabb3e3a6db7f299ff6c7b7f51b2db714fb",
+   "number": "OP16-001",
+   "name": "Portgas.D.Ace (001) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/PortgasDAce-OP16-001-V2"
+  },
+  {
+   "id": "op_6dbf128257922d5ef7dc1db2bdecec6d5aeece57f3ac0daeb54d8da33eecc9f146428a7f6e6701cc46ab1c8367616ac15d",
+   "number": "OP16-001",
+   "name": "Portgas.D.Ace (001)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/PortgasDAce-OP16-001-V1"
+  },
+  {
+   "id": "op_f56ca964476428042e1601dddc1bada502c84587b6067bb4efc8dc8e9556b61cae42a530e49ef4573a826ab32cb1cc25f0",
+   "number": "OP16-002",
+   "name": "Izo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Izo-OP16-002"
+  },
+  {
+   "id": "op_52d1963bdcbeaf6fc925122e816e9a4ee2d096a76470296677453210f8ee061ee7ea46432f757546da7467c4f814f5e420",
+   "number": "OP16-003",
+   "name": "Edward.Newgate",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/EdwardNewgate-OP16-003-V1"
+  },
+  {
+   "id": "op_dad195ce746491a596c7163d596d63b8d1dce0f117e7cbfb120c320b227f309a167b8bb3982e22f0ca91df45e8218cbc48",
+   "number": "OP16-003",
+   "name": "Edward.Newgate (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/EdwardNewgate-OP16-003-V2"
+  },
+  {
+   "id": "op_b317033991c04600a079c9aeac005a3df27281be0f4bda8fa106412748e4719b9900b2838795c70c1a65b8c76511dbdb0d",
+   "number": "OP16-004",
+   "name": "Curiel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Curiel-OP16-004"
+  },
+  {
+   "id": "op_f89ac2e9b69c99038ed5cfc2471945f9c79975d1bbaf7a898333e6149d84def329c0523288b5f6234db8fbef1f49a705d4",
+   "number": "OP16-005",
+   "name": "Thatch",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Thatch-OP16-005"
+  },
+  {
+   "id": "op_e429b0ba73c8696a8b11f6e627f24ca8b733f6ceb59d743637171a5c80375f06411fda6b5b4b09f5363a5c157d81d4ccc8",
+   "number": "OP16-006",
+   "name": "Shanks",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Shanks-OP16-006"
+  },
+  {
+   "id": "op_ca53b499584bc8bc8a402e5268e4e102688a731338d51472d8e35b5db263e5895edcf2cdc9da7b068d4bcccb42e71b2ef9",
+   "number": "OP16-007",
+   "name": "Jozu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Jozu-OP16-007"
+  },
+  {
+   "id": "op_80fb32abbaf1e9ef586bb10a434dd5a4a6c2f873b32ac449fe8ab4bfc64c65bcdc26642629ea96470defe9093fb25bdcac",
+   "number": "OP16-008",
+   "name": "Squard",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Squard-OP16-008"
+  },
+  {
+   "id": "op_ccaca4008879818792d3d90351aafb2ea89a461c00be3e6aca4b877b309d8f9e8f0c9f1f41c0b84f1c9782e22444fc0a94",
+   "number": "OP16-009",
+   "name": "Speed Jil",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Speed-Jil-OP16-009"
+  },
+  {
+   "id": "op_f7f09bb36f961f3cc923141808830c7036a98d0cea6eaacc188c4fb6a62ccdc515fe6d348a1a352c77151b8d2a468bf2d5",
+   "number": "OP16-010",
+   "name": "Namule",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Namule-OP16-010"
+  },
+  {
+   "id": "op_0873ece74a17fac8a881a9a1cc76a5bc675726ee1f8cc6d220c1539850e310932de9547f2d72c2447dfbdb0a79bdb88ee7",
+   "number": "OP16-011",
+   "name": "Vista",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Vista-OP16-011-V1"
+  },
+  {
+   "id": "op_8e911ee1ab7d5d3b0349b3a5f9fcec4284dd19c3aafe5b96ece1402d6a8ede8997c1ddde81784f0974d234b325f9ce4a62",
+   "number": "OP16-011",
+   "name": "Vista (TR)",
+   "subType": "Foil",
+   "rarity": "TR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Vista-OP16-011-V2"
+  },
+  {
+   "id": "op_deb8ce477a23f2cad6bf5fb0aca5708e5dbd88ad3c279eabbb37520c42b126013c460ad65d7e602541e94c9475cde1dc33",
+   "number": "OP16-012",
+   "name": "Benn.Beckman",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/BennBeckman-OP16-012"
+  },
+  {
+   "id": "op_3d62bb984cc7fdf32bba2192ccc076f0b73597f6622d7d94880d3534458345c4ca58f117cdabb8248ee7cf6b81abf9eb2b",
+   "number": "OP16-013",
+   "name": "McGuy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/McGuy-OP16-013"
+  },
+  {
+   "id": "op_6a83c106a89f40dafa642e23b2e32b0638d1ad5311272cb7a56ecd9fc47a6cd8e102170f8e7e4165a9f6db6395b8444f5f",
+   "number": "OP16-014",
+   "name": "Marco",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Marco-OP16-014-V1"
+  },
+  {
+   "id": "op_c6de6228a032d8c08e3e192826271c9860388f66ca1b4f237ffdd2fafe173001e1532a0a28bddc8088ea94d16d6914ee3c",
+   "number": "OP16-014",
+   "name": "Marco (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Marco-OP16-014-V2"
+  },
+  {
+   "id": "op_2c7d4a127a495fdae633e19d9a9a8c23ca7c5925aed2a78b3bf8631c2429901d812676b207b072519f0d45c1bde125bcba",
+   "number": "OP16-015",
+   "name": "Monkey.D.Luffy",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MonkeyDLuffy-OP16-015-V1"
+  },
+  {
+   "id": "op_a123cb6f7087acfaebf3c579395accbdc9e5350fe9acc9a93659cb638823d580a58c532b8e9f78ed15f0d28ba57d836c15",
+   "number": "OP16-015",
+   "name": "Monkey.D.Luffy (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MonkeyDLuffy-OP16-015-V2"
+  },
+  {
+   "id": "op_7a00ceed3f7c52d47c5d841eb6cfe574c8dc160ca5c505dfe707191be2339671552caec313af7f6f21d8cdeb1b1b660810",
+   "number": "OP16-016",
+   "name": "Ramba",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Ramba-OP16-016"
+  },
+  {
+   "id": "op_8a63a6bdb6ab231fe57c027cbdbeb34035cab1bc1eae359f4cf2c90bde2a5158f4fd3cef40733d36e5008473f50d898193",
+   "number": "OP16-017",
+   "name": "LittleOars Jr.",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/LittleOars-Jr-OP16-017"
+  },
+  {
+   "id": "op_16e0bcc89e9b1c9ba8de0fb8d0c764fcfdba8a5d1a11f6e1d162f1442984bf38eccced417fb5cd970e11f447c183da116b",
+   "number": "OP16-018",
+   "name": "Rockstar",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Rockstar-OP16-018"
+  },
+  {
+   "id": "op_7768ce66d9ccecaa0f60781188f33167a4e1b5a054e24f7afddbc849c84d49d3b975e1281e589e7a7dc9353c3a52100684",
+   "number": "OP16-019",
+   "name": "Let's Show 'Em What We're Made Of!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Lets-Show-Em-What-Were-Made-Of-OP16-019"
+  },
+  {
+   "id": "op_1cc897efef0a738d78b6ad915b2fa9109d4305b7ba000bda97656b8783c38fdb1ba082b2a678558155f17f3e03ad062c1a",
+   "number": "OP16-020",
+   "name": "If You're Coming with Me...Kiss Your Lives Goodbye!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/If-Youre-Coming-with-Me-Kiss-Your-Lives-Goodbye-OP16-020"
+  },
+  {
+   "id": "op_7cab4476ae72f8cd996d6bade92c997d0aee8760e6f3242d62f4c3f6f500383c5eef12ca2662c7dd0febbd87daa6d88235",
+   "number": "OP16-021",
+   "name": "Moby Dick",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Moby-Dick-OP16-021-V1"
+  },
+  {
+   "id": "op_b126408d495f34b3bcc531cc1e75358295759c27c7c0af09f357a07becb6beef076d4aa2e77968959367e5db155ce71fd0",
+   "number": "OP16-021",
+   "name": "Moby Dick (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Moby-Dick-OP16-021-V2"
+  },
+  {
+   "id": "op_506441e9106d64c48ad47cc7ab665b07a5a1ae12813c1f3ac8349661a960b9ab98e8c82f04ee8a37f2c7412659cd249f19",
+   "number": "OP16-022",
+   "name": "Monkey.D.Luffy (022) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MonkeyDLuffy-OP16-022-V2"
+  },
+  {
+   "id": "op_ccba3a16b37a0e9a4672d2b03450a7a32305d95ba9794bd763bcdba69bdc16ae66a30fca0efb42ecbbecb3cc1415dc5607",
+   "number": "OP16-022",
+   "name": "Monkey.D.Luffy (022)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MonkeyDLuffy-OP16-022-V1"
+  },
+  {
+   "id": "op_f93936589a65c086c5fd558e16b6e391dd1ebb20b004dd0ac46350d77040f15bc4da2f8e7f3486d36f7f1b0e722d694160",
+   "number": "OP16-023",
+   "name": "Arlong",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Arlong-OP16-023"
+  },
+  {
+   "id": "op_00e9d92503df3d05b31597bb61f301f38eb1eb578accaa5ceea460b9b3fe6cf568370d2b89d8a2f37df072a099d4f84cda",
+   "number": "OP16-024",
+   "name": "Inazuma",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Inazuma-OP16-024"
+  },
+  {
+   "id": "op_6f57946e5b2233fb53fd79c4b2de1374923958dee7b2685235c238ebc3755f877e1ebaa77840de8ba66189406aae882544",
+   "number": "OP16-025",
+   "name": "Bunkov",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Bunkov-OP16-025"
+  },
+  {
+   "id": "op_7ac4028078766dc2cc8df92abcdaa3f7ed30578c2ea06dedb084da66d2bd5e012a2076ed1f3ede5f5a9abf12053b072e40",
+   "number": "OP16-026",
+   "name": "Emporio.Ivankov (026)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/EmporioIvankov-OP16-026-V1"
+  },
+  {
+   "id": "op_f8e190cb738573d5ba9b8ba5e2029a4ed00c04d6c4e9f13f8f9f0cb3bdf1e7bff03e32fda4fbe7daa64f3f67bdebc6aa4f",
+   "number": "OP16-026",
+   "name": "Emporio.Ivankov (026) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/EmporioIvankov-OP16-026-V2"
+  },
+  {
+   "id": "op_ca9d84da22db1be09b9fce3af3fc1b1e1f5965c78000f7468e68b6e3b6dd37b4f8fae1eb8a446d54ca29619cba952bb929",
+   "number": "OP16-027",
+   "name": "Jinbe (027)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Jinbe-OP16-027"
+  },
+  {
+   "id": "op_fd1723e5e4f33e1621083cf7883efb361c63aa78035bb9bf852d7f94b89f62f7c1efd2ab6c2978e4a1bfa2fbd8e5b5c942",
+   "number": "OP16-028",
+   "name": "Smoker",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Smoker-OP16-028"
+  },
+  {
+   "id": "op_f3d42c22421af4f75da86bf4656bf48b351329e69738e15616580bcbd57da683fd22cf768797fd79b533778a130720dabe",
+   "number": "OP16-029",
+   "name": "Antlerkov",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Antlerkov-OP16-029"
+  },
+  {
+   "id": "op_f61a28134beef68f7edd3a1df68136c2f97c7313f574c882cb6441690bc15cd38aa89ab92866af76f7966f0d25e97856c2",
+   "number": "OP16-030",
+   "name": "Trafalgar Law (030)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Trafalgar-Law-OP16-030"
+  },
+  {
+   "id": "op_cef3c1cdc4ed21e7c9dca6eb834b56cdb6f1c94e97dce3b43cd8a48fb6777f8e3937f6b67f295d1db85812ac17e0a5c23f",
+   "number": "OP16-031",
+   "name": "Buggy (031)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Buggy-OP16-031"
+  },
+  {
+   "id": "op_336782987241521303492060a5362a85f38ab38985cdc674fffd7c6339c00e5231d9258b84dde985f3f13ef6ba67d041cf",
+   "number": "OP16-032",
+   "name": "Boa Hancock",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Boa-Hancock-OP16-032-V1"
+  },
+  {
+   "id": "op_c800ad08c0e0ad2492d7956d6dd066c248e1b30cd0b7485f5afbeed5a6ed6339193c5db85194c895bcc18a9d4ab5d52b43",
+   "number": "OP16-032",
+   "name": "Boa Hancock (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Boa-Hancock-OP16-032-V2"
+  },
+  {
+   "id": "op_53bdc07547e0c602c7eeb2d2a75f1bca3aab1dc4e672e4827cc956266c3c66bb2d6ac08ef5f6f33a6972599c9a17891496",
+   "number": "OP16-033",
+   "name": "Morley",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Morley-OP16-033"
+  },
+  {
+   "id": "op_05ae0f1d481d3763cc035b5dc849612af725931dcda74700bf913c603698ed590703f8c7b7a361687fe6881292d3b2fb0f",
+   "number": "OP16-034",
+   "name": "Monkey.D.Luffy (034)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MonkeyDLuffy-OP16-034-V1"
+  },
+  {
+   "id": "op_41cf3f7413bffaa5e45a5fb6498eca09f19766607d30d50a7acc290328b005892ce3ef15928bb2728d4ea2beaa5a2fb001",
+   "number": "OP16-034",
+   "name": "Monkey.D.Luffy (034) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MonkeyDLuffy-OP16-034-V2"
+  },
+  {
+   "id": "op_193ef2f77bb494c765ba086dbc583997b80425da24233adae45526d5a1f89a3d74223361031787c3b78f7781c645bf1502",
+   "number": "OP16-035",
+   "name": "Roronoa Zoro (035)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Roronoa-Zoro-OP16-035"
+  },
+  {
+   "id": "op_0670c3f35a1560e88d73260006918e1b8531aa987093344df9c74af8f5a44dd589c5f140376fb0dbe3c0b5fe93edc61bc5",
+   "number": "OP16-036",
+   "name": "Mr.2.Bon.Kurei(Bentham) (036)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Mr2BonKureiBentham-OP16-036"
+  },
+  {
+   "id": "op_89d474336a75dbd1606288364d07c2f366ef57ec7c3cc7333dcc673c108a8b69d450b633a3008391df01dd91c9c9f467c5",
+   "number": "OP16-037",
+   "name": "Mr.3(Galdino) (037)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Mr3Galdino-OP16-037"
+  },
+  {
+   "id": "op_9cc0c47245702fdd4dc8fcbea52e324423037600d6411a490984fa2c1c08291d9403b5e1ea82eada3e62af845e1f41ba34",
+   "number": "OP16-038",
+   "name": "Let's Go!! To the Navy Headquarters..",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Lets-Go-To-the-Navy-Headquarters-OP16-038"
+  },
+  {
+   "id": "op_0921d763267f2b65a49c421b5a5e24a58680fe87b9e284ef7ae0389323c302febabf6393fc0a79be7120168c0f284d7eab",
+   "number": "OP16-039",
+   "name": "Gum-Gum Twin Jet Pistol",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Gum-Gum-Twin-Jet-Pistol-OP16-039"
+  },
+  {
+   "id": "op_270a93a8bc51ad225298a60aa074e20bec00ba4c8c05adf2a84c905d139e8a6041e6ccc1177db56400aa6fe464edf76edf",
+   "number": "OP16-040",
+   "name": "Gum-Gum Hammer Rifle",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Gum-Gum-Hammer-Rifle-OP16-040"
+  },
+  {
+   "id": "op_0ce64231e7043526ddd4fefedd73d4633162005e13c507bc6d69cec1d0631dd768464dbc4ceb6e06c62e881c634f88370a",
+   "number": "OP16-041",
+   "name": "Buggy (041)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Buggy-OP16-041-V1"
+  },
+  {
+   "id": "op_e589ac5e8bb6ea0da6adad5ddebc2afdb50faf2b83340afcec1af3d6f619d8c7566749afd58036db2749eab8de37992424",
+   "number": "OP16-041",
+   "name": "Buggy (041) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Buggy-OP16-041-V2"
+  },
+  {
+   "id": "op_bff11c436d79aec6ac943e46d9e355b469f6f789697694d56235c2642e50a08eb98a1b74653b136ab3b8c5ff506d4b5ce2",
+   "number": "OP16-042",
+   "name": "Prisoner of Impel Down",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Prisoner-of-Impel-Down-OP16-042"
+  },
+  {
+   "id": "op_ccf3648665452f3a036360b3d2f45d0f129c4ae294170319cde69c85aec65cb3ffef8cbdbc39b2862de88c5dad7f60b76b",
+   "number": "OP16-043",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Usopp-OP16-043"
+  },
+  {
+   "id": "op_86c7420be67e70e101840f5eead9b19b76e4208c550f99cb978be2cc29ef2c5beb27889bd2f6c6e10a86e3a05ee8db27ac",
+   "number": "OP16-044",
+   "name": "Emporio.Ivankov (044)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/EmporioIvankov-OP16-044"
+  },
+  {
+   "id": "op_068dca06095a5f2f3ecd981680eff890893e54ad8cffd6a9b16bf1a4a25e319b72c8e54541fc36285ea807b186e414dd7e",
+   "number": "OP16-045",
+   "name": "Crocodile",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Crocodile-OP16-045"
+  },
+  {
+   "id": "op_1011a350a1925bf986864de97ace8276b84b880ade1bb8fe8856a9a698f39e2890717f2890400c3828281fe1d798333e90",
+   "number": "OP16-046",
+   "name": "Jinbe (046)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Jinbe-OP16-046"
+  },
+  {
+   "id": "op_eafbc5cae4ffe02c15be298cb533d2fa23b802baad2b5ae3c331cce612e3cb77c3d7c05239c011dfaeb2c9086af084ace7",
+   "number": "OP16-047",
+   "name": "Donquixote Doflamingo (047)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Donquixote-Doflamingo-OP16-047"
+  },
+  {
+   "id": "op_0b766dd8b1a6bb5f148eb827bfe332d825d74695bd56814f27aa02a97ddbe56ec2356eb8508405c181bd5b03f7fcfbd4db",
+   "number": "OP16-048",
+   "name": "Buggy (048) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Buggy-OP16-048-V2"
+  },
+  {
+   "id": "op_f82dffa1a1af7c5530291cc144ad6e4f8823826d27e3a8d390d05c859ec5b3d812893f7b31b1001445bb9b9ec71d031fd0",
+   "number": "OP16-048",
+   "name": "Buggy (048)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Buggy-OP16-048-V1"
+  },
+  {
+   "id": "op_889740ae898d0592f3a4774957574b6f88e9ebaab6a5598aa2e231f61172c9ff196804d456b04bad0b8eeed6f1fa36ae29",
+   "number": "OP16-049",
+   "name": "Portgas.D.Ace (049)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/PortgasDAce-OP16-049"
+  },
+  {
+   "id": "op_730c1d88fabad699401d4e48b976a717bec29bb640e740be53f2fce5fc6d73c1a731379709a1b15634a02152e78bb301ab",
+   "number": "OP16-050",
+   "name": "Miss Olive",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Miss-Olive-OP16-050"
+  },
+  {
+   "id": "op_9e41e86a588c232f574de8ebfa9be563de024719778b596c0cfc73206e5fbd13ca9a4a4d0d2bfa27c9c0af00238288eacb",
+   "number": "OP16-051",
+   "name": "Mohji & Cabaji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Mohji-Cabaji-OP16-051"
+  },
+  {
+   "id": "op_247b7f17b89026377ef00e7b3d723c55289f2c0465aa8a67681a2c1ad1036dcb0961e918a1f43b8eba039ae29dc4edaee4",
+   "number": "OP16-052",
+   "name": "Monkey.D.Luffy (052)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MonkeyDLuffy-OP16-052"
+  },
+  {
+   "id": "op_e398c23cbc87acf24a98f91f23aa8516403dd40c9a348563d8cb2287cf48539c07542d045f4b5bf27ad370caa1f9e1f017",
+   "number": "OP16-053",
+   "name": "Roronoa Zoro (053)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Roronoa-Zoro-OP16-053"
+  },
+  {
+   "id": "op_101458228ecbdfd632c04a32d2fea5585efac224065c6f221c1bc19cebbc90653dd72290db89130a196f7e6d8d58df8ac6",
+   "number": "OP16-054",
+   "name": "Mr.1(Daz.Bonez)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Mr1DazBonez-OP16-054"
+  },
+  {
+   "id": "op_1a6059b60d640ca769af3860402abc40e1c71dbe86a24782a97172b97d3808471f6ed841f1aa1e3d1585da1a6c43f0d4c8",
+   "number": "OP16-055",
+   "name": "Mr.2.Bon.Kurei(Bentham) (055) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Mr2BonKureiBentham-OP16-055-V2"
+  },
+  {
+   "id": "op_39a10dcb89686f3fe8b06f8c2d21c9181b1bd99a40535c1e210212d63012a099dcf0de31f6229544c4beb8689e318310ef",
+   "number": "OP16-055",
+   "name": "Mr.2.Bon.Kurei(Bentham) (055)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Mr2BonKureiBentham-OP16-055-V1"
+  },
+  {
+   "id": "op_c6d02d3f0f4211cfcff86396bc1657a30962fbb6450e562f4013ae614ba700c8f9bfdfc933f227c967ffc9d77bed488387",
+   "number": "OP16-056",
+   "name": "Mr.3(Galdino) (056) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Mr3Galdino-OP16-056-V2"
+  },
+  {
+   "id": "op_de4995a6c86687b7100c3b6d30b680fc95eac2be604f917e83251768e1f8b7e85cba65841df7770c30c486f73014086492",
+   "number": "OP16-056",
+   "name": "Mr.3(Galdino) (056)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Mr3Galdino-OP16-056-V1"
+  },
+  {
+   "id": "op_f4492017f5cc57445d1cb453d968cdb08c3ad5e3c1bf5abeac38941b14c7fea0dec448d65e7ed78ea4cc933d6a477a13fa",
+   "number": "OP16-057",
+   "name": "Captain Buggy's Our Savior!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Captain-Buggys-Our-Savior-OP16-057"
+  },
+  {
+   "id": "op_d3617653dec81540b8914a06c7acdd2415017256654ef3dedd74d761cb05a89b7fc81c4c82b814257bc11d0989f36cb5c3",
+   "number": "OP16-058",
+   "name": "The Prisoners Are Rioting!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/The-Prisoners-Are-Rioting-OP16-058"
+  },
+  {
+   "id": "op_23595225e63c9bc25c355eac80f45b1e0134c780676346258284b96e02893840eb1b5b78fdaa6ad9eeafc3f43f8caa5b6d",
+   "number": "OP16-059",
+   "name": "We'll Change This Mission from Sneaky to Flashy!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Well-Change-This-Mission-from-Sneaky-to-Flashy-OP16-059"
+  },
+  {
+   "id": "op_071c6d63c9150d5752d6fe1369083ac3d8cc67b3560ab1f77c5e3196c8ac0011b8f87fc90016c7467b9ee79d326b84b0fd",
+   "number": "OP16-060",
+   "name": "Sengoku (060) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Sengoku-OP16-060-V2"
+  },
+  {
+   "id": "op_4e2b9b459be7286da6ea907b876d845db6727a65b552987ebbe8a125b295a5286ca7b5614daa9a8bfb23aa5bc4d64ebad9",
+   "number": "OP16-060",
+   "name": "Sengoku (060)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Sengoku-OP16-060-V1"
+  },
+  {
+   "id": "op_fbf05b44055dde3b325aa0c6dc9db08d32e92d0530a766f3053089d91cc01ee96d64e24f99cf1a3cbb772167d181abb338",
+   "number": "OP16-061",
+   "name": "Older Brother Marine",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Older-Brother-Marine-OP16-061"
+  },
+  {
+   "id": "op_b30ba03a18be063e76f8ab02180675ee7d96202db336e5edfa64475bc82734c232696cf15fe58a1bf8ecba12ac2cf0972e",
+   "number": "OP16-062",
+   "name": "Younger Brother Marine",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Younger-Brother-Marine-OP16-062"
+  },
+  {
+   "id": "op_0f3018ad8a1a99a6536bfee1f99b64079743a59591793220f308d22f291ed04c68928bd18d733c427281dc07f557376fc5",
+   "number": "OP16-063",
+   "name": "Kuzan",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Kuzan-OP16-063-V1"
+  },
+  {
+   "id": "op_6322af0dce1cde6abed504a9e8ce23ef2879517e49329010b46479a46a6210c640df1cb0af8c6854ac3d1cb0fa4da5dfe1",
+   "number": "OP16-063",
+   "name": "Kuzan (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Kuzan-OP16-063-V2"
+  },
+  {
+   "id": "op_b6899985d433e1e4f285d213d9b135106269ea1ec0a55d813c5b380dd516e667894fdca98875778e414deebf527e1bcda0",
+   "number": "OP16-063",
+   "name": "Kuzan (Manga)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Kuzan-OP16-063-V3"
+  },
+  {
+   "id": "op_a88dd9adcffba4926e8b6c22d127ff4cb11529585cab247aa0e0747a0bb77d421b5914780aa3972992ae1fa341cf1919ad",
+   "number": "OP16-064",
+   "name": "Koby",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Koby-OP16-064-V1"
+  },
+  {
+   "id": "op_056e43ad239e40cee39c3cc78c0adc743dfe30205ad4747fd86065cf0c7655370bbd0edceac3c6a5caa3a6949b0d2e54ff",
+   "number": "OP16-065",
+   "name": "Sakazuki",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Sakazuki-OP16-065-V1"
+  },
+  {
+   "id": "op_643f2d19198346e6832a6879354546f03864c2ba9018f53c195914ae23e9d2846db7641efeb5fe83f19547544a16e0f27e",
+   "number": "OP16-065",
+   "name": "Sakazuki (Manga)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Sakazuki-OP16-065-V3"
+  },
+  {
+   "id": "op_a6667eae0178e252d69faf12b98964a26bfa670a8c4fa46485cb50ea5262a6910df1830eef8ecba3bb38789f08b8c731dc",
+   "number": "OP16-065",
+   "name": "Sakazuki (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Sakazuki-OP16-065-V2"
+  },
+  {
+   "id": "op_e25799342c87440f2ded1a08751995511d9b851f89a688f43928f9932c539a0f65d434103edee441400ec8c299e28f1917",
+   "number": "OP16-066",
+   "name": "Sengoku (066)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Sengoku-OP16-066"
+  },
+  {
+   "id": "op_d7b4b62ab0d6d40a6e791aee890984da46f7580b8b18b101281ddc40a01416b28beea56410985fed49a2512192ce6fe994",
+   "number": "OP16-067",
+   "name": "Tsuru",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Tsuru-OP16-067"
+  },
+  {
+   "id": "op_08dd56247a513c47ccbf3d678069691041e3804d81b40fc1e1d80331d78fa730d40e970ea28b571697e641b2daa6a168e3",
+   "number": "OP16-068",
+   "name": "Trafalgar Law (068)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Trafalgar-Law-OP16-068"
+  },
+  {
+   "id": "op_aa82499f7fbf8f8a5663dd823f2556f553e231fef9dcdbc6e2ec12c0d298eb3a98ec9c8d2470afa4afae562aaf24a59b16",
+   "number": "OP16-069",
+   "name": "Donquixote Doflamingo (069)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Donquixote-Doflamingo-OP16-069"
+  },
+  {
+   "id": "op_f0acdb824f86d5587ac221b36c8fe8a878c694000a8c481eec0a373b8f52bfdac05ac7149859a4eb194cb350bc49183c48",
+   "number": "OP16-070",
+   "name": "Donquixote Rosinante",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Donquixote-Rosinante-OP16-070"
+  },
+  {
+   "id": "op_1e49d71bdd36a4d565b5314b3d4798e12220f9d7250ef559842461799739bbf4499a22b287e72cba7389356381136c2491",
+   "number": "OP16-071",
+   "name": "Benevolent King of the Waves",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Benevolent-King-of-the-Waves-OP16-071"
+  },
+  {
+   "id": "op_2ef7aa34104a6cbdcfa899b3ea919b85021d909a9ab3300962835c635d1c69d04d404f616d92df5058deb3c616dc91cc1e",
+   "number": "OP16-072",
+   "name": "Hannyabal",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Hannyabal-OP16-072"
+  },
+  {
+   "id": "op_817c74d872a62f63236c03ab866461a6d8307f9c5862b3f1848c9e09376e368429a304af644a29ee6404303fc0b3316d21",
+   "number": "OP16-073",
+   "name": "Borsalino",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Borsalino-OP16-073-V1"
+  },
+  {
+   "id": "op_911d40d86ff4c54cd286d3d094f028228c3d5a0aeeb1d73f1b4c4d41f7a104faa7d227404c4bfeaf9b3826ff481233b15f",
+   "number": "OP16-073",
+   "name": "Borsalino (Manga)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Borsalino-OP16-073-V3"
+  },
+  {
+   "id": "op_ebfa05067d2ed96d6ab494cd33ae77457b803dc304f69ddcaa723fc777ec6b9f24fd15245ce95f30d255f7739c39b59929",
+   "number": "OP16-073",
+   "name": "Borsalino (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Borsalino-OP16-073-V2"
+  },
+  {
+   "id": "op_12e466963def87748d93c65c439e2dbf6daffb1c4ceee5a0bfb9122a225c1d7a4353379623cb69a51cdfaecfb2d5b0b2cb",
+   "number": "OP16-074",
+   "name": "Magellan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Magellan-OP16-074"
+  },
+  {
+   "id": "op_9d61d2b3ab18ed5c001e378a2a4ebe164ef73064b03e676f4838a22914bc44f2337eb24bf742aaaf908237989c5eaa4b2e",
+   "number": "OP16-075",
+   "name": "Monkey.D.Garp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MonkeyDGarp-OP16-075"
+  },
+  {
+   "id": "op_2d37418d95927ccc938b5e6ee693ebbf75f0c7cd0dae6f91e544c225a133dc3b9c15a618af7575373b991f9ed173fa4d78",
+   "number": "OP16-076",
+   "name": "The Three Admirals!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/The-Three-Admirals-OP16-076"
+  },
+  {
+   "id": "op_ae5b9e2b721f7dfad972f623f6efd1589f08f007a10854aca862ea85b9759d6e65fe8ab72e77658cb4e0f0175ef4e0bc78",
+   "number": "OP16-077",
+   "name": "\"Buddha\" Sengoku",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Buddha-Sengoku-OP16-077"
+  },
+  {
+   "id": "op_f6efb5a517121a532c92d9d12c9caf095200881a912329a2e0e02ed167c1f6eff454eea94cdb3e112e2181890a2b5f0c8f",
+   "number": "OP16-078",
+   "name": "Marineford",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Marineford-OP16-078"
+  },
+  {
+   "id": "op_0eb1c40dd817e70c22c2d154d74818f85a8e0374c16fcfed049c1f06903c0171d425bcff5f8bb975ced7a24b257558f131",
+   "number": "OP16-079",
+   "name": "Yamato (079)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Yamato-OP16-079-V1"
+  },
+  {
+   "id": "op_7c97685ce7a018572bcfcfc16b80f83bec099f8869e28d9f974f0ab0f934c0adf46513f159a3ca38e2800a00cf0a24431b",
+   "number": "OP16-079",
+   "name": "Yamato (079) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Yamato-OP16-079-V2"
+  },
+  {
+   "id": "op_35dbde830e0f33eb0d02f4ea83b5718c181f58fc255679ee176b596e4fb06e66bc0d106aa36e7564b9ba08a7c5fc203a26",
+   "number": "OP16-080",
+   "name": "Marshall.D.Teach (080)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MarshallDTeach-OP16-080-V1"
+  },
+  {
+   "id": "op_f6533b6699b474b068eb943a467f05a5986d4618fe9f80f9ce91d2b9207d360ebd57f10eb6e1fbb6331dcda2b5a7937786",
+   "number": "OP16-080",
+   "name": "Marshall.D.Teach (080) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MarshallDTeach-OP16-080-V2"
+  },
+  {
+   "id": "op_6e3dd7cf29bf6a006d305f7fddb8ccb8827501427ed51040f63218c63fb89911ba75b9ea49a8357af2cebf4affad5b2066",
+   "number": "OP16-081",
+   "name": "Otama",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Otama-OP16-081"
+  },
+  {
+   "id": "op_46e62e1c829099158f94fef510fc35c7ce9cfeb9c4b95f4a4cb3430d636724404a92da7e8bbfb84ba6c7fb12156a1e6a1c",
+   "number": "OP16-082",
+   "name": "Kin'emon",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Kinemon-OP16-082-V1"
+  },
+  {
+   "id": "op_e312271384413014c896e6602fc6214b4b24279661eef6fb77482fd72dc09c24b844141b473fa5a07edfed58723d1e9099",
+   "number": "OP16-082",
+   "name": "Kin'emon (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Kinemon-OP16-082-V2"
+  },
+  {
+   "id": "op_b2a9f72504be6dfc8881d5457ee0a9406b9dde64d89769d6988f66266b01b1dca57e249e067da322a55931347847e889c4",
+   "number": "OP16-083",
+   "name": "Kouzuki Oden",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Kouzuki-Oden-OP16-083"
+  },
+  {
+   "id": "op_9ff2a113468906f236e93d643b974a4d00f6f03c0d10b13ba84b54fde12b43188b30c5a19a0c7b6b0b55379fab8e2d17ea",
+   "number": "OP16-084",
+   "name": "Kouzuki Momonosuke (084)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Kouzuki-Momonosuke-OP16-084"
+  },
+  {
+   "id": "op_9efe7c1ced3b9908c3551a0a4a4c3083b0faf132d7561290851bff605c4981c3e04d9456bb8be550b0b7c0d712b9f697f3",
+   "number": "OP16-085",
+   "name": "Kouzuki Momonosuke (085)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Kouzuki-Momonosuke-OP16-085-V1"
+  },
+  {
+   "id": "op_f4ac6bc581ec3c63d54800fa1437c241a0e0942196ceb455755a96945af926926fc3fdad1f722a7d33c4ea09ba00e44c29",
+   "number": "OP16-085",
+   "name": "Kouzuki Momonosuke (085) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Kouzuki-Momonosuke-OP16-085-V2"
+  },
+  {
+   "id": "op_3467fb1665014f868b317366b9085adfa153066bbd0af8390c62086804f2bde27f10b4cbd15bf23a32da732dcde7d38bdf",
+   "number": "OP16-086",
+   "name": "Sanji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Sanji-OP16-086"
+  },
+  {
+   "id": "op_ac2c02f40db1f62448d0b34706ec63eeb383aa3ae03f3d3707be1c40943224b940c062cdb61d1f363fcac6e08c3349ac8d",
+   "number": "OP16-087",
+   "name": "Shinobu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Shinobu-OP16-087"
+  },
+  {
+   "id": "op_4df3293f6e96760d1c0d4ff1f430ced56bbbbcb5f643662c2fa3fdf8598009ae2ab0e4155894958dc9ddafd7a7c4f8ae57",
+   "number": "OP16-088",
+   "name": "Shimotsuki Ushimaru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Shimotsuki-Ushimaru-OP16-088"
+  },
+  {
+   "id": "op_d2fedb46994800b55cb077fa9648cd0377a1c18c5e4c7b64c57b593324c856199c9a5a270c49c6097e53ed1abda90be6d4",
+   "number": "OP16-089",
+   "name": "Dracule Mihawk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Dracule-Mihawk-OP16-089"
+  },
+  {
+   "id": "op_ae5ce781ae0e191ec0140796b7416cdf3d32813547766b87882e08693064841b47320d03dc0a7896ba61a33a5d48989693",
+   "number": "OP16-090",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Tony-TonyChopper-OP16-090"
+  },
+  {
+   "id": "op_d19a6fb702ba1304e96ad6cc2faa99b1c5eaac9328da534eaf9ff30f3a482bf1e7fb35838bbe58119534f4eee159d9e5d3",
+   "number": "OP16-091",
+   "name": "Nami",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Nami-OP16-091"
+  },
+  {
+   "id": "op_bee6674ac9c243ce46a680d904df18c65f418ff008d641168c87355267b7e17e58fda919e2942a4aa6c6528cb91539f09c",
+   "number": "OP16-092",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Nico-Robin-OP16-092"
+  },
+  {
+   "id": "op_a85429bf2342a7a5944b76570bb93a091c1fc4f2f285d93c5f420f4534d122fcad6025877825405ce797c00039989a32e7",
+   "number": "OP16-093",
+   "name": "Bartholomew Kuma (093)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Bartholomew-Kuma-OP16-093"
+  },
+  {
+   "id": "op_903b3f284564326e2f0b0e6ecc90687dce6342b0e32ae998daf9063bebbee15e501a51f94781aa2eef0e779181da8a051e",
+   "number": "OP16-094",
+   "name": "Portgas.D.Ace (094)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/PortgasDAce-OP16-094"
+  },
+  {
+   "id": "op_9a2e2b246d2ee2028cd858109353dd22372937a73033a1d426909cc91a483213d0d889cbba05b4952ef4e7d9cb34b410a0",
+   "number": "OP16-095",
+   "name": "Monkey.D.Luffy (095)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MonkeyDLuffy-OP16-095"
+  },
+  {
+   "id": "op_80f78dc6ef1150abcf07a6add835d7276d977bc9b7d9714c5024c35657d0f3e4eb839945c470df87bc18f6e87d7766aecc",
+   "number": "OP16-096",
+   "name": "Yamato (096)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Yamato-OP16-096"
+  },
+  {
+   "id": "op_146c5e226c30247ef5fc8641a9df816351e50706a8cf7fafb9670e12fdb8fe3b95ef82cd79a9ea6880c1c8fa2bc4db0aaf",
+   "number": "OP16-097",
+   "name": "Yamato (097)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Yamato-OP16-097"
+  },
+  {
+   "id": "op_c990983386e580fac7457131ed5d6b0845471869b246d784a1b3c0e819601ef285446b3f9cba8b3e627470e06760ee4fcb",
+   "number": "OP16-098",
+   "name": "Yamato (098)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Yamato-OP16-098-V1"
+  },
+  {
+   "id": "op_d93b91fb661590d6812aec72fbc2f21c9ba43b9e7ab8e1d944a2ec62f28a9fef57d351f70273f94a2505d84e674200eefa",
+   "number": "OP16-098",
+   "name": "Yamato (098) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Yamato-OP16-098-V2"
+  },
+  {
+   "id": "op_6b40ec3163642c9bac1eeea86b0f870e4750e302fb0be5e35247f671fe4002c8cb6f6b9e4850b66320eb410570147dd4ce",
+   "number": "OP16-099",
+   "name": "I've Come Here... To Cut Those Chains!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Ive-Come-Here-To-Cut-Those-Chains-OP16-099"
+  },
+  {
+   "id": "op_e5bd9100a3d3909d139a7a84508c1bc86ec3535585e943f95f68f0a550bb9a02b51d8d4e92bfd52ea1c6bc3e433fc6d65e",
+   "number": "OP16-100",
+   "name": "Hallowed Glacier Slash",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Hallowed-Glacier-Slash-OP16-100"
+  },
+  {
+   "id": "op_fa1a043278d2a480987df002f4abb42d07e7875ba04f34d8eb6584e72c854d09c7a1dd0bcd1d27aca6c0c7bd1847f3f394",
+   "number": "OP16-101",
+   "name": "Mahoroba",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Mahoroba-OP16-101"
+  },
+  {
+   "id": "op_16f8e2aba04f0b356690b29484bb740e4d67586a84688d809e5ce906e78635e6c250c35460eed78ca545bb5d62ac641527",
+   "number": "OP16-102",
+   "name": "Avalo Pizarro",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Avalo-Pizarro-OP16-102"
+  },
+  {
+   "id": "op_9da9760d6fd9a79a6dcf1d0fdfb8fc2973589a175fcd8395592610fe73fa5d6daf8bdc4758ebc96a62fd56bb1c8db6ca1c",
+   "number": "OP16-103",
+   "name": "Van Augur",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Van-Augur-OP16-103"
+  },
+  {
+   "id": "op_f3757f89b7682caf58d412cd8df2f170f0d52560ce5753dc3495d6e13ab00817c6c3a3d6fb8ec391a55f4529cb411da4ce",
+   "number": "OP16-104",
+   "name": "Catarina Devon",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Catarina-Devon-OP16-104"
+  },
+  {
+   "id": "op_d26d825219187301464c0f91823e8ae66ae757a821c1eefd439d0cefaf737d9784d7bfc759dd384eb127efeeaa0d51a7b0",
+   "number": "OP16-105",
+   "name": "Gecko Moria",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Gecko-Moria-OP16-105"
+  },
+  {
+   "id": "op_251e87a01c192ba5bd9b5c97b5170947c75204f9a8831506c8e6c1da03eb1e2c720b16177c35f77e23d64585b5133c44c4",
+   "number": "OP16-106",
+   "name": "Sanjuan.Wolf",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/SanjuanWolf-OP16-106"
+  },
+  {
+   "id": "op_40c5a79f4f7baf02224ebc8404201baf86e80a82c5fdf8935f3c8ef0688e3b08d91b136e219594c928f16537491150a9d8",
+   "number": "OP16-107",
+   "name": "Jesus Burgess",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Jesus-Burgess-OP16-107"
+  },
+  {
+   "id": "op_237732fbf75bb75839fe52908b8823f45b6d6aee121124ea4594f3c26d7763e29dd788c61556628c50296fed5507e689c0",
+   "number": "OP16-108",
+   "name": "Shiryu",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Shiryu-OP16-108-V1"
+  },
+  {
+   "id": "op_e00fcb7b6715858f0b749129b196777a25c836cbafb5bbdcf1388a50a5e25447cea8760f3c1793ec84f3d482aedfca70ad",
+   "number": "OP16-108",
+   "name": "Shiryu (Full Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Shiryu-OP16-108-V2"
+  },
+  {
+   "id": "op_28b4b83dccc63b9c4664d1987e403afcda0f3c3478f2d3cff387a16f40e19e020456c423c5534218f26a9fd0b687388b47",
+   "number": "OP16-109",
+   "name": "Doc Q",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Doc-Q-OP16-109"
+  },
+  {
+   "id": "op_cd297ac41bdcb61ef26cfce045901efeb1dab34cfd88c360201a430bb89a50cab14e58f8fbf8eb98f170f6def77fe00e43",
+   "number": "OP16-110",
+   "name": "Vasco Shot",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Vasco-Shot-OP16-110"
+  },
+  {
+   "id": "op_bd1e61172e63baef1bfcfe7f911b6fac66c88a6257d00d8060728f8ffdc27d90cc418d841ad195c964be82eaf114575f5a",
+   "number": "OP16-111",
+   "name": "Boa Sandersonia",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Boa-Sandersonia-OP16-111"
+  },
+  {
+   "id": "op_c5b618ba0101906e3acd1e2739d505121b2bfcb0c4b7cdd3cd924ff4c7c6833e1c2e6bcf04d110856ef42cb27adf3d05d5",
+   "number": "OP16-112",
+   "name": "Boa Hancock (112)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Boa-Hancock-OP16-112"
+  },
+  {
+   "id": "op_5289363d4a80ec69f953057c699717bb9dc7a0568530e09a8a86dc82567353450b58b1f55fc434c613d364c6d6df2e2bb6",
+   "number": "OP16-113",
+   "name": "Boa Marigold",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Boa-Marigold-OP16-113"
+  },
+  {
+   "id": "op_96c0233a904341ab5b45bc20cc9a31f3a5d1cd37d4c2c6f6996e94993b5828a8682b434acb61aad62ee25c939bbd3327a3",
+   "number": "OP16-114",
+   "name": "Laffitte",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Laffitte-OP16-114"
+  },
+  {
+   "id": "op_45778eb892b9e99c424dcb2ce167c0c8c55c9108ce9fab733fb0f0bffb40ceb91a3ce61ddfc5b433a476116c9a22f8197c",
+   "number": "OP16-115",
+   "name": "Black Vortex",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Black-Vortex-OP16-115"
+  },
+  {
+   "id": "op_b3fee170af7bd069bc55b53d42a1963b846a44192208cbaa546904cdf370dbb110722c074af310215b0f9a5c79f431e85d",
+   "number": "OP16-116",
+   "name": "Zehahahahaha! (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Zehahahahaha-OP16-116-V2"
+  },
+  {
+   "id": "op_eda6d12935fa235818b4698263e3549c834107f1cc49097f4e9f34a6e6b4ec417a24f2a9fdb62c4eb5348163d286e45fa9",
+   "number": "OP16-116",
+   "name": "Zehahahahaha!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Zehahahahaha-OP16-116-V1"
+  },
+  {
+   "id": "op_b0c74b224b9186a9dda80255d8836ffba5ffe7b37a0f39c4f028dea4f6879ced3bedd8f03e49754660d8bf03ad1d450316",
+   "number": "OP16-117",
+   "name": "Black Hole",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/Black-Hole-OP16-117"
+  },
+  {
+   "id": "op_7d279f6120668de4527f52336497eb7f7470e6ac8f6286d92062a2096b9c1e916c4157154e3d01f63335952ecd14106156",
+   "number": "OP16-118",
+   "name": "Portgas.D.Ace (118) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/PortgasDAce-OP16-118-V2"
+  },
+  {
+   "id": "op_9d04f9be94c987e54348cfb43919cb82d07f4afae1e3c23d0b678e7058e1a90bfdf5b923b8881e8bab09d33ccfe55b3fcf",
+   "number": "OP16-118",
+   "name": "Portgas.D.Ace (118)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/PortgasDAce-OP16-118-V1"
+  },
+  {
+   "id": "op_1d987786c727179c305d8d8616da6fc71b18394a2c0e5db56646d628045ff4dc4dbd70d436e095bb2e6fb7c5226560f4dc",
+   "number": "OP16-119",
+   "name": "Marshall.D.Teach (119)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MarshallDTeach-OP16-119-V1"
+  },
+  {
+   "id": "op_f074c5ac6be9657d26858153db9b715de50aa2c5aafda67b865da3f8cc3234af57466d57d2cc9a844e21715c770cf42aa0",
+   "number": "OP16-119",
+   "name": "Marshall.D.Teach (119) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/MarshallDTeach-OP16-119-V2"
+  },
+  {
+   "id": "op_b74ba9362a6897d6f10f3b49fbaec874e923a7a40bfa1d9a95c24aac023e2473ebcf7eb1d38579c1c474a0cb9ab18a4e71",
+   "number": "ST15-005",
+   "name": "Portgas.D.Ace (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/OP16/PortgasDAce-ST15-005"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "set": {
+  "id": "ST-19",
+  "name": "Starter Deck 19: BLACK Smoker",
+  "releaseDate": "2024-10-25"
+ },
+ "cards": [
+  {
+   "id": "op_702d2182ec903147021e76a66b4f16b59a61f367fcb5e45f0bbef367c701b0b62e14423bb0aa4eccd29a87b70dae8a1f76",
+   "number": "OP02-093",
+   "name": "Smoker (OP02-093)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Smoker/Smoker-OP02-093"
+  },
+  {
+   "id": "op_8979d2b90141b6419ec8243d04c2679630d1e0fa4c27779498ca1d7e21ef900ca4d973739a8d6aacb612565504ac2381c7",
+   "number": "OP02-098",
+   "name": "Koby",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Smoker/Koby-OP02-098"
+  },
+  {
+   "id": "op_4f447c557045737a7eaaf1ba68487a8979bde447fd9be83534dbca7d983a3821925650ad903cde90a006b02c3bf710033d",
+   "number": "OP02-106",
+   "name": "Tsuru",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_b59bb422330eb60db7c4dca3a221e78939d64b673cd373cfb780a6456f99025b0f4770fc2da52db0f428e1434896f91019",
+   "number": "OP02-108",
+   "name": "Donquixote Rosinante",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_6aa89beeb121f1ccb54d139ff6cf9608397bda47b2c71800dc7751d2b2b0bc583e2d0aed5ed21d3cb255755c98a6344148",
+   "number": "OP02-109",
+   "name": "Jaguar.D.Saul",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_c14314b871ad5ffef5b06acd73e0a36011b01e21cbef277dec200c24515fbae9c01d44cf19178a692672ac7cef0eefbd59",
+   "number": "OP02-113",
+   "name": "Helmeppo",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_f4291a26d1c78a527364e43c631b479386436ba9ed8eaf1c6baf88379b89ab0104cb8602de5b8a81606c7c3b19391ba39b",
+   "number": "OP02-116",
+   "name": "Yamakaji",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_1f0e4fe0178c0153f0a95c5bfbd3cbb5a4a497d5f0fbb78f20ef697e21135a55945f4e192c3ae2b2b3998fcd45da615662",
+   "number": "OP03-079",
+   "name": "Vergo",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_38f44173ffbbdee2a6f1b2d529f29450399e9aca7480cd11bbf19e6d03482fab97755a222505b28d4acfc7d8761f708422",
+   "number": "OP03-089",
+   "name": "Brannew",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Smoker/Brannew-OP03-089"
+  },
+  {
+   "id": "op_387e559fa1921c0410798d509f65c63b252f8456fe4cb7f8ead77433fe83924c740973f68d41f597217dce65a16e24bc21",
+   "number": "ST19-001",
+   "name": "Smoker (ST19-001)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Smoker/Smoker-ST19-001"
+  },
+  {
+   "id": "op_5539a1c9a4207d7d861e92bcf44859ab017355bf7d8f6b9fc2bb67533e9b0358d08dffb0a8e7e42eca2a150390cc9c0cce",
+   "number": "ST19-002",
+   "name": "Sengoku",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Smoker/Sengoku-ST19-002"
+  },
+  {
+   "id": "op_b3038bf62f91bd27a7a325228ae08c526b06d049a41857ebc50d0b91c4cb343034219bc7dd4d06ca2b4f5ff094df3cff94",
+   "number": "ST19-003",
+   "name": "Tashigi",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Smoker/Tashigi-ST19-003"
+  },
+  {
+   "id": "op_70d61834ef7071edc85e7e68b02f71de0f5679d306b2d4bee283cd550fcc010fe8a52ebd72fa5532ba4288fb8ed7542aa8",
+   "number": "ST19-004",
+   "name": "Hina",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Smoker/Hina-ST19-004"
+  },
+  {
+   "id": "op_f950dfd143765bc028e031ea2cf2637f2490d9d2d1c95d851afd608066a666be1d5aab012d1fb13a5fb36471df2b9ef484",
+   "number": "ST19-005",
+   "name": "Monkey.D.Garp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Smoker/MonkeyDGarp-ST19-005"
+  }
+ ]
+}

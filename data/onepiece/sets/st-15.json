@@ -1,0 +1,109 @@
+{
+ "set": {
+  "id": "ST-15",
+  "name": "Starter Deck 15: RED Edward.Newgate",
+  "releaseDate": "2024-10-25"
+ },
+ "cards": [
+  {
+   "id": "op_b21800ba7ff859b0708466d6cd9e302a7f6ab4c09341ad0d42e5293754105319e474b22542479317a7c152bece75d9d4b7",
+   "number": "OP02-001",
+   "name": "Edward.Newgate (OP02-001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EdwardNewgate/EdwardNewgate-OP02-001"
+  },
+  {
+   "id": "op_392d24ad2c918471360877084a5278a487455804de580ae445c882403adbbbd86cab47c169006f9fae3c05734150074797",
+   "number": "OP02-008",
+   "name": "Jozu",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EdwardNewgate/Jozu-OP02-008"
+  },
+  {
+   "id": "op_52b960b5b40419c89becfb9aa77d09e1d17fcc03cb2f25561d9e6905a5205fa9f4d5ba7bd65fefce88a86a8c7930cbf8eb",
+   "number": "OP02-018",
+   "name": "Marco",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EdwardNewgate/Marco-OP02-018"
+  },
+  {
+   "id": "op_098cc2819ac3e3000a5c016e98d4961f9261119e6c73523eeefb4f20be721a866f7aa4fe80e3e0d9626b23d36901e31cf4",
+   "number": "OP02-019",
+   "name": "Rakuyo",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_192d3622d49ecbb200720757a6873ea5577806a71dbe915a6cb735a3337c818a26b150e16a8ed9d86dc301b89cdd0dca42",
+   "number": "OP03-003",
+   "name": "Izo",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EdwardNewgate/Izo-OP03-003"
+  },
+  {
+   "id": "op_079f0b447dba8e8bdb08504093d26b49ab3a90c7bcf65ec5a08c198ad4559d8456e169d1ee4ee9872e09b9db0caae22bdf",
+   "number": "OP03-006",
+   "name": "Speed Jil",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_b751a3480f335631d7ad5056e820b25bb6aed00b75cd67dae1d7922d43b4b088becfcf62ee44e63fbb1e1982ae09dce31a",
+   "number": "OP03-007",
+   "name": "Namule",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_e4c5c91d85ccf7ce280a8fbe39c82151134e0dd9183f8c6b90d950d7b306611d006c6e1d41d9e44cb3640991b2b510ab4a",
+   "number": "OP03-010",
+   "name": "Fossa",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_d13118ffe61ea287a290a73e7372e8b75d2fa131a58c97acb0db831db1c4bb60276633cd913658250695de2043d840f1f9",
+   "number": "ST15-001",
+   "name": "Atmos",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EdwardNewgate/Atmos-ST15-001"
+  },
+  {
+   "id": "op_e0aea69c5e3dced097954a858d6e9aff9a55cc6d1f284d2245805a8695fa83c697bf892a6bf1a0faa01de4b0e351897db0",
+   "number": "ST15-002",
+   "name": "Edward.Newgate (ST15-002)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EdwardNewgate/EdwardNewgate-ST15-002"
+  },
+  {
+   "id": "op_b5e25e4e16dccf224ad27355f91dd06e0e66f6547c5bb847b422bb1404962f20b3d33f1a47b980be06546886ed3c57d4dd",
+   "number": "ST15-003",
+   "name": "Kingdew",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EdwardNewgate/Kingdew-ST15-003"
+  },
+  {
+   "id": "op_82928f01866cf01700d54838bc8d43e4d3bd0f93c173766729c354c6e51252ec43fa7836e65c0f5fab34b77e2414af271f",
+   "number": "ST15-004",
+   "name": "Thatch",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EdwardNewgate/Thatch-ST15-004"
+  },
+  {
+   "id": "op_17144e6a95e814e013568855029293a42c35e88e209eec51fe34b3c11009c653ebad65b1ced450bf0f20b6a28ed50bff61",
+   "number": "ST15-005",
+   "name": "Portgas.D.Ace",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-EdwardNewgate/PortgasDAce-ST15-005"
+  }
+ ]
+}

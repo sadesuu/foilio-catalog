@@ -1,0 +1,81 @@
+{
+ "set": {
+  "id": "ST-33",
+  "name": "Starter Deck 33: BLUE Kuzan",
+  "releaseDate": "2026-07-31"
+ },
+ "cards": [
+  {
+   "id": "op_9475fc9b2237e399839948d981ecaeb19c59fb3e7f78c442dd4dfa36572502a84f17fe23bcf01d2002a50b359477702308",
+   "number": "EB04-028",
+   "name": "Ice Time",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Ice-Time-EB04-028"
+  },
+  {
+   "id": "op_ec384e7538936ab015564f0a4ad1b0f0de061da5b018a923e9f1c920731ef052c79b69ac291b6f3382ff51906a8b4738b3",
+   "number": "OP12-040",
+   "name": "Kuzan (OP12-040)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Kuzan-OP12-040"
+  },
+  {
+   "id": "op_f103c3eb3904f998ec5fe99f198793371af5c2234e30e3adee4f16fe1afd81997a82366f23036799f3f38c596f15ed7598",
+   "number": "OP12-043",
+   "name": "Kuzan (OP12-043)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Kuzan-OP12-043"
+  },
+  {
+   "id": "op_4946113bb56bddaf400600499a2daca05331571d7b61426fbd34739c7a1b30afc6d9d376e15f44625d216b2c10fd1be6e8",
+   "number": "OP12-047",
+   "name": "Sengoku",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Sengoku-OP12-047"
+  },
+  {
+   "id": "op_f80132a2aa0b385534c7bbb3aedeeb752d7b57c51866e3aea60a13588846aeaed4bd86a6fd9279f3a795b87842caa3a777",
+   "number": "ST33-001",
+   "name": "Koby",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Koby-ST33-001"
+  },
+  {
+   "id": "op_b642be79f53094b4c10b6e45aa641fdb10c65351e66563407a37b41aeb387c904834899822f1f708a7de41000a730e5025",
+   "number": "ST33-002",
+   "name": "Sakazuki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Sakazuki-ST33-002"
+  },
+  {
+   "id": "op_27accf6d46ed44c5eff233ba1c399171ee540ebc21a9437630df448342146f2789b1f8b68150fb86fb26cff1bb74cdba7a",
+   "number": "ST33-003",
+   "name": "Smoker",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Smoker-ST33-003"
+  },
+  {
+   "id": "op_1587a311aeb4a7a73cb9706878494112371c2fac86adafc3b880ecf8769a7216dfab274a99284f515cf48844418e639ddb",
+   "number": "ST33-004",
+   "name": "Borsalino",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Borsalino-ST33-004"
+  },
+  {
+   "id": "op_f8a368024a28be8320d2a34ba27455935e3560c8183f2e17cbd8a3d239266f5cb471b7c4f67c432b534f38074b6f2a303c",
+   "number": "ST33-005",
+   "name": "Monkey.D.Garp",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/MonkeyDGarp-ST33-005"
+  }
+ ]
+}

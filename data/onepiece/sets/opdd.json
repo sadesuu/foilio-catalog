@@ -1,0 +1,195 @@
+{
+ "set": {
+  "id": "OPDD",
+  "name": "One Piece Demo Deck Cards",
+  "releaseDate": "2024-12-05"
+ },
+ "cards": [
+  {
+   "id": "op_36987f43607e3efdd43ff13397e9ce73b89fb229c827846ec929c742b4de50352cd924dc60afbc44fcd599a7bd9caf8ab0",
+   "number": "OP01-001",
+   "name": "Roronoa Zoro",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/Roronoa-Zoro-OP01-001"
+  },
+  {
+   "id": "op_cae82e0a47a1103abf09e9806966edd9ac4536edcea2e8a99e8875577a481092c61cb82a1b6052f83b53b6b1bda44dd722",
+   "number": "OP01-003",
+   "name": "Monkey.D.Luffy (003)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/MonkeyDLuffy-OP01-003-V3"
+  },
+  {
+   "id": "op_b98c11c9dca548e43deb5d0c5b1ead9ad473f73e5ead54fe55362d4065cbfafa0b2b860ec0cdb7ea3883fa93521ae0ab03",
+   "number": "OP01-004",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Reprints/Usopp-OP01-004"
+  },
+  {
+   "id": "op_6fd273a6dafb1dcbc5526cc51125482a8d39a99a6421cdfadbbfcc23415c8610f72380a52d8b43d1a58b19557b71c9e175",
+   "number": "OP01-005",
+   "name": "Uta",
+   "subType": "Normal",
+   "rarity": "R"
+  },
+  {
+   "id": "op_79cc4667f4bd6aa80f965ed069449e7e34fe3c4368aa06191812a55ce5735e8475134425c60e9b90b039c048fabc225a64",
+   "number": "OP01-008",
+   "name": "Cavendish",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/Cavendish-OP01-008"
+  },
+  {
+   "id": "op_167e15e1df73dd6bb88bf458f0aae5b121a6a4a77efe9389b1b7d95f9d4d5d3cc5a48b1c64f55ab5e1c512ba64ad9be9b7",
+   "number": "OP01-011",
+   "name": "Gordon",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_e58e2cffa1cc7779aa70e1f421616bac794a937b65ce02e7ccf48f6b2794a2da6af5fa22e3480c995003d64920cc61b41a",
+   "number": "OP01-012",
+   "name": "Sai",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/Sai-OP01-012"
+  },
+  {
+   "id": "op_07b04e0d63bb22e6f192ca4970f22009ec592a0312d43f8ec5231a8bc3872cc02f25046f25dc9416add62072323012a640",
+   "number": "OP01-013",
+   "name": "Sanji",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/Sanji-OP01-013"
+  },
+  {
+   "id": "op_b1fcaba886edce06802bb543319152d3dd150b9c2b9d4875afb7f4ba9a062e4a3c9f1ea52c213333782e61a058c7b8f642",
+   "number": "OP01-015",
+   "name": "Tony Tony.Chopper (015)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/Tony-TonyChopper-OP01-015"
+  },
+  {
+   "id": "op_06db2b97efed3215939833e83788b1cb8e2c8b043c5e6efaca842b9a6a52e9f8f9fd9c590df966e5be4e87badb30d3e00e",
+   "number": "OP01-016",
+   "name": "Nami",
+   "subType": "Normal",
+   "rarity": "R"
+  },
+  {
+   "id": "op_de44ae381ac629a289d922dbfdf5d3f565475cfa7fa83075f9b8d55168a58c1878a4a6225e4427c6bf70048fc8c3326333",
+   "number": "OP01-019",
+   "name": "Bartolomeo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/Bartolomeo-OP01-019"
+  },
+  {
+   "id": "op_83f585cc8e03f449be7cb9fd3875d5690abb6fbf3c8654cfa41c276e44c0674f0c21c7adca55a54ecc229e8923aad9e6dd",
+   "number": "OP01-021",
+   "name": "Franky (021)",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_9dc95125a220a87d11cac5e90f78b6fcbc8a14273942469852b2cf9c682b8a6862fa731f3eb741a199036374825e659cb1",
+   "number": "OP01-029",
+   "name": "Radical Beam!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/Radical-Beam-OP01-029"
+  },
+  {
+   "id": "op_709d4dd0e00b8808181b32e0fb8f0718f91380065fa8261594f14ae97e0acd71936058bafd47a082cf8dc9ec8579e5ea2f",
+   "number": "OP02-015",
+   "name": "Makino",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_a41a502e74275375a59c643a41388e866a460db7580220685344fe40e00c516f0832ac770a65d2ba1c793683dfa1",
+   "number": "P-001",
+   "name": "Monkey.D.Luffy (001)",
+   "subType": "Normal",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_d84a1c50476ca01db4ed394b0815df3ea0d4fb1da52d47f916f2fd6848912ecbb6d47338948539689ca1b5f5dfe2",
+   "number": "P-022",
+   "name": "Monkey.D.Luffy - P-022",
+   "subType": "Normal",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_7b456b35c8a58b0c34c704957ba458f18ba839232ba03bccf31c34d6baa23bdf382674ad19b32981f15de2ea079f",
+   "number": "P-080",
+   "name": "Monkey.D.Luffy - P-080",
+   "subType": "Normal",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_e02c327d24b2c4647103bf8e75bef524fe72d672c9db0616a32b18c8ad1ee515711b90faba816ba713cfa96c7511a8f430",
+   "number": "ST01-005",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_02c0b427051ee8e3ff231c7d75e39ea9c4088a52420f2956c3bbd491400850c805e97ce89ff63b540adc7ee7848088fea4",
+   "number": "ST01-006",
+   "name": "Tony Tony.Chopper (006)",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_fa3750ed9d437058cae9daca2f0bb046482ce5e0b7b3ba78f8fc9b527d05bb47526a062964b5e312f25283dd285bb275c4",
+   "number": "ST01-008",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/Nico-Robin-ST01-008"
+  },
+  {
+   "id": "op_3174c0b7ab7a31817a810f119a49e5555c7c1c1a0167ec1dd0c95260fac6e21f4b5f083b56ec2268d118c57028ee6899f5",
+   "number": "ST01-010",
+   "name": "Franky (010)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/Franky-ST01-010"
+  },
+  {
+   "id": "op_736f53d666ce4befbd79d1454fc3191049f00e5a38cc5998e0360ed120f6aabf947d0e25063251ea7565a4234446ca80ae",
+   "number": "ST01-011",
+   "name": "Brook",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_1c1de9f52292dc332c82818382b8832ce1a47f67f29af694235cb38ef10a5efacb4198ee78ae2bf1efdf04f19064c8d346",
+   "number": "ST01-014",
+   "name": "Guard Point",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_28249fa36578a1b44a7fa47c029491f33642ca2d56caf3687a59619eeb3c8ba1283e0be246f5bd2abcf2a895a5f2eb2b0a",
+   "number": "ST01-015",
+   "name": "Gum-Gum Jet Pistol",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_832eae519b67f8f5c69939b94698084307085ac876c6ffaaa1d61b68d2fd1b0678e44a9320e8952d4ee6f5a06634586594",
+   "number": "ST01-017",
+   "name": "Thousand Sunny",
+   "subType": "Normal",
+   "rarity": "C"
+  }
+ ]
+}

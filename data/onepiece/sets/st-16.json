@@ -1,0 +1,129 @@
+{
+ "set": {
+  "id": "ST-16",
+  "name": "Starter Deck 16: GREEN Uta",
+  "releaseDate": "2024-10-25"
+ },
+ "cards": [
+  {
+   "id": "op_301d7b8345047b8873cab2a00d0b97987638fe0581b1fefcf54293569281c4972626e2619c947abf6c52b2e97113",
+   "number": "P-029",
+   "name": "Bartolomeo",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Bartolomeo-P-029"
+  },
+  {
+   "id": "op_b0361b5fa0e0b51d9198a1b0816c05b70662d6b2a04515787a8038b833ae1e45bffc3eb67c12b4643584361e7b99",
+   "number": "P-057",
+   "name": "Fleeting Lullaby",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Fleeting-Lullaby-P-057"
+  },
+  {
+   "id": "op_0b92baf60c958fd7b0b7b8a0223c0b923999dcab9b28882f7eba7a2f8b1eb029d8f8fed0bf71ea1260c420cab83d",
+   "number": "P-058",
+   "name": "Where the Wind Blows",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Where-the-Wind-Blows-P-058"
+  },
+  {
+   "id": "op_e6fc5d753b88ba80821bef24d16b109d0ee31bd97e8059a1e85d414a97365c2f5cb07412cf6255df447f24fe0c28",
+   "number": "P-059",
+   "name": "The World's Continuation",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/The-Worlds-Continuation-P-059"
+  },
+  {
+   "id": "op_dd60a6941f3c317df12dc4b735b7ce11be1e55f0f4e00223f996bf857c65d65b93ee538dfa9fa7288b414e45b66b",
+   "number": "P-060",
+   "name": "Tot Musica",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Tot-Musica-P-060"
+  },
+  {
+   "id": "op_e2ec9eb95921447cae88cb9e20387fa84315dbd84667246e9c5fe4abdf3baf50ab25ae78c0d955a59f3e1ddd5de8",
+   "number": "P-061",
+   "name": "Monkey.D.Luffy (P-061)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/MonkeyDLuffy-P-061"
+  },
+  {
+   "id": "op_1486a19a0fc230262db3f83a1111600e9d7392d8220a8a023f27f38f9d2342c03e306787a63367e072788b0841c3fc5bac",
+   "number": "ST11-001",
+   "name": "Uta (ST11-001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Uta-ST11-001"
+  },
+  {
+   "id": "op_44af05de1f26ef8e771504c17f727f378592395c1484a0cf611ce5a3868f1154ce0be7549d9eafbae136d6e3e2051b2039",
+   "number": "ST11-003",
+   "name": "Backlight",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Backlight-ST11-003"
+  },
+  {
+   "id": "op_1fd0caff2bcb84fa35084e16e03f4361fc80b9e1c8c24f8a4bba8013886d5ffa0580979d844a9784367a41750140bda380",
+   "number": "ST11-004",
+   "name": "New Genesis",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/New-Genesis-ST11-004"
+  },
+  {
+   "id": "op_297818ec082e953186c872f1a0d89da343b1f382dcce87b521b974b4dc5c01dadcc1a00da5b4b512e3c5c69b559384932e",
+   "number": "ST11-005",
+   "name": "I'm invincible",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Im-invincible-ST11-005"
+  },
+  {
+   "id": "op_decce9b85cf133bc6bdfb43a467309474aa18763948993541f98298effab72d54a970024d64b9db88756472de940cceeb8",
+   "number": "ST16-001",
+   "name": "Uta (ST16-001)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Uta-ST16-001"
+  },
+  {
+   "id": "op_64036d1f07f498445cd20ed5ec3fc9add240debf25c42352743d63564d6afe9dcfd819f893a1237b9ef05089ce2c7aaa76",
+   "number": "ST16-002",
+   "name": "Gordon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Gordon-ST16-002"
+  },
+  {
+   "id": "op_f3d7fb52d71c2054030ea53bae9508c4cb3286a72cb551380463842d4c7e315e017ace6678e5d7da5198fe72199b2154b7",
+   "number": "ST16-003",
+   "name": "Charlotte Katakuri",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Charlotte-Katakuri-ST16-003"
+  },
+  {
+   "id": "op_8d1a8d5b6763f33eda6f22f1b49ef1c7197e3feac797f20e97cabb02f89d7dbfe73fda16064ce536eadb4a9e1d60b04968",
+   "number": "ST16-004",
+   "name": "Shanks",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/Shanks-ST16-004"
+  },
+  {
+   "id": "op_e7af1d2cf95d2befa90f7695a5ed15e1d1fb93e24b1b02c7712713500e8fe0085b2b97e9fe199d742b754f87066de4de8f",
+   "number": "ST16-005",
+   "name": "Monkey.D.Luffy (ST16-005)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Uta/MonkeyDLuffy-ST16-005"
+  }
+ ]
+}

@@ -1,0 +1,609 @@
+{
+ "set": {
+  "id": "OP07 PRE",
+  "name": "500 Years in the Future Pre-Release Cards",
+  "releaseDate": "2024-06-21"
+ },
+ "cards": [
+  {
+   "id": "op_36f89c18d40b51d77db51473f3dd3177a0f776f6726ae9e8107a0e596c8f5a3ef3dc22bbd8e33147a8384eef2aa8245101",
+   "number": "OP07-006",
+   "name": "Sterry",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Sterry-OP07-006"
+  },
+  {
+   "id": "op_88a1836e98ce045e9bca5a371870ce60a6049515380f8383ba3a5cf7e47b919c9cd44feab2b5a84f5a39cd7c35fb5ad02f",
+   "number": "OP07-007",
+   "name": "Dice",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Dice-OP07-007"
+  },
+  {
+   "id": "op_219fed03d1804d15d2472c94b27379eb657accaa7a6911dd49511db4c7ddafe172a6cfc9b5e0c83cf7be238b531ca5bcf6",
+   "number": "OP07-008",
+   "name": "Mr. Tanaka",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Mr-Tanaka-OP07-008"
+  },
+  {
+   "id": "op_6dd3fb3c49d8c7a31b8184975a937735bb233b42f4c3895e0942b9eef88c2f3231d9a0b5f8cb665ab6cb5b020cc1261773",
+   "number": "OP07-009",
+   "name": "Dogura & Magura",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Dogura-Magura-OP07-009"
+  },
+  {
+   "id": "op_3b5b20ec4dd7eb64376d8cf6b1c4ca974a994d3a4f6503ed277cf59e1cd61ae332cb49a4049415569d0693c1194d0ed07d",
+   "number": "OP07-011",
+   "name": "Bluejam",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Bluejam-OP07-011"
+  },
+  {
+   "id": "op_ab452d658247eec8ac5f7b13bb9b620c4ee153152a3f4e157184c28a3997cea40876086530f68d844245019af1df06f119",
+   "number": "OP07-012",
+   "name": "Porchemy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Porchemy-OP07-012"
+  },
+  {
+   "id": "op_a8b61c98c8d92f33a950693539fc195670b1fe3576eeb78e2f5d750906491f8e4a2158e3bd0d9ba731b519050522d916f4",
+   "number": "OP07-013",
+   "name": "Masked Deuce",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Masked-Deuce-OP07-013"
+  },
+  {
+   "id": "op_a56f1016aa7bdd33b3fa152fbdb92886e8f2880e83660f5d8a06c6b3e1f737391d88c6cf42c83eec33762f7b8fabef9c90",
+   "number": "OP07-014",
+   "name": "Moda",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Moda-OP07-014"
+  },
+  {
+   "id": "op_d7b6c7d73caba4ffea4590b750d2ece7becfcaad2f35af3307684fdacc4a0fb66f12963299f8e12b579919eba9ceacc3ea",
+   "number": "OP07-017",
+   "name": "Dragon Breath",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Dragon-Breath-OP07-017"
+  },
+  {
+   "id": "op_5707376eb51d02183ec3d93d1f9b3927df7865ebf6223937002d512f34a0b420c65f4a5031d0c95568b7644b4f74175c4f",
+   "number": "OP07-018",
+   "name": "Keep Out",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/KEEP-OUT-OP07-018"
+  },
+  {
+   "id": "op_04469429959b0d5a970000aeb275fb92a89aa83efd126a3162b7aa25c0ada9a384bd1b207b239212cd3f62fcddbad58180",
+   "number": "OP07-020",
+   "name": "Aladine",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Aladine-OP07-020"
+  },
+  {
+   "id": "op_898b5c781eb3eb7b087e8488d7e85629ec4b69a9b00bbc9948689f2c6bdc1a623fa78c015c38256c5788f8a1f973c7a3d2",
+   "number": "OP07-023",
+   "name": "Caribou",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Caribou-OP07-023"
+  },
+  {
+   "id": "op_d2d64cb04a207d122abb7d24f0c7a6cee93f1cef4a0bd1019df9e48bf012f744ea09ef04e28802707c4c33ca44340e9d93",
+   "number": "OP07-024",
+   "name": "Koala",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Koala-OP07-024"
+  },
+  {
+   "id": "op_d99a753e97da65ddea5b93ed82889bc1cca649e77fe91940b2cb1aa526ae78006ff69387f73179b9e012de43d75849b8b0",
+   "number": "OP07-025",
+   "name": "Coribou",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Coribou-OP07-025"
+  },
+  {
+   "id": "op_c49857e7d69c1e4b29e3acea6389049ff4c90804c3cb73d78554998c5e4cda92a76ae72d44555df41fd84a4f0a4de39f42",
+   "number": "OP07-027",
+   "name": "Jinbe (027)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Jinbe-OP07-027"
+  },
+  {
+   "id": "op_c094fd1aed8aa12652c0bcac866214b332b005ead6528fad816e7582618ae5b8671c77c5c3c356b815f8e8b952e1e61905",
+   "number": "OP07-028",
+   "name": "Scratchmen Apoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Scratchmen-Apoo-OP07-028"
+  },
+  {
+   "id": "op_ea0cc5bdebeea50fdf803bfae7b7a47507b8fc54f386e9d25434ede20079c40d916b3249fc20afcdde672c6a853e069ae8",
+   "number": "OP07-030",
+   "name": "Pappag",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Pappag-OP07-030"
+  },
+  {
+   "id": "op_4d992252847fe559de386fde77c9afeaba142fd49fb39c8b21d98205f763a6c639de2602657faa23ea4b04208b644d6bb8",
+   "number": "OP07-031",
+   "name": "Bartolomeo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Bartolomeo-OP07-031"
+  },
+  {
+   "id": "op_384c8874cb01630fb4cedc11ce32ac6f4c117dd6347c88cf9664b82f9a0430b1d1218b009a6ff1a71c69464c5254de460e",
+   "number": "OP07-033",
+   "name": "Monkey.D.Luffy (033)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/MonkeyDLuffy-OP07-033"
+  },
+  {
+   "id": "op_f0de624018e7f0df48034c1b3b59de09e70c9d4c0924d02d3f3c758b638f39b24c77c0a160d8fc1afa4a8192c072644de2",
+   "number": "OP07-034",
+   "name": "Roronoa Zoro (034)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Roronoa-Zoro-OP07-034"
+  },
+  {
+   "id": "op_add8ea951bfe11df03c0131f90cdb3f6c6164171e08e5dcfeb56f68cba3a4a4b8dc346befd91b7a423a2e0edf388ca9efc",
+   "number": "OP07-035",
+   "name": "Karmic Punishment",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Karmic-Punishment-OP07-035"
+  },
+  {
+   "id": "op_7f9f36f0ec8aaa756bcc0283503dcc09ae1a618d50bff662150587933034ff2651b06c11d39a68f88d989d1575205fe0ec",
+   "number": "OP07-037",
+   "name": "More Pizza!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/More-Pizza-OP07-037"
+  },
+  {
+   "id": "op_4663de5c3de037dda6d161d15aa2b4c7d2bda3713a363a200f7dca39f55e2b625670ad155359ed884d0a9ba5b32a8a3812",
+   "number": "OP07-039",
+   "name": "Edward Weevil",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Edward-Weevil-OP07-039"
+  },
+  {
+   "id": "op_0782f99487cfb160bd12a5313d3203021ee63008f708434f35b80374f495fb529bb6b3565223e0fa451ace667b4f60db85",
+   "number": "OP07-040",
+   "name": "Crocodile",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Crocodile-OP07-040"
+  },
+  {
+   "id": "op_f88f7f4efdd945af361452a24cd8f423901e030bd11d9b22e5c33c24a581b7dee8b5db7a10a8246fc6988669d34224d71c",
+   "number": "OP07-041",
+   "name": "Gloriosa (Grandma Nyon)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Gloriosa-Grandma-Nyon-OP07-041"
+  },
+  {
+   "id": "op_06cb7ebca3a6c4f9cf07039b284744678169fee8a03a4dcf9b831ee194e42d916aceaf33e2ae4d5710b987e31b7dfdde2d",
+   "number": "OP07-042",
+   "name": "Gecko Moria (042)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Gecko-Moria-OP07-042"
+  },
+  {
+   "id": "op_a87138e291d2eb0b3508d50308f39f436b8d23a82229f2d735f2e62b4922ceaa9b1cfd4e5e3521cc8b0e58cff0972163f1",
+   "number": "OP07-043",
+   "name": "Salome",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Salome-OP07-043"
+  },
+  {
+   "id": "op_bae21ee83d6b8cf6483fd3b6ca4af2868dbb2b1c06a720a967b5d0430cf752d36109a3d4cfb2804f93e7af03ebb5141d10",
+   "number": "OP07-044",
+   "name": "Dracule Mihawk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Dracule-Mihawk-OP07-044"
+  },
+  {
+   "id": "op_b75647729101e900243ec610fca362512f75685ac507cc121e0e891bf6469e45a982639d991f4eba6c6d1054e72581b693",
+   "number": "OP07-048",
+   "name": "Donquixote Doflamingo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Donquixote-Doflamingo-OP07-048"
+  },
+  {
+   "id": "op_db6f9cddc0d82620b858a2fd2d82e52901c91e8244d53e44fb947cfaed15a1e51b215a63dbfc34c13cd4927bc83572adac",
+   "number": "OP07-049",
+   "name": "Buckin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Buckin-OP07-049"
+  },
+  {
+   "id": "op_6d918727374401f07ff93b9cc17c377d775645b6bdfb998278236d1cf4374c4ad777c3d0a972729a20d80c689f2d809f66",
+   "number": "OP07-050",
+   "name": "Boa Sandersonia",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Boa-Sandersonia-OP07-050"
+  },
+  {
+   "id": "op_4d789c24ce00f8c5318bc72b0f10c63243ca55cec0c745ddb1f8af75620b59d9bd6b42816c2191d03073aa8917dfa48dca",
+   "number": "OP07-052",
+   "name": "Boa Marigold",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Boa-Marigold-OP07-052"
+  },
+  {
+   "id": "op_15611d02a5d3c81cde168d18416ad609b28e54624122cc921a1d8349ac226c34b82edec57aa6eb58cb22bd30687718583f",
+   "number": "OP07-055",
+   "name": "Snake Dance",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Snake-Dance-OP07-055"
+  },
+  {
+   "id": "op_d7c9fba4ad012e44bea0820d057f80f6db0f1eea8b363beffc51b72f7525609d9f5743894907826287a648cd18a5e20421",
+   "number": "OP07-056",
+   "name": "Slave Arrow",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Slave-Arrow-OP07-056"
+  },
+  {
+   "id": "op_8f330334167f974567135a09836ec9952c5a65f17cd4958037f064ab6cec383ce2addfdc232b500743070bc1285af666ca",
+   "number": "OP07-058",
+   "name": "Island of Women",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Island-of-Women-OP07-058"
+  },
+  {
+   "id": "op_a9b41b542544cf3299565576ccde3d9287e3e33dbdd6d585d8e8ab771625508e24f483ff6212108ea13eaa52482e36736b",
+   "number": "OP07-060",
+   "name": "Itomimizu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Itomimizu-OP07-060"
+  },
+  {
+   "id": "op_6f116bbffcab53acfac04efd9e637846cb1fd4b27c5ff256df6c61604bd880b79f8ee810df795c2de7bcdd79664011aac6",
+   "number": "OP07-061",
+   "name": "Vinsmoke Sanji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Vinsmoke-Sanji-OP07-061"
+  },
+  {
+   "id": "op_800878fa515dc95e299646e7df7acd65dc6d4f0ea2662555f11ad62e5b8aa4af95521a0877df934d4c5d1d51ff776da0e4",
+   "number": "OP07-062",
+   "name": "Vinsmoke Reiju",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Vinsmoke-Reiju-OP07-062"
+  },
+  {
+   "id": "op_364227b1fa682052b3f141bc36e3b5757c0c297ad73afd3a42f8676bdf7942b4934fcca61e5bb4c6d3d7ad46cb73c5bd59",
+   "number": "OP07-063",
+   "name": "Capote",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Capote-OP07-063"
+  },
+  {
+   "id": "op_69e09bad8ead83820018c16588eccb7497ef9f371ac3747de8a24c1bb694e9640ed5bda4f789be676a941efdfd07a5218c",
+   "number": "OP07-065",
+   "name": "Gina",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Gina-OP07-065"
+  },
+  {
+   "id": "op_940f0dd9c9690e863b0de41222d2121c1b046cbe6e3cd60d1fd331e3031a6223089916094770934b0824196ef8c1426ab6",
+   "number": "OP07-067",
+   "name": "Tonjit",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Tonjit-OP07-067"
+  },
+  {
+   "id": "op_00f01da18f74d93353816c0e912f829c450958f9866e85cf12035bfd847312d4ea2b5bc90a87037f5eeab87b62ba93c594",
+   "number": "OP07-068",
+   "name": "Hamburg",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Hamburg-OP07-068"
+  },
+  {
+   "id": "op_1992b95b46c7a6a092b6d2567b92179994828a5898eece240e56f667141f4704ba06eb6a65f3902075c0a3c18a7ac72014",
+   "number": "OP07-069",
+   "name": "Pickles",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Pickles-OP07-069"
+  },
+  {
+   "id": "op_957151bcf7e11dd80f351bc7af7c34de08d6000d26d765821d20f2baf274567e0f6c7ccfa2a83e6a1dd3c5b1ecde67ec14",
+   "number": "OP07-070",
+   "name": "Big Bun",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Big-Bun-OP07-070"
+  },
+  {
+   "id": "op_7436e7ee15314276d4de26c8659f3a61f131128fbf10c9420156a22a9526938470f64a0c657736e988a2f350aa695d3b0c",
+   "number": "OP07-074",
+   "name": "Monda",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Monda-OP07-074"
+  },
+  {
+   "id": "op_6fb4c1814e89ff901b8c5e764a7e8fb0787cc8f5693e5287a66dab032a8d13e64bb8a2d147d4bdb3c8081b5e84e9c8a809",
+   "number": "OP07-075",
+   "name": "Slow-Slow Beam",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Slow-Slow-Beam-OP07-075"
+  },
+  {
+   "id": "op_a4a3ac56fe40e3d22a039492634bd973faf23e9df36bd8e2f033cc80c5c216b2ca395c00893bb9254a49b7a52888c028b5",
+   "number": "OP07-076",
+   "name": "Slow-Slow Beam Sword",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Slow-Slow-Beam-Sword-OP07-076"
+  },
+  {
+   "id": "op_136281e056db74889ceeaad3964fc9d45a0cc3b21d4558442a09ade1be8c8a82591b83a388e13daaacd29eb8f340702221",
+   "number": "OP07-078",
+   "name": "Megaton Nine-Tails Rush",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Megaton-Nine-Tails-Rush-OP07-078"
+  },
+  {
+   "id": "op_32c754204a6c8de89223f789ebc4dc5eed921871405c285bb4eefb5533064ae9d14e2cf2d50c2c3e0924b8460f2a227994",
+   "number": "OP07-081",
+   "name": "Kalifa",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Kalifa-OP07-081"
+  },
+  {
+   "id": "op_81966d67c6d7c4757cd19d0f7f8d1e4d288dab39e00306ed276380de37d8b3e71d8b66a896641a10494ac47121d9967bf8",
+   "number": "OP07-082",
+   "name": "Captain John",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Captain-John-OP07-082"
+  },
+  {
+   "id": "op_93836faf46fd88e05908bee2ea5669d7ecaaf5165bc9999db75d43985c234d64bb7345a718bf4992134973348eea43e2c3",
+   "number": "OP07-083",
+   "name": "Gecko Moria (083)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Gecko-Moria-OP07-083"
+  },
+  {
+   "id": "op_8b6b84ed2ec3aabeba38aeb2caf0ff87f7f7bdb606c76190eeaae62f56308d95d30241cd7092c73b804c900a3976207cc2",
+   "number": "OP07-084",
+   "name": "Gismonda",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Gismonda-OP07-084"
+  },
+  {
+   "id": "op_3129a891724c79054ca08c50fd4c3a42bdeeeb98175eb00b5ab20bc2861149902e9c7627380d7367b28e402945f5f8992d",
+   "number": "OP07-086",
+   "name": "Spandam",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Spandam-OP07-086"
+  },
+  {
+   "id": "op_4662f7c1ac7698abe1d4cceba183aff2818749e0a570762f40ad9b3c66c79fe84194b3bc40ba47791aca5bc58c3a5a61b6",
+   "number": "OP07-087",
+   "name": "Baskerville",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Baskerville-OP07-087"
+  },
+  {
+   "id": "op_b3a34c3ba452abf1826a90e39fda19b1e01580252c79a0e0dbbc8e07be308688ed81b1949698e2bc86d6e067d16768f3f4",
+   "number": "OP07-088",
+   "name": "Hattori",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Hattori-OP07-088"
+  },
+  {
+   "id": "op_c6aad5913b8d8c03c20ab8543d4a0dca6879d2a61f6852067cabd703513d4b3360f349486c37dfe3ee51f6d7a0c58c8eb4",
+   "number": "OP07-089",
+   "name": "Maha",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Maha-OP07-089"
+  },
+  {
+   "id": "op_33b623122acfdf4a859b435bdfa4feba5ec51d8bad0ff343e26050533548279156a5694e7c05d1f5d2f3276e4a1b83b143",
+   "number": "OP07-090",
+   "name": "Morgans",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Morgans-OP07-090"
+  },
+  {
+   "id": "op_1a31b5cd45f8a0a3a752506ffd0c0eab81e468b17b8bcc263680ce517a4277cfbd48c2750dc11d34b4de4dd145b7742b26",
+   "number": "OP07-092",
+   "name": "Joseph",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Joseph-OP07-092"
+  },
+  {
+   "id": "op_bb65239075c29b63d3551d6efc44cfa6102b2fe057905e7e3b7ff4013a5c94a2d5b9477a83b4928fffa6f7f6a8803025dd",
+   "number": "OP07-094",
+   "name": "Shave",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Shave-OP07-094"
+  },
+  {
+   "id": "op_360f5e2c9291f43a342ce2e445d61295344c286d5caa94fc6b734c2424708af2ac3141c5c96d411f64f2fdb90b4b941a48",
+   "number": "OP07-095",
+   "name": "Iron Body",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Iron-Body-OP07-095"
+  },
+  {
+   "id": "op_1770ea9ea04fa00ad532a41fa7898b73bd39d9202c7a890425e336ee534ec0893c17d53a934588e5af42f3e648d4b6eba5",
+   "number": "OP07-098",
+   "name": "Atlas",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Atlas-OP07-098"
+  },
+  {
+   "id": "op_b9b60056e710d1408cb42e909d0feaeefb062e686f1f62da18129b1dd8153a84529955982b7e4359adc91d169aa10dd945",
+   "number": "OP07-099",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Usopp-OP07-099"
+  },
+  {
+   "id": "op_7e294c8918f61ae415b478472a453fdbcf45217c9dcd37e9747aac0f139311d3e0454e31b6ce255ef8cbde3fd8519db888",
+   "number": "OP07-100",
+   "name": "Edison",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Edison-OP07-100"
+  },
+  {
+   "id": "op_00c797c607a4207abd0e17b789f89477f05941865a90bf8c1c9688c7f3f1e2eb88ead94edaad5e07f3b419c011efc5ace2",
+   "number": "OP07-101",
+   "name": "Shaka",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Shaka-OP07-101"
+  },
+  {
+   "id": "op_f7658a3a9d57a430eafeecb153f304fb0383acf7e3a4607685f50608a8e8ff3e9ddca9704be93678220d6821df2d3e1409",
+   "number": "OP07-102",
+   "name": "Jinbe (102)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Jinbe-OP07-102"
+  },
+  {
+   "id": "op_7a50d5c8624925d2bff9f3f75a5da0421ff11366f5f41f1511016c2b6afb12423b1da97b454898f13bb25eed95c904f06e",
+   "number": "OP07-103",
+   "name": "Tony Tony.Chopper (103)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Tony-TonyChopper-OP07-103"
+  },
+  {
+   "id": "op_088e7797a21f7dbc6c09f568978f0d421cce0dc5bbfae75fb71263b767112027984fa34876db9c0e2049aee59f6021708d",
+   "number": "OP07-104",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Nico-Robin-OP07-104"
+  },
+  {
+   "id": "op_7fd909baa05af85c808f8d518bb48992ae64a20694d157edd55f74eacb1b35e8b2e59b289094f01dcfa2023f3fe3457fad",
+   "number": "OP07-105",
+   "name": "Pythagoras",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Pythagoras-OP07-105"
+  },
+  {
+   "id": "op_66cf9204fc27723d6d8f48e7efd74a5b1b7e929d320af004c0c62d07a5fa7c75e76b67c5ec04b329fa11c4f1ad795eed13",
+   "number": "OP07-106",
+   "name": "Fuza",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Fuza-OP07-106"
+  },
+  {
+   "id": "op_a5f77265a3489d027b127146ffa6fe08efa6cbe184edc9d58ed66fdf122dd63ffeb2e2e32acc61852f88efb69a092451bc",
+   "number": "OP07-108",
+   "name": "Vega Force 01",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Vega-Force-01-OP07-108"
+  },
+  {
+   "id": "op_f8ae1b2c8636d5bea787bb025522563b44493d6930432e6014684eea530fc809e1c0d4f3a43f6cf38b35a39467f8de7347",
+   "number": "OP07-110",
+   "name": "York",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/York-OP07-110"
+  },
+  {
+   "id": "op_d7ff01ab0205e3051b820332568361eb333f66fa6d7eca78f0e2305f9ad9d93e0ac735cb5b91ce52c746f30bd9034c7175",
+   "number": "OP07-113",
+   "name": "Roronoa Zoro (113)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Roronoa-Zoro-OP07-113"
+  },
+  {
+   "id": "op_33b98d6d0ce2cd3a25f5f16a28e4b0df08cb63058d49d6c52336f281e35fe813dca9fdd56a6d0e4b436fe04a258a20df06",
+   "number": "OP07-114",
+   "name": "He Possesses the World's Most Brilliant Mind",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/He-Possesses-the-Worlds-Most-Brilliant-Mind-OP07-114"
+  },
+  {
+   "id": "op_a58316995576ba70a1b1cd0880b6468a722159c4785f3f3aeeabf579598a09b5e4e828b2974f07c0ac9caf926fd6751976",
+   "number": "OP07-115",
+   "name": "I Re-Quasar Helllp!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/I-Re-Quasar-Helllp-OP07-115"
+  },
+  {
+   "id": "op_a57a84790b9d995fe867f6caef2e7dee10c443ea8d538392ac4120659c92450766fbdb4ce77faf11f5df3cc4698d38552b",
+   "number": "OP07-117",
+   "name": "Egghead",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-500-Years-into-the-Future/Egghead-OP07-117"
+  }
+ ]
+}

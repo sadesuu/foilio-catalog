@@ -1,0 +1,257 @@
+{
+ "set": {
+  "id": "ST-29",
+  "name": "Starter Deck 29: Egghead",
+  "releaseDate": "2026-01-16"
+ },
+ "cards": [
+  {
+   "id": "op_1338e031a7ec21aebae939c69e059581316bd0f8779d8e00e029ac3869fcf6ae2561b40825654a22dea2c2a8bc41150e6e",
+   "number": "ST29-001",
+   "name": "Monkey.D.Luffy (001) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/MonkeyDLuffy-ST29-001-V2"
+  },
+  {
+   "id": "op_fa385fe66e74f901990526e6b06b8aaab75b43a31c0f046060155824264cd04ed69a2feb994a4fd7325e35b94614cdba6d",
+   "number": "ST29-001",
+   "name": "Monkey.D.Luffy (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/MonkeyDLuffy-ST29-001-V1"
+  },
+  {
+   "id": "op_78562a9168412fd605c9d6027ffc79579d5594f45d2919aada325c57fc08861e93c73d074d2c5147e96785ccf32947faa3",
+   "number": "ST29-002",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Usopp-ST29-002-V1"
+  },
+  {
+   "id": "op_bcf8877d7b7655ef8e320da48bb427ce8da14c027cb91c622c71432c5a150adb03ae366221a3abc2de9952027e6ae4d11d",
+   "number": "ST29-002",
+   "name": "Usopp (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Usopp-ST29-002-V2"
+  },
+  {
+   "id": "op_05fa19ebef504fff8a77acf0baefe1aea843c1d800825f50b701cfc048656e480e0cc7eec1a875cdef8c06946b582a1a80",
+   "number": "ST29-003",
+   "name": "Kaku",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Kaku-ST29-003-V1"
+  },
+  {
+   "id": "op_bf7bdd777b56e413fa6a77e0b4e9f966186345393bff84027df54abf251d96428b670dc0bf8a8b1e2c5e2b6eba0437704e",
+   "number": "ST29-003",
+   "name": "Kaku (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Kaku-ST29-003-V2"
+  },
+  {
+   "id": "op_4876b134501f44185e1526f49e950025c3b94f91ba3a299cea2567a62c716b67cb49a759c9496b5644f642cf94d07e92f0",
+   "number": "ST29-004",
+   "name": "Sanji (Full Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Sanji-ST29-004-V2"
+  },
+  {
+   "id": "op_830c51d913abf2d7969015f4ab446e7430b5a28a23d3d0e50f51b359e9d111e40b0dc2ca08c5a10b0a79cda9ab6cfa8dda",
+   "number": "ST29-004",
+   "name": "Sanji",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Sanji-ST29-004-V1"
+  },
+  {
+   "id": "op_0b9c7a8cbb5beec90d5ebc7b55adbed30906c143f56a329e1fd91d88c44c5d161b1cdc6a8dabb167e351e08e6d44598ccf",
+   "number": "ST29-005",
+   "name": "Jinbe (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Jinbe-ST29-005-V2"
+  },
+  {
+   "id": "op_319f7600a28a39bafc2bfeeda4f05b1a0e3511eed4c99d6fcf18a51ef359367e2a16c742520525f1c5a0dcef26731be4ac",
+   "number": "ST29-005",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Jinbe-ST29-005-V1"
+  },
+  {
+   "id": "op_51d40cfbe5b314442c099b5c1ba9ec41602633a4b627746d9bb9444254efe40a491de32e95f02a6e71632fca7fa63bf1cc",
+   "number": "ST29-006",
+   "name": "Stussy (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Stussy-ST29-006-V2"
+  },
+  {
+   "id": "op_cbdf4b248ff197d44d0d5384124255168eacf19bb2c3404809788ba9ebb140dc0ec404c4ca9f5d9b6fa23a3ad580fd62c3",
+   "number": "ST29-006",
+   "name": "Stussy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Stussy-ST29-006-V1"
+  },
+  {
+   "id": "op_9a25f721bb001efe162b622e95acf75ea9777d22741fc9812cabe0cf1b1ebc9d03e86447ef1ad7117449de415a6062ed6a",
+   "number": "ST29-007",
+   "name": "Tony Tony.Chopper (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Tony-TonyChopper-ST29-007-V2"
+  },
+  {
+   "id": "op_d31f1a9a5126b677f77aff86a7bc0f1a745f38d4dc9c7dd70fef1012e0bc1c4f7be252dfb1d84aacfdffbd61337d682ad5",
+   "number": "ST29-007",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Tony-TonyChopper-ST29-007-V1"
+  },
+  {
+   "id": "op_9a265c0a943da535e14f06ed971313e8021806afa38541df32edce46e66502a2b0ab49dc699762495eb732934f39ad9f49",
+   "number": "ST29-008",
+   "name": "Nami (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Nami-ST29-008-V2"
+  },
+  {
+   "id": "op_a57953e1735cddcc48fd43d577b6c7c922eddae2e65236e323b340ea07b6864562b38b3e626fabc2c9491a5581fabf9828",
+   "number": "ST29-008",
+   "name": "Nami",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Nami-ST29-008-V1"
+  },
+  {
+   "id": "op_26def4e74a44cfff1fadde119d8f96aeed645ca0d391e71578778d03aedf78a8bcfacb7000a718c010f1f4f1ceafdd6d0e",
+   "number": "ST29-009",
+   "name": "Nico Robin (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Nico-Robin-ST29-009-V2"
+  },
+  {
+   "id": "op_b2ad8e26cec68b1e50e8a7674682073337f58cea2be8279bcd04bb3d76486bb658c198e65413991dd331fbc79a088c11e5",
+   "number": "ST29-009",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Nico-Robin-ST29-009-V1"
+  },
+  {
+   "id": "op_ce5e019aa37548e8c4ae328515047f749fe65a3f5dc371b895419af20290c7f2a0c63f5939b0d8738890a7edef265e1edc",
+   "number": "ST29-010",
+   "name": "Franky (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Franky-ST29-010-V2"
+  },
+  {
+   "id": "op_e65f8bb3dab595e0c9d64cb8794f05a43f6c03bd98bb355a5ceddfe046a4f3f437e4661b41ee5bede3915bf6298ebcd651",
+   "number": "ST29-010",
+   "name": "Franky",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Franky-ST29-010-V1"
+  },
+  {
+   "id": "op_5eb1311b0e900a79007f56a0668a0d30907b86c060b170799d2992bc075b179536899580e569852a3d6ef8f8af96af109c",
+   "number": "ST29-011",
+   "name": "Brook (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Brook-ST29-011-V2"
+  },
+  {
+   "id": "op_71393e99b87154c1521a7737a7dc28d3b13fbe00541b3577e14357abd42008a61f7b80114b1e1c179795034a4ad0f78921",
+   "number": "ST29-011",
+   "name": "Brook",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Brook-ST29-011-V1"
+  },
+  {
+   "id": "op_4451fe234d2dfd8bce0cb6458fd0de43cd7376dcd6d4ddafc95f2062cd368258a7eb7604e3665bc3c30ae8980f1e139579",
+   "number": "ST29-012",
+   "name": "Monkey.D.Luffy (012) (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/MonkeyDLuffy-ST29-012-V2"
+  },
+  {
+   "id": "op_928fd0f0037d0343c6b889fef0054b77c459e848e4b923374e55d4a29ae22bff8647d5bf9307e9d7c1af6f02ba9682c8c7",
+   "number": "ST29-012",
+   "name": "Monkey.D.Luffy (012)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/MonkeyDLuffy-ST29-012-V1"
+  },
+  {
+   "id": "op_5bba75f4a47c08cccf76b371ad25e21f9dad1cd6ec3f94d3739e82902e546bea1a6d05b4e6ef0ac6f00ffd5db2574d1905",
+   "number": "ST29-013",
+   "name": "Rob Lucci",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Rob-Lucci-ST29-013-V1"
+  },
+  {
+   "id": "op_fa104d0f9b33dfc4f6d61563eb57ff242f57d63975a42ec0b8b7a365cb3d0888f4ad4fadda66059d9e001b124dc882cee0",
+   "number": "ST29-013",
+   "name": "Rob Lucci (Full Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Rob-Lucci-ST29-013-V2"
+  },
+  {
+   "id": "op_1b30796b9370bb2c972c009eb250d541e9e70a8a004e6e95979eab6e5b2606b0e21efb58b94275a5fd98ec91c92734f5f2",
+   "number": "ST29-014",
+   "name": "Roronoa Zoro (Full Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Roronoa-Zoro-ST29-014-V2"
+  },
+  {
+   "id": "op_2515e3c854bcdb2d15f0d71397c4aa74bec878889f6a27e21993570adab57cbe42d263e52b9fbb46da4c22dbda8cfec21e",
+   "number": "ST29-014",
+   "name": "Roronoa Zoro",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Roronoa-Zoro-ST29-014-V1"
+  },
+  {
+   "id": "op_985d07969a854d7b525110638da7ad0c2d8f950eec1195af4c2ae7826548cb1495eba14fbb81cec4073e80d02dce80aa03",
+   "number": "ST29-015",
+   "name": "Raw Heat Strike",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Raw-Heat-Strike-ST29-015"
+  },
+  {
+   "id": "op_dfbc34efc5acfbb6f8c6bebc85d4f781fec62bb6c6e3761adb8d206afc5688a5f8ead3b55ee81899cf9357861bcb85df7d",
+   "number": "ST29-016",
+   "name": "Kizaru!! Compared to Two Years Ago We're a Hundred Times Stronger Now!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Kizaru-Compared-to-Two-Years-Ago-Were-a-Hundred-Times-Stronger-Now-ST29-016"
+  },
+  {
+   "id": "op_0305d753f654dc85f66b84726d10d1de03242adfc1027c2c99c3e9d7c74ece14c9a6c07b56150f0530c2634a149f390b44",
+   "number": "ST29-017",
+   "name": "Iai Death Lion Song",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Egghead/Iai-Death-Lion-Song-ST29-017"
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "set": {
+  "id": "ST-32",
+  "name": "Starter Deck 32: GREEN Roronoa Zoro",
+  "releaseDate": "2026-07-31"
+ },
+ "cards": [
+  {
+   "id": "op_601daca9473cce2e59701f19b3595408a2c5056b392f1d357e5a396e714249cfd715dde74d4ab2a02aba93d64e87c29e45",
+   "number": "OP12-020",
+   "name": "Roronoa Zoro (OP12-020)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Green-Roronoa-Zoro/Roronoa-Zoro-OP12-020"
+  },
+  {
+   "id": "op_a1db999e2154d7fe9a05e10a45cbca73fc4928447fec60191ba3eadb438af58bacdc8cc45552027b14240860b4d7833c09",
+   "number": "OP12-028",
+   "name": "Kouzuki Hiyori",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Green-Roronoa-Zoro/Kouzuki-Hiyori-OP12-028"
+  },
+  {
+   "id": "op_62544ff2cd4df809da98b4171d8fa4698a11504ceffa3571c2e96e2d44d0633b67e75f395ba615c9a8e76b2cf847679059",
+   "number": "OP12-031",
+   "name": "Tashigi",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Green-Roronoa-Zoro/Tashigi-OP12-031"
+  },
+  {
+   "id": "op_2a4f040e9a8fe6be66d5bcee2c68d6e5b3072269e6f7921cd0f2183769c1cde9925bd3d969d84b08bce015a90f287ec91a",
+   "number": "OP12-039",
+   "name": "Luffy Is the Man Who Will Become the King of Pirates!!!",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Green-Roronoa-Zoro/Luffy-Is-the-Man-Who-Will-Become-the-King-of-Pirates-OP12-039"
+  },
+  {
+   "id": "op_87a7243f96dffa1014100369c7e7eb38727b6ccc26290e180b523004c6cd542e5846484d86546c4805266cfcdc344dc5c5",
+   "number": "ST32-001",
+   "name": "Kin'emon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Green-Roronoa-Zoro/Kinemon-ST32-001"
+  },
+  {
+   "id": "op_189186447b6006a64534b4a3e87fa2c5180e4c3aaa79177ebee90e17a16c275f7b5f048492640f50d5c95b68730492ce93",
+   "number": "ST32-002",
+   "name": "Kouzuki Oden",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Green-Roronoa-Zoro/Kouzuki-Oden-ST32-002"
+  },
+  {
+   "id": "op_bb6e3d5689971da80d168cef5265fcd741a4dd59b878fe1d8d6f08d4c98dc202971b5fcffd750d66f5b7f0e9c600bbc1e3",
+   "number": "ST32-003",
+   "name": "Dracule Mihawk",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Green-Roronoa-Zoro/Dracule-Mihawk-ST32-003"
+  },
+  {
+   "id": "op_76760c85faf2688c4e501d1fc0e204ab808bd15e5e4bd0d05c433c177d09988ed276ec648a5de813a57979e93f9f2fe357",
+   "number": "ST32-004",
+   "name": "Silvers Rayleigh",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Green-Roronoa-Zoro/Silvers-Rayleigh-ST32-004"
+  },
+  {
+   "id": "op_bcd30925fcf71af582aab680e0caecb81bfede9a96f9d86a88adc1fc7fb92f17f632a0215ed5133484b973953164791af9",
+   "number": "ST32-005",
+   "name": "Roronoa Zoro (ST32-005)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-Green-Roronoa-Zoro/Roronoa-Zoro-ST32-005"
+  }
+ ]
+}

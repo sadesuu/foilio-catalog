@@ -1,0 +1,1257 @@
+{
+ "set": {
+  "id": "OP02",
+  "name": "Paramount War",
+  "releaseDate": "2023-03-10"
+ },
+ "cards": [
+  {
+   "id": "op_99d0fb7ef0ecb49312a93b25d73b53fb87d8aa149972c9f27e355370c0588623bcb5cf76683b39659adfc007eecbe04935",
+   "number": "OP02-001",
+   "name": "Edward.Newgate (001) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/EdwardNewgate-OP02-001-V2"
+  },
+  {
+   "id": "op_bd4548a89447a4bb7def2e414ed906dd6df8f0af1b8433c273e9330bc14898821873a362ed5929640f3123a31ce9bf0492",
+   "number": "OP02-001",
+   "name": "Edward.Newgate (001)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/EdwardNewgate-OP02-001-V1"
+  },
+  {
+   "id": "op_10908b53ed8977203d2c20911b5e68d5e9381a45212292236e821bf613399acdeb4274439fe0883b18af1288f064504c97",
+   "number": "OP02-002",
+   "name": "Monkey.D.Garp (002) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/MonkeyDGarp-OP02-002-V2"
+  },
+  {
+   "id": "op_b5ca405f3b49c64571dd4fda0164d50a3837ae580a4b8e78f25cf990e4299782a6e506592bafc0729a402695e66a8a8fa3",
+   "number": "OP02-002",
+   "name": "Monkey.D.Garp (002)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/MonkeyDGarp-OP02-002-V1"
+  },
+  {
+   "id": "op_bb3f96a2eee25cb968c4be9e5095fcc4e5b440c4a9c9a73f3be42661015ff50e33f5b5d42efc46dc3c8b2540fa39f0a023",
+   "number": "OP02-003",
+   "name": "Atmos",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Atmos-OP02-003"
+  },
+  {
+   "id": "op_f037916888e2e899fa9d5a65c6ca523e4661bbe0a41a93c8139ba151912a6bc27019c25f111c4a5f31450348d2e1338cb1",
+   "number": "OP02-004",
+   "name": "Edward.Newgate (004) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/EdwardNewgate-OP02-004-V2"
+  },
+  {
+   "id": "op_fbede8f13b6b52925071f856b9bdee59eddae21b8375dab19040d6197b2d4092480d023f84ff65f2c4ffffbabc0cb595c0",
+   "number": "OP02-004",
+   "name": "Edward.Newgate (004)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/EdwardNewgate-OP02-004-V1"
+  },
+  {
+   "id": "op_4cbc413261aadf9f52f272b11a2b8bfccc13a03c195c3ec6ed830a014a38d531442fc023bb3bd8bc51194b300458e4b151",
+   "number": "OP02-005",
+   "name": "Curly.Dadan",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/CurlyDadan-OP02-005"
+  },
+  {
+   "id": "op_3e130cc186ab1c9ad22e4e8c1abccab791e39a7469e05d6540a41e1c8651715adafcd5b7918b618958cdfc769c1b8e7b89",
+   "number": "OP02-006",
+   "name": "Kingdew",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kingdew-OP02-006"
+  },
+  {
+   "id": "op_9e6ec3bade3d3daaae73aa2e05e1780db06d9263e724e391b1af7175149c6186bbeaf708d73dc5bd69f96404c33fbfecd2",
+   "number": "OP02-007",
+   "name": "Thatch",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Thatch-OP02-007"
+  },
+  {
+   "id": "op_9b01bfe105941a7366709d16d0e561e8048919d1800f80d5f383861c7a3694928066b9ff13fb2b0190368fe925bd55e4cf",
+   "number": "OP02-008",
+   "name": "Jozu",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Jozu-OP02-008"
+  },
+  {
+   "id": "op_aa36b791c08ba4ca4a539af15cff034f8fca20b44a89ec495d02453f2621a1816600283cf9b6ce28a3b885ae5d581754ed",
+   "number": "OP02-009",
+   "name": "Squard (Box Topper)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Squard-OP02-009-V2"
+  },
+  {
+   "id": "op_e87960ead25ef867877c77748f652cf8e6960d8c2d1c5bcc888030c17f7c0fd967c9dce05561d4ca884939dfeb77af4f92",
+   "number": "OP02-009",
+   "name": "Squard",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Squard-OP02-009-V1"
+  },
+  {
+   "id": "op_f014fc33feeb5f8c72b570e0e07902af1ecb7632dbbf33dcf557c08699fc6fa4edf32b8fdcf3263652c132bd1609a6ce11",
+   "number": "OP02-010",
+   "name": "Dogura",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Dogura-OP02-010"
+  },
+  {
+   "id": "op_3d765e64f45c08e05deec1137cb22a9e4a4f2a65f277a291b283d6170292a010b73c0b07462fe89ff717c20fa8d000733a",
+   "number": "OP02-011",
+   "name": "Vista",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Vista-OP02-011"
+  },
+  {
+   "id": "op_610e357078f0e8f59299f4565d2be87d80e8117aa951eab45daf3551432f3cccbda2a9629f9e3af1bd3c197f7ea2461d9d",
+   "number": "OP02-012",
+   "name": "Blenheim",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Blenheim-OP02-012"
+  },
+  {
+   "id": "op_0965002ceca5c1e5fd2e0a6a1e20eb6fe0155aa55ea44a3447cc1ee8bf5163d0ad522be5a78f95f22ac751ea43c1108d44",
+   "number": "OP02-013",
+   "name": "Portgas.D.Ace",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/PortgasDAce-OP02-013-V1"
+  },
+  {
+   "id": "op_6a1a04949c671cd9f5a3cec14f9488df99df7fa3755e7114408de2aa51d683636acf1776e05963767f58c0efec9aab37e4",
+   "number": "OP02-013",
+   "name": "Portgas.D.Ace (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/PortgasDAce-OP02-013-V2"
+  },
+  {
+   "id": "op_9ead282872c36d8c8e7574c5a0dae7c7fe8a6b3a9007e38d2a47abb09118dd1010b8cae7425691024a188b88ec4587f574",
+   "number": "OP02-013",
+   "name": "Portgas.D.Ace (Parallel) (Manga) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/PortgasDAce-OP02-013-V3"
+  },
+  {
+   "id": "op_ebc94e26b5a591a118d38c0bd93ee8a612fc9fe7bf72f04dd5bf29142f2e308a71b75986f08f1fb217897aec411439738b",
+   "number": "OP02-014",
+   "name": "Whitey Bay",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Whitey-Bay-OP02-014"
+  },
+  {
+   "id": "op_717b15feeab64b560989e036cfe7562ca7f4308a8c5a5639afc0246779a8bf5e1bfe498665e1e78a3048cde1f6d311826f",
+   "number": "OP02-015",
+   "name": "Makino",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Makino-OP02-015"
+  },
+  {
+   "id": "op_1cfb3221cec3f8591c60c36637c01969fbe8c1ac019443d7ebae5008d7b8c28abec3d2140f2a487e7a809b0839a839a0a3",
+   "number": "OP02-016",
+   "name": "Magura",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Magura-OP02-016"
+  },
+  {
+   "id": "op_24e5df0bbbf8142b46993c6f53cff70c74ab58acde9e7b8fb790fb9020f153962d1cc00cba72f34469c0f876008ec75f85",
+   "number": "OP02-017",
+   "name": "Masked Deuce (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Masked-Deuce-OP02-017-V2"
+  },
+  {
+   "id": "op_3268d3e3ea622988e9d4f70dc3cb0d064522504eb3ed267aeba1522ce62944f6c1d4650a92a6b6d949df96aa38a4ebd925",
+   "number": "OP02-017",
+   "name": "Masked Deuce",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Masked-Deuce-OP02-017-V1"
+  },
+  {
+   "id": "op_bedc9a35301f302e8d9d26350df633c9118cf4d3d9d4c23bace8333c4acce7194537da6886890bd00d51afdbe237af6cc1",
+   "number": "OP02-018",
+   "name": "Marco (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Marco-OP02-018-V2"
+  },
+  {
+   "id": "op_e451db1f302f84578269d68a8639870b3699bd1e937484a274344964a7f31ea3978f219fdcb5cf7c08da4135380df24449",
+   "number": "OP02-018",
+   "name": "Marco",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Marco-OP02-018-V1"
+  },
+  {
+   "id": "op_0dc2adcd837f65705817837a50733221064f569e717136ec7fbae646be512c7a881834003a4ee6c3aed1c784a25bfbdb34",
+   "number": "OP02-019",
+   "name": "Rakuyo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Rakuyo-OP02-019"
+  },
+  {
+   "id": "op_3a5d68dfd5000a6744411b56c40c0358378cbd6bcd021fdba2fee30f751dc9d2c0409b00f8ea65021baef9a18b90d30ad2",
+   "number": "OP02-020",
+   "name": "LittleOars Jr.",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/LittleOars-Jr-OP02-020"
+  },
+  {
+   "id": "op_4eb72d593b3da7ebdd2003bdc78df6cc6cda77451b35eb033bb138855d65cb6019654c2f279724a2a46c1777b0a1d932ae",
+   "number": "OP02-021",
+   "name": "Seaquake",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Seaquake-OP02-021"
+  },
+  {
+   "id": "op_b51b46b4680718ba71b91201a72045601b9f8593fa2cbb71955be1d6efdd4da34b4ca7dccb350b82c4f809cc6b342e89b0",
+   "number": "OP02-022",
+   "name": "Whitebeard Pirates",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Whitebeard-Pirates-OP02-022"
+  },
+  {
+   "id": "op_11ddcb04444c4d815ceb50c7669516fddb69f64d0be20b932b8447657432538b96b20a5350c1c7bb6c196e931fb04c6209",
+   "number": "OP02-023",
+   "name": "You May Be a Fool...but I Still Love You",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/You-May-Be-a-Foolbut-I-Still-Love-You-OP02-023"
+  },
+  {
+   "id": "op_dabdbc451380c0146dc5372c497c21c1d2eaac0fdeb7a15cc5490e047bb8bcab2c79a61c3b258c5226dca835db7f48a151",
+   "number": "OP02-024",
+   "name": "Moby Dick",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Moby-Dick-OP02-024"
+  },
+  {
+   "id": "op_a43c7a796e7adc340505ad8eae8cfebc0c3d3db1d3a83bd00bbef68d174eb81c7c6527661e977dd239f4cdb1cbabafac1c",
+   "number": "OP02-025",
+   "name": "Kin'emon (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kinemon-OP02-025-V2"
+  },
+  {
+   "id": "op_bb2afbe1bdf16fe972e1c65b70e3fcd41fd0e3b1353ad924d10124bbb2fe4159a8b3ddc59a167c3ceead4be10d70e816de",
+   "number": "OP02-025",
+   "name": "Kin'emon",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kinemon-OP02-025-V1"
+  },
+  {
+   "id": "op_0c9ae4e4c31990f249e029022719bf8bc3bb6a24869a96584d4d2130f247d62514199e24a8363587550af748a39a414324",
+   "number": "OP02-026",
+   "name": "Sanji (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Sanji-OP02-026-V2"
+  },
+  {
+   "id": "op_ab5f4edeea649f026c085b649e38d7952f22a1719a103759be4b7536edc4ff5cbd9684ab34ccda0935ae5decbf0118edf3",
+   "number": "OP02-026",
+   "name": "Sanji",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Sanji-OP02-026-V1"
+  },
+  {
+   "id": "op_9e46c92b9e4f215cd0ecd23a64754c97b492729ed87b3eb69f323b9aef6de76bb6dc1e691f064fffc0d0d4fbaea687d3fe",
+   "number": "OP02-027",
+   "name": "Inuarashi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Inuarashi-OP02-027"
+  },
+  {
+   "id": "op_e8d980ac9e36d7aad85eec63e9ceeb74eb0779f3ab2ebc0f2a953d567dac8b845089ec229eaa7bc57bb6bdba4b39625e60",
+   "number": "OP02-028",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Usopp-OP02-028"
+  },
+  {
+   "id": "op_3605e690267ce6a1cff136f2da5f68f5edd849d5e137e5759fcaa7ca9922566c410db2aeabbcf9727ecb1b22bbcb589773",
+   "number": "OP02-029",
+   "name": "Carrot",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Carrot-OP02-029"
+  },
+  {
+   "id": "op_8d024f55c4edec88531c37657b05eabedea9c28ed92a0031f988f606910a93d9758fc0a3d17ab47163be680c68835b40e8",
+   "number": "OP02-030",
+   "name": "Kouzuki Oden",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kouzuki-Oden-OP02-030-V1"
+  },
+  {
+   "id": "op_dec3cac55b8686bcc4c741a6d8a68607606fb02d64f4c094620d1486a2a81b90f032377984fda422bfbdeca0c4b26f09f9",
+   "number": "OP02-030",
+   "name": "Kouzuki Oden (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kouzuki-Oden-OP02-030-V2"
+  },
+  {
+   "id": "op_7d9efc72ddc83268d1cd6feff701b70e0b5a5fffc6530b315dc515622e1bc2b760f6763ccb8a412cbaee3c19929c5a265b",
+   "number": "OP02-031",
+   "name": "Kouzuki Toki",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kouzuki-Toki-OP02-031-V1"
+  },
+  {
+   "id": "op_f758f87549ef5095a9574965b84f868c9ba464420c8de01d71b0298f4fbec50fe9e913526afe8da153c17d1c23d323c2d3",
+   "number": "OP02-031",
+   "name": "Kouzuki Toki (Box Topper)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kouzuki-Toki-OP02-031-V2"
+  },
+  {
+   "id": "op_6e85b2f57c2d251b52ae563e31830bb25fb90f25b9e08e3a23770153ba6643cf355619776376860c67bbe11ee525c381bc",
+   "number": "OP02-032",
+   "name": "Shishilian",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Shishilian-OP02-032"
+  },
+  {
+   "id": "op_ad605425f434f73062ca04c261089b3ec69f4669387c40c6d6f160f15264eb1fd8e31b64c246fa3ce37e4953c269eec98a",
+   "number": "OP02-033",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Jinbe-OP02-033"
+  },
+  {
+   "id": "op_effe495f45288132609bf04adb2da4b32cd7b849d50417da147944a803200cfee7d709c6c261fe17338f69ced3644c9f58",
+   "number": "OP02-034",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Tony-TonyChopper-OP02-034"
+  },
+  {
+   "id": "op_afbe73921fae1947dde9a4f7ee4a1defedf096a2c80292d99fcf913ad2644adff96d8eb5ed1883faa35dbd6aca43f37378",
+   "number": "OP02-035",
+   "name": "Trafalgar Law",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Trafalgar-Law-OP02-035"
+  },
+  {
+   "id": "op_493ed6b54ace1fb6b7da7ab2b9fb1e8a9c1a62cebfca7b3a61b08c63458ad2f56972dce3743355998f80ed1d4b4d02fce3",
+   "number": "OP02-036",
+   "name": "Nami (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Nami-OP02-036-V2"
+  },
+  {
+   "id": "op_8af0e0f04cfc0d4008bf7c82f2d8032f58521f98211389179a8d10e8b47129a947f7da025b5e4f33aec7de1be393a47e8a",
+   "number": "OP02-036",
+   "name": "Nami",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Nami-OP02-036-V1"
+  },
+  {
+   "id": "op_3c2c02f1949eb6bb990badb67a8acdd02a9b8c6d8ccac7624ec96247f5fd8e493323cdd00600100b8e99351c9c81611fbb",
+   "number": "OP02-037",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Nico-Robin-OP02-037"
+  },
+  {
+   "id": "op_6adf0a4d7735d5cd27ab22a447e5d36ee9ff330942f96b3b0aa623e21a8bae93b3481e44a3775cecc5c95a0ec748b41292",
+   "number": "OP02-038",
+   "name": "Nekomamushi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Nekomamushi-OP02-038"
+  },
+  {
+   "id": "op_a33ec64f1974507edc35d9551ba49950d620f98cdb5dacc1f2a74017efcf28c628a2bdcb6eb14a4afb47575af523fe8a01",
+   "number": "OP02-039",
+   "name": "Franky",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Franky-OP02-039"
+  },
+  {
+   "id": "op_78c8f0fe5b587b6c99814772579bd0a8102dc93221d8ae347881220059eb00fe1a45c227a38c469537e7b6f29c9ee6e6689ee7895e309c42",
+   "number": "OP02-040",
+   "name": "Brook",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Brook-OP02-040"
+  },
+  {
+   "id": "op_d0d92d8b826dba87e79c24453628f9bcab7e5737ea4dc8c8de4aa390144d078fbd05a1193c62c9c25e468c9710a8e086c3",
+   "number": "OP02-040",
+   "name": "Brook",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Brook-OP02-040"
+  },
+  {
+   "id": "op_4ea1899a4d8daa77f707b672a015daa950fe93cb69fbd500c55744e91a3dd4a104d7d7bcdc665fb3fbf18283c7ca875cf7cc6d3ca2282367",
+   "number": "OP02-041",
+   "name": "Monkey.D.Luffy (041)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/MonkeyDLuffy-OP02-041-V1"
+  },
+  {
+   "id": "op_dbf1004ba0d2b3584e42c21f6d79ce34814169ebc7594bd07c90f5c7c9ec6bb448101d20833017082069c2128de7a4fa38",
+   "number": "OP02-041",
+   "name": "Monkey.D.Luffy (041) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/MonkeyDLuffy-OP02-041-V2"
+  },
+  {
+   "id": "op_fbb12097e12a428747bf5ca9ebfa8f9573d9398f75a75c1f07ef7d59eab99d268ed84128d781af4dfe7b87a4ce560c04d6",
+   "number": "OP02-041",
+   "name": "Monkey.D.Luffy (041)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/MonkeyDLuffy-OP02-041-V1"
+  },
+  {
+   "id": "op_48f138b4d787b719060a59c14d5b4adfef5ca71cf4547d77137c708d8fc980220795a6aefe6da5166ae4d964d4ab6999fd",
+   "number": "OP02-042",
+   "name": "Yamato",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Yamato-OP02-042"
+  },
+  {
+   "id": "op_a1a0e58fa491d7e9a1b59752bf7c4e4c3cfa2dcc2787f77b5c31551de1d1ee27099408a537170f2f513434fb2aa58ccdc9",
+   "number": "OP02-043",
+   "name": "Roronoa Zoro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Roronoa-Zoro-OP02-043"
+  },
+  {
+   "id": "op_7f8ebffd85d8e479cc630c46c23ea6bc3c1a9d15baff56bddb707122ba101cd1d1dbff7184cbad29a7e2f97d29c8684493",
+   "number": "OP02-044",
+   "name": "Wanda",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Wanda-OP02-044"
+  },
+  {
+   "id": "op_e7870ec9fcdd7a0d8bf851f881b7b7e336519920cc144400b07d8f3d1550553a9661d964742661900bf6f0c97262b26717",
+   "number": "OP02-045",
+   "name": "Three Sword Style Oni Giri",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Three-Sword-Style-Oni-Giri-OP02-045"
+  },
+  {
+   "id": "op_96b0640306e7c73e4d0eaab9aae6588b94501240553a7977a5524c4f0af757b767cd42f1e1087d562b51853511776747d8",
+   "number": "OP02-046",
+   "name": "Diable Jambe Venaison Shoot",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Diable-Jambe-Venaison-Shoot-OP02-046"
+  },
+  {
+   "id": "op_3f7e5324906aaf52780bdfdeb4067ca73eadd748b9af84ef2ee1841abc7fa114dba53f9acb23b0b26ced628e4e26048334",
+   "number": "OP02-047",
+   "name": "Paradise Totsuka",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Paradise-Totsuka-OP02-047"
+  },
+  {
+   "id": "op_0c3c90733acdd04e301d09246554e17dbe4dc7da3319a4b941c041489998bc788aff9eec6e8aa5f9bf06ec390e305a5609",
+   "number": "OP02-048",
+   "name": "Land of Wano",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Land-of-Wano-OP02-048"
+  },
+  {
+   "id": "op_7237cd5f5ce9c7a8c48ddec51fe89da098c499de2b9d37b1593a7d1ae0f95d8e11248863dd9e425c040d555519e8edb252",
+   "number": "OP02-049",
+   "name": "Emporio.Ivankov (049) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/EmporioIvankov-OP02-049-V2"
+  },
+  {
+   "id": "op_da4370eacabc80b66157cc1d88447011394920dc7cab435b1282f8a359f676d66c2e01239869f42809d5bf941c09fbac10",
+   "number": "OP02-049",
+   "name": "Emporio.Ivankov (049)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/EmporioIvankov-OP02-049-V1"
+  },
+  {
+   "id": "op_d37de1eeee2a98dbb747f0d7d64bb7fcc42e26183f3a288128bc5255548c30c2821ce75552570dd258f6576b6bced000d9",
+   "number": "OP02-050",
+   "name": "Inazuma",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Inazuma-OP02-050"
+  },
+  {
+   "id": "op_a113af4fd30984acbe117d5fe57949beac00efd027fa2dd2f2235b809486db22d0e85df52330f7849f86fb0f4505419f85",
+   "number": "OP02-051",
+   "name": "Emporio.Ivankov (051)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/EmporioIvankov-OP02-051-V1"
+  },
+  {
+   "id": "op_e3fc389eedacade8f12b30d8cf2b89d346bac811fedb83d1a3d1f764a5fb77583df9e6ae1158800870aea5b73afc2beefd",
+   "number": "OP02-051",
+   "name": "Emporio.Ivankov (051) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/EmporioIvankov-OP02-051-V2"
+  },
+  {
+   "id": "op_0e16c824661a24ebe24c2d3a76f31ac9489e7e7fdc16d01592875fb41ec5311cff8948926f13e0d89bded466f3d64c1531",
+   "number": "OP02-052",
+   "name": "Cabaji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Cabaji-OP02-052"
+  },
+  {
+   "id": "op_c122b4747324ff12d1d04237128e74e539f3249acfeebacf1218cd23436d071b2aaeda8db4defe1595bace918eb2a78e40",
+   "number": "OP02-053",
+   "name": "Crocodile",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Crocodile-OP02-053"
+  },
+  {
+   "id": "op_25ee66da424f874aa9facc445b300fd3a6abd57fc59f8e87c24d2e7f425bfaa3047433c99bdb61772e2fbe5345902e5c1e",
+   "number": "OP02-054",
+   "name": "Gecko Moria",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Gecko-Moria-OP02-054"
+  },
+  {
+   "id": "op_20b9e3b200215a14b58f26f4caf952cbc10a2859f0f316edf5d349545ca39cc4ec514ddb4c40b6c32c5bf54e23a6c6978c",
+   "number": "OP02-055",
+   "name": "Dracule Mihawk",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Dracule-Mihawk-OP02-055"
+  },
+  {
+   "id": "op_984d9db4deb1682e1d81fb9f157d81133923ba288747b6ecc95ed803023190f9aeec36016d258388d09ccac200bd7436d8",
+   "number": "OP02-056",
+   "name": "Donquixote Doflamingo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Donquixote-Doflamingo-OP02-056"
+  },
+  {
+   "id": "op_c87979e2b1cd200e2ba6a2ca8a0b074d5d2c011a2b4ee574bbc96b99d201eaeebd2b2b449a82c1567b07971b2a678aa115",
+   "number": "OP02-057",
+   "name": "Bartholomew Kuma",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Bartholomew-Kuma-OP02-057"
+  },
+  {
+   "id": "op_122f57884e4b4296dbf8bfb4f6a6edac5aec99407427d35682ef110b273b643e457795475cdd922bfccb28e51a184b3e13",
+   "number": "OP02-058",
+   "name": "Buggy",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Buggy-OP02-058-V1"
+  },
+  {
+   "id": "op_338735987c2ca67974a1ce5f9f0af1277bea8e8577bbb4646065faa5589bbe8b51581947cb831e780ae61f5dca1f535153",
+   "number": "OP02-058",
+   "name": "Buggy (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Buggy-OP02-058-V2"
+  },
+  {
+   "id": "op_d207a3315edbc73607bf022c1cb239291ff8eec95ea6fb64198ae26ad8f8102abad35c6dc39b88975c9df9730aedf38f43",
+   "number": "OP02-059",
+   "name": "Boa Hancock",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Boa-Hancock-OP02-059-V1"
+  },
+  {
+   "id": "op_fe384bc451d4317554eb8554642918b9e0724ea8741e4593dcba7fca7558e81aed4d9f07009c7ac9d956e5fda082aeb251",
+   "number": "OP02-059",
+   "name": "Boa Hancock (Box Topper)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Boa-Hancock-OP02-059-V2"
+  },
+  {
+   "id": "op_c229ecff7d133f4dfc60eaab696054e71a0474c936663bb2dcae8671c06360c13c89e4905243a3fc673613cc5d3fce8d08",
+   "number": "OP02-060",
+   "name": "Mohji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Mohji-OP02-060"
+  },
+  {
+   "id": "op_c2bbb2406df435c3bfdd8a4bd17799d33ec6595b029dc3ac03044e6cf8cfeb940cdfbd1d88d1a92c25f5f1709f6baf5470",
+   "number": "OP02-061",
+   "name": "Morley",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Morley-OP02-061"
+  },
+  {
+   "id": "op_0dd788c1ac56a466db455c1ad5e4e1d5d31f88c37c8dcb77dd8c7f9ff48cf8cd6d9bd6cb30657eb1c74af196f1830a380a",
+   "number": "OP02-062",
+   "name": "Monkey.D.Luffy (062)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/MonkeyDLuffy-OP02-062-V1"
+  },
+  {
+   "id": "op_88269d70dc439d4f34c3262203afd6f14a41fdb475ac789869a5c9bbe08d9d0162c3670369f5bed967900d35d5eda9ffbf",
+   "number": "OP02-062",
+   "name": "Monkey.D.Luffy (062) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/MonkeyDLuffy-OP02-062-V2"
+  },
+  {
+   "id": "op_7db2d4f80a993539d325bd49ac023460c5fc41522e5c677de5465ffada720d9529752be1b4b01db9085c8813c1c1b63aba",
+   "number": "OP02-063",
+   "name": "Mr.1 (Daz.Bonez)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Mr1-DazBonez-OP02-063"
+  },
+  {
+   "id": "op_0b6524997d1e66f95c460c721daa6d593df349a539baacd9037d4e4063af8134bca021dcb9207fbbf4bb38b81d6c63245b",
+   "number": "OP02-064",
+   "name": "Mr.2.Bon.Kurei (Bentham)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Mr2BonKurei-Bentham-OP02-064"
+  },
+  {
+   "id": "op_eb05c26e63dd2d73d1541f5e3f72a786018d1f4629706df4f27f1723fa05a381da08e6fdc67cdbd4afa32807ab8790ef15",
+   "number": "OP02-065",
+   "name": "Mr.3 (Galdino)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Mr3-Galdino-OP02-065"
+  },
+  {
+   "id": "op_c242d1d731f4af3929d08bd7d81b02d64737d1f262fbbd303ce96f3379202b6c3631ecbf17599720963226ac88136e2402",
+   "number": "OP02-066",
+   "name": "Impel Down All Stars",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Impel-Down-All-Stars-OP02-066"
+  },
+  {
+   "id": "op_32abe1d88bd45acbdc34c10c0f556f27140cd0bf6a92ed2338fe4edb96cad70585e1928d88052c65637fdc62dedd761df3",
+   "number": "OP02-067",
+   "name": "Arabesque Brick Fist",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Arabesque-Brick-Fist-OP02-067"
+  },
+  {
+   "id": "op_4e702631e61676c7d0340775295e9f8f89efa1006033644b11cc70ed309e61eaadfc1f76c848b0ec549dcab6ec2bd2c7c0",
+   "number": "OP02-068",
+   "name": "Gum-Gum Rain",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Gum-Gum-Rain-OP02-068"
+  },
+  {
+   "id": "op_029442dfd98448a3ad48b55b7a0513d72089ebd9beed81c894194c3b0e2c1ee7633e45152b58ccce4551a9354ca831a3ad",
+   "number": "OP02-069",
+   "name": "DEATH WINK",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/DEATH-WINK-OP02-069"
+  },
+  {
+   "id": "op_e0bb894f1c191732858387555f8abe1fac69c1e641d709d80bb0342c5675676691829f7e3120a00b3c6d4f9f96e0131c86",
+   "number": "OP02-070",
+   "name": "New Kama Land",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/New-Kama-Land-OP02-070"
+  },
+  {
+   "id": "op_0cf99f7449bd556b4778c85f2630a77441d7d3da424ec52f28097ea1a2b168205d54967c9b237bae5bd5e984c89fd2a3c9",
+   "number": "OP02-071",
+   "name": "Magellan (071) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Magellan-OP02-071-V2"
+  },
+  {
+   "id": "op_8c7c70864d566fc9a6832982a73c22350f3401d639b25b840ec84acbabc0175816d0eebec9939c519b13fb3f27e01f5b33",
+   "number": "OP02-071",
+   "name": "Magellan (071)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Magellan-OP02-071-V1"
+  },
+  {
+   "id": "op_332fb7afbf12ccb8bc01ffe7fe615bbaafe3914195ab1d7e5708809bbcf7b8cd46338182f77b87a13953192dfd2113debe",
+   "number": "OP02-072",
+   "name": "Zephyr (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Zephyr-OP02-072-V2"
+  },
+  {
+   "id": "op_868eb2e4decddce2f00230009c08911d508f5e4a5ad5b6924a967f38d294967dc9cf4866a7018e40e69472f35de803d769",
+   "number": "OP02-072",
+   "name": "Zephyr",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Zephyr-OP02-072-V1"
+  },
+  {
+   "id": "op_62c50c3f43d0ddf022d2cd97191270907fe70986647eee922ea39364af66575576c23c0596a88c1000bb976d8f25f554e0",
+   "number": "OP02-073",
+   "name": "Little Sadi (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Little-Sadi-OP02-073-V2"
+  },
+  {
+   "id": "op_c270d75620b992d6c278e92f69322dfbe9eaa9338cf57962be42d779cd11c2474836893f21aadbfe57f993220500e4b597",
+   "number": "OP02-073",
+   "name": "Little Sadi",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Little-Sadi-OP02-073-V1"
+  },
+  {
+   "id": "op_8e56c3575f0417ea964fac1559a9e90a6ba94d6860b2cc205f22d4da4a65148528d3001958cff793d2b968a7709c742d6d",
+   "number": "OP02-074",
+   "name": "Saldeath",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Saldeath-OP02-074"
+  },
+  {
+   "id": "op_98baf91b9a2a9d8886ec9cce97b5c67dcb0baef87d2f994841e642767155bb551e3aa23beb4dfa8413a9dabac19e8d3ca0",
+   "number": "OP02-075",
+   "name": "Shiki",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Shiki-OP02-075"
+  },
+  {
+   "id": "op_de6d4a940c1177a50945800b16df82285c37fdaf1090226776888474447028eb77ef793286721886840589a5ffac092467",
+   "number": "OP02-076",
+   "name": "Shiryu",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Shiryu-OP02-076"
+  },
+  {
+   "id": "op_2317c34ab787f365efed142f8f9a50ccb91754b4a5447da1f52b41ceb7d1a39ea0369bacfe62de1303ce7ad5e043ed9e64",
+   "number": "OP02-077",
+   "name": "Solitaire",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Solitaire-OP02-077"
+  },
+  {
+   "id": "op_aa3bee1e5a2f0f7b9b852386aa2c1ec8f8f652695e84e513ae5ec6e45aa4a601c7cb3c07205a418140f90f3a998c6303bd",
+   "number": "OP02-078",
+   "name": "Daifugo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Daifugo-OP02-078"
+  },
+  {
+   "id": "op_380e9f41b25fe9b5e3ed1e21a319b32af0b3069cac25336b7cd0f1831811f3a5ed63b0db8002490d77f974051afb9ee35f",
+   "number": "OP02-079",
+   "name": "Douglas Bullet",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Douglas-Bullet-OP02-079"
+  },
+  {
+   "id": "op_7f839fc52a49e30e1fb084d3acaa3348af9bc5da7790dfadaf8499bca730262a058c084221d4087b0612cd73a903a3da01",
+   "number": "OP02-080",
+   "name": "Dobon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Dobon-OP02-080"
+  },
+  {
+   "id": "op_80d143cc9757acce97c617bfc6fe1cf242ca4abd5f3b3374765f3c100e78f2ea60c995ead5db835e7b4462f91d407ebe8e",
+   "number": "OP02-081",
+   "name": "Domino",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Domino-OP02-081"
+  },
+  {
+   "id": "op_aa4d463d4b3b339a94becf68eda95d03ffc92e8a449821748402015911fa3569f5ccedc54be9ae08ffbb713bcfcfaa88ff",
+   "number": "OP02-082",
+   "name": "Byrnndi World",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Byrnndi-World-OP02-082"
+  },
+  {
+   "id": "op_853229bbab5e9f0d9690fc8424762c3b52b8a59b01b846d2d0cd377dafc345c86fc52b0d9b996962bf364204fc6b757d5b",
+   "number": "OP02-083",
+   "name": "Hannyabal",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Hannyabal-OP02-083"
+  },
+  {
+   "id": "op_b0cfaab70e11b316cd4b165a7e56af61366c443a5ea062f485f4313b2e2eec986e0265e905426b090b61c4ed86b197402f",
+   "number": "OP02-084",
+   "name": "Blugori",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Blugori-OP02-084"
+  },
+  {
+   "id": "op_1d953cd34cfbc06f638989ed8a4af6b6c512eba3cdb9ccfd450c1813414aff820efd153beefb1182a45d459b384dd14052",
+   "number": "OP02-085",
+   "name": "Magellan (085) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Magellan-OP02-085-V2"
+  },
+  {
+   "id": "op_9275c7ba42edc0e6de95256314c228cc99fccf2626a2ddea33005fd2a2ef62aaa0279b25e70993738626c6ac60c660458c",
+   "number": "OP02-085",
+   "name": "Magellan (085)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Magellan-OP02-085-V1"
+  },
+  {
+   "id": "op_083bd12474449116b58de6930e67e1ead278aeaa49bc727eafc8f7e867d814d68b5e13faf011209d3ec44c5289cc238777",
+   "number": "OP02-086",
+   "name": "Minokoala",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Minokoala-OP02-086-V1"
+  },
+  {
+   "id": "op_8c088d551814cd7cbc4739bf95bc27f253e6bcdbffbdb58779b7982f6285e5950ec8e9aaa724bb7e2e89454c5bb343c3b8",
+   "number": "OP02-086",
+   "name": "Minokoala (Box Topper)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Minokoala-OP02-086-V2"
+  },
+  {
+   "id": "op_3311b9189e2468b15738feb0cf1b5f064d3d4cd55b91b48a9e84f34bc332c71bdc234465be6b12e18f6439f9c033fa2769",
+   "number": "OP02-087",
+   "name": "Minotaur",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Minotaur-OP02-087"
+  },
+  {
+   "id": "op_4096180af27ce64837f79dd89f7e3708ef82eaffa1196536c3f41d365e9d4bdb488ea46cbd928aea6e023a7b7408a922cd",
+   "number": "OP02-088",
+   "name": "Sphinx",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Sphinx-OP02-088"
+  },
+  {
+   "id": "op_9c84a8741babea5725cd05b28d425d740bd11aebd952d7b51676dab7a30f3d0f86ae05ac238abfcd6f18e7302fc158e580",
+   "number": "OP02-089",
+   "name": "Judgment of Hell",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Judgment-of-Hell-OP02-089"
+  },
+  {
+   "id": "op_bc53a67bbf71496b7d4780f7e96d1d284d4d8a007a70261310d82cf959dad74ddee802297d7fd8b489bb3ab5e8d91d13f3",
+   "number": "OP02-090",
+   "name": "Hydra",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Hydra-OP02-090"
+  },
+  {
+   "id": "op_14c5d5c89a85c7e13b57c40ef1025cde8b0cc290ca2f9ffbd6eb1fb830e14fb4800c39034de7d7fb6fd8137496133777c4",
+   "number": "OP02-091",
+   "name": "Venom Road",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Venom-Road-OP02-091"
+  },
+  {
+   "id": "op_058af05ff7e59068b3a7088c3eabae9d8fbf4b738aa2ca49e758cca44f789526aa24a548751b06bc2d7364e219b9cbecde",
+   "number": "OP02-092",
+   "name": "Impel Down",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Impel-Down-OP02-092"
+  },
+  {
+   "id": "op_1e11c91460b0f65c76798f95a32f19a770d70c27c57de4d48c2218d8d152fc8ed38fff4b97d33871c01642eae9f38045af",
+   "number": "OP02-093",
+   "name": "Smoker (093) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Smoker-OP02-093-V2"
+  },
+  {
+   "id": "op_a26b7b1c854b15748c91879ee5245d9001c1f533d4374ecd8feb3c7ebc08042ee65f3ebac4442617c66402b254bf9cf4c0",
+   "number": "OP02-093",
+   "name": "Smoker (093)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Smoker-OP02-093-V1"
+  },
+  {
+   "id": "op_5090dc3ad14be377102ac6d6680792f5d443846bc4a507c8ab76cf78e4d31f10d572f21eb3daabe34ff57363f0dd438104",
+   "number": "OP02-094",
+   "name": "Isuka",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Isuka-OP02-094"
+  },
+  {
+   "id": "op_3546d67230c787417859fc95c5c4c20ebf88f2f5473f2264a4ec5c1e41447bcf90e7c19de6a25039040bcac145e3c14d48",
+   "number": "OP02-095",
+   "name": "Onigumo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Onigumo-OP02-095"
+  },
+  {
+   "id": "op_3e2168a8485ecc37572c55fc37c94b42e6f2d8d832d6404b210809e729b520c7187a50fd79234587f0297cf4c32f286a20",
+   "number": "OP02-096",
+   "name": "Kuzan (096) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kuzan-OP02-096-V2"
+  },
+  {
+   "id": "op_bede81535815ee0ecc063018768971fc02d666025035241d4de2abb1d804a0c5c5c1b03aca4557fb50d3346df4923367a3",
+   "number": "OP02-096",
+   "name": "Kuzan (096)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kuzan-OP02-096-V1"
+  },
+  {
+   "id": "op_b6cc7f053b80e396ad92ab1943f19b3ad99601968df97df2056f97b8f647e8a3c72e214dd37308596ed1796f994d8c14e1",
+   "number": "OP02-097",
+   "name": "Komille",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Komille-OP02-097"
+  },
+  {
+   "id": "op_996fd18fc1babb53f3ca9ca849dfdb7798dbb4e9059399d21d7fcb209607f10580d52c8111543acf1cf5aa9de4b3e4ec08",
+   "number": "OP02-098",
+   "name": "Koby",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Koby-OP02-098"
+  },
+  {
+   "id": "op_e68854330387343173ea8c63fda91ca7a066f0ba483e38f3b8d6f7b48f114899fc3da384522251e3c7f7467f37d375f887",
+   "number": "OP02-099",
+   "name": "Sakazuki (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Sakazuki-OP02-099-V2"
+  },
+  {
+   "id": "op_e91f1553451ea432262c79d130636d3f15116d2bcd80a9636b58659dbb9265e3815f4d82411837c182a32769f384b2456f",
+   "number": "OP02-099",
+   "name": "Sakazuki",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Sakazuki-OP02-099-V1"
+  },
+  {
+   "id": "op_e6b3c7f3975fb0155e6ac280269c8a758f22bca7ffda67b88ca248ce2c8c6fbbfcd8978124c8f8552ea28e9a4fdd0a8788",
+   "number": "OP02-100",
+   "name": "Jango",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Jango-OP02-100"
+  },
+  {
+   "id": "op_abd7780b51fca5ce74af4ab6e910501845a7065a42c5edbeb303dcd3000674105578eb2face79f572cdec9c76749caedcf",
+   "number": "OP02-101",
+   "name": "Strawberry",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Strawberry-OP02-101"
+  },
+  {
+   "id": "op_4ef3e9d88185beb7304f044dd89d38a8887108ac0e05bb6f9affae33487f2643a905b77c62eac86a8e29ae3e8cf0dd847a",
+   "number": "OP02-102",
+   "name": "Smoker (102)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Smoker-OP02-102"
+  },
+  {
+   "id": "op_b3fdd91c7eda8eef57b9605961d6f0c3d01a11437758ec962de5d50550e60acd492a7efd34b3055e1296dadccf8c5f591c",
+   "number": "OP02-103",
+   "name": "Sengoku",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Sengoku-OP02-103"
+  },
+  {
+   "id": "op_0ba39d42f908f32a576d1e772142af880dcea8568a58d1a60faf355067cd5e1e1b5e6e90b1308a9f7732012e704e20d14a",
+   "number": "OP02-104",
+   "name": "Sentomaru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Sentomaru-OP02-104"
+  },
+  {
+   "id": "op_47b9d10a6c5b7f30b86d4944e99aa1f309342292dbcdca901bf1ada6bebb7077a3a7397470fca3dad0fb21582a04aff817",
+   "number": "OP02-105",
+   "name": "Tashigi (Box Topper)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Tashigi-OP02-105-V2"
+  },
+  {
+   "id": "op_8a0c72154fdff3f0983be75a4bf4318274ced2e4c6816942839d7fd2c0ccddf1b37435f32a264db72dbdcc01b9958f187c",
+   "number": "OP02-105",
+   "name": "Tashigi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Tashigi-OP02-105-V1"
+  },
+  {
+   "id": "op_a88de4a048b8eb62568ffc022c8d42f9a25d6888e9e106c554cc70737d8d7bbc6d129ba62b7474e0b02a3dd91837ee958f",
+   "number": "OP02-106",
+   "name": "Tsuru",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Tsuru-OP02-106"
+  },
+  {
+   "id": "op_9a046232dc8e8085cbe9162ed92e8dca1953678bd62c55ecd67343126d33fbe9f35d8c6a238609ec1ccfe0475c73c9adcd",
+   "number": "OP02-107",
+   "name": "Doberman",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Doberman-OP02-107"
+  },
+  {
+   "id": "op_66b9ab3adb06025bad9edeed1a3d03f9427bf29babc340790e20d7c6f90e33ea491ce61c85eefbb3d48bbf681f8f6893a2",
+   "number": "OP02-108",
+   "name": "Donquixote Rosinante (Box Topper)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Donquixote-Rosinante-OP02-108-V2"
+  },
+  {
+   "id": "op_86b9f51b172f8c96b4b99baf98bffedd925b97f7f9da2eca060fe965a73170f08ed070be9c428c3707f33926e15ae49884",
+   "number": "OP02-108",
+   "name": "Donquixote Rosinante",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Donquixote-Rosinante-OP02-108-V1"
+  },
+  {
+   "id": "op_1afe52528990261b8d4785345afe8166f1c3980ab697f669db8e64466930119f474b3c8acac9e52b79f982ae9bcac1c9ed",
+   "number": "OP02-109",
+   "name": "Jaguar.D.Saul",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/JaguarDSaul-OP02-109"
+  },
+  {
+   "id": "op_027845af413585dc094a8ba2238839b44fd143ac51f2964a4601fc1e0a5fab0e6fc7da73115ef493adb5aa91958b58a8c1",
+   "number": "OP02-110",
+   "name": "Hina",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Hina-OP02-110"
+  },
+  {
+   "id": "op_f15ef45d5f37fc893103803ffad095d7ab913597293a4cfdc48802212e8c88d89f6f5b386439868026e3785cfb5926e401",
+   "number": "OP02-111",
+   "name": "Fullbody",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Fullbody-OP02-111"
+  },
+  {
+   "id": "op_572d9f968be19b58662dcc9f4c93dbf638642a9312df074352d95987209303bf5d279ea9da5b062ae6d466ed9e91cfe982",
+   "number": "OP02-112",
+   "name": "Bell-mere",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Bell-mere-OP02-112"
+  },
+  {
+   "id": "op_a1ca981f3d3c7eef100be3991f6c23fc257d7e727e624869d4b28971eb09b5454d8d2c0e3f9c88b35d4c7d78be207b209c",
+   "number": "OP02-113",
+   "name": "Helmeppo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Helmeppo-OP02-113"
+  },
+  {
+   "id": "op_9c663703d98bb1a0a48e67c5207e279202b9b1c1a517ebc4c19b60ae5f950d62ee3ab741afbe28aa5d71f0ae60fa57bc41",
+   "number": "OP02-114",
+   "name": "Borsalino",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Borsalino-OP02-114-V1"
+  },
+  {
+   "id": "op_a21b786267abefdaac857e507ef7b7f374b44aa81bd26be7624eeb156257900335fa050f9a78ccecd8ca922b5ac81dc06d",
+   "number": "OP02-114",
+   "name": "Borsalino (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Borsalino-OP02-114-V2"
+  },
+  {
+   "id": "op_155bc8d2549820a01abd7d92a406ad5c1d3138d4ffdfd6b6e1b38f2bcf489886604f0e359fa47549113a1a163fc183878f",
+   "number": "OP02-115",
+   "name": "Monkey.D.Garp (115)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/MonkeyDGarp-OP02-115-V1"
+  },
+  {
+   "id": "op_ed53f061c9bbab93b46ad00eb7dd0337593b88e66a8e18d7b1078f84fe507a1b6d98594babf3799a5ac89a86c4393fbdce",
+   "number": "OP02-115",
+   "name": "Monkey.D.Garp (115) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/MonkeyDGarp-OP02-115-V2"
+  },
+  {
+   "id": "op_b94745851d8bbbcc05be35fd5949810eb8cfc0e56d30a523324ca7b95f583cfebc9703aa6076819e043fcde74535ce6194",
+   "number": "OP02-116",
+   "name": "Yamakaji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Yamakaji-OP02-116"
+  },
+  {
+   "id": "op_0b8761898dea1ebd487ff8b5f735a5073d7de838f5e8395d46303ec26c55a67c9d2af471bd72bd9540481299943629d397",
+   "number": "OP02-117",
+   "name": "Ice Age",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Ice-Age-OP02-117"
+  },
+  {
+   "id": "op_00aa0fd72030c73379e8dac271b7a28e8aa5e77b7b0c86f60d55c1c62f9d13ecae87213eda33d524832569634f179dd2e1",
+   "number": "OP02-118",
+   "name": "Yasakani Sacred Jewel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Yasakani-Sacred-Jewel-OP02-118"
+  },
+  {
+   "id": "op_70876d613b6bf14e8b8299984f17a3c4a90240e678e31c88fc2ec3babbcdaeffe54f79221f7b4befddc8e3902809a08396",
+   "number": "OP02-119",
+   "name": "Meteor Volcano",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Meteor-Volcano-OP02-119"
+  },
+  {
+   "id": "op_1cfa3daeeaa97b126b671fa41d375d33aed230a7703e482399a9ec93e01e5290b35aa3ee92d19bdac1a42874ae89855578",
+   "number": "OP02-120",
+   "name": "Uta (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Uta-OP02-120-V2"
+  },
+  {
+   "id": "op_b089ec881c2c43d3fa880d83be9963bd6241d22ff3d6afec26d915d23865b6a4fa55566ddaaa132192208640c73f7fda43",
+   "number": "OP02-120",
+   "name": "Uta",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Uta-OP02-120-V1"
+  },
+  {
+   "id": "op_41ba13ed4f4fc126e7b51e93bf60e821e888a07795b566db2c2f4202aa10abb0ec280655fac2593df336bf66aaa1fb39d6",
+   "number": "OP02-121",
+   "name": "Kuzan (121) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kuzan-OP02-121-V2"
+  },
+  {
+   "id": "op_e41d4bd48c95fe7f32338d7525e97072441daeb998f6df1d3f0e23fbf354ab57be035e06c182ed9857ba813703a2195eda",
+   "number": "OP02-121",
+   "name": "Kuzan (121)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Kuzan-OP02-121-V1"
+  }
+ ]
+}

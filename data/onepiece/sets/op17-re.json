@@ -1,0 +1,609 @@
+{
+ "set": {
+  "id": "OP17 RE",
+  "name": "The World's Strongest Warriors Release Event Cards",
+  "releaseDate": "2026-08-21"
+ },
+ "cards": [
+  {
+   "id": "op_bb9ef4c4d7a6bd4b1063003ec265ab947a7498d51750796bc2fecbbdca9f435f170223291de3a396dbc20d170a565d4dac",
+   "number": "OP17-002",
+   "name": "Atmos",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Atmos-OP17-002"
+  },
+  {
+   "id": "op_a56d8a7528db615d7482cc6fb5ce5ded2b3f02b66838fc85a4edcda0fb9bf63410ffaf5c8a746be711fd83c224d9a915b1",
+   "number": "OP17-004",
+   "name": "Inuarashi & Nekomamushi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Inuarashi-Nekomamushi-OP17-004"
+  },
+  {
+   "id": "op_42fa760d9d6f52ebfa938431c85a8b5889dd811c7eb839e3056cf36ab68681f15197941fadf8f3c94013de93e8488c72ba",
+   "number": "OP17-006",
+   "name": "Kingdew",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Kingdew-OP17-006"
+  },
+  {
+   "id": "op_76e82d0aab99c09ad0c844bf846b026712c211dc30bb16ee418562886fb24efdfc09d7c4297016c7a61c66b3a13cc5f98a",
+   "number": "OP17-009",
+   "name": "Haruta",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Haruta-OP17-009"
+  },
+  {
+   "id": "op_526f8c400a2f18d393883ee514cdd9957d0beeb4646a92fd2e8441593932aa069ee598e559130f3215e9a73d9f85d47710",
+   "number": "OP17-010",
+   "name": "Fossa",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Fossa-OP17-010"
+  },
+  {
+   "id": "op_04b9dfd8995f7db50398d23c1df2f1e379d5dbbf2951b3bc07b1c225fcb0d55d4b99e2d72466c8ccd2f2f7f23139928194",
+   "number": "OP17-011",
+   "name": "Blamenco",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Blamenco-OP17-011"
+  },
+  {
+   "id": "op_6478d88851ece5511671ea9cff9fb638172d91c3e4d3e42d438d367e19fecf9570d4b31a8072ffa1296313d6bc34f0289a",
+   "number": "OP17-012",
+   "name": "Blenheim",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Blenheim-OP17-012"
+  },
+  {
+   "id": "op_a3bfd3caa437d35eb8cbcd451cad8a43741cc2278b5eb7f11151d3b31e231d96af1dfc51884e889ad2fc074c485bb2bd5e",
+   "number": "OP17-013",
+   "name": "Portgas.D.Ace",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/PortgasDAce-OP17-013"
+  },
+  {
+   "id": "op_478a48b0be8c37c707b8d3f87f18eb7ce1e7974df0b3303b16ee81c762d28f2783fa922b43e5f813706f6bb8af69ab88bc",
+   "number": "OP17-014",
+   "name": "Whitey Bay",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Whitey-Bay-OP17-014"
+  },
+  {
+   "id": "op_c85c7f585cdafe536be5bf59a50783f8444cae79f074db7ab2f07798eb35e75325b3010266c9197a0ce45b919c78a1031b",
+   "number": "OP17-015",
+   "name": "Marco",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Marco-OP17-015"
+  },
+  {
+   "id": "op_b31bd1a5f73f7aaf67c7b0e1db14e4696d10f20bb3eba08d268ec3146730f34d8e984aee1cf801e664078baf872014e356",
+   "number": "OP17-016",
+   "name": "Rakuyo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Rakuyo-OP17-016"
+  },
+  {
+   "id": "op_aa1638dc704fedade9b555421d7bc58223d5bd361a11523318111f9a1dabba8040ee0b9582024d4abf879e3eaa33154750",
+   "number": "OP17-017",
+   "name": "Ga Ha Ha Ha!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Ga-Ha-Ha-Ha-OP17-017"
+  },
+  {
+   "id": "op_b5ed3f8c354ecb2553dd3f602d11f95721ca38cb88089b67d66da35fda744984b311767523a25973f5a291e1944d245284",
+   "number": "OP17-018",
+   "name": "The Power to Destroy the World",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/The-Power-to-Destroy-the-World-OP17-018"
+  },
+  {
+   "id": "op_d8738d2bb68828efea06685b2658f2bc06fa45f6a1a6a1cf925b61e0e420d40ce0408064388557e6cfecd98338815972be",
+   "number": "OP17-021",
+   "name": "Crone Oli",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Crone-Oli-OP17-021"
+  },
+  {
+   "id": "op_a6e0bdb0b2e74932093a36117d5cd96fc25f2dd19eea6547ce4e0b2942af7d68cda064d17fe8c951fa9122d62d10af59a4",
+   "number": "OP17-023",
+   "name": "Nami (023)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Nami-OP17-023"
+  },
+  {
+   "id": "op_39aac2d54d8a26cf2cd9a1b0a7780465e5c393f24b7833fc5b3cf63bc927e78bb62728960c14d503e8eeba07b20ff26aa2",
+   "number": "OP17-024",
+   "name": "Howling Gab",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Howling-Gab-OP17-024"
+  },
+  {
+   "id": "op_23caab416b7d02dfab70a82e746d3f0bbe87ed5789b04ed671e9b2c2a6555f199e72a2920dbc088b9aef2e1a9d6a727241",
+   "number": "OP17-025",
+   "name": "Building Snake",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Building-Snake-OP17-025"
+  },
+  {
+   "id": "op_7ad6828e89fb757b7819f69d87eb986411b21b30c1c1673b891e31fa83c94ec6e92a08f1c8832d64393b83d9fda71b23f1",
+   "number": "OP17-026",
+   "name": "Fugar",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Fugar-OP17-026"
+  },
+  {
+   "id": "op_63033250a609f1682ec373dcfc75a9ba76eb156bc92faab27dc71c16e357ce0950ab9b936ffa2cd62aaa49fde665c35e34",
+   "number": "OP17-028",
+   "name": "Bonk Punch & Monster",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Bonk-Punch-Monster-OP17-028"
+  },
+  {
+   "id": "op_328a9e38313311ca6af885c9e29e7641fbe62d3fbbccf5c7adc79e37ebba515ca878029b72020d441849ed457f1778b58c",
+   "number": "OP17-030",
+   "name": "Monkey.D.Luffy (030)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/MonkeyDLuffy-OP17-030"
+  },
+  {
+   "id": "op_c8068e7f4406686d14b9a666c5e1b1aa47b4041d0a246c9696793d87827b3d7882775b04d40bdd09b1c7f56adb27cda987",
+   "number": "OP17-034",
+   "name": "Rockstar",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Rockstar-OP17-034"
+  },
+  {
+   "id": "op_453f2a70bb481eb508f3f30bd446445da016b619c7dc56b525561618ec0f7fea7f206550ff8c2ed3c91201b3aacbc2eacf",
+   "number": "OP17-035",
+   "name": "Roronoa Zoro (035)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Roronoa-Zoro-OP17-035"
+  },
+  {
+   "id": "op_f625babef0a8883bb4485694c805fb7eef9213412022f401470658356fd92f066538f3cb26b92f3ccd7c9ff6130893d6f7",
+   "number": "OP17-036",
+   "name": "Withdraw Now and Allow Me to Save Face",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Withdraw-Now-and-Allow-Me-to-Save-Face-OP17-036"
+  },
+  {
+   "id": "op_9dd612f7196f4f839ef45f79978d70fc048420cd2594afaae7d12a0a4075f13e98ae7a23741ab8a447b28d7a71d960ac7d",
+   "number": "OP17-038",
+   "name": "I Think He's Seen an Ugly Future...",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/I-Think-Hes-Seen-an-Ugly-Future-OP17-038"
+  },
+  {
+   "id": "op_97a788fe4e588ffd9fd7a76b1f5ff422456e0f5e8cc9c54ef7b91fe34ea15de8d8a6b054b71e517936f1202f9be4b2da15",
+   "number": "OP17-041",
+   "name": "Wang Zhi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Wang-ZhiOP17-041"
+  },
+  {
+   "id": "op_e465cbde5375d581f1207d79fe539356e18c0a361bdfb65b95c7277b17f0dd7bc752c93ec8573b188fd638cbb4a8f37de3",
+   "number": "OP17-043",
+   "name": "Ganzui",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Ganzui-OP17-043"
+  },
+  {
+   "id": "op_5feff6d6db0d14fa68497ad642ce1454525193294905afa6b4ad2b55581d8ea4fe8962d511024f5b86a43e7f75dab560a9",
+   "number": "OP17-044",
+   "name": "Captain John",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Captain-John-OP17-044"
+  },
+  {
+   "id": "op_19123c94ba1173a21949685a01a1d2e264e77abb15e5d641262b674a67c4528417e3bca0f4d897fe42953eb781657c5c1b",
+   "number": "OP17-045",
+   "name": "Kyo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Kyo-OP17-045"
+  },
+  {
+   "id": "op_00a5d8cfeac831370b2827257f39badc06b94d9ab230391bf6de614d447861621f49a233baa4037655c60be38b647a78d7",
+   "number": "OP17-047",
+   "name": "Shiki (047)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Shiki-OP17-047"
+  },
+  {
+   "id": "op_5c7549b9662cb48129236ac910b5f4420d841450273b2078e103f1df06b91f4d3fb17afea367648ca1d824dbed301eeeec",
+   "number": "OP17-050",
+   "name": "Streusen (050)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Streusen-OP17-050"
+  },
+  {
+   "id": "op_d5d99b5dd8bc98ba5866ff1065d28aa245c2b9727d8d16f3f7ef28bfa78f227947a8163fb2ae4f0153a49201f69fa032bd",
+   "number": "OP17-051",
+   "name": "Jinbe (051)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Jinbe-OP17-051"
+  },
+  {
+   "id": "op_e1ef94b7db5bb165b770bf3ee026c5724ec3bcc10d245271b267b37c6cf75f81199a3b117e917ff773cc78dade0bac53b6",
+   "number": "OP17-052",
+   "name": "Don Marlon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Don-Marlon-OP17-052"
+  },
+  {
+   "id": "op_032684cee7f3a19e0cf7fc0a943b93c98b567a4a81d574c9533176cf7702000386560a79f5bb524bdf15d40c5f2e103019",
+   "number": "OP17-053",
+   "name": "Barbell",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Barbell-OP17-053"
+  },
+  {
+   "id": "op_c0a964c4a1d1fd0bd4796107deb0a852e20428429e16e8a0a32027ba0d6930d787eda5e4752140459ff631e1ca0f45f50b",
+   "number": "OP17-056",
+   "name": "Rocks Pirates",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Rocks-Pirates-OP17-056"
+  },
+  {
+   "id": "op_ff068272de007f4457b946867d3745ca46906baa10bd1af7527210c29cedaf030baaca8b47edb1dbf8473c462f378db050",
+   "number": "OP17-057",
+   "name": "Fullalead",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Fullalead-OP17-057"
+  },
+  {
+   "id": "op_081b460f228e6dcf76990bd9647453ed1c3d44f8b5223f25d9aeb94f1e8048e5ddfa10d2be2ef5c4cfbd33b75d53b9c62c",
+   "number": "OP17-059",
+   "name": "Aramaki",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Aramaki-OP17-059"
+  },
+  {
+   "id": "op_8e974785b3e08f7fe6ab15e842e790bf5fca0db9649ff44a6b48d0ba15ede8b1b7e3840945c13368f680054f0dfc61cae1",
+   "number": "OP17-064",
+   "name": "King",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/King-OP17-064"
+  },
+  {
+   "id": "op_d5fafd71b457e036cbcd394386564234c6405fc970b010d223da4fef0b9a23265132d6507df571566c20858fe46e5f06b5",
+   "number": "OP17-065",
+   "name": "Queen",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Queen-OP17-065"
+  },
+  {
+   "id": "op_4646df8ffadaaebffe65c72dbbf0638bc0a13462aa8cc7b9a3ed9134184689718ab7ab78b4ce4175d0765cb6be25367c80",
+   "number": "OP17-066",
+   "name": "Kurozumi Orochi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Kurozumi-Orochi-OP17-066"
+  },
+  {
+   "id": "op_236e9ff9ae1c5d699ded65f2cf9aadc90b25ae18649566a8f5d35abb2dcbd7b9717a417b15eb53f59f7a13ae8fded8461a",
+   "number": "OP17-067",
+   "name": "Kurozumi Kanjuro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Kurozumi-Kanjuro-OP17-067"
+  },
+  {
+   "id": "op_c0a9d389beb7accaa340de884d74250ea923af4f2e752fb861340b8a59fe96bcd4e97c7d0522b489fa76ffb669694e303b",
+   "number": "OP17-068",
+   "name": "Sasaki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Sasaki-OP17-068"
+  },
+  {
+   "id": "op_d9a9f2795ba903e855601faa61cfde91235e2f6f4636b335f32b18b62a448a48cb6d4dceed09eada0587a6143fe4859b0b",
+   "number": "OP17-069",
+   "name": "Jack",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Jack-OP17-069"
+  },
+  {
+   "id": "op_e9c1d1fd1f4c184ddd0be26f598b1efbf58669290b1837695d611c1ba44c3edd345b42f97f89b44264435f10a6589d9031",
+   "number": "OP17-070",
+   "name": "Scratchmen Apoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Scratchmen-Apoo-OP17-070"
+  },
+  {
+   "id": "op_33fe38a368a49a965a8d738307d08126ed0463d586cb003fbde173b23f74d15ce5d809beaaba56c9b9847d5ab8326f387e",
+   "number": "OP17-071",
+   "name": "Who's.Who",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/WhosWho-OP17-071"
+  },
+  {
+   "id": "op_5bcf694ade8a6c4782d80f9907273692ac4f218d32697dbe5ff1d7345603d0c624645d3bc0eaae5238ea8d51152e84093e",
+   "number": "OP17-072",
+   "name": "Black Maria",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Black-Maria-OP17-072"
+  },
+  {
+   "id": "op_470f5359a72f555ca5819a52f094a51c6b8dc0aa629d016a53aaa669530eaeb700718ef90c530a21488d5a561a488f04b5",
+   "number": "OP17-073",
+   "name": "Basil Hawkins",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Basil-Hawkins-OP17-073"
+  },
+  {
+   "id": "op_c3ba6147f089f069472cd057aa50847a1ce9adda332a892906ae72d4c9706d55867f756fea6504cbfee093f6716b1fdf0b",
+   "number": "OP17-075",
+   "name": "X.Drake",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/XDrake-OP17-075"
+  },
+  {
+   "id": "op_46f2e2fe5d70e112a1108eb9bacc5fcbf5dc37e04622f281e07381fbd16b187635608f0dd008a95a73b66d04904854d017",
+   "number": "OP17-077",
+   "name": "Kundali Dragon Swarm",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Kundali-Dragon-Swarm-OP17-077"
+  },
+  {
+   "id": "op_a5651be58b1e6437f7ee0cdece82be6ceab634f9ad26150d6de498d39e418c9706cd0fa2138e91727641b67155a7268c36",
+   "number": "OP17-078",
+   "name": "Drunken Dragon Bagua",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Drunken-Dragon-Bagua-OP17-078"
+  },
+  {
+   "id": "op_d5f0491714a01328289c9ab2da683f98da866e175122059696c09622edb7469fca3dd94d9287d8ef3c664657eded9ab982",
+   "number": "OP17-082",
+   "name": "Sanji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Sanji-OP17-082"
+  },
+  {
+   "id": "op_d9429f4aa727b291215cc5130b6eee0305de516e7a5544e839e92ede0e559a4826bfdab2255037695950227b5e623a87e6",
+   "number": "OP17-083",
+   "name": "Jinbe (083)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Jinbe-OP17-083"
+  },
+  {
+   "id": "op_456c500f13791846666288294c9445ba02a7ce50c01412569cba5ee9810d22eddb91080e36bb75cb0c23f007214baafec3",
+   "number": "OP17-084",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Tony-TonyChopper-OP17-084"
+  },
+  {
+   "id": "op_793d028c7d855c80f4f727c66c0a5c4040da6dbf46500f77373ec6cb0e33b3c734bc44b11aa24f0d1bf12d44b27aa60bc6",
+   "number": "OP17-085",
+   "name": "Dorry",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Dorry-OP17-085"
+  },
+  {
+   "id": "op_fdee5ddb5ca93f81cbee041ead599958ac7a8d995e8b5e7296a30e4ec55dff0611e7cef5f5fa49722490d2d70934cea94f",
+   "number": "OP17-086",
+   "name": "Nami (086)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Nami-OP17-086"
+  },
+  {
+   "id": "op_85b3ad8657b7f8c793d5f166b69199e752a435e9070796467540f0aafcddb90ab30084b16ac33b15f30f29e97ca8a4b537",
+   "number": "OP17-088",
+   "name": "Hajrudin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Hajrudin-OP17-088"
+  },
+  {
+   "id": "op_2d91f42f964a2933d817743d03d43bbd8319ac8d0053b1ed5aeca3cfa33c77ed3f3c8e8594f22f23e0ae475d54b61baf0e",
+   "number": "OP17-090",
+   "name": "Franky",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Franky-OP17-090"
+  },
+  {
+   "id": "op_4269251cd0addca257cc552659ae665c95d8b1a5314984a7b4bd39c8ea121ffa08f8cc700bfb66fbf85a54fd84fc8b97a1",
+   "number": "OP17-091",
+   "name": "Brook",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Brook-OP17-091"
+  },
+  {
+   "id": "op_c40df43edd7bc8044d9dfd415307c0ce24b67d6df4fbefafce88c8186066096ee0ce3d61d0384b3dc177208d8ebf04d5ad",
+   "number": "OP17-092",
+   "name": "Brogy",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Brogy-OP17-092"
+  },
+  {
+   "id": "op_6a27e57c855707726da3588ae73b7234f5de20d0fec2c6bb5e45ec6c068ae643a631d073bc6e4737eb53c4c2a05c4d70ef",
+   "number": "OP17-094",
+   "name": "Rodo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Rodo-OP17-094"
+  },
+  {
+   "id": "op_6dfa69c6fe98c879a461d7c3cb5b2fee8c2efbef2dffc9f0d6f323ef9aaafdbbf35dcab449f4d9150f9d2e2501f7eca5ba",
+   "number": "OP17-095",
+   "name": "Roronoa Zoro (095)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Roronoa-Zoro-OP17-095"
+  },
+  {
+   "id": "op_6c0053ce987b8ac5ac0b35ed909c926dbb243948655ff9b82bf1c5830357ae8955c9f345e2fc1a741b77c78f538fdf7c05",
+   "number": "OP17-097",
+   "name": "I'll Feed on This Rage and Use It to Bring the World to Ruin!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Ill-Feed-on-This-Rage-and-Use-It-to-Bring-the-World-to-Ruin-OP17-097"
+  },
+  {
+   "id": "op_d0e2ba3e62d999111f08c1c9f2f6220ccefb4fef9ad95667e289ab90e2ac4e6ece70c727be123cbb9a48f52f97ff60fc2e",
+   "number": "OP17-098",
+   "name": "Gum-Gum Kong Gun",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Gum-Gum-Kong-Gun-OP17-098"
+  },
+  {
+   "id": "op_497a15c6adee43cf157271ff0187fcc22efd78fb81f1e9585cbc4052ac074491444b37d30fc556cb093215a51be744865c",
+   "number": "OP17-100",
+   "name": "Capone\"Gang\"Bege",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/CaponeGangBege-OP17-100"
+  },
+  {
+   "id": "op_bfe2a7624402370cef39ff21b0ede002126d3b148c619560b75b12a8ec7de06dd1509f084382f2167ce1befaca6e9068fa",
+   "number": "OP17-101",
+   "name": "Caribou",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Caribou-OP17-101"
+  },
+  {
+   "id": "op_ca373c0c086fb77aaf0458e57b4dda9d2af17331b6c2794b6100f7659d51e91f5d7b651d7737bd95eed24d48b44d3f1b13",
+   "number": "OP17-102",
+   "name": "Charlotte Oven",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Charlotte-Oven-OP17-102"
+  },
+  {
+   "id": "op_dea55daee9b7683f7b7026c102ea5f2054e80130cb6d503ed1ef3343c8a6fe9bad7beac2b890a8482dba2c36b0e22bf40a",
+   "number": "OP17-103",
+   "name": "Charlotte Katakuri",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Charlotte-Katakuri-OP17-103"
+  },
+  {
+   "id": "op_5d55079d1330655f6ed71f6bd7a418c8190f5836ada0076008ed09ba5f35e34f19fb19f59dc40842195062c845ba326800",
+   "number": "OP17-104",
+   "name": "Charlotte Cracker",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Charlotte-Cracker-OP17-104"
+  },
+  {
+   "id": "op_9f7f1d35f4d32694477e2ab13a7b98714a627cbd91cf0d1911e7a6134539b3042dd180ee967f3dfcb889f698fc9148e787",
+   "number": "OP17-105",
+   "name": "Charlotte Chiffon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Charlotte-Chiffon-OP17-105"
+  },
+  {
+   "id": "op_ef18bf5764202d61169304e6aca6aec67301b747d7f58f4b408019401c205dc3a7332e2baa39ef799b8842ba505ba72042",
+   "number": "OP17-106",
+   "name": "Charlotte Smoothie",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Charlotte-Smoothie-OP17-106"
+  },
+  {
+   "id": "op_e30991184088d8a4ecc3d4bbc1d449bd7681749b48aa4cc0787c90b43179f12f53dfe1bba9886d3ff1e6d8fb0795380b8f",
+   "number": "OP17-107",
+   "name": "Charlotte Daifuku",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Charlotte-Daifuku-OP17-107"
+  },
+  {
+   "id": "op_e799427a7311ce38e16e0c37e93f09a6e87cf615084ad55086990bbba2105b5ea3aff4d3e45615bc226e7322cab30c4859",
+   "number": "OP17-108",
+   "name": "Charlotte Brulee",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Charlotte-Brulee-OP17-108"
+  },
+  {
+   "id": "op_2acc1ef981028dc4367bfaddbd5aec304a0c356d277546e7ae843d5ac62617c4889080784d86be66193d59c3a286caa68e",
+   "number": "OP17-110",
+   "name": "Charlotte Perospero",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Charlotte-Perospero-OP17-110"
+  },
+  {
+   "id": "op_e88fbefffba39498b01c5b1016eafed58065ef55ff71f91f0af20d3a5691de967b8ae61fcc4dd6aac2e21252a779db2006",
+   "number": "OP17-111",
+   "name": "Charlotte Mont-d'or",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Charlotte-Mont-dor-OP17-111"
+  },
+  {
+   "id": "op_45e1e4bf8f82f7b4233850c7f3745fb1e530b185eadbccbd67953e7824e8e5932b0f819ff374283b68a54fa759dc605ca3",
+   "number": "OP17-116",
+   "name": "Fulgora",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Fulgora-OP17-116"
+  },
+  {
+   "id": "op_cf8995191bfcfd282860b03fd1c13f10bded9e57ceb6d7059dd0c498f0def334b0aabc33ed3dd0643c6524f61a31efb591",
+   "number": "OP17-117",
+   "name": "Maser Saber",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-The-Worlds-Strongest-Warriors/Maser-Saber-OP17-117"
+  }
+ ]
+}

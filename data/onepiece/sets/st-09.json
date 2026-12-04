@@ -1,0 +1,129 @@
+{
+ "set": {
+  "id": "ST-09",
+  "name": "Starter Deck 9: Yamato",
+  "releaseDate": "2023-08-11"
+ },
+ "cards": [
+  {
+   "id": "op_334731cc019c99ff34f0341f87096f8f35ea9b69a5989cc07d8e495a7f0c8534c0253c6567836794c7e987071c5eb655fb",
+   "number": "ST09-001",
+   "name": "Yamato (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Yamato-ST09-001"
+  },
+  {
+   "id": "op_194fac300c86cee381480c99f2faddc44cb91a1814d4ca633f282f3cbc09a66ac2bd1d8eaaaec7de6f32d837edd943fa95",
+   "number": "ST09-002",
+   "name": "Uzuki Tempura",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Uzuki-Tempura-ST09-002"
+  },
+  {
+   "id": "op_686729fea5b175f4d877179def9454e602fd3ca769fc2a529e84cf468b25f3d6ecb39c119556765659c5fc15e8fe152dad",
+   "number": "ST09-003",
+   "name": "Ulti",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Ulti-ST09-003"
+  },
+  {
+   "id": "op_6fac9fee015326ae730ee5cb3f80662cedcfcbfd270f6e6737f1b13e5fb2ce6e497919a20311fc5a1b871f34cae11eb9ae",
+   "number": "ST09-004",
+   "name": "Kaido",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Kaido-ST09-004"
+  },
+  {
+   "id": "op_cac94c7316e8bd42e199bb17d4b5db6de6bd3ebefee24153ea5900631d870a2fe0946741c5976e688c5044976101756170",
+   "number": "ST09-005",
+   "name": "Kouzuki Oden",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Kouzuki-Oden-ST09-005"
+  },
+  {
+   "id": "op_eb12a7874502f17769e7688622fbe6be3509cbe6debea21bf49dcaa575be4ee855e6875037e49902aba72e98cea286229c",
+   "number": "ST09-006",
+   "name": "Kouzuki Momonosuke",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Kouzuki-Momonosuke-ST09-006"
+  },
+  {
+   "id": "op_ff2972688a50ea6f37495bc5f9f3f6637dc1a65709bcd49a955f3a63dcad503cd0049d95a8e35f584e2dc5f80b01d3cb5f",
+   "number": "ST09-007",
+   "name": "Shinobu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Shinobu-ST09-007"
+  },
+  {
+   "id": "op_1965c711256e979af744101a08df9637cfd768bd24b30cd799b9d9606f00bea57eb808d925f80f3eb172ff899a910b51b8",
+   "number": "ST09-008",
+   "name": "Shimotsuki Ushimaru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Shimotsuki-Ushimaru-ST09-008"
+  },
+  {
+   "id": "op_067a1eff8e6f4473fbda20167f7a519e5c75b14ada609851b7439eb51761a36a9ebaa982a61a88c9f367d38c8692b3148f",
+   "number": "ST09-009",
+   "name": "Fugetsu Omusubi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Fugetsu-Omusubi-ST09-009"
+  },
+  {
+   "id": "op_ef1434f26f69d0cd04c81fe06bba89066d51bb80c8861b1d7379d66596956a6fe50255b2ca39e9dc91d9ab9b2856ee153d",
+   "number": "ST09-010",
+   "name": "Portgas.D.Ace",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/PortgasDAce-ST09-010"
+  },
+  {
+   "id": "op_895a93ef376d3af7b4cbd925094bcde3b881e2908e567f4c7c3174b57e1ac2ec822c4f08db5b6bb63c84772f155a3befad",
+   "number": "ST09-011",
+   "name": "Monkey.D.Luffy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/MonkeyDLuffy-ST09-011"
+  },
+  {
+   "id": "op_40ff9e1794571df9cb8559e9146f788a666a02dfec47634027d8b3e1508ce8594fa471adc2b2c6824eef9fa2158f8d981e",
+   "number": "ST09-012",
+   "name": "Yamato (012)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Yamato-ST09-012"
+  },
+  {
+   "id": "op_b1ad34ada8ee62205b7c8bcb9ed8c900dec9ace874ab6199d39d015580988f3911b517f6bb8cbff172493e2884c134034e",
+   "number": "ST09-013",
+   "name": "Yamato (013)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Yamato-ST09-013"
+  },
+  {
+   "id": "op_cdcf0b55e0d9c02c19cd024fc41314bfa11f99f9e845922bf521b12fd52d639a0c5ddc895b082c7daba92fc6a5f4d8a137",
+   "number": "ST09-014",
+   "name": "Narikabura Arrow",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Narikabura-Arrow-ST09-014"
+  },
+  {
+   "id": "op_d0057b9c784ba38aa18f8cf63fe9b3fdb701b8aa4485ba060a1bcfdfb520c9cfca947a7bf2995a7ff0c895d248dd4ff675",
+   "number": "ST09-015",
+   "name": "Thunder Bagua",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yamato/Thunder-Bagua-ST09-015"
+  }
+ ]
+}

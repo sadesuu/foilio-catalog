@@ -1,0 +1,519 @@
+{
+ "set": {
+  "id": "EB-04-ASIA",
+  "name": "Egghead Crisis (Asia Region Legal)",
+  "releaseDate": "2026-04-03"
+ },
+ "cards": [
+  {
+   "id": "op_53f7854a94e25da30f459728d75765ba125c5384356be339b508fc4de6a00c8aed9d75a04e4763cc",
+   "number": "1",
+   "name": "Jewelry Bonney (EB04-001) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Jewelry-Bonney-EB04-001-V1"
+  },
+  {
+   "id": "op_de42c72f7b90dab9fe695f75a1adb504208de86d30dcda024e0d03b0d9c8f42d6b623e29aaefcd54",
+   "number": "1",
+   "name": "Jewelry Bonney (EB04-001) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Jewelry-Bonney-EB04-001-V2"
+  },
+  {
+   "id": "op_4f241e0cddcc4af2ba6bee3ce4342a7ad7b06e8f20618e00e018a35f73c28ef5fd13e5b44b83b4f24b",
+   "number": "10",
+   "name": "Lulucia Kingdom (EB04-010)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Lulucia-Kingdom-EB04-010"
+  },
+  {
+   "id": "op_fdc18adfd824aa39d8611f38de4638cf0e727bb136ce3d76d99c41b5b2914bd307101b9ff10778b1dad8",
+   "number": "106",
+   "name": "Zeus (OP11-106)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Zeus-OP11-106"
+  },
+  {
+   "id": "op_81778bbb5b16054aa142cd1d78b49bf3633067a8a7044808296445ba9c4ff1c1e64e3bffd77394b0b0",
+   "number": "11",
+   "name": "Scaled Neptunian (EB04-011)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Scaled-Neptunian-EB04-011"
+  },
+  {
+   "id": "op_5b648de7eb2dd0b716e75586d71e18cbc581d895b440ad4c2d8c5078db7488e8e5ad49d7d8b58ae5b9",
+   "number": "12",
+   "name": "Kikunojo (EB04-012) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Kikunojo-EB04-012-V2"
+  },
+  {
+   "id": "op_b43e1817ea610a7d046b746428e573e27579771c745406a15dcb06bed0a77f3b289a6700fb2cd8c4f0",
+   "number": "12",
+   "name": "Kikunojo (EB04-012) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Kikunojo-EB04-012-V1"
+  },
+  {
+   "id": "op_77dfe248f1e719d4268abc4467c14ee664fbb1753d386854cfdb1c4694d15d920a57bba2c7d3bb5830",
+   "number": "13",
+   "name": "Carrot (EB04-013) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Carrot-EB04-013-V2"
+  },
+  {
+   "id": "op_e1f6d326a240ac836ab26905c928f9ed376f293e95e545afc8e6f5b1754f9b583547f8a765f449712a",
+   "number": "13",
+   "name": "Carrot (EB04-013) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Carrot-EB04-013-V1"
+  },
+  {
+   "id": "op_3b40c4a6fb78737e8ca792516ffa08d8eb3bb0c4386376b9942979910b316b461e47d015bae912d785",
+   "number": "14",
+   "name": "Kouzuki Sukiyaki (EB04-014)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Kouzuki-Sukiyaki-EB04-014"
+  },
+  {
+   "id": "op_d7b3238b32e824a64d06baf53723ef60fa9c6953feca12c0380eb241966695f95b87ca0c5e62b01196",
+   "number": "14",
+   "name": "Sabo (PRB02-014)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Sabo-PRB02-014"
+  },
+  {
+   "id": "op_c1efbf14b819d0cd502d6c9ab4d3741c5b44606ae5c16863c4de56a96595d26f6ec635ebfb79ec153f",
+   "number": "15",
+   "name": "Jinbe (EB04-015)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Jinbe-EB04-015"
+  },
+  {
+   "id": "op_7c912e176aa15f95dc6e020bb100e4e870db605a2d0e09d2b7bb923f2d7ab996cc094cb8a1a7e195aa",
+   "number": "16",
+   "name": "Bird Neptunian (EB04-016)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Bird-Neptunian-EB04-016"
+  },
+  {
+   "id": "op_c3f6da11ca9a1293d423db91130a8844a1643f3e339d8f7a7428d72cf94636ffcd81c0a1e5fd6b6b45",
+   "number": "17",
+   "name": "Mystoms (EB04-017)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Mystoms-EB04-017"
+  },
+  {
+   "id": "op_2ce209d0663b6fd77a37f9d33f386cb8677dcfb8db949a7e6c52861e711361d95c056a25c39bdc1526",
+   "number": "18",
+   "name": "Megalo (EB04-018) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Megalo-EB04-018-V2"
+  },
+  {
+   "id": "op_e05e961335544630b1962ed5c931a9fbf079cf773c49f62701311f5e388712368545d3dfa58661558b",
+   "number": "18",
+   "name": "Megalo (EB04-018) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Megalo-EB04-018-V1"
+  },
+  {
+   "id": "op_8bb0112cf5cfe7802828bb46878cde15d0a93fa40a897383c5b201044a89b7a693201d04e857cc8329",
+   "number": "19",
+   "name": "Eleclaw (EB04-019)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Eleclaw-EB04-019"
+  },
+  {
+   "id": "op_3145db8075ad3ca3917f80466099b70c2e4d92a335b732d290612d3800cb42b2c84bf2e73a9f1686",
+   "number": "2",
+   "name": "Jewelry Bonney (EB04-002) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Jewelry-Bonney-EB04-002-V1"
+  },
+  {
+   "id": "op_71147d9991c10e8ed53ad5b53a9a3bbdf514d19a0e2886ce04936f727d42820c084cb875c791c11a",
+   "number": "2",
+   "name": "Jewelry Bonney (EB04-002) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Jewelry-Bonney-EB04-002-V2"
+  },
+  {
+   "id": "op_eeb4edea5970812573232060f05c3a934c1a9188da116d2d931b044ff36ead76f0f8fa4e7333f02558",
+   "number": "20",
+   "name": "Shark Brick Fist (EB04-020)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Shark-Brick-Fist-EB04-020"
+  },
+  {
+   "id": "op_1349ecbc364b8e979212db5a326fcdbe860bb2f23c72962f892a98b00fc58ca21cef0e0ec6deae72fc",
+   "number": "21",
+   "name": "Igaram (EB04-021)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Igaram-EB04-021"
+  },
+  {
+   "id": "op_3d2e61a123dba1be73831bc605f3bf4e346b658754a7aa5f1e17f852d1e359f55bc83fb0e2bc10a1cf",
+   "number": "22",
+   "name": "Issho (EB04-022) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Issho-EB04-022-V2"
+  },
+  {
+   "id": "op_5cb6e43fc4b5dbf12dd21dc83afb76ab1e451efcbc897b92045a9f27c966c8916f224f1d4c05ea9893",
+   "number": "22",
+   "name": "Issho (EB04-022) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Issho-EB04-022-V1"
+  },
+  {
+   "id": "op_c699bebbc625421c437bc18ea56729313fcb768cd571fac712091624ea9bfee246003fd13fdbae1e73",
+   "number": "23",
+   "name": "Chaka & Pell (EB04-023)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Chaka-Pell-EB04-023"
+  },
+  {
+   "id": "op_cad300753d7efcb8ba3696222968bf73b67e58ef97e6bc83e392404cfb5939fcc4606dfd0066b34d4a",
+   "number": "23",
+   "name": "Edward Weevil (EB01-023)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Edward-Weevil-EB01-023"
+  },
+  {
+   "id": "op_1d5e11cba7bab093dfa17a01677a7edb28a35eb4cba80f22faced56654226635f7ef49705dbe050733",
+   "number": "24",
+   "name": "Terracotta (EB04-024)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Terracotta-EB04-024"
+  },
+  {
+   "id": "op_bf9c3e9e476d9ae72989cb8b512a53792373e4d1d74c0a206eab1d4679b730ab1a3be38d6c590f61cf",
+   "number": "25",
+   "name": "Nefeltari Vivi (EB04-025) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Nefeltari-Vivi-EB04-025-V1"
+  },
+  {
+   "id": "op_e1e5798f14300d3147a8bc4f9a9bf0df41f0bd68d606b95daf15438560457214a0492d808f78a16784",
+   "number": "25",
+   "name": "Nefeltari Vivi (EB04-025) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Nefeltari-Vivi-EB04-025-V2"
+  },
+  {
+   "id": "op_8502bc9856132e2a24d49560e2f71e8ed61c4dfa59d0099816540f565f71760718ba553b73a6a602a9",
+   "number": "26",
+   "name": "Bluegrass (EB04-026)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Bluegrass-EB04-026"
+  },
+  {
+   "id": "op_8408c6a35ae2567639f92e71257f069a018a925f5a5c3d41dc5256b9acc54d7857b8b753a15945554b",
+   "number": "27",
+   "name": "Boa Hancock (EB04-027)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Boa-Hancock-EB04-027"
+  },
+  {
+   "id": "op_74528a3644fccf054429ad016bdb9bade44da9e91091d6e8b842a03be591bedc17bdc91f66ce91a64f",
+   "number": "28",
+   "name": "Ice Time (EB04-028)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Ice-Time-EB04-028"
+  },
+  {
+   "id": "op_8d8ded43d20138f1cb6406810c82ffdc3364a117b4d4962bd84bb33244c23382f345c75f1b1fd03e93",
+   "number": "29",
+   "name": "I Heard the Sound...of a Lady's Teardrops Falling (EB04-029)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/I-Heard-the-Soundof-a-Ladys-Teardrops-Falling-EB04-029"
+  },
+  {
+   "id": "op_6d2d26103806b00010abc8ff19071dc0abffbadeac28526e4d632551f23c1e5f9fd2bd1d6dc59663",
+   "number": "3",
+   "name": "Smoker & Tashigi (EB04-003) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Smoker-Tashigi-EB04-003-V2"
+  },
+  {
+   "id": "op_e7360c559219d164b1b519acdfbe7958948d1941ca9c31c1e021981c52df96b594d3d6530847f3d8",
+   "number": "3",
+   "name": "Smoker & Tashigi (EB04-003) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Smoker-Tashigi-EB04-003-V1"
+  },
+  {
+   "id": "op_6ce4d3fd85c792fad18d290b9848330490e109579f78c9e92769d2b350f4e8f3da08e19cc1c9d24c64",
+   "number": "30",
+   "name": "Kaido (EB04-030)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Kaido-EB04-030"
+  },
+  {
+   "id": "op_bb7d79c8dcb5267a249dc516c23485d4426aaacce4671908a2d2023eaad6ce6bb3742f9efcd4cfa707",
+   "number": "31",
+   "name": "King (EB04-031) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/King-EB04-031-V1"
+  },
+  {
+   "id": "op_d11ddb5e2fdbf972754ba503194352343139e1868d4b34ba84cff58fefe7ba77f1c0eda49ca4ce9c1f",
+   "number": "31",
+   "name": "King (EB04-031) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/King-EB04-031-V2"
+  },
+  {
+   "id": "op_f828ef8e2b709b0ad0348283a8db2b9e5c17f0eab9433a972d81124a0791309dada9f389b8256fd7ae",
+   "number": "32",
+   "name": "Queen (EB04-032)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Queen-EB04-032"
+  },
+  {
+   "id": "op_e3260f0aee8af463ef0211ff5824ebdb6a8df5b28aba7e69726493f3be55a4671da6014ddf86d687b2",
+   "number": "33",
+   "name": "Groggy Monsters (EB04-033)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Groggy-Monsters-EB04-033"
+  },
+  {
+   "id": "op_7ecbc01e88c7b7a6035c1b83314339d0ea7c33a70f08b143d24328347b14e6206619ded287d23220b9",
+   "number": "34",
+   "name": "Charlotte Pudding (EB04-034)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Charlotte-Pudding-EB04-034"
+  },
+  {
+   "id": "op_e5909f4f0673dd8f4d5c26afe6644f40b869956792d89dd12a4441a5eb2c2239c87c9ce094a2e072e3",
+   "number": "35",
+   "name": "Hitokiri Kamazo (EB04-035)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Hitokiri-Kamazo-EB04-035"
+  },
+  {
+   "id": "op_785774a500893744971ad19f464800a776ba84160422456c83f7dc46671cb3851207f01e69524b6ce9",
+   "number": "36",
+   "name": "Foxy (EB04-036) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Foxy-EB04-036-V1"
+  },
+  {
+   "id": "op_8c98c07850f2332b4430ce394017660a2904c400460a66817c5bef74d2b96eb0f14500645e4ad774f4",
+   "number": "36",
+   "name": "Foxy (EB04-036) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Foxy-EB04-036-V2"
+  },
+  {
+   "id": "op_1de6ead8146c4988f08f46afd8e2fbb21f160f5b1bab09d3cf76a386a4e893d6926b43cab6440d9973",
+   "number": "37",
+   "name": "Porche (EB04-037)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Porche-EB04-037"
+  },
+  {
+   "id": "op_2f38ad6797bf321e054474dd4591425190ea0057a5989bcb359bd005dd907a0b56d5951760f46f073d",
+   "number": "38",
+   "name": "Rosinante & Law (EB04-038) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Rosinante-Law-EB04-038-V2"
+  },
+  {
+   "id": "op_bb5d6db39837c99259e9066d65941380d672fd04cdc5f68e99496933ae27b5b430d6ac7d9763dd85f3",
+   "number": "38",
+   "name": "Rosinante & Law (EB04-038) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Rosinante-Law-EB04-038-V1"
+  },
+  {
+   "id": "op_1fc402a5d5fe60448f951d6e82b72c3c99525450f512a1c33c59af888be4d9724dbc615247d13426df",
+   "number": "39",
+   "name": "Eustass\"Captain\"Kid (EB04-039) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/EustassCaptainKid-EB04-039-V1"
+  },
+  {
+   "id": "op_54e04b87905c9459054dce3add80b0926cadb18ffefbca36b188840031e9fe385d549e84d979bf2e4c",
+   "number": "39",
+   "name": "Eustass\"Captain\"Kid (EB04-039) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/EustassCaptainKid-EB04-039-V2"
+  },
+  {
+   "id": "op_4cd1944d0e415df11bf1022a3557d7826e03f33fb7b7de0a5e98a9b313d4de9de927240469ef9689",
+   "number": "4",
+   "name": "Zeff (EB04-004)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Zeff-EB04-004"
+  },
+  {
+   "id": "op_ddeffe1e68d36a6426411ec072a4d07ce636dbe6df364f4909f9c3e4b9faa7d28b3a4754541b15699b",
+   "number": "40",
+   "name": "Flame Dragon Torch (EB04-040)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Flame-Dragon-Torch-EB04-040"
+  },
+  {
+   "id": "op_ad0f6084d7c0f8939963f0f4ff23781e269d43ea73af86b237a0c79bfa91c5b0a2f4715ec3439c2da5",
+   "number": "41",
+   "name": "Stealth Black (EB04-041)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Stealth-Black-EB04-041"
+  },
+  {
+   "id": "op_7b67480656093bb7e02780831c7dd2bf15403ba2b84e21b64c026ec77466ccda64420380fde87685f3",
+   "number": "42",
+   "name": "Alpha (EB04-042)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Alpha-EB04-042"
+  },
+  {
+   "id": "op_1397cc4b90b90269d80bac4028dd3537ed4750185ef25db82d29703d7e71d1db9a28b5de98754fd96d",
+   "number": "43",
+   "name": "Kaku (EB04-043) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Kaku-EB04-043-V2"
+  },
+  {
+   "id": "op_e32726d49593e761e2f80e28433c8ac64b3b0e37fe6310f26a64c4394bae48c6163a6dd2d9ba49b82a",
+   "number": "43",
+   "name": "Kaku (EB04-043) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Kaku-EB04-043-V1"
+  },
+  {
+   "id": "op_7a848a6232a2718fcd5a4137edb3f331907ad5223504f866f2d0fc29e6d135e31c2e6caa6fa71ce7b4",
+   "number": "44",
+   "name": "Koby (EB04-044) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Koby-EB04-044-V2"
+  },
+  {
+   "id": "op_960c9351e9bd43b591b46fdef09a19317197812605625ce393dc863c80ca0db62433bd50293250366f",
+   "number": "44",
+   "name": "Koby (EB04-044) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Koby-EB04-044-V1"
+  },
+  {
+   "id": "op_bbff37df891ac8873b0a274a44922ffebf2a28e5239e461a2d22bf7f50b4896d0e4a892786c1e96bb2",
+   "number": "44",
+   "name": "Koby (EB04-044) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Koby-EB04-044-V3"
+  },
+  {
+   "id": "op_384347c3bbc3db258ab8fe135ce4e521524604baa1b12cdb87e999855b7d25fa9824e995b82197219c",
+   "number": "45",
+   "name": "Ginny (EB04-045)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Ginny-EB04-045"
+  },
+  {
+   "id": "op_a43789693df4b6ea7e057c64ef454df21f96f3b1beed6ffabe65e68cf32ca883caa79275abb55185c6",
+   "number": "46",
+   "name": "Doll (EB04-046)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Doll-EB04-046"
+  },
+  {
+   "id": "op_cb6f3f14a5d2529b28117de5f44f0b69236b68d9129f07779826aae9acab5ec6fdf1a1313428f2d706",
+   "number": "47",
+   "name": "Helmeppo (EB04-047)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Helmeppo-EB04-047"
+  },
+  {
+   "id": "op_16a1719523bd71827fa73ea513ecfeb9edb2607914acc98c4b04bb9be1e1e28d24fc12dd64a2007718",
+   "number": "48",
+   "name": "Rob Lucci (EB04-048) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Rob-Lucci-EB04-048-V1"
+  },
+  {
+   "id": "op_a22f9edf6ef30eb053b6e81d38b4d7e73952f44b22e1f0db7081d76974dd77e887971d10305d0583da",
+   "number": "48",
+   "name": "Rob Lucci (EB04-048) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Rob-Lucci-EB04-048-V2"
+  },
+  {
+   "id": "op_1118f57421c1cf5ac591088e1d3d623197480cef34940ae533a6fa036f78ef5941778b05dce2b1fd72",
+   "number": "49",
+   "name": "Finger Pistol Yellow Lotus (EB04-049)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Finger-Pistol-Yellow-Lotus-EB04-049"
+  },
+  {
+   "id": "op_5fd6643db41964d7ff1868c0df802ae816212413682ea3b7f261ff8ebba7d9d70f54df57e8a7ab74",
+   "number": "5",
+   "name": "Trafalgar Law (EB04-005)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Trafalgar-Law-EB04-005"
+  },
+  {
+   "id": "op_e7d5a24d8e2fcee44bdf8834ac192e269e726d9b35c4abb7d842f37814ef50acecc9e33ae15ab958a9",
+   "number": "50",
+   "name": "I'll Whip You Into Shape. (EB04-050)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Ill-Whip-You-Into-Shape-EB04-050"
+  },
+  {
+   "id": "op_84f8c67e5865f7498daec42e292d07c8741fb6f1d62ee95bac8a7178da8df864c166f279cd6e2e175a",
+   "number": "51",
+   "name": "Emet (EB04-051)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Emet-EB04-051"
+  },
+  {
+   "id": "op_c3bfb09a1ac095339466c6c0e30f73aa0f04001501e47460dc40aea9e224b467f354fe676593a7c901",
+   "number": "52",
+   "name": "Sanji (EB04-052) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Sanji-EB04-052-V2"
+  },
+  {
+   "id": "op_ef40fa95005a238616b4dfa51ff79ebf7415d05255aa975f791a086d9ef7e12376912634f97fc6c329",
+   "number": "52",
+   "name": "Sanji (EB04-052) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Sanji-EB04-052-V1"
+  },
+  {
+   "id": "op_b2c702f3e39b503f801cd0419ab66a1b6e5906ee4a246632162178457f84e2047f36ab43a258059f82",
+   "number": "53",
+   "name": "Sentomaru (EB04-053)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Sentomaru-EB04-053"
+  },
+  {
+   "id": "op_6f965022af6808a79fc3b1f4ff61c65bd1686f5b4a3ac461b36682cf4ba4d56a992aac32c316b45ae5",
+   "number": "54",
+   "name": "Bartholomew Kuma (EB04-054)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Bartholomew-Kuma-EB04-054"
+  },
+  {
+   "id": "op_f5665338f256f67bbcf517bf90f29fa1091c5922fbf7d1b47585c0e977d0afec8f7c05997e0cb0bf54",
+   "number": "55",
+   "name": "Bartholomew Kuma (EB04-055)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Bartholomew-Kuma-EB04-055"
+  },
+  {
+   "id": "op_f882ed0e006bfab1da05a3caa32ae749f8a85560710f99e904bfdd021c6b1a4f421aa8d37c73c77010",
+   "number": "56",
+   "name": "Pacifista (EB04-056)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Pacifista-EB04-056"
+  },
+  {
+   "id": "op_904eb6d428e8f8acbea85e1245a3852bfa04723ca5222fa1427192bf1d40717f43e71ca86239301fd2",
+   "number": "57",
+   "name": "Vegapunk (EB04-057)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Vegapunk-EB04-057"
+  },
+  {
+   "id": "op_940d6661ed609100bafa4f2739b446e3af62355a4708319eba0eb9653acb6e30a8c38684bbe15f2484",
+   "number": "58",
+   "name": "Borsalino (EB04-058) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Borsalino-EB04-058-V1"
+  },
+  {
+   "id": "op_da499d3f08575d10e00a1c926a4cca7736f33d729fa80d5cca7f254babd40d9f5176727066241f8c1c",
+   "number": "58",
+   "name": "Borsalino (EB04-058) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Borsalino-EB04-058-V2"
+  },
+  {
+   "id": "op_e8a220e1d08c3dda14278a692d6618b6a38b0802eab7ab43e839f414d4f484b7bd6d53e03fc0c9a9e5",
+   "number": "59",
+   "name": "Black Rope Dragon Twister (EB04-059)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Black-Rope-Dragon-Twister-EB04-059"
+  },
+  {
+   "id": "op_15437d4d78118e80e635eefc5b805384b468bb1d164783a96ecf9fb1b8f1ccc59b9380e8cae1f98c",
+   "number": "6",
+   "name": "Moda (EB04-006)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Moda-EB04-006"
+  },
+  {
+   "id": "op_32c14f1281e370e7037100ec61b17a458d608a9e6f9d1cbe59961cf6a6b3c4b327b6f232cab06109",
+   "number": "6",
+   "name": "Roronoa Zoro (PRB02-006)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Roronoa-Zoro-PRB02-006"
+  },
+  {
+   "id": "op_0ed4925f8353eb1b8609dc940506b5ca33e70f883964d0b5bf8403146fbbf48d4bec7f15bfe4b2129c",
+   "number": "60",
+   "name": "Gum-Gum Hawk Gatling (EB04-060)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Gum-Gum-Hawk-Gatling-EB04-060"
+  },
+  {
+   "id": "op_6aa6ed49c0a9dcedee5c4158d7a871899e3703d7681ebeea25c687b479d832d7c5a980f9fc2ed02f0e",
+   "number": "61",
+   "name": "Monkey.D.Luffy (EB04-061) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/MonkeyDLuffy-EB04-061-V1"
+  },
+  {
+   "id": "op_803bdae3e47c5ce109391bad80179f6c950ad2785e449495d3d8d7151b30821d099a5becc2d640a123",
+   "number": "61",
+   "name": "Monkey.D.Luffy (EB04-061) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/MonkeyDLuffy-EB04-061-V2"
+  },
+  {
+   "id": "op_7a124ba56ee4bafb5b5f3ef663600e350512ad820558e04f63fd79b80261d9e94fa7049aa0a67c6d",
+   "number": "7",
+   "name": "Roronoa Zoro (EB04-007) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Roronoa-Zoro-EB04-007-V1"
+  },
+  {
+   "id": "op_8e83c57c593e4118932b64174a542c13fc422f9cf502c036519472d2a4d0af8388ee2806c847daa3",
+   "number": "7",
+   "name": "Roronoa Zoro (EB04-007) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Roronoa-Zoro-EB04-007-V2"
+  },
+  {
+   "id": "op_3bd116b1e9d17c097efa8aec7a77b7b5ce125dd7ddbc6eaae3c3521736cccc8022e3e15cfbecced3",
+   "number": "8",
+   "name": "Distorted Future (EB04-008)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Distorted-Future-EB04-008"
+  },
+  {
+   "id": "op_5afc7baa19158e1ec281cc4de2c609f3e51fbb35d21c1a5910624b8a4a0ef3efcddff4f3bc8ce004",
+   "number": "9",
+   "name": "It's My Student's Farewell. I Want It to Be Proper. (EB04-009)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Its-My-Students-Farewell-I-Want-It-to-Be-Proper-EB04-009"
+  }
+ ]
+}

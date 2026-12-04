@@ -1,0 +1,649 @@
+{
+ "set": {
+  "id": "EB-01",
+  "name": "Extra Booster: Memorial Collection",
+  "releaseDate": "2024-05-03"
+ },
+ "cards": [
+  {
+   "id": "op_5302eff881ccd935ecf7cbd06f7e1a46d00e854a80adb66d351ba1f3922a28784955a46c59cc36ab05d8f3b48b90f10340",
+   "number": "EB01-001",
+   "name": "Kouzuki Oden",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kouzuki-Oden-EB01-001-V1"
+  },
+  {
+   "id": "op_abe138d6bac4a839b8dd61bcd26eb21beac353e6aeb98f120c4fcbc225e22c3a420e1ef21aab561e811e0c5b07438f7f73",
+   "number": "EB01-001",
+   "name": "Kouzuki Oden (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kouzuki-Oden-EB01-001-V2"
+  },
+  {
+   "id": "op_6e3dc7259a1ffb8fdcaec2d60ba494d45370c7da7513209ef5932e7dd0e111fb8b9ab930344616d8ca84e44a8d0b0eea2b",
+   "number": "EB01-002",
+   "name": "Izo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Izo-EB01-002"
+  },
+  {
+   "id": "op_c6bdff95a4141e6a5bc13fa788d6a23c4622355b5871efcb58a5c727949242892fb994d61f794626c86ff614879f9c3865",
+   "number": "EB01-003",
+   "name": "Kid & Killer",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kid-Killer-EB01-003-V1"
+  },
+  {
+   "id": "op_ce4b3f3f9b39bc47cbd5335f92aea2f7b50a5748022c98e8e273c0cc3e54742f88f32d6724cf75fe94a8437c7ddbbac577",
+   "number": "EB01-003",
+   "name": "Kid & Killer (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kid-Killer-EB01-003-V2"
+  },
+  {
+   "id": "op_7fa097bb87459959469284b91c45e8ae55fa02308e0abe81e0bfb1a9fb99f448750685e05a5c89f84eea4ee1211bab9f47",
+   "number": "EB01-004",
+   "name": "Koza",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Koza-EB01-004"
+  },
+  {
+   "id": "op_f5cf42db70c295f2701e757ca3a16d259b07f5e9ef6740df9d7e82b7a28281b0ae43ef7e7f6e30c49f719ac6bdd8e5f0fd",
+   "number": "EB01-005",
+   "name": "Doma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Doma-EB01-005"
+  },
+  {
+   "id": "op_5d238930262a31e895866c6eaab8a437221db0988a4dd11150040f6b9f364dfdbacb373b8c5214d867d834539a23cf1aab",
+   "number": "EB01-006",
+   "name": "Tony Tony.Chopper",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Tony-TonyChopper-EB01-006-V1"
+  },
+  {
+   "id": "op_78a52ab31f8017fba1a658d149dc23fda21c50595c7bce994e3b3ac656968be218be1d91e717acb8ce7c2e4d24a7fafbe2",
+   "number": "EB01-006",
+   "name": "Tony Tony.Chopper (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Tony-TonyChopper-EB01-006-V2"
+  },
+  {
+   "id": "op_c379debdcae8f1a50ec184c920f4a89979676d1a3db6e3fe96cbf29c4cfef52d90843fe3314f105c13b896791640df17c3",
+   "number": "EB01-006",
+   "name": "Tony Tony.Chopper (Alternate Art) (Manga)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Tony-TonyChopper-EB01-006-V3"
+  },
+  {
+   "id": "op_a11587971364b8c1a13418fa38b480fbfb82456c1aecdfa5e2a1dc4bd7a27c9b1a2470fed6204c68e8e4f9bb732db07538",
+   "number": "EB01-007",
+   "name": "Yamato",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Yamato-EB01-007"
+  },
+  {
+   "id": "op_fc344531f01b5b1af39d9ba845db8fd5582c810381c9698dbbba139f9ba003c382942ed9298ce3dc42ba9185cdf082a1a6",
+   "number": "EB01-008",
+   "name": "LittleOars Jr.",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/LittleOars-Jr-EB01-008"
+  },
+  {
+   "id": "op_281b70dd3de8bb85373d693a1aaf1b61808171d856ff0f6785993d90179086a5da68c467238b8603388bda44ba9f51fa7e",
+   "number": "EB01-009",
+   "name": "Just Shut Up and Come with Us!!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Just-Shut-Up-and-Come-with-Us-EB01-009"
+  },
+  {
+   "id": "op_b5d111323d833d163d756bb350a6d720d691d0bb93e208789e37fff10745b129d1d62e8fd57b99ceee191ac47430a357e7",
+   "number": "EB01-010",
+   "name": "There's No Way You Could Defeat Me!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Theres-No-Way-You-Could-Defeat-Me-EB01-010"
+  },
+  {
+   "id": "op_ebece288afa0773b7304cfb2a9791436f3cf1c769df116509ce77572be25429c6ce8790ac71ebf170cebb288f3cc287fdf",
+   "number": "EB01-011",
+   "name": "Mini-Merry",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Mini-Merry-EB01-011"
+  },
+  {
+   "id": "op_4787bee14a8b919e7a37873ca954013253361831be3df67882c8664c7cb1abe678ead978e4c776fcfa877612c5d8cf4bd9",
+   "number": "EB01-012",
+   "name": "Cavendish (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Cavendish-EB01-012-V2"
+  },
+  {
+   "id": "op_7e6cf2e48c6e168c0dca37143cc6c01bfd2eb3b5d9e351bcadc014b8c08d096cb89fc8bcefcf9bbfa4d4630c925a3202e8",
+   "number": "EB01-012",
+   "name": "Cavendish",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Cavendish-EB01-012-V1"
+  },
+  {
+   "id": "op_13857574c041a9130466e712b3cfbcf86c1f8fa11f113627fd47895f9f583bd2971701140ac35ff3a1b4f9b2c243f84be4",
+   "number": "EB01-013",
+   "name": "Kouzuki Hiyori",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kouzuki-Hiyori-EB01-013-V1"
+  },
+  {
+   "id": "op_cb4a1a9ff31b1c19264026e82bb12c911be305d945e9723cf073403b2095c7a2275268c3f938531f07425ea63038672e5d",
+   "number": "EB01-013",
+   "name": "Kouzuki Hiyori (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kouzuki-Hiyori-EB01-013-V2"
+  },
+  {
+   "id": "op_71849f128d85f2da6a6360b12ba2cc6af3819128cbae7a43c6fac57f544ee75ff86f1c6dc51d081594b45fa53e17898757",
+   "number": "EB01-014",
+   "name": "Sanji",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Sanji-EB01-014"
+  },
+  {
+   "id": "op_8f8169060597e39c4045b5af61e881df5eeb1b35ac631a84839ad44d2bfe548fad2dda61e679b7525078ba5ed6765968a4",
+   "number": "EB01-015",
+   "name": "Scratchmen Apoo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Scratchmen-Apoo-EB01-015"
+  },
+  {
+   "id": "op_3cbcadb7fe575164c73caa1f812d41082baadd8b2dbf55b60f47d59bc718eee5e213f6900039bd588c9d63f08ceecc21e3",
+   "number": "EB01-016",
+   "name": "Bingoh",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Bingoh-EB01-016"
+  },
+  {
+   "id": "op_199817924972e16308d15d30cfbb8e5724f9983eb325b203ee0345ab4179be1ee898e88bd7c3f573c8131452fad81423ca",
+   "number": "EB01-017",
+   "name": "Blueno (017)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Blueno-EB01-017"
+  },
+  {
+   "id": "op_d76ec21102824826bbcfb673df6ac9e8ae85866d97aa61a0cbb543957d10592ce0c2a5fb8aa166add601aabe8880021533",
+   "number": "EB01-018",
+   "name": "Mountain God",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Mountain-God-EB01-018"
+  },
+  {
+   "id": "op_d58d9bc7e773e518ce8e872c4adef369a9d39162334f5a29be9479f0ec66f96a402be8c8aac6a26c52777e876e157811fc",
+   "number": "EB01-019",
+   "name": "Off-White",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Off-White-EB01-019"
+  },
+  {
+   "id": "op_7aaa18a6259a69a1620971fe7ed43303d41c050eb75fb291d194728e55a10599201fd35a5ba942972c60571b36d47a1dbe",
+   "number": "EB01-020",
+   "name": "Chambres",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Chambres-EB01-020"
+  },
+  {
+   "id": "op_3aceb532fd058db15e9949255e7dd9df15ded3c1bcac512cc82383fc1e9b259e1f835c0958db793fc3459f982e4e855aa8",
+   "number": "EB01-021",
+   "name": "Hannyabal",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Hannyabal-EB01-021-V1"
+  },
+  {
+   "id": "op_f02b3551dc1a40c7991ce4d99a680fdecfe9c977e8d15344d5eea105eb617c9875cb2cfd40a455ed2302389900e29d6e19",
+   "number": "EB01-021",
+   "name": "Hannyabal (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Hannyabal-EB01-021-V2"
+  },
+  {
+   "id": "op_81588eadf7b3a92d09152d35def23ad72561c76d5b04e5cf755b5e070535cba2ff5559a34f3cc05a0c5d5267c7d7c09f25",
+   "number": "EB01-022",
+   "name": "Inazuma (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Inazuma-EB01-022-V2"
+  },
+  {
+   "id": "op_a445ec34efb0f04a33f0060d64a2e71dfe69130528ca07433d8abe876cce16e692af5174e43804367308531c0039e9b877",
+   "number": "EB01-022",
+   "name": "Inazuma",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Inazuma-EB01-022-V1"
+  },
+  {
+   "id": "op_7b5a4059f588c244d82a8ce31a67d2cb4d928c0b7b188a8a44303f258e3a1651b674ecf002ba65a42594472b9f1015a360",
+   "number": "EB01-023",
+   "name": "Edward Weevil",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Edward-Weevil-EB01-023"
+  },
+  {
+   "id": "op_faf6d7b3a467a97b5607602f59bea7e0b5efce0f588f9582d590fd7eba6cb4ab14cf169a75f1c2a573392d6b0f0c8fb4db",
+   "number": "EB01-024",
+   "name": "Hamlet",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Hamlet-EB01-024"
+  },
+  {
+   "id": "op_b2128c67a14a957cdf859584eb7e44f8bf15a00261277cc2a7f4a52224e85be14a24a578e627841cf62c1b7711ee042134",
+   "number": "EB01-025",
+   "name": "Fourtricks",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Fourtricks-EB01-025"
+  },
+  {
+   "id": "op_8f8158b13d66660364115db78ddc2f8c403a7cf6bb2ddf05508483b6e81bfa730a99d2b98cad81f4fa34d3ac96a801a558",
+   "number": "EB01-026",
+   "name": "Prince Bellett",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Prince-Bellett-EB01-026"
+  },
+  {
+   "id": "op_a565c7e6d9d7b422f2ebc8e4561541c166d9a00e93ffa853354017c33fe31f149d0359a109076d7531e07307c2be88dab5",
+   "number": "EB01-027",
+   "name": "Mr. 1 (Daz.Bonez)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Mr1DazBonez-EB01-027-V1"
+  },
+  {
+   "id": "op_fcfdbba4770de15a0d758697de27382a56058552da959734490be81d682293aab21959e9255d712f2cd9120536d18f1237",
+   "number": "EB01-027",
+   "name": "Mr. 1 (Daz.Bonez) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Mr1DazBonez-EB01-027-V2"
+  },
+  {
+   "id": "op_04a1fc365733421977ccdbc1639f0d28fec3ff06f38432a466899eeb6fa09c56156f78d87c4482c74ba306bfbb74a3d580",
+   "number": "EB01-028",
+   "name": "Gum-Gum Champion Rifle",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Gum-Gum-Champion-Rifle-EB01-028"
+  },
+  {
+   "id": "op_a8be63372e511e932150f1b9ba63c811f331883f823621195b9abab044ac14167ef8b6e2896d13501239bad21dc653da72",
+   "number": "EB01-029",
+   "name": "Sorry. I'm a Goner.",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Sorry-Im-a-Goner-EB01-029"
+  },
+  {
+   "id": "op_cfbbc747ea56b526e6579b75530af4cce374086a010fabadbb4ccd303691bd943cf32a7b3aea0707233b73ea0fb06d5915",
+   "number": "EB01-030",
+   "name": "Loguetown",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Loguetown-EB01-030"
+  },
+  {
+   "id": "op_68f71e1ba6d7ed12a880fddd393dc03cbdf777879595bdcaebe475e23384b9dd0ba819ffee810ad54ef9af6947aa5a493e",
+   "number": "EB01-031",
+   "name": "Kalifa (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kalifa-EB01-031-V2"
+  },
+  {
+   "id": "op_8665b3fa3c054311c00d4f4292cb437b4bd7d1c15a7dbee889690dcaa54588cce10b48938a9a54c35224040d977635b4e9",
+   "number": "EB01-031",
+   "name": "Kalifa",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kalifa-EB01-031-V1"
+  },
+  {
+   "id": "op_1f3298eb1137480fb423540a607f2d622a8bab47a492603ada6e1a7eedc3f3d7256c117fc9363fae90dcb22491ca225c4f",
+   "number": "EB01-032",
+   "name": "Army Wolves",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Army-Wolves-EB01-032"
+  },
+  {
+   "id": "op_3b1ef0f58009c1822dd9de201734e301dd6213a8a8b45dd73931333b55cbfcda2cb4fd9ba4b00718bd4da0ab36f5db53fb",
+   "number": "EB01-033",
+   "name": "Blueno (033)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Blueno-EB01-033"
+  },
+  {
+   "id": "op_2d07c161ef5d589014bf0e0efe9ee46b513679f48721502c006b1993b75c1875f6fbcd8c64aa26808d3800eda31c818e66",
+   "number": "EB01-034",
+   "name": "Ms. Wednesday (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Ms-Wednesday-EB01-034-V2"
+  },
+  {
+   "id": "op_8af24b28b7282f6fc881476575a9cac29bd3216e304bdb0c894ee7074e64f30422cd521d74f4464fb2ceeeb8d85e6a3a1e",
+   "number": "EB01-034",
+   "name": "Ms. Wednesday",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Ms-Wednesday-EB01-034-V1"
+  },
+  {
+   "id": "op_6b44450625fb5f840e732cc8aa1ac9736851d99b13e5de85544f677d86cd2da29de4b484aff016b9c053fc12ffa6dd4fa9",
+   "number": "EB01-035",
+   "name": "Ms. Monday",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Ms-Monday-EB01-035"
+  },
+  {
+   "id": "op_368dc361a24c310c9c359b1ff0b8d1c1156fbdb55c66ab414cd285adf43d34586648d528028d89cc941514d1ef427f54e7",
+   "number": "EB01-036",
+   "name": "Minochihuahua",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Minochihuahua-EB01-036"
+  },
+  {
+   "id": "op_de834c9b437d95da2d9a2517cdbbed0400cf5192f5cd55014138551d17c0f58fb5786b85d6a3bdb70167a8fe8ff06b9d7a",
+   "number": "EB01-037",
+   "name": "Mr. 9",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Mr-9-EB01-037"
+  },
+  {
+   "id": "op_35f8bb684b166d1c72e81a2fdb7677cb51f79ef256a66c5a83cdeaa50a9b2ef2dc28b5e39a8dc5c001da8ee6faf1125f47",
+   "number": "EB01-038",
+   "name": "Oh Come My Way",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Oh-Come-My-Way-EB01-038"
+  },
+  {
+   "id": "op_448cf1015cad51ff1d716315dd2959fe45037e75b09184193ac2f6790c83a5d92554440594884047c6d90e6b3bf5ab045c",
+   "number": "EB01-039",
+   "name": "Conquerer of Three Worlds Ragnaraku",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Conquerer-of-Three-Worlds-Ragnaraku-EB01-039"
+  },
+  {
+   "id": "op_4d9e7e26d38d61a9bb27d9a988e5b047385fc1054b96a4e3b60c69dfe858239b9bd9d70256ceb1ac3b15018d5f0caafd64",
+   "number": "EB01-040",
+   "name": "Kyros (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kyros-EB01-040-V2"
+  },
+  {
+   "id": "op_e394bc9c2269db770a80e7f6f4df7c810273e993a2cc8263cf40a44178204748332fd85d680e6902790c0a346f81554535",
+   "number": "EB01-040",
+   "name": "Kyros",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kyros-EB01-040-V1"
+  },
+  {
+   "id": "op_628406810fa604ab0ac9f55e310982d5538f82257ada10fd76d5a17a6954a0b53682fbbd1352ffc196e020b6f4db402a46",
+   "number": "EB01-041",
+   "name": "Crocus",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Crocus-EB01-041"
+  },
+  {
+   "id": "op_9c3be72c4480486732f36cc3581ac8d30b526caf65ec953ec9ee26de587d00e65f7a137493531c0f195727e7cc9abeb215",
+   "number": "EB01-042",
+   "name": "Scarlet",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Scarlet-EB01-042"
+  },
+  {
+   "id": "op_e1f807567e6b8346d7a28478c5455d50db57444bbb950c83b0a7463f6b4cb2635272f47efc498f16fedd42179122d812d3",
+   "number": "EB01-043",
+   "name": "Spandine",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Spandine-EB01-043"
+  },
+  {
+   "id": "op_c8528bc147cfbf6aa1389926d37f8ecaa670ba0dec1528d921f6934b028ee1b4a2ab790e76b7165e4f0dd10e25c0a86c9b",
+   "number": "EB01-044",
+   "name": "Funkfreed",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Funkfreed-EB01-044"
+  },
+  {
+   "id": "op_ba6663d7bbad757b827cf2cda81fcd538bd4c1e9f0182ed077aa071fc54ae515dd3a968d109ce72310d929ba50ada410cd",
+   "number": "EB01-045",
+   "name": "Brook (045)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Brook-EB01-045"
+  },
+  {
+   "id": "op_2e9d717ac31de678109cda852bb58d179d7c94d85e1f787868aad80798846e8ee6d82e9e874b89da21ad4b5ade5d609609",
+   "number": "EB01-046",
+   "name": "Brook (046)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Brook-EB01-046-V1"
+  },
+  {
+   "id": "op_a9f548cf48c3de2fbd0f2be1ae6959b62e500335e72976461392219faaa1fb4be2734c26cbad77442ada4eb950155e9a15",
+   "number": "EB01-046",
+   "name": "Brook (046) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Brook-EB01-046-V2"
+  },
+  {
+   "id": "op_6e461be7316ce41bae76ec2198b83fbd38b15538b6876bfccb615b14cecf158ce592ae2c3c7fc6e4a7cfd3d196c69be887",
+   "number": "EB01-047",
+   "name": "Laboon (047)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Laboon-EB01-047"
+  },
+  {
+   "id": "op_3ae4198cf60bcfd2ae6f4d823822b617d0374a7da4c390c9aee85a7d05ef722141c577543ecf49434e781ad671918f8891",
+   "number": "EB01-048",
+   "name": "Laboon (048) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Laboon-EB01-048-V2"
+  },
+  {
+   "id": "op_b0c4b658b72e60300410fcbbc06d7ed627fbe512a7b1499c014ed0a6bb2711ff0a15f3e9064ba54d3c0b8575327fde9dc3",
+   "number": "EB01-048",
+   "name": "Laboon (048)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Laboon-EB01-048-V1"
+  },
+  {
+   "id": "op_2a3e80e207168be6e98115b02f6bff63e5f6a3862a74b1c2dd2acfb249ba7cb55c4c69f017582924b471bc9cee7575b964",
+   "number": "EB01-049",
+   "name": "T-Bone (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/T-Bone-EB01-049-V2"
+  },
+  {
+   "id": "op_d6c3a00754699c6e92183fedf0b635b34eeedaa40315b59d18aa895b0998c30617a78dced002a4745b76a4d748442427a2",
+   "number": "EB01-049",
+   "name": "T-Bone",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/T-Bone-EB01-049-V1"
+  },
+  {
+   "id": "op_910d9bc4772f94044d25ccdfb55df88f6f0d655d7c998289b8794707170585d3e8be2a879d5d9a28f0bc2b708cc0d8f80f",
+   "number": "EB01-050",
+   "name": "...I Want to Live!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/I-Want-to-Live-EB01-050"
+  },
+  {
+   "id": "op_0f0a76a79a5b9e4b2e11cc187f54880fff31dad39ce27f01a359250dd17d2cd2882911233de0bb6b0e77f1efd825f89046",
+   "number": "EB01-051",
+   "name": "Finger Pistol",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Finger-Pistol-EB01-051"
+  },
+  {
+   "id": "op_3ff9e9b7842498548adc8719d7f9e48476bb8bb13eedaf8dbc20a2c39065f15181a754de839574f6f9b2aa0a72d1281095",
+   "number": "EB01-052",
+   "name": "Viola",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Viola-EB01-052-V1"
+  },
+  {
+   "id": "op_97e59c0249874a4c464286bd6c93514b4470eb01121a8a5739689a71d500e9dd71359ab7a53939769cb865c3b89470b401",
+   "number": "EB01-052",
+   "name": "Viola (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Viola-EB01-052-V2"
+  },
+  {
+   "id": "op_5bc2346a58373b6e994e8e6553ba93cb433df83f8aeb35c05f3f3fe5040156379c491a69241771393434cdc2cf738fafdb",
+   "number": "EB01-053",
+   "name": "Gastino",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Gastino-EB01-053"
+  },
+  {
+   "id": "op_c5ed063bdcf08b45003c301e8eed4e956b4445775125d3abaa9e44b6883f3775246595443d92bb818ca1bf5efd946da62c",
+   "number": "EB01-054",
+   "name": "Gan.Fall",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/GanFall-EB01-054"
+  },
+  {
+   "id": "op_3885a4d08ace0b55b692ca33efe92d499e941fae2b6917582e89a8a413e4eb5f932184811ad51db588d5071fcacaf88f33",
+   "number": "EB01-055",
+   "name": "Charlotte Compote",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Charlotte-Compote-EB01-055"
+  },
+  {
+   "id": "op_81f7ebcfd1a4a3e0894638af1cfb3172b9c61c012235b7a73b471f3e6f550c84b8bbbbd51ccaf93a8bec35bf1c0b4c8727",
+   "number": "EB01-056",
+   "name": "Charlotte Flampe",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Charlotte-Flampe-EB01-056-V1"
+  },
+  {
+   "id": "op_e8732e015c8eef110236551e0c05be464e631635efcb82d2a504adcc31efac7148dcc309ead8af27ab3a98cdb015ad7e84",
+   "number": "EB01-056",
+   "name": "Charlotte Flampe (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Charlotte-Flampe-EB01-056-V2"
+  },
+  {
+   "id": "op_7b6c73aec75071d10c65889514de1b436c3cb6e894f4c0fea7788b00034c4950c81f7d1cee283b2ef4f1d57c2de52e93f2",
+   "number": "EB01-057",
+   "name": "Shirahoshi (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Shirahoshi-EB01-057-V2"
+  },
+  {
+   "id": "op_ad6400a8260bd7ddcdc88cec671089622b5eae7994e5a7182e2086f6dcbf52f80dc2935ac949e87f811ed43a0d6c9e8708",
+   "number": "EB01-057",
+   "name": "Shirahoshi",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Shirahoshi-EB01-057-V1"
+  },
+  {
+   "id": "op_799d78adf59505c18ea1de37d17f170d67e5365fa47e78491e43936df9dd617d4ae3fa889548649c2424a6c2bc5e80ab7b",
+   "number": "EB01-058",
+   "name": "Mont Blanc Cricket",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Mont-Blanc-Cricket-EB01-058"
+  },
+  {
+   "id": "op_6cc4aa93b1f3f1e9192794d0dbf0938c1fc8810266ee3d4b2a833a47593d62406c47a1ca63bc68cfa0f43d5bba8c5dde71",
+   "number": "EB01-059",
+   "name": "Kingdom Come",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Kingdom-Come-EB01-059"
+  },
+  {
+   "id": "op_c056762f809ce28c8e7fc418ecd9d29626c926a891d78521743982adcd7ff6f2e20fddd57ba27d589350ef31798c079a0c",
+   "number": "EB01-060",
+   "name": "Did Someone Say...Kami?",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Did-Someone-SayKami-EB01-060"
+  },
+  {
+   "id": "op_2c4987726cce77805210af958ba4c0632aed7cce6b010f809e9894cad4df3ab18575b3596d447d665bc68fb5d2598715d1",
+   "number": "EB01-061",
+   "name": "Mr.2.Bon.Kurei (Bentham)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Mr2BonKureiBentham-EB01-061-V1"
+  },
+  {
+   "id": "op_5a597524dfbd27422ce93abaec6331d0e2f995aee516b11f6703e0f40050c24ce721b70ea18d8ad8a28f7c1407411904e9",
+   "number": "EB01-061",
+   "name": "Mr.2.Bon.Kurei (Bentham) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Memorial-Collection/Mr2BonKureiBentham-EB01-061-V2"
+  }
+ ]
+}

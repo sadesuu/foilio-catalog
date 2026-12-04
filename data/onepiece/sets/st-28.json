@@ -1,0 +1,129 @@
+{
+ "set": {
+  "id": "ST-28",
+  "name": "Starter Deck 28: GREEN/YELLOW Yamato",
+  "releaseDate": "2025-06-06"
+ },
+ "cards": [
+  {
+   "id": "op_a81b36bf9833478c37f8e794d9339ad267cd42880e504eca36b9ff137d3f4c3063bb24311832828de01a96ffeeafc1f389",
+   "number": "OP06-022",
+   "name": "Yamato (OP06-022)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Yamato-OP06-022"
+  },
+  {
+   "id": "op_c8a3db5b3359f8a1e41cf3d48a0dfa49fad6aeb2e7e3717100f4e289ace4dc4556962f4fda3e32c8b305950e327c70411c",
+   "number": "OP06-100",
+   "name": "Inuarashi (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Inuarashi-OP06-100"
+  },
+  {
+   "id": "op_0dca93017980d58142e48391eb88993bdb7c289d5caa62c8c2ecf453430f6d514528a28d1cf57069386a5737028169b8f4",
+   "number": "OP06-103",
+   "name": "Kawamatsu (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Kawamatsu-OP06-103"
+  },
+  {
+   "id": "op_0f056f03aa51a085f8e707bca334e74402ce810190caabfed8a1c04f9165185f63a9c56cf648cd015fe7b8e4af29b71b61",
+   "number": "OP06-104",
+   "name": "Kikunojo (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Kikunojo-OP06-104"
+  },
+  {
+   "id": "op_5e50bc00aeb58b484f9d372f07ba5e85a5694a9924d7a03116e3f0c9ae0c57782100fec06824dccf84eea857cdaeb517ef",
+   "number": "OP06-109",
+   "name": "Denjiro (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Denjiro-OP06-109"
+  },
+  {
+   "id": "op_bc2e961d38948cb7ef0b28e3b0cb3d6a16c656d0bfa9f0d3ebb3a5781e0d4231e4a237d5eab5fe9d60e932e82818f806df",
+   "number": "OP06-110",
+   "name": "Nekomamushi (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Nekomamushi-OP06-110"
+  },
+  {
+   "id": "op_20fa142c6cab86d3101082b5c991c0d261056a0b569767939773af0acda87180e60efc3dd6b69aee1a0227ad67077b8d16",
+   "number": "OP06-112",
+   "name": "Raizo (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Raizo-OP06-112"
+  },
+  {
+   "id": "op_16cc558b0ea8b2f5cdb1fade76e57b70fe7696afe8984c39e82171131d1c35d3546202fe3a1b802f215246c5ed051649b2",
+   "number": "OP07-116",
+   "name": "Blaze Slice (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Blaze-Slice-OP07-116"
+  },
+  {
+   "id": "op_f4c434f9a3d542a41e3e5da698aebf961f372bcfd418c9e2fe58adccdcdede1586bd8a67eef96069673067f696b521b228",
+   "number": "OP09-035",
+   "name": "Portgas.D.Ace (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/PortgasDAce-OP09-035"
+  },
+  {
+   "id": "op_79779b3205977b1eea7327b14d2f260967c009b43bc54605f01a99fe89752aab3c3b66b3c42f9edba135500da3e2f94c3e",
+   "number": "ST13-016",
+   "name": "Yamato (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Yamato-ST13-016"
+  },
+  {
+   "id": "op_26557b7237ba03a0686441bbb04fd5f009c9cccf07092b14bde15b24125e0b5ec8f2d987a5e40bead7a4f4052aca2e7b96",
+   "number": "ST28-001",
+   "name": "Ashura Doji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Ashura-Doji-ST28-001"
+  },
+  {
+   "id": "op_fa00da89f740b5709d2c6192dcbfdb18bf960fd70c41549406fa9f28fdf4ca9a6ab05cdc04c87f09d53cbe2703c28cc079",
+   "number": "ST28-002",
+   "name": "Izo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Izo-ST28-002"
+  },
+  {
+   "id": "op_d08cebd04ec69ccdfe658e5f0cc8864e45db25eea2d8ddc98745f8d6f6fde096d5ae451d5890b0b37a9a69bfff0ec23bd9",
+   "number": "ST28-003",
+   "name": "Kin'emon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Kinemon-ST28-003"
+  },
+  {
+   "id": "op_ba685e9e4731021d10d0e30529228ea8bbb715b32e3ca0affb685ca460e5f3c549c55a01a703e58ee84af2d2f2e7dd32fa",
+   "number": "ST28-004",
+   "name": "Kouzuki Momonosuke",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Kouzuki-Momonosuke-ST28-004"
+  },
+  {
+   "id": "op_245d6e9643524b861a6aa7774567dc82d877e582a30478000c2c4e1ab735f33c311f55edd037b056774d556143bfb2647b",
+   "number": "ST28-005",
+   "name": "Yamato",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato/Yamato-ST28-005"
+  }
+ ]
+}

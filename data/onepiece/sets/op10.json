@@ -1,0 +1,1217 @@
+{
+ "set": {
+  "id": "OP10",
+  "name": "Royal Blood",
+  "releaseDate": "2025-03-21"
+ },
+ "cards": [
+  {
+   "id": "op_7e3b122565f1e6bd71af8fe54a9b928e6d998ba0dc4e626462d6572e93fbe050f253c598095b09797d4726e17f4b2a57ee",
+   "number": "EB01-056",
+   "name": "Charlotte Flampe (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Charlotte-Flampe-EB01-056"
+  },
+  {
+   "id": "op_3a79233ca5ffa09eb42242865172c6f6142ae5d507e33f06a9ed3158daf3b3c193b601da67dfbb959596aa5ce4296a13e3",
+   "number": "OP07-021",
+   "name": "Urouge (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Urouge-OP07-021"
+  },
+  {
+   "id": "op_821c9c23a49dbe8503adcc3a9b799e5af7579abd0a817b2f5d749187788e2ccbd386f0769a9c6be855214f77e6dabc717c",
+   "number": "OP08-052",
+   "name": "Portgas.D.Ace (TR)",
+   "subType": "Foil",
+   "rarity": "TR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/PortgasDAce-OP08-052"
+  },
+  {
+   "id": "op_6deef9c9c8a0971c9efc0ef08c4f4c67b90e500d3b03d75677723d6be469b2a59b23e47b9f1ce6e8d5b322e317c231f875",
+   "number": "OP10-001",
+   "name": "Smoker (001) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Smoker-OP10-001-V2"
+  },
+  {
+   "id": "op_6ff4d263acaba498334e03479de50b9a23990d3338cf4a9c7356bdf9613f721fb08423f028e24559c6be5d1adf1fef68e0",
+   "number": "OP10-001",
+   "name": "Smoker (001)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Smoker-OP10-001-V1"
+  },
+  {
+   "id": "op_082595302b924033f177d78baab6918e2a715e81441b51aa4a31796b3e68e37d6dc377b3ee8489ac1eeeb2fc5f77712b49",
+   "number": "OP10-002",
+   "name": "Caesar Clown (002) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Caesar-Clown-OP10-002-V2"
+  },
+  {
+   "id": "op_8dcad3a0904f2cca3e701ae04ad710549c88784101d41c81b18714a3d2ce1b72c43f18f18fcef2fdf4ca861c9eac27d910",
+   "number": "OP10-002",
+   "name": "Caesar Clown (002)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Caesar-Clown-OP10-002-V1"
+  },
+  {
+   "id": "op_39fac3755d0099fadde396c2e07b2aea0b38776f13fef6d89fcfbfcfba7c84d39b44c8046640b2e2368f790f45dcc3e067",
+   "number": "OP10-003",
+   "name": "Sugar (003)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Sugar-OP10-003-V1"
+  },
+  {
+   "id": "op_47b96df0bbc9c6dbf17a264549a647956e3eb3bb95c4e7f575c96d00af0c2b85d5cae43916bf8acc6155ed1e57e7edebb3",
+   "number": "OP10-003",
+   "name": "Sugar (003) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Sugar-OP10-003-V2"
+  },
+  {
+   "id": "op_ae950a4eeb744e25ba6fbb773b39bec30bf2ca6d7aa9030af27e5bd9a5284c23f71d25d455ffdfda7b22893c2a3778333e",
+   "number": "OP10-004",
+   "name": "Vergo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Vergo-OP10-004"
+  },
+  {
+   "id": "op_95ff678dd99e3f3cdfdd159f87e12ad06318c5eb8a5dd10d86344d7cd708a1f18a9f84fb093149d4652c61819e5abf6f5a",
+   "number": "OP10-005",
+   "name": "Sanji",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Sanji-OP10-005-V1"
+  },
+  {
+   "id": "op_d9bbada0ed2d9ac6b48644ac4c3155a9555ae8a318a5ab19e26e246d44ef5638a31447dcbace3ab1f27fdd667bb5923635",
+   "number": "OP10-005",
+   "name": "Sanji (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Sanji-OP10-005-V2"
+  },
+  {
+   "id": "op_281804c1c991961797ae5150433c56f54687a6d79b6fa8f4f72164a263624c040968da00cfe85f0f9279286777bd9399a0",
+   "number": "OP10-006",
+   "name": "Caesar Clown (006)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Caesar-Clown-OP10-006"
+  },
+  {
+   "id": "op_33044f703074dc1d4ea749e0ddf141e0f5b5024322f1430a1cc1715952d638b3afb7eef4fc0b18f4327bc72e1bfb2d2e3a",
+   "number": "OP10-007",
+   "name": "Ceaser Soldier",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Ceaser-Soldier-OP10-007"
+  },
+  {
+   "id": "op_4e39782dfd33f463c56942af80a2ac6ffca6b96aa8552bdc8875ed6379ad08974894c32eb17435dcc71a573b0f7b1feddb",
+   "number": "OP10-008",
+   "name": "Scotch",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Scotch-OP10-008"
+  },
+  {
+   "id": "op_66912d46398b019382fc37917a08189e86646e2994434738a47ffc0a695445072e2c8c95a57f2ed80eb341696d132b7934",
+   "number": "OP10-009",
+   "name": "Smiley",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Smiley-OP10-009"
+  },
+  {
+   "id": "op_177302e49ff2c4f9be2597cc6f134282575d705e43d305dfa084a214fcbe2ae838f022faa15d6ccf55f5e954c623b79eb4",
+   "number": "OP10-010",
+   "name": "Chadros.Higelyges (Brownbeard)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/ChadrosHigelyges-Brownbeard-OP10-010"
+  },
+  {
+   "id": "op_33e4feb245edede825c43ba26af8440049ba3676530c7ecea13e035947697fcf8a6e60942b674aa618b80275b32d0d934c",
+   "number": "OP10-011",
+   "name": "Tony Tony.Chopper (011)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Tony-TonyChopper-OP10-011"
+  },
+  {
+   "id": "op_62d600c13d948c1837a4ecfd0bc766817775d85c6205a5c7375ba2a14b026fea8bcb3f176be67ebdb1560876ee5ef95e12",
+   "number": "OP10-012",
+   "name": "Dragon Number Thirteen",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Dragon-Number-Thirteen-OP10-012"
+  },
+  {
+   "id": "op_c86c6653ec23bd8892540eff0856302444a891fd5dddb46ae0a02aa4bbb375fdedabc6b1a79a51226d52dd29cc548d8892",
+   "number": "OP10-013",
+   "name": "Nami (013)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Nami-OP10-013"
+  },
+  {
+   "id": "op_4178fe992dea58adb756b8dd8906308372199901144f7cb9575d35d1c6df6e58b84603d2c54548423c4976abcb50097e12",
+   "number": "OP10-014",
+   "name": "Franky (014)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Franky-OP10-014"
+  },
+  {
+   "id": "op_604545c266f7cf8fe213b0bec11e82766deb1d2557b0469442d831ee1960fbb2d1046a8c67ac1b9f5c7c676783f118c16a",
+   "number": "OP10-015",
+   "name": "Mocha",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Mocha-OP10-015"
+  },
+  {
+   "id": "op_1c9e7ee329944bf87b71bedd4f4f4c0e3984a0c080276faa783a603e2066175838a62de8c8eff561769f5eae704af3e31a",
+   "number": "OP10-016",
+   "name": "Monet",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Monet-OP10-016-V1"
+  },
+  {
+   "id": "op_ec15c7f7f6d027c52a8e3d5bf59b3f67ae579112bc943db0c5d7d9531ac0559521ee78a75b0b45a19d0addd6fbb009ddac",
+   "number": "OP10-016",
+   "name": "Monet (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Monet-OP10-016-V2"
+  },
+  {
+   "id": "op_8a55571fdb168d79d1fd7526e211c0b6bbadf709962f8b04d0cc37ac09942e50424cce8050f72fc6b2e6f774c96ce1cc00",
+   "number": "OP10-017",
+   "name": "Rock",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Rock-OP10-017"
+  },
+  {
+   "id": "op_6021d013bf106481a5ef8991c8799386042ee984b0f0a544c91e3faee53eca5c52a56419a96b943ed2f545e67ce317c791",
+   "number": "OP10-018",
+   "name": "Ten-Layer Igloo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Ten-Layer-Igloo-OP10-018"
+  },
+  {
+   "id": "op_3d32abd22b686398cd27068f01253d454404326352a9dd33a18961702b551fa59bbd9e42b1cb75492692783d85c4ebbe7e",
+   "number": "OP10-019",
+   "name": "Divine Departure (Parallel)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Divine-Departure-OP10-019-V2"
+  },
+  {
+   "id": "op_fb573777042fb7b391e44911a868dc074b7bd68f3d6bbf1f93a41e48017dff221212e3cf00a0c84115728c7657d247f314",
+   "number": "OP10-019",
+   "name": "Divine Departure",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Divine-Departure-OP10-019-V1"
+  },
+  {
+   "id": "op_b0ef8abebb5fafdd834b1f2ed801e8f01508ebf69352bca3c5449eb39f6cc5f0f0f318b14d15c203c8dfc9fb757b3124bf",
+   "number": "OP10-020",
+   "name": "Gum-Gum UFO",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Gum-Gum-UFO-OP10-020"
+  },
+  {
+   "id": "op_c01be34b17d8745dcde726ed433c50d96e5ba47a007f9a37ead9ea76b4c6022f67b0faa23633247f4625d9a542d3a02ce9",
+   "number": "OP10-021",
+   "name": "Punk Hazard",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Punk-Hazard-OP10-021"
+  },
+  {
+   "id": "op_1528000917adfa48b17c346c61ca52d5b6e4624fcd7d23de509bf894a81cf60351fc7546881fd24943ebd644caa862be91",
+   "number": "OP10-022",
+   "name": "Trafalgar Law (022)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Trafalgar-Law-OP10-022-V1"
+  },
+  {
+   "id": "op_1ce39114c240d178907174ca570c051e6c15afd486189e2ab639f376aff712e9d67dcf222e5381eeda666bf52d424fb189",
+   "number": "OP10-022",
+   "name": "Trafalgar Law (022) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Trafalgar-Law-OP10-022-V2"
+  },
+  {
+   "id": "op_92a6c926cd9700725ba8303e758aca40ea457b1b392dfe5f490b1e65fbb06eef6907b419cefde525ad90e9572a6b921598",
+   "number": "OP10-023",
+   "name": "Issho",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Issho-OP10-023"
+  },
+  {
+   "id": "op_954aceb30d9a0e18a37f74c310ef7f2d4307e58f499f155db83d730597efc20b81e6591e4afb139e02a2917b3b122d6604",
+   "number": "OP10-024",
+   "name": "Edward.Newgate",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/EdwardNewgate-OP10-024"
+  },
+  {
+   "id": "op_2d9576d3d20871c357fe82641fea2b36d0e668bdfd5a538777114bd58b1e2cad92859d9705c40c69db39fb28c1e16f71bd",
+   "number": "OP10-025",
+   "name": "Enel",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Enel-OP10-025"
+  },
+  {
+   "id": "op_8174b1cd5392ecf3e16c747c19338413c3d9afbdf7b0eaf58690f2ed2e72b66df7e3b3ae0e152089eddbb90ce23cd9421b",
+   "number": "OP10-026",
+   "name": "Kin'emon (026)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Kinemon-OP10-026"
+  },
+  {
+   "id": "op_d14eb439d1a0dfc6ee07cb759d81d88b476cf210542935bbe9183b4c353ecf6c9ff3639b716d6871f7cbafbf418da9610c",
+   "number": "OP10-027",
+   "name": "Kin'emon (027)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Kinemon-OP10-027"
+  },
+  {
+   "id": "op_1a4b02596d1cfb15d212736344476cbf11282201f4de2f1364015b5b1145190a0d797d4bde4d890b643ad3ecec05f9e589",
+   "number": "OP10-028",
+   "name": "Kouzuki Momonosuke (028)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Kouzuki-Momonosuke-OP10-028"
+  },
+  {
+   "id": "op_dd319793959b0ed807baec33b431a406c8bac8e507a4097fdf7fda23f8181f899e61146a86d81026d07dd9ccd9daf7e6ea",
+   "number": "OP10-029",
+   "name": "Dracule Mihawk",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Dracule-Mihawk-OP10-029"
+  },
+  {
+   "id": "op_2461f1f0d4fda3d2bc2071eec3224c21cf1903d0d776a98f86816aa6943086f182a9e56462623db2b8d0fbce7ce4a6fcb6",
+   "number": "OP10-030",
+   "name": "Smoker (030) (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Smoker-OP10-030-V2"
+  },
+  {
+   "id": "op_d41b6906565f5155b05efd4b6a78e5a2f895b578d356331f520fb6fbee7fc9c07ca1890ac8d51108466483ff082e15deef",
+   "number": "OP10-030",
+   "name": "Smoker (030)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Smoker-OP10-030-V1"
+  },
+  {
+   "id": "op_35365f0e958fec8493303e6646c2aa3dfaa9ebe2a606f098f36c72ab9a067fbb2d0984214ca591beb9acb6f5491df7e1c1",
+   "number": "OP10-031",
+   "name": "Sengoku",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Sengoku-OP10-031"
+  },
+  {
+   "id": "op_433dde4e36a4b980a6877ae02d7702775c3489f2511a3b756419c426d754df5bd57d8ebb7b8d08754b0f7e0c7ec363f668",
+   "number": "OP10-032",
+   "name": "Tashigi (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Tashigi-OP10-032-V2"
+  },
+  {
+   "id": "op_e5a0170c55667030499ce563f73464a1bbd30a8b765627b6c1d045fd59e2f638e5fb8800c0b448053695dece3df0d927dc",
+   "number": "OP10-032",
+   "name": "Tashigi",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Tashigi-OP10-032-V1"
+  },
+  {
+   "id": "op_cdea41d689c74518589762c16eb78efed98f0078cf79aeb48916d36a4b5cd59c3d8eacdf4a576c99bc9d5b1667098a2d22",
+   "number": "OP10-033",
+   "name": "Nami (033)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Nami-OP10-033"
+  },
+  {
+   "id": "op_6c0f2d98cc7fe5ac43b79490c9b32cb3e64b93b9ac6d71143379bafdf807eb0802a51dc55cba8adf91d8dfbe998f2a8a28",
+   "number": "OP10-034",
+   "name": "Franky (034)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Franky-OP10-034"
+  },
+  {
+   "id": "op_66d645869661ccebc17d6adf2824493b2580ae36a5b15a0ba7885ddbb8df45bc3dfdca37f40825a82cca612a8527f094b4",
+   "number": "OP10-035",
+   "name": "Brook (035)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Brook-OP10-035"
+  },
+  {
+   "id": "op_385593848253e761be9100f8a0cf76db4e99c74f6f9a979b605a7d72031c81566c6113dc78fd46b6ba4d60c7d073e14184",
+   "number": "OP10-036",
+   "name": "Perona (036)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Perona-OP10-036"
+  },
+  {
+   "id": "op_11b8470ea819afa85851e4d54c31358aa3986e61f3424d05a6142e84e97b3f83978c0ec97456b9e809abdea26b57344525",
+   "number": "OP10-037",
+   "name": "Lim (Parallel)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Lim-OP10-037-V2"
+  },
+  {
+   "id": "op_d31c546f0205135cfbb7592874a9068f1765b00c22bbdac2caf35ac3a122cb9b2842f8db627428aaec84802b3b6a6ad60a",
+   "number": "OP10-037",
+   "name": "Lim",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Lim-OP10-037-V1"
+  },
+  {
+   "id": "op_02d2dcaca2a8d7f2d0925dfa3c9e798c287077a5a3670b2f1313c1c4e6d88c1142b40c82a308305344b7b4460efe127a15",
+   "number": "OP10-038",
+   "name": "Roronoa Zoro (038)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Roronoa-Zoro-OP10-038"
+  },
+  {
+   "id": "op_451f5febdaae5926e14cd732384c2ab358eba2acdd3272d770f61d72f208e86b87e70336fd8f02444abde59d230ffd9f2e",
+   "number": "OP10-039",
+   "name": "Gum-Gum Dragon Fire Pistol Twister Star",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Gum-Gum-Dragon-Fire-Pistol-Twister-Star-OP10-039"
+  },
+  {
+   "id": "op_6884c421fe0de3a4eb01faf8b4e439c78b2d3301d4b346cd2fa03689df0c9896b8d2a11810fb67c535a4e8fa142a90a6f2",
+   "number": "OP10-040",
+   "name": "The Weak Do Not Have the Right to Choose How They Die",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/The-Weak-Do-Not-Have-the-Right-to-Choose-How-They-Die-OP10-040"
+  },
+  {
+   "id": "op_5068e28460b66442c8863f262f70b02c529df679f1c671a35a6b80ad311a376ce772db71a4965b950a3a5a03b6bcbbd5da",
+   "number": "OP10-041",
+   "name": "Radio Knife",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Radio-Knife-OP10-041"
+  },
+  {
+   "id": "op_4de1a2829009facce25b61f2c82d46dcbba5b845c7acd735e055f8567526b48509920fafa0e82a099bed99ece92e11141d",
+   "number": "OP10-042",
+   "name": "Usopp (042) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Usopp-OP10-042-V2"
+  },
+  {
+   "id": "op_50c79564442e77699bd6805df0d63ee5eed3ce20dc907c7857a6340bd90caeeffbb2bf4e5a5b115d9d4e735ccc6baa8c35",
+   "number": "OP10-042",
+   "name": "Usopp (042)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Usopp-OP10-042-V1"
+  },
+  {
+   "id": "op_da8667258207597f86df440724c909291e73ff63537508a0f8fb788c1d93158c5664742399d3705af202296a5e510663e3",
+   "number": "OP10-043",
+   "name": "Moocy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Moocy-OP10-043"
+  },
+  {
+   "id": "op_f315754ce2db697cc0c85f3d18315f2f584df5e909256149c8f5e9a47502507c5b09c9b3da02b1eb0c77e98bbb99e6ae0f",
+   "number": "OP10-044",
+   "name": "Cub",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Cub-OP10-044"
+  },
+  {
+   "id": "op_cddddbb2d31647739ef11268ec5f07b46e16e5918c9837417d09a82d809e193f6e001126ecc09a130644a27f8548e14ccd",
+   "number": "OP10-045",
+   "name": "Cavendish (045) (Parallel)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Cavendish-OP10-045-V2"
+  },
+  {
+   "id": "op_f365a6b19a85fbc8f7b356e0d5c9c86cf1c98eaa809bf210be1a873f1386681855e67dd2f147d06dd5f9ad6a9dd00ae2a0",
+   "number": "OP10-045",
+   "name": "Cavendish (045)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Cavendish-OP10-045-V1"
+  },
+  {
+   "id": "op_35c725532de0123384c54913eb74368afd5120cb71039be57bcca165dc0052facf879557c120e8bd4e9e7b8fd807ab4451",
+   "number": "OP10-046",
+   "name": "Kyros (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Kyros-OP10-046-V2"
+  },
+  {
+   "id": "op_bf059fd94829fd446581e9fd64bcdd82fd7bd9811a4c2da2e41e47dca551423d1dfe98f158cea4b878e65374cd125d1366",
+   "number": "OP10-046",
+   "name": "Kyros",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Kyros-OP10-046-V1"
+  },
+  {
+   "id": "op_1208d4ff084269d8da9a764f367a5a76fe3b714932a1113f95897fd830594733ac66ed6f005bfa44e3d701350015407cfe",
+   "number": "OP10-047",
+   "name": "Koala",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Koala-OP10-047"
+  },
+  {
+   "id": "op_797de5f7fd1a0e207e0b4b1d1c6a7133409939a3d27293ec5fcc01822bd0f93483a16e9d270963d9100eac054aa3b02e55",
+   "number": "OP10-048",
+   "name": "Sai",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Sai-OP10-048"
+  },
+  {
+   "id": "op_16e137032d82cfb8e6c4b1d929d0b1751191fb4e7f785ddc536a49027c138f4caa045249cb24f46495fd89516d93803e46",
+   "number": "OP10-049",
+   "name": "Sabo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Sabo-OP10-049"
+  },
+  {
+   "id": "op_20bc6e7ba8853edc28e383d9ee52147c71b10bfb440ab78aaf40e874e026166b419342115f058a24b089442443985b2eb3",
+   "number": "OP10-050",
+   "name": "Hajrudin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Hajrudin-OP10-050"
+  },
+  {
+   "id": "op_f77d2f751ed4ccbc7f57a2514a81f3364990d30b45c66ab61d0ef8482e20fb429407afba31bb80450f54f1143f5792165c",
+   "number": "OP10-051",
+   "name": "Hack",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Hack-OP10-051"
+  },
+  {
+   "id": "op_90d2d4ce51d14d97691f2cf9b16098d271f14a391e9d686d8d2995e40e2dbd94b0b4e8e986aeb706ce7fea8f7866ba1412",
+   "number": "OP10-052",
+   "name": "Bartolomeo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Bartolomeo-OP10-052"
+  },
+  {
+   "id": "op_8cdcf63e7881618bb83ff47e8dbfb7f81fd3efe47da5d57507c7d2f696556544a0d003a7f3ed8b8415d9f597b4d8ccf73f",
+   "number": "OP10-053",
+   "name": "Bian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Bian-OP10-053"
+  },
+  {
+   "id": "op_e197ae82d66c7cecbf617bf2777421f34666d6600cc7ef8fd9c49304f9e2019a0f91b65ef076fc7fa2059625a12922a8d6",
+   "number": "OP10-054",
+   "name": "Blue Gilly",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Blue-Gilly-OP10-054"
+  },
+  {
+   "id": "op_765ff8328b4aea095fc2a51015071963059c99acb92694542513f8b82a71d3c2c8d3cbdcd0ded090a2adcb842a919ab251",
+   "number": "OP10-055",
+   "name": "Marco",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Marco-OP10-055"
+  },
+  {
+   "id": "op_bcc11b7d07fd69ad436652eabe587c91b95d97255986f63c92cf4197e3a12a51eda3aae004417c72b93a71917d7b0faa6f",
+   "number": "OP10-056",
+   "name": "Mansherry",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Mansherry-OP10-056"
+  },
+  {
+   "id": "op_61b1e259aefdbdd818d5137293ee987ee5c117ff441f348da803862fbab97f02decab77cc9beb4aa8754fc2926247c12df",
+   "number": "OP10-057",
+   "name": "Leo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Leo-OP10-057"
+  },
+  {
+   "id": "op_73ea46f27886c36be353ae2cd3a718e079c29d8395c50843f87fcba40d73e786079abe3656e815fafa59b3f431a6e71b0e",
+   "number": "OP10-058",
+   "name": "Rebecca (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Rebecca-OP10-058-V2"
+  },
+  {
+   "id": "op_881d6da6ad76bdb30e77e975a9f482c98e5d4aa8ecd63dde1386f20a27bff2a5a229b7387f6f87ed65934b1abfff13283d",
+   "number": "OP10-058",
+   "name": "Rebecca",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Rebecca-OP10-058-V1"
+  },
+  {
+   "id": "op_c247502fe38dab49acee96e641f4fb99fde88e7cc69fcd8d5fe0f3be71816e08f0c8745a2e1f8d8f19c7c3739a6c61f582",
+   "number": "OP10-059",
+   "name": "Fo...llow...Me...and...I...Will...Gui...de...You",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/FollowMeandIWillGuideYou-OP10-059"
+  },
+  {
+   "id": "op_7a145996eaac9117df0cc833dc316b6774b89799ff7e41785b35decc90132927388fd82d57a4c7ce1ffd8968bb1663dc30",
+   "number": "OP10-060",
+   "name": "Barrier-Barrier Pistol",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Barrier-Barrier-Pistol-OP10-060"
+  },
+  {
+   "id": "op_7af64e6776b9578bd31df8450be534b02a278458342d4a7d24adfcdb6b56215896e0acdfcab6c3e458cb761fff423985d5",
+   "number": "OP10-061",
+   "name": "Special Long-Range Attack!! Bagworm",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Special-Long-Range-Attack-Bagworm-OP10-061"
+  },
+  {
+   "id": "op_0f3738df7d02153fd8d137ff4394abd6a40861a2f01250633605371c08b592434e26d32ec86280112f3a88a35338c7268f",
+   "number": "OP10-062",
+   "name": "Violet",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Violet-OP10-062"
+  },
+  {
+   "id": "op_542c601d163159f1a76a36143441a63d2756f743e794b79f344b82f17b776034e398475243e3dcbbdd6ae9f253540a44ce",
+   "number": "OP10-063",
+   "name": "Vinsmoke Sanji",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Vinsmoke-Sanji-OP10-063"
+  },
+  {
+   "id": "op_fbeb44a21051618af0e860b2a58a5a0f0613d324abeb5faedf1db34ce7240fdfec56175d0014739918b15b6643844548f6",
+   "number": "OP10-064",
+   "name": "Clone Soldier",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Clone-Soldier-OP10-064"
+  },
+  {
+   "id": "op_47e46520bbecae9679d344b0c78becb9bcbb08a0b88299f01c2eb41acbf6b7c9babce392a0d43a96aa0e4cf2fcc4649bb5",
+   "number": "OP10-065",
+   "name": "Sugar (065)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Sugar-OP10-065"
+  },
+  {
+   "id": "op_7605fe053d362e50ee7e7ea65aba5585663f2551bd546137d5bccc07db6ccac9e00a17e01cb97643649880f3f715c886a5",
+   "number": "OP10-066",
+   "name": "Giolla",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Giolla-OP10-066"
+  },
+  {
+   "id": "op_48699188cf1b4755b5a4ccdb13f03db5ce39a9c5d80507fdbc209e0d109799b4046842ebb951d633c0887745271d105197",
+   "number": "OP10-067",
+   "name": "Senor Pink",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Senor-Pink-OP10-067-V1"
+  },
+  {
+   "id": "op_75370f988d13585d818acd9390821e9c931c4239a905f1d111c704dfdebcce90e42ac378c723f6704807d03b7f21a362c6",
+   "number": "OP10-067",
+   "name": "Senor Pink (Parallel)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Senor-Pink-OP10-067-V2"
+  },
+  {
+   "id": "op_129ee4eb08ac0743b24d5dec510ee628bac2189aa3e099d1d66135e9842f5d2ee11a06e45878d31ff004baba919e735d16",
+   "number": "OP10-068",
+   "name": "Diamante",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Diamante-OP10-068"
+  },
+  {
+   "id": "op_e093e2b04a034aaf1110460ada1d7c9aa8b01fbd0e9c1264a7a010a3bf4b2bebe999a0ee28d82d467f0efc78856ed69cca",
+   "number": "OP10-069",
+   "name": "Fighting Fish",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Fighting-Fish-OP10-069"
+  },
+  {
+   "id": "op_9e9a401db8cb4b284706c8bcd66bffaa863b390517651ff144fab7ca92ef42fc2de8bf31bf34840e8609f032bd5d0fc997",
+   "number": "OP10-070",
+   "name": "Trebol",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Trebol-OP10-070"
+  },
+  {
+   "id": "op_66f9691a4182d594a74171fa37477fb6e0da6165c60fc03b5059c3f14f3f5722a5a7de7396993ade345b59aad2408b7579",
+   "number": "OP10-071",
+   "name": "Donquixote Doflamingo",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Donquixote-Doflamingo-OP10-071-V1"
+  },
+  {
+   "id": "op_966aaada1e36df2d9036bcd43087d709e0619208ba88b2888d646e9cad5c18828314b7ade5c41dd0c10f27810249be839c",
+   "number": "OP10-071",
+   "name": "Donquixote Doflamingo (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Donquixote-Doflamingo-OP10-071-V2"
+  },
+  {
+   "id": "op_59f962660652924750607b676bf15dc674b3cd20f67bcf6e168a9cb89e61fae2d8b5a88a5bf98a8f655f3d70c8b44ffea9",
+   "number": "OP10-072",
+   "name": "Donquixote Rosinante",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Donquixote-Rosinante-OP10-072-V1"
+  },
+  {
+   "id": "op_aff5916b8bcece60acacc90658d7122cfb248f595391d9cdaeec4f15daa3fa13e516cc1577388a25628771f96b2b000854",
+   "number": "OP10-072",
+   "name": "Donquixote Rosinante (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Donquixote-Rosinante-OP10-072-V2"
+  },
+  {
+   "id": "op_487cf3773ddbdb77b0af28ea42ac8b7f947f45ce99a1f9a409ff75bb8cc6ec0f4323f0cb7a0745dbc561097031213ada29",
+   "number": "OP10-073",
+   "name": "Buffalo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Buffalo-OP10-073"
+  },
+  {
+   "id": "op_c3a71f177fcec6134b5ab2256e9351c0419da79cbf5bad524eff6a46c63f3c6b358ac6423536124ecbbfbc9d888ff8cfde",
+   "number": "OP10-074",
+   "name": "Pica",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Pica-OP10-074"
+  },
+  {
+   "id": "op_060ebb9435a91340f7e14b45366d7333bccf22b331a48718b90898062542251a7bd4f6cd4c1c06e529934423a8c401819e",
+   "number": "OP10-075",
+   "name": "Foxy",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Foxy-OP10-075"
+  },
+  {
+   "id": "op_bcb2490ca30104551daa4dff0501476e490a860fa5aa367dbc6d46ae3e7004387bd4f0a019ef032e3009eea90088ef9e07",
+   "number": "OP10-076",
+   "name": "Baby 5",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Baby-5-OP10-076"
+  },
+  {
+   "id": "op_a9f3ee1e77fcb441973fcd258bcb656b5627396e0b2c87b11e4f01451b95fbd9a9827526a316d9bf2fee101b2008c9c8cc",
+   "number": "OP10-077",
+   "name": "Bellamy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Bellamy-OP10-077"
+  },
+  {
+   "id": "op_da14d44da73d33c39a63794b06b36dfe6ce9a22b96d8fb81c2df93e0909448406ffe7f0f00bd534de64a65d5bbd333986c",
+   "number": "OP10-078",
+   "name": "I Do Not Forgive Those Who Laugh at My Family!!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/I-Do-Not-Forgive-Those-Who-Laugh-at-My-Family-OP10-078"
+  },
+  {
+   "id": "op_09ee3a01bf640906f7ab011d1f524760bc69c4f7ec0381f16d5589de36f6508c76c8c7cd03c04f799c4ab2ab4ed3466259",
+   "number": "OP10-079",
+   "name": "God Thread",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/God-Thread-OP10-079"
+  },
+  {
+   "id": "op_0d470c6f73c9ea70fca07dd6825cbbe4fc190a763c923d5f1e3011fa9d128008dfc61065409e3c03c33d2728971675b171",
+   "number": "OP10-080",
+   "name": "Little Black Bears",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Little-Black-Bears-OP10-080"
+  },
+  {
+   "id": "op_806836f324d0e4116162edf86269a5934151d036eedd2d585789afcabb8c6660b1332dc813a22ca15a9ae561e583232b32",
+   "number": "OP10-081",
+   "name": "Usopp (081)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Usopp-OP10-081"
+  },
+  {
+   "id": "op_b2edaee2bfc35ed62fbb4ad90be40a3129551a3d5f3c501beecd04ad3159748b9470237d29847acbe9200c3abd5445baef",
+   "number": "OP10-082",
+   "name": "Kuzan (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Kuzan-OP10-082-V2"
+  },
+  {
+   "id": "op_ee7a980068397ec08a3577ac107484d973d25e7faec19cbeaae17b50ff6fba8902f15154dacafaa7f96be542d75e9b5102",
+   "number": "OP10-082",
+   "name": "Kuzan",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Kuzan-OP10-082-V1"
+  },
+  {
+   "id": "op_5ce00566f7b70745e036fcead49a8c3ebb661f9f04c4d0b06742888574b00e88ee34374c8c0092a4d899398b9de0668005",
+   "number": "OP10-083",
+   "name": "Kouzuki Momonosuke (083)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Kouzuki-Momonosuke-OP10-083"
+  },
+  {
+   "id": "op_4d4e394594ba26e970ce84dde06b9ab2c613fa81a849603261d5f20f78d2b951a0029a05292f7d6c45dceaf2c2f6c48d1a",
+   "number": "OP10-084",
+   "name": "Sanjuan.Wolf",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/SanjuanWolf-OP10-084"
+  },
+  {
+   "id": "op_a9c83c21f4e1c415dfb0cd10bf8d16debfaf5c227e30a5abd69170c136b4cb9200929b28f79d191b5a44b37897787f20e8",
+   "number": "OP10-085",
+   "name": "Jesus Burgess",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Jesus-Burgess-OP10-085"
+  },
+  {
+   "id": "op_a57b540ca567d28cd10ca4920b85382a2f973bd7159da6cb085a085b54b261f2251840fed355abb70b872ba0843afd7ba0",
+   "number": "OP10-086",
+   "name": "Shiryu",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Shiryu-OP10-086"
+  },
+  {
+   "id": "op_12df677ca07dcc5768335391ddd16f433d380b9cfc56e493cb41a114682033a97bc9427afaae4989c6cc390eeb0aee2577",
+   "number": "OP10-087",
+   "name": "Tony Tony.Chopper (087)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Tony-TonyChopper-OP10-087"
+  },
+  {
+   "id": "op_8f25f6fae4fa66201a99410eb743367e0ec8fb33be60a4c202b6ff31178dcc8adb5bb2f90f2bf1fb868391d2211e4d26c4",
+   "number": "OP10-088",
+   "name": "Nami (088)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Nami-OP10-088"
+  },
+  {
+   "id": "op_1053dfd45abb7396527545b61a60fa5dd69b224162c2790cadd6067a780e21380a6c0e791fb0ff707ad1bab526a7880955",
+   "number": "OP10-089",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Nico-Robin-OP10-089"
+  },
+  {
+   "id": "op_5787c019b5f6e8c805db8c5955725ed8b69dedfea2d20b6b915ed7750fe0e619cd124d5953714aaa52eabc31bb58d816ef",
+   "number": "OP10-090",
+   "name": "Franky (090)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Franky-OP10-090-V1"
+  },
+  {
+   "id": "op_d5bb296031ac2168e3e62967d6805d869c24fe4a46b6a3590bd6ab5a483ad65be7446e34d3a43dbb05d539b0b879cc3fb3",
+   "number": "OP10-090",
+   "name": "Franky (090) (Parallel)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Franky-OP10-090-V2"
+  },
+  {
+   "id": "op_931d27283f69aef5054bf761db312e54073095114b6dbb139c052245ab63c04d91131e964887639db6a8ad8f453da13f64",
+   "number": "OP10-091",
+   "name": "Brook (091)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Brook-OP10-091"
+  },
+  {
+   "id": "op_a27f9f212f130120264d0a21e8d1a18482735b238b6ec8639f71174e9df7426f5c4f5ff82954feac5d17f28a700b47cc87",
+   "number": "OP10-092",
+   "name": "Perona (092)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Perona-OP10-092"
+  },
+  {
+   "id": "op_2c2cb1aba24239170dd2a877fbaab937e35034d56326385ac60e1a64dd6da7f2133cfc2877152b60a82b54079a518c5450",
+   "number": "OP10-093",
+   "name": "Saint Homing",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Saint-Homing-OP10-093"
+  },
+  {
+   "id": "op_04ba2a0ec075f73c2200cf24363518230b7e4cb886facdb67f3540422d35b85e00bb3dc5c917677a29dd381517ac658984",
+   "number": "OP10-094",
+   "name": "Ryuma",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Ryuma-OP10-094"
+  },
+  {
+   "id": "op_8a043dcd1bfbe04cfde5caaf0e3ae5d802ed84867072682cdd85af3f092dd0bf9d41fb96de732fdf5d33d9bc59f221e4c9",
+   "number": "OP10-095",
+   "name": "Roronoa Zoro (095)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Roronoa-Zoro-OP10-095"
+  },
+  {
+   "id": "op_0a1ff2ad7845c567624670a4d1efacc3fd1c6360ced5121282824cc5c5c34e8c48d6b05313409e11a755f7dc6330f2c82b",
+   "number": "OP10-096",
+   "name": "There's No Longer Any Need for the Seven Warlords of the Sea!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Theres-No-Longer-Any-Need-for-the-Seven-Warlords-of-the-Sea-OP10-096"
+  },
+  {
+   "id": "op_7c2767cb5da923d067bda6ba40ce7ef51c60d7c28e67125282e6f8c77fff00ca1a5874a2edad1db3505932d114c0cde0f9",
+   "number": "OP10-097",
+   "name": "Gum-Gum Rhino Schneider",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Gum-Gum-Rhino-Schneider-OP10-097"
+  },
+  {
+   "id": "op_47f99b631d5af73d408b46deefc9345cd20a66e773c863b1a19c69eb40b7f9aa8fc174ca4bd0faafe9f2e35f922297b940",
+   "number": "OP10-098",
+   "name": "Liberation",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Liberation-OP10-098"
+  },
+  {
+   "id": "op_b3e88065554e4fdc1200e231492eca341a948fe1406d1b47014783c86c25282f102f081c431eefa3d9c96400db59d836d4",
+   "number": "OP10-099",
+   "name": "Eustass\"Captain\"Kid (099) (Parallel)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/EustassCaptainKid-OP10-099-V2"
+  },
+  {
+   "id": "op_d5593b418af8a36a882ebfebdfc8ec3f9d316dcc01580fe8f165f22dc747ed464e6ee72f42347a92b11a190bc8e026a39b",
+   "number": "OP10-099",
+   "name": "Eustass\"Captain\"Kid (099)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/EustassCaptainKid-OP10-099-V1"
+  },
+  {
+   "id": "op_92378ec5069f85a174c435e078795a06d1c4e9802bad26364ad3d6ae1f851916f6e26d1b8a3caa33ff84dd35f25a357c4d",
+   "number": "OP10-100",
+   "name": "Inazuma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Inazuma-OP10-100"
+  },
+  {
+   "id": "op_2f39494d59147e8e652d205df1b8de6b53c2b43d204ab61222c275dda5b61c7b1b6c993a2b8f9f25215a6c9e5e7c750657",
+   "number": "OP10-101",
+   "name": "Urouge",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Urouge-OP10-101"
+  },
+  {
+   "id": "op_8330689ba544afd3ca77722efab4656bdb36698e621f3b055e13484b45aaa0b1d7b2e47deeb76f5d9e659257078b9fbad4",
+   "number": "OP10-102",
+   "name": "Emporio.Ivankov",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/EmporioIvankov-OP10-102"
+  },
+  {
+   "id": "op_6b7c2a72890ce3187c468c9a392d32c8d244a155fd82695f51912c93294ef60f127e1621b936138317555acb881dbe130e",
+   "number": "OP10-103",
+   "name": "Capone\"Gang\"Bege",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/CaponeGangBege-OP10-103"
+  },
+  {
+   "id": "op_9005da35b6a4c3f25a2ed68f7ae9901980c02fa1096ef41ec639319193885ad32b3f4d59231a27c3277e5d4c6cbc3c90af",
+   "number": "OP10-104",
+   "name": "Caribou",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Caribou-OP10-104"
+  },
+  {
+   "id": "op_c381e9e2a08961281515dd482bf8b24fc6f71fab18e02609e8502be98a434b74b40ebb22107d5c79d5071017f335eca85f",
+   "number": "OP10-105",
+   "name": "Cavendish (105)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Cavendish-OP10-105"
+  },
+  {
+   "id": "op_5dfce62cad213eb5ef42a94de62c4038cf02c98da1b896da94592368ec96ad66a4b329ee25996ab6a6255db95be3e4db14",
+   "number": "OP10-106",
+   "name": "Killer",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Killer-OP10-106"
+  },
+  {
+   "id": "op_4d543e2e4ff051f7cd0800e38c3e3626e35d16c33e61918896c44de662ce4875207c0938e669870924ec1ad1bf4d460914",
+   "number": "OP10-107",
+   "name": "Jewelry Bonney",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Jewelry-Bonney-OP10-107"
+  },
+  {
+   "id": "op_7e083600be3b570902bbc2b2a7cde11b1ece9425e785de5dbdc9cd0a39b77e2cc47a68c2b4654c0a108613470baf0d0e15",
+   "number": "OP10-108",
+   "name": "Scratchmen Apoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Scratchmen-Apoo-OP10-108"
+  },
+  {
+   "id": "op_e6bd44c593e7baf48b255e06e103be79e3ce908ed4b951144a9b4a3007129e6773d2cfbe3c4f3f4d4e72197638289f23de",
+   "number": "OP10-109",
+   "name": "Basil Hawkins",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Basil-Hawkins-OP10-109"
+  },
+  {
+   "id": "op_4793dcffcd4cc26c8143db02d29bbfeb693c4af5a91cba32dfd6e7acd90fd7e081d5ec8e9ac8aaca517c6abbff1ac4ca93",
+   "number": "OP10-110",
+   "name": "Heat & Wire",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Heat-Wire-OP10-110"
+  },
+  {
+   "id": "op_2a13124b1b2d02dc7f8b3a5ee2e43e32003289bf4933c3633487b61bb400a629102b35db64bc7ff56126e0e29a9d34499d",
+   "number": "OP10-111",
+   "name": "Monkey.D.Luffy (111) (Parallel)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/MonkeyDLuffy-OP10-111-V2"
+  },
+  {
+   "id": "op_ba88c4d90b41792335ef76493d05dfd2707e36f8753b3ec1cf91eb34caf7ad8ece927a1310058965f2d0c5274f1febefd6",
+   "number": "OP10-111",
+   "name": "Monkey.D.Luffy (111)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/MonkeyDLuffy-OP10-111-V1"
+  },
+  {
+   "id": "op_5ffdb56ad8d93d4cfa46197043b9f785e8fe68a6f7bd9208241445e2b7ad837af18f5acd76eedd5509a2f0a53c637ac844",
+   "number": "OP10-112",
+   "name": "Eustass\"Captain\"Kid (112) (Parallel)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/EustassCaptainKid-OP10-112-V2"
+  },
+  {
+   "id": "op_a8debee141def651b536fbad9bdff66fb443cad85c3aca2ab37de6fe915613163b369358bf9a3f8d7c9585c7745d19a644",
+   "number": "OP10-112",
+   "name": "Eustass\"Captain\"Kid (112)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/EustassCaptainKid-OP10-112-V1"
+  },
+  {
+   "id": "op_e9597b86eb8858d293ff5953de7cf1ef39a17e7d41c27797fe4af5c504d0cdcf8658158bddf8deb8db93f4c544f62e1fe7",
+   "number": "OP10-113",
+   "name": "Roronoa Zoro (113)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Roronoa-Zoro-OP10-113"
+  },
+  {
+   "id": "op_13a528e57c3fc35d664b5315baef503d32440fde908d15293e93aa1e25a7710fc5f2917d371539b804c26e83bf84bf0b38",
+   "number": "OP10-114",
+   "name": "X.Drake",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/XDrake-OP10-114"
+  },
+  {
+   "id": "op_8b403e0eb81bf9763b05563c8dcd63190823ceaf1eb9b2113ca579f1f6a4962bc7cd14b02e8efc865cea21ccd95e4cb054",
+   "number": "OP10-115",
+   "name": "Let's Meet Again in the New World",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Lets-Meet-Again-in-the-New-World-OP10-115"
+  },
+  {
+   "id": "op_a40823a98292a72a1b0e3c200a062796a37e6246f47db8e6271134879cd4a2711a004cc01e6d4da80a69bfa79467abd73c",
+   "number": "OP10-116",
+   "name": "Damned Punk",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Damned-Punk-OP10-116"
+  },
+  {
+   "id": "op_9ab9cbcf414869b161f3f91c5efc0d099a25e9bb8b30bda1dd5d59e98082570034d685e3e1d6de8429ad650f732019b0f9",
+   "number": "OP10-117",
+   "name": "ROOM",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/ROOM-OP10-117"
+  },
+  {
+   "id": "op_6cda0b8434aa0b1451844396b8d96261bf3b19f918cf4a62dbd3d97d71d0422e18943562a03ec9ea48373230b035c6bc99",
+   "number": "OP10-118",
+   "name": "Monkey.D.Luffy (118)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/MonkeyDLuffy-OP10-118-V1"
+  },
+  {
+   "id": "op_9810abf0393879fe83c0ae9dee0410b431dce1952ca765815ee7fa1c1218e228dae148f02fb5c20b875a1cbf99ce066a7a",
+   "number": "OP10-118",
+   "name": "Monkey.D.Luffy (118) (Parallel)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/MonkeyDLuffy-OP10-118-V2"
+  },
+  {
+   "id": "op_42e37ac766040d68f8ecab5e6a0fbe979e6abcfb3a080f49d41744afb15eb6e3c012ac71a329bedb083dcd578cf6be2aa2",
+   "number": "OP10-119",
+   "name": "Trafalgar Law (119)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Trafalgar-Law-OP10-119-V1"
+  },
+  {
+   "id": "op_b71b39fb33a094432c2b177728b0dcffd90071b0ab113ac143217dee87c77e87da32b693ceb0dc9a3586db13430f87d50e",
+   "number": "OP10-119",
+   "name": "Trafalgar Law (119) (Manga)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Trafalgar-Law-OP10-119-V3"
+  },
+  {
+   "id": "op_e39c6c4543039e1c42310c2088749d6994760eef8d94558e2f202dbadd8c719e5906c8360c3f51f16203467ace31a31d97",
+   "number": "OP10-119",
+   "name": "Trafalgar Law (119) (Parallel)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Trafalgar-Law-OP10-119-V2"
+  },
+  {
+   "id": "op_970a1bce59b8c00f06778fb397dfb19bf1a147aee142e93e9af7fdf952c4d1a1ee608c222acc6736faa2bcdc4bff339ac4",
+   "number": "ST12-012",
+   "name": "Charlotte Pudding (SP)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Charlotte-Pudding-ST12-012"
+  },
+  {
+   "id": "op_288dbdfd5778c6a9bcf5d58d29c09c0be0e3f62fc8d892c1c3211945c8883b36a53bb0e4003eb58cc7c1a01b98b883e5d8",
+   "number": "ST14-003",
+   "name": "Sanji (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Sanji-ST14-003"
+  },
+  {
+   "id": "op_4af61ed21f8e0f0863a03587e254c4b523a180238e14dbccaade137b37072d29201086739e0f49d8c1a9eae9fdbc17528e",
+   "number": "ST15-002",
+   "name": "Edward.Newgate (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/EdwardNewgate-ST15-002"
+  },
+  {
+   "id": "op_41e5e00fd2d3d2705087ef32f06d8541cc98f88f8ff8bb3bcdb05163a4ccd6e78494a2d9127225c24178bd76a235846889",
+   "number": "ST18-001",
+   "name": "Uso-Hachi (SP)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Royal-Blood/Uso-Hachi-ST18-001"
+  }
+ ]
+}

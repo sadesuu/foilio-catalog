@@ -1,0 +1,49 @@
+{
+ "set": {
+  "id": "ST-11",
+  "name": "Starter Deck 11: Uta",
+  "releaseDate": "2024-02-02"
+ },
+ "cards": [
+  {
+   "id": "op_2595ccbe55f078837431e4a7f2b5e881bd92a3b0a4b48b7c0c967ed3451edb29a1d2c4390a655209f9858a0fb64f909a7a",
+   "number": "ST11-001",
+   "name": "Uta (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Uta/Uta-ST11-001"
+  },
+  {
+   "id": "op_bcb9ee825e9ff7d162a6315e054c6de822be5ec28c071fa77cb64c9ded69ffea66e548c40f91fafdd53490ba8e02d7e153",
+   "number": "ST11-002",
+   "name": "Uta (002)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Uta/Uta-ST11-002"
+  },
+  {
+   "id": "op_fd8705a9f78cdbae2baf5973b852f2ca0051d70b45c1aa0301721f5bf8302eed31f8f0db0f55ebfb0696686740908f1f31",
+   "number": "ST11-003",
+   "name": "Backlight",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Uta/Backlight-ST11-003"
+  },
+  {
+   "id": "op_b1c63687ffee69cc3c1c752e41d1d804dbb95e017a731ed4835fcb387e4aa9d167d5730d13c1b36dd260d3cb01f77da92a",
+   "number": "ST11-004",
+   "name": "New Genesis",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Uta/New-Genesis-ST11-004"
+  },
+  {
+   "id": "op_16c8202d1b8ecc00b651d3560cc10d1080913e673d9b810b4b4f95c90fd2f29893f9b8cfe003e159ea7f964f40b21ba389",
+   "number": "ST11-005",
+   "name": "I'm invincible",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Uta/Im-invincible-ST11-005"
+  }
+ ]
+}

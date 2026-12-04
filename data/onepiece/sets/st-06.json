@@ -1,0 +1,145 @@
+{
+ "set": {
+  "id": "ST-06",
+  "name": "Starter Deck 6: Absolute Justice",
+  "releaseDate": "2023-03-10"
+ },
+ "cards": [
+  {
+   "id": "op_30dbee7b7e01848f256c4fda97f59ba180cccd6781570fef6ec2749b57eb12ea3fc31c999b116d3ba6fadd92e11c03cb58",
+   "number": "ST06-001",
+   "name": "Sakazuki",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Sakazuki-ST06-001"
+  },
+  {
+   "id": "op_85fd5961942126b62efe682e3ee490c35b5ff3281518617283756493386cafcb9d56e575d264ea4f899fcef2d6cbe98b33",
+   "number": "ST06-002",
+   "name": "Koby",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Koby-ST06-002"
+  },
+  {
+   "id": "op_9fae8872383948376c6840d6cf293ee08499adcc52d7dc592a807f56a35dacac1eb7a509e1315bcb261d7cbdf21b0efee3",
+   "number": "ST06-003",
+   "name": "Jango",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Jango-ST06-003"
+  },
+  {
+   "id": "op_3e4923f72d5493f74479e696811c953e788b6e492f36e473c07b965869ade099d0bf0f42010956f6704eb4f5e2a8944d46",
+   "number": "ST06-004",
+   "name": "Smoker",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Smoker-ST06-004"
+  },
+  {
+   "id": "op_11058ef37916dfe1cdfd9ec5211f046657d46a787c5f4afdf1b9251439b6287d59d9c037102556abff22de3b1f9aa3b397",
+   "number": "ST06-005",
+   "name": "Sengoku",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Sengoku-ST06-005"
+  },
+  {
+   "id": "op_7941737e68f2af31b9390276d36e807149ac17d6b9bca668082715caba22cc6f98e74e8330b7906fd00e2f09262d69c8fd",
+   "number": "ST06-006",
+   "name": "Tashigi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Tashigi-ST06-006"
+  },
+  {
+   "id": "op_874d53407871166c0a21fe83a4399ced913386582306141a56fccc5addb64d802b030dff34181ca64f6db70b14cb33b48d",
+   "number": "ST06-007",
+   "name": "Tsuru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Tsuru-ST06-007"
+  },
+  {
+   "id": "op_ed652b1e201a2400ea9e151b4bb63f123274680ce51717d3eeabf2cc7ef954cf11f8f1844aa6e2e36cb49536ec7a899db3",
+   "number": "ST06-008",
+   "name": "Hina",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Hina-ST06-008"
+  },
+  {
+   "id": "op_d1d352d95579b3163e3708e7f79070dbfb1e03a27f9d4869e5e652be97817d9dcfc913e59a989d34eb1a53a36d5311299d",
+   "number": "ST06-009",
+   "name": "Fullbody",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Fullbody-ST06-009"
+  },
+  {
+   "id": "op_00a6ad08f6d965da3e78de354816b09a3ff22e4116ab351d78800b749a6d580978f945abf1726217858d6d18b27ae1b121",
+   "number": "ST06-010",
+   "name": "Helmeppo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Helmeppo-ST06-010"
+  },
+  {
+   "id": "op_4d5fe8add7a1e7cb50ff9ba6a7896833788d9722167b082e6ec7e386263e19f9ec67ff0cc25bd4f0798b9f6b18be85326a",
+   "number": "ST06-011",
+   "name": "Momonga",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Momonga-ST06-011"
+  },
+  {
+   "id": "op_08ea7b80767172ea0e3eab92a2060235f8efc81e3f2c3d1082a2d6be0913deab607c703d8a2b55d5aea6655c6ab5403319",
+   "number": "ST06-012",
+   "name": "Monkey.D.Garp",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/MonkeyDGarp-ST06-012"
+  },
+  {
+   "id": "op_168389acf0775908554c03f7a6af42c5e2524a2cbbdf65a976b39e559911c05de67364a8b8e6579b5a5ac0c18f7e044899",
+   "number": "ST06-013",
+   "name": "T-Bone",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/T-Bone-ST06-013"
+  },
+  {
+   "id": "op_6701d52a24bb0d084a8c02a6a27dd7303051f6e2ddad0c84509f1c7e1a09d903f3a4c65205936471e9698f49c2b7c679fe",
+   "number": "ST06-014",
+   "name": "Shockwave",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Shockwave-ST06-014"
+  },
+  {
+   "id": "op_10fe85b496a974eb748ca37c0674cb4b471ef9d8b963175aa4e4228e3fbd81a6a867d2de96c1730d32ee45ad91feda113e",
+   "number": "ST06-015",
+   "name": "Great Eruption",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Great-Eruption-ST06-015"
+  },
+  {
+   "id": "op_eb6f625d1f728097b9a3194070fc2a508c401047904c36d208a1eb6dd00442e06e09da46d2da82cdf256b2c4ae52078735",
+   "number": "ST06-016",
+   "name": "White Out",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/White-Out-ST06-016"
+  },
+  {
+   "id": "op_dd9cd6088663728d36436898f1af7053d05660daceb4a3bc87a3f6cb6da4f69b08720ff5ecdfdce0750b1a79b61f75f6e3",
+   "number": "ST06-017",
+   "name": "Navy HQ",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Absolute-Justice/Navy-HQ-ST06-017"
+  }
+ ]
+}

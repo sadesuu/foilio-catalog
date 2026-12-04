@@ -1,0 +1,1249 @@
+{
+ "set": {
+  "id": "OP12",
+  "name": "Legacy of the Master",
+  "releaseDate": "2025-08-22"
+ },
+ "cards": [
+  {
+   "id": "op_c7d6e2cfe8ab70b75626faa6165cb51fcb8de02dbdec2bcdd805c33581c46a8197d04baafba6ed92082422e367518c172f",
+   "number": "OP06-050",
+   "name": "Tashigi (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Tashigi-OP06-050"
+  },
+  {
+   "id": "op_278491d43c26e1014d7f36aeae41f5ca52955b6f81cc67ca02934590b97694a84d4e442ca18b04ecf7ee509b011829ab32",
+   "number": "OP09-013",
+   "name": "Yasopp (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Yasopp-OP09-013"
+  },
+  {
+   "id": "op_edf9d7bbc6e3f352c2eb57ec108fadb61ff1954e370dddfd89912631c78455e112e090c6e147e1581044a5ea009c6fbdc9",
+   "number": "OP09-037",
+   "name": "Lim (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Lim-OP09-037"
+  },
+  {
+   "id": "op_05f14439634c6523f0490865e11c97cb457ce796d5e5030e6864b28dc347703cf5089700d281337933e26c5a87d4d5a6a4",
+   "number": "OP09-093",
+   "name": "Marshall.D.Teach (SP) (Silver)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/MarshallDTeach-OP09-093-V2"
+  },
+  {
+   "id": "op_6f48b7dc5a6ae805c0dd516a3729be80efc4d00805ef0f14f58c81f827d5da602efa61afd0d112e2f653fbeb9892ed7b53",
+   "number": "OP09-093",
+   "name": "Marshall.D.Teach (SP) (Gold)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/MarshallDTeach-OP09-093-V1"
+  },
+  {
+   "id": "op_013787d46b3230ebf8e406171a6e1c3a0d1d68f5d1d7b17ce2d9b22c6c8f79be7b7ed835e29240d0fe20024fa1a9637390",
+   "number": "OP10-063",
+   "name": "Vinsmoke Sanji (TR)",
+   "subType": "Foil",
+   "rarity": "TR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Vinsmoke-Sanji-OP10-063"
+  },
+  {
+   "id": "op_7401b497df85e1e7b4647bbee2ca6d13bca80bbb6d0e0eaa3f7940ac623d57d1a34a6b5c226651fff25449319832bb42dc",
+   "number": "OP10-082",
+   "name": "Kuzan (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kuzan-OP10-082"
+  },
+  {
+   "id": "op_793cd5a5c467fc41c6ae4a224cbf030d6dd2137a44e3a0b5ced7ebb2021f62d02de24281c31985bd3031967fb1eda36720",
+   "number": "OP12-001",
+   "name": "Silvers Rayleigh (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Silvers-Rayleigh-OP12-001-V2"
+  },
+  {
+   "id": "op_e24eb3b4158b0c0cb87f636f0436797be3a88cae168c8c1412cd16539bb3924a7bfa886bbebe18c11e1769090a789fd4bb",
+   "number": "OP12-001",
+   "name": "Silvers Rayleigh",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Silvers-Rayleigh-OP12-001-V1"
+  },
+  {
+   "id": "op_aff8949e61ae39fd46a4dbf5fbce57990f0dc61481b0725efbca4d6d3c12a5040837b3f6600691234e1f1dee0c5110c115",
+   "number": "OP12-002",
+   "name": "Edward.Newgate",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/EdwardNewgate-OP12-002"
+  },
+  {
+   "id": "op_c245c587380aba67d252725b4038b0846beea07999e8be5324ba30e91f35b59120b11da21e9b5b816f9c764dbb30d14093",
+   "number": "OP12-003",
+   "name": "Crocus",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Crocus-OP12-003"
+  },
+  {
+   "id": "op_8a1fb47a3839d64889a3cca5212a7335aba68c316cbb0166f8aad9cba428fc3b3d368fce2cd62045db396b845b4f8617ff",
+   "number": "OP12-004",
+   "name": "Kouzuki Oden",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kouzuki-Oden-OP12-004"
+  },
+  {
+   "id": "op_ba3f7a1c43e06698a413a80fb22a636403f13dc8cadb81c93507c4085b060b6413368421f1399445b30cbd7b894787ced8",
+   "number": "OP12-005",
+   "name": "Shiki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Shiki-OP12-005"
+  },
+  {
+   "id": "op_cf427063d88ea8f48ad29f228bbd9472dd4cd459cc5ae24fdd9719dd998f51117b47076149e655332114aae86acad905fa",
+   "number": "OP12-006",
+   "name": "Shakuyaku",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Shakuyaku-OP12-006"
+  },
+  {
+   "id": "op_72422eeb806c4bf47a732e73911fc56e0cf76f3635026c657f2fe594704d50a30d782466c1d9184a3b45ac9f3a7d4ec61b",
+   "number": "OP12-007",
+   "name": "Shanks (007)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Shanks-OP12-007"
+  },
+  {
+   "id": "op_4640aef1137e0c86eb80ef83c5b1da763d470469d54e8942ee9c5a9a9582ba157c2e33569d4f14d031737d20e16843559a",
+   "number": "OP12-008",
+   "name": "Shanks (008)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Shanks-OP12-008-V1"
+  },
+  {
+   "id": "op_e601cae7de4de9e09f8a0da5c1db6363a4e2c8e39a88ab5ac4d439d0d8c0ac3da20ea1afd28a5a6f1ac0bef50fac283634",
+   "number": "OP12-008",
+   "name": "Shanks (008) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Shanks-OP12-008-V2"
+  },
+  {
+   "id": "op_2037791cd0ad991f8422b67e113b583f0ccb447ecf02b8e105db1762ae01546e5bddcba61e01f73235ba81d371f3589888",
+   "number": "OP12-009",
+   "name": "Jinbe",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Jinbe-OP12-009"
+  },
+  {
+   "id": "op_9ec2dd4a0c96cb7f8d5bce2e3a6ff8215d2038009b6cdb3d5313bef19e48436338a8a968a24dd643717e05727bdb88defe",
+   "number": "OP12-010",
+   "name": "Douglas Bullet",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Douglas-Bullet-OP12-010"
+  },
+  {
+   "id": "op_fab190fc26d4d269a0adbd9e50cd913f0af639fba27faad52b85009485100e0a8f7b879468bf5db0708a971abcc3f02178",
+   "number": "OP12-011",
+   "name": "Duval",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Duval-OP12-011"
+  },
+  {
+   "id": "op_a56dca431edaef5a1fbdde30b91e7e0300a6f556d59c3766ecd219478d512032f8eababce1f26560d68ab067d9707d4dfc",
+   "number": "OP12-012",
+   "name": "Buggy (012)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Buggy-OP12-012"
+  },
+  {
+   "id": "op_1fd81f9379ce50f9a1c61f1b109585ff9d9a86aa1fd4b08416b305be17cc6128bca849c4f2a68e532d22f78dc3bdb3de60",
+   "number": "OP12-013",
+   "name": "Hatchan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Hatchan-OP12-013"
+  },
+  {
+   "id": "op_105f9a10e38082e79e8dd7466f8fd1eee29779937c4b184e00e65523c3c2a1924185bee5f0f82e602951c3671c828cc7a0",
+   "number": "OP12-014",
+   "name": "Boa Hancock",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Boa-Hancock-OP12-014-V1"
+  },
+  {
+   "id": "op_51dc770c91cc666382af4ed78e775d6b8ee9a4b251c5a0844345b9acaadf9c7df28fdafd5ef4a2a54c41d74e5af00022ce",
+   "number": "OP12-014",
+   "name": "Boa Hancock (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Boa-Hancock-OP12-014-V2"
+  },
+  {
+   "id": "op_3cd5a3bcca1771a31a6b6aedbcc8d5765b3dfa57b1de28aa954726d8713903c1da624175bd42b70faa7ceb1819c82c561e",
+   "number": "OP12-015",
+   "name": "Monkey.D.Luffy",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/MonkeyDLuffy-OP12-015-V1"
+  },
+  {
+   "id": "op_c8c048599b0326580825602dd02ff8d739fbdebe2513edd120685df0aeeffc8f0f7a4de8370e42905798f57248a294fdef",
+   "number": "OP12-015",
+   "name": "Monkey.D.Luffy (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/MonkeyDLuffy-OP12-015-V2"
+  },
+  {
+   "id": "op_9402eff291bb1ee710f22b0f8b4e6fd44222e04006b18721066c370156e3e4b27f491a841dd20a7c9318a156279e630298",
+   "number": "OP12-016",
+   "name": "To Never Doubt--That Is Power!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/To-Never-Doubt-That-Is-Power-OP12-016"
+  },
+  {
+   "id": "op_63739758bc29cfce35506400e5303e4d0501c5d35b266a223cbc7925ca754b71087473257df4ce305eaa592b064ab290a0",
+   "number": "OP12-017",
+   "name": "Color of Observation Haki",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Color-of-Observation-Haki-OP12-017"
+  },
+  {
+   "id": "op_539c158f5a86b5cb067b718e5f816d9c488b9b10526dd8f021c1bd14b6a946156e88368addaf2f763103574fe14770e109",
+   "number": "OP12-018",
+   "name": "Color of the Supreme King Haki",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Color-of-the-Supreme-King-Haki-OP12-018"
+  },
+  {
+   "id": "op_7928072d44c8e3f66e9e05d9e8843263e48d2b8c11f8a8a2f502b5db434473e8345b0cd2f76668a74916c7db52bb4d274d",
+   "number": "OP12-019",
+   "name": "Color of Arms Haki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Color-of-Arms-Haki-OP12-019"
+  },
+  {
+   "id": "op_67f3b211ee7919464b2932765589e8e88fe7d21631ca7c4dbc46fc298888d004c73cfbb94768b466a8dd6b22c2db8f3f27",
+   "number": "OP12-020",
+   "name": "Roronoa Zoro (020)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Roronoa-Zoro-OP12-020-V1"
+  },
+  {
+   "id": "op_e052436fc39990f0058b44bbebff57b8bad0c73778fc00b36a0d8f21cf53896cb2f875c5770401e4202bb35a896f6e0211",
+   "number": "OP12-020",
+   "name": "Roronoa Zoro (020) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Roronoa-Zoro-OP12-020-V2"
+  },
+  {
+   "id": "op_5334710b743f647fa0b7f7f005cb259e47f81342e5e68055a6605e3ea665581272933074cea056f3b4e5a471a720f3d66a",
+   "number": "OP12-021",
+   "name": "Ipponmatsu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Ipponmatsu-OP12-021"
+  },
+  {
+   "id": "op_ef7b8673409e89c42ff5a6c6a76065d8e835ed24a90279ec272340bdc48680665976449d75e9881f4aa164cd0cfaab3afb",
+   "number": "OP12-022",
+   "name": "Inuarashi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Inuarashi-OP12-022"
+  },
+  {
+   "id": "op_1e240e3d88d99beb3c3f89fad16c45610dc12c34e54111ece386e02127f89b65272656318772cb369fd994106737381a07",
+   "number": "OP12-023",
+   "name": "Kawamatsu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kawamatsu-OP12-023"
+  },
+  {
+   "id": "op_97a776a7fdda08a1167adf83dceea7db376a6dd08804b7e5794317fa37434b35ee9c9feb6ba3186d91836d1f5bd5dac289",
+   "number": "OP12-024",
+   "name": "Gyukimaru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Gyukimaru-OP12-024"
+  },
+  {
+   "id": "op_032a16126f495bbc1f669a2769187d574135d97bc3a4a9e8f9e2255b2cb01a78fe408fbdb29c19d3ab2ca3bf10e3c633a5",
+   "number": "OP12-025",
+   "name": "Kin'emon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kinemon-OP12-025"
+  },
+  {
+   "id": "op_0269b3195b8111ca7462208e8cc5c6f1a6519778a65b892528f564c2403807b546215ecca193179c4043ec03c5b5eb43ca",
+   "number": "OP12-026",
+   "name": "Kuina",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kuina-OP12-026"
+  },
+  {
+   "id": "op_593785954407572cf74a2d678ea32218b8b2f15263a278e2cf707cae544e19592c1eb7b1dacd52ce90c987a033dbc212b6",
+   "number": "OP12-027",
+   "name": "Koushirou",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Koushirou-OP12-027"
+  },
+  {
+   "id": "op_49771207325b387a9cb75ef78bc621abf10a345cbd673aa484597af37f5abd3a273311c163cf56f012a2b6d9965922a338",
+   "number": "OP12-028",
+   "name": "Kouzuki Hiyori",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kouzuki-Hiyori-OP12-028"
+  },
+  {
+   "id": "op_07cf68ceac73b591ab58fccecae8f213a60779fd4d23a569cacb7ba4dce6925f9379a2c7b6ec706c15cf47a02aa9beff9e",
+   "number": "OP12-029",
+   "name": "Shimotsuki Kouzaburou",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Shimotsuki-Kouzaburou-OP12-029"
+  },
+  {
+   "id": "op_135dcb5893e7aa250c3d8d7f56636a2c11ce3dcc3b3bba7d4ccf3d0f79551d29b864ac93029c921f3bb8af40660920cee2",
+   "number": "OP12-030",
+   "name": "Dracule Mihawk",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Dracule-Mihawk-OP12-030-V1"
+  },
+  {
+   "id": "op_9d278060a56a94fc3da3e89ce7ab0785b788e880194204427a3b0b808b3a13617b072395d2588ea74d821d54b71dc98df9",
+   "number": "OP12-030",
+   "name": "Dracule Mihawk (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Dracule-Mihawk-OP12-030-V2"
+  },
+  {
+   "id": "op_ddd5272966455d3f2391b5592b48d4adb208dc98e64e7a1ae5aa87fe872d1410dd0a6023d72543dca4a3d9056e4cee5546",
+   "number": "OP12-031",
+   "name": "Tashigi (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Tashigi-OP12-031-V2"
+  },
+  {
+   "id": "op_eeb779d0594596f759bc831852c8409f1be03df1bd1e2ca1588745b5179fd84f4b657a2c8c50dc3e92620eb7f76acb9964",
+   "number": "OP12-031",
+   "name": "Tashigi",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Tashigi-OP12-031-V1"
+  },
+  {
+   "id": "op_48a22ae8d7d14a9b2fa3295f3a68704b9861cd1ec45e59a27393a2cb7c7022ee1e45a693f68c7165a49abb83d52a3880bb",
+   "number": "OP12-032",
+   "name": "Nekomamushi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Nekomamushi-OP12-032"
+  },
+  {
+   "id": "op_a2143346bd1123ca5caa23adcb4e7185f29521342e48dc3502b9f09bb1207e03ccaa98c393f6a4b17746b66d88aded2641",
+   "number": "OP12-033",
+   "name": "Helmeppo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Helmeppo-OP12-033"
+  },
+  {
+   "id": "op_5b0c4d52588fbf485d9f72937a71fba3e23f6d6d77fd01977ac433fcb76d8439a982ce3f3cd54e3e689a948eeb8900cb7e",
+   "number": "OP12-034",
+   "name": "Perona",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Perona-OP12-034-V1"
+  },
+  {
+   "id": "op_97306d346cb0c3f5e32e7c88f9e7ca321cdcebf8bd39665bc1bad5bc4da45e45d630df508284a920f86d024d64b3c8f123",
+   "number": "OP12-034",
+   "name": "Perona (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Perona-OP12-034-V2"
+  },
+  {
+   "id": "op_94eb908f1f6e67623fa190d69a746111f1cd240333f5ca0f5379f0e2e2c43515759d0592aaf6dd86c084e776805e1e78d9",
+   "number": "OP12-035",
+   "name": "Morgan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Morgan-OP12-035"
+  },
+  {
+   "id": "op_de0efb1cd124d5872e1ae8ae61a3c2992d0571002af05945549fe0ce6ab70248ffcc691b80441cb8b6d34640245d61c340",
+   "number": "OP12-036",
+   "name": "Roronoa Zoro (036)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Roronoa-Zoro-OP12-036"
+  },
+  {
+   "id": "op_847042c7fce3e2bf9aaa97f97b55debb404ae8d6b9e72da0fec9f048611282689ac8c9972dd7916d338b58fe1190efd2a2",
+   "number": "OP12-037",
+   "name": "Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Demon-Aura-Nine-Sword-Style-Asura-Blades-Drawn-Dead-Mans-Game-OP12-037-V2"
+  },
+  {
+   "id": "op_861186a2dcf15b0843a90fa04d81866fe09154809e91d155af82fe84fb3ba82336670b34c06eed5c2abc78d4f5f192deef",
+   "number": "OP12-037",
+   "name": "Demon Aura Nine Sword Style Asura Blades Drawn Dead Man's Game",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Demon-Aura-Nine-Sword-Style-Asura-Blades-Drawn-Dead-Mans-Game-OP12-037-V1"
+  },
+  {
+   "id": "op_94b8f5187fa116ee00f934eb00d9e40ca576a13e0007468df4f06ef9fb9527ca5b76c0fa3d1fc224a5d18fc8be9f6f99e2",
+   "number": "OP12-038",
+   "name": "Two-Sword Style Rashomon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Two-Sword-Style-Rashomon-OP12-038"
+  },
+  {
+   "id": "op_39f186f5b852f3693e4369cee5c22c29465c8eed800b7948c90894af153ef82c9687e27cd8bce7d17ca9f2b761672af010",
+   "number": "OP12-039",
+   "name": "Luffy Is the Man Who Will Become the King of Pirates!!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Luffy-Is-the-Man-Who-Will-Become-the-King-of-Pirates-OP12-039"
+  },
+  {
+   "id": "op_5523f1fa9c9ae3dbce48cffec9bb8b812f7b549c9c260c51105c22632ba113be6694311ccb12608b74b0e0075194f95217",
+   "number": "OP12-040",
+   "name": "Kuzan (040)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kuzan-OP12-040-V1"
+  },
+  {
+   "id": "op_808e570014f3d033788d29337487f74e3cdc6e3d9a93266b25e1ec34e594f5ab8a2eb9acc43c2471a5ed9690c44683b120",
+   "number": "OP12-040",
+   "name": "Kuzan (040) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kuzan-OP12-040-V2"
+  },
+  {
+   "id": "op_00c778c1f9905a607380be89cd22f73febecd107868ebf21b035eaffb05007cfe3a2c2b8bf290fd1c899656910972b5fba",
+   "number": "OP12-041",
+   "name": "Sanji (041) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Sanji-OP12-041-V2"
+  },
+  {
+   "id": "op_58632ebd01e37db976ae4bb682fc13b307429754b466ad329612c2cb4635a850098bf74d900f4c08914b78ba788c87a91d",
+   "number": "OP12-041",
+   "name": "Sanji (041)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Sanji-OP12-041-V1"
+  },
+  {
+   "id": "op_29f1ac988470088cfb1e325c33ad850e186c47201afa12f4a71ac6df92cf5e38191bfc7e81983ff7693df372aa8484922e",
+   "number": "OP12-042",
+   "name": "Alvida",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Alvida-OP12-042"
+  },
+  {
+   "id": "op_24bee1a4f7b4cebffd88519b50cd48f0e409f73e73bc6c150b62e66109281198a28dea2fe3a79214e184ca8da4862f1449",
+   "number": "OP12-043",
+   "name": "Kuzan (043)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kuzan-OP12-043-V1"
+  },
+  {
+   "id": "op_f68169c7dc9658a54b40019af2b6d171be6d931cc4d61a066fb1275c1e822380c156915e5edb2297c10bd315471bf5f382",
+   "number": "OP12-043",
+   "name": "Kuzan (043) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kuzan-OP12-043-V2"
+  },
+  {
+   "id": "op_e0b157448eadf0bc09a8367fb13147932021e7a29370543e385fce955af7bddd9973c16ac496020c516a650befa6249a3c",
+   "number": "OP12-044",
+   "name": "Sakazuki",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Sakazuki-OP12-044"
+  },
+  {
+   "id": "op_cc1222ba03180f03f6c5a9275421c3fea1cee015d65ca81fc06234e90ef3ee50e3317b6feab6e17597777ab0e444574eb8",
+   "number": "OP12-045",
+   "name": "Jango",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Jango-OP12-045"
+  },
+  {
+   "id": "op_1fe02ce3adfac4d3b715a4485cd80bfda5c79ce7c29c0e3f5143ffc808d132ec4b2a2cc3e25a3d2ba16601a4977ca6e3a5",
+   "number": "OP12-046",
+   "name": "Zephyr(Navy)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/ZephyrNavy-OP12-046"
+  },
+  {
+   "id": "op_63aa8dd71c4388c929b9ca6ad95e71953bbae2ec61f773f6d1ff6d379b94b0cbbd4096340eb8483860e76c5455e03bd2b4",
+   "number": "OP12-047",
+   "name": "Sengoku",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Sengoku-OP12-047"
+  },
+  {
+   "id": "op_c6c8baf65fafd7c8db78da494179c9d90030cd287b5bf4c1b0ec95a8f345c7687dd51941a236a75ae2ab0a55eb8e30e1ab",
+   "number": "OP12-048",
+   "name": "Donquixote Rosinante (048)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Donquixote-Rosinante-OP12-048"
+  },
+  {
+   "id": "op_710500514e1808f2d3e4e7868a03a1e09e2ca80ee79d5760c978e3919e4d4223c00f24759b9afe2e2b23ddea7417722197",
+   "number": "OP12-049",
+   "name": "Buggy (049)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Buggy-OP12-049"
+  },
+  {
+   "id": "op_51050e8b1fec78240efa3166532220f19dd2d5f29e1dbb7ca76f57e6e20eb758e4092e2d06cacaf4db6be33aaeda1a94e4",
+   "number": "OP12-050",
+   "name": "Jaguar.D.Saul",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/JaguarDSaul-OP12-050"
+  },
+  {
+   "id": "op_57716e6c3548d24ae1d7c7aa56136b41454eeeb4af8d64aadf3e578013618ce68ca312ff6141a4ce7cc98e501131ba7de8",
+   "number": "OP12-051",
+   "name": "Hina",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Hina-OP12-051"
+  },
+  {
+   "id": "op_fa4c6f1efc46ffadef08e1c79961c7195c22ca24bfff07746d2b1070823caff3fa9ae8cf68f46643297e36bbfbf54b9316",
+   "number": "OP12-052",
+   "name": "Fullbody",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Fullbody-OP12-052"
+  },
+  {
+   "id": "op_3eb1652e4eaf085e0a33ac564e81a183492bb474504b7715c0977eb92bf3382ba1285ce269e67328bb579f78c4c1eb72a5",
+   "number": "OP12-053",
+   "name": "Borsalino",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Borsalino-OP12-053"
+  },
+  {
+   "id": "op_36c202dcd5086161e54eb6d3ba57f0db73e3c1d6574ff3ea65451ee216870724af49a6b356e5c552f8b6948ebe200198d8",
+   "number": "OP12-054",
+   "name": "Marshall.D.Teach",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/MarshallDTeach-OP12-054"
+  },
+  {
+   "id": "op_98f02e728c04082213ceaa4f08a18c9eb316f13c23d9ef940b363e8515d1b3005dedf366ddae7a8530235ab041c6deecc7",
+   "number": "OP12-055",
+   "name": "Mohji & Cabaji",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Mohji-Cabaji-OP12-055"
+  },
+  {
+   "id": "op_17f5842d8e52682e4bb5e3801d809b60a24f4c9f06fa314aadd73b3c7f17b8dee08bec3913b29df7c32fc912f35b881746",
+   "number": "OP12-056",
+   "name": "Monkey.D.Garp",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/MonkeyDGarp-OP12-056-V1"
+  },
+  {
+   "id": "op_4e5a2dc3f9fb4f46e5bb13bd8540af1bf1280c7cb9dec03285b74888931ea6827db41644de9660c538afc223a5cb72421a",
+   "number": "OP12-056",
+   "name": "Monkey.D.Garp (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/MonkeyDGarp-OP12-056-V2"
+  },
+  {
+   "id": "op_0d175db20fc414c0ba944b1635af156ffa875d858e60302fb3bb8ac3f72e78b29ff3e5c89dd0c48891f5d0c6325388cad1",
+   "number": "OP12-057",
+   "name": "Ice Block Pheasant Peck",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Ice-Block-Pheasant-Peck-OP12-057"
+  },
+  {
+   "id": "op_7a92bae730d9a41c5cbdad34f4bbf5c460a95ba2edd9642e56dac84d1454e28fc72d6a8315bd21a45f7bf52ed8d5ceac52",
+   "number": "OP12-058",
+   "name": "I Will Make Whitebeard the King of the Pirates",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/I-Will-Make-Whitebeard-the-King-of-the-Pirates-OP12-058"
+  },
+  {
+   "id": "op_3757151c604eb94e050444751b21ff3f67bb257149f0b9b6de0cd94ed4685dacab9577bb8194eebd4eb5eb476779172e92",
+   "number": "OP12-059",
+   "name": "Concasser",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Concasser-OP12-059"
+  },
+  {
+   "id": "op_ce6514b81ef4d0f7d3267f4be2f6cdab56434697913862facf02ffc93de2979e7f0951270b4e7e6da56a718a2d9e495abf",
+   "number": "OP12-060",
+   "name": "Boeuf Burst (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Boeuf-Burst-OP12-060-V2"
+  },
+  {
+   "id": "op_d44f538bd685389aa47d82ebeba46463a28f0b87b3e6db0606a7a6059c80b09be968838e506d58e6610be1ab49e0d69efa",
+   "number": "OP12-060",
+   "name": "Boeuf Burst",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Boeuf-Burst-OP12-060-V1"
+  },
+  {
+   "id": "op_4334e10df07b34d61419bd65792d44ea2d5df1c21f0b6b85c4f1b3cb252ce4a3e67ca423a8332e919ed8e3b65f627124f1",
+   "number": "OP12-061",
+   "name": "Donquixote Rosinante (061)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Donquixote-Rosinante-OP12-061-V1"
+  },
+  {
+   "id": "op_6e9f6b963aa3825d4454d4174d5cbd63af802c72510ae462af2c3cb034fdd4a8dd8f0704977b825482b10d5cc926f8226b",
+   "number": "OP12-061",
+   "name": "Donquixote Rosinante (061) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Donquixote-Rosinante-OP12-061-V2"
+  },
+  {
+   "id": "op_278d7ca682ad484b0cd681ac9cadbb34453bb85f5c3fdcf83b99aa1f382d6e983c92b83d62983801c2eca457d9f4957c04",
+   "number": "OP12-062",
+   "name": "Vinsmoke Sora",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Vinsmoke-Sora-OP12-062"
+  },
+  {
+   "id": "op_050d8a5282689e0035e0a669bc7fe2df2f1418da34fd9dd6e68b8ad1d2a82500cefabc587b05bfd5ff2d4b62e56d0ec6b3",
+   "number": "OP12-063",
+   "name": "Vinsmoke Reiju",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Vinsmoke-Reiju-OP12-063-V1"
+  },
+  {
+   "id": "op_65f9bba362553c90b792f797fae4c0e3f0cda7b2ed2d8440fa046a1b3b8408138ea706b1426e2d6bebe64cea5fdc4df4c3",
+   "number": "OP12-063",
+   "name": "Vinsmoke Reiju (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Vinsmoke-Reiju-OP12-063-V2"
+  },
+  {
+   "id": "op_3005aaf38bc2d141666a31f3bdd2da6d9117e0eefab6654ffd1e9a10a3a723b7eccab71b2dd17f77a9afdbe2c6f1cdf786",
+   "number": "OP12-064",
+   "name": "Vergo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Vergo-OP12-064"
+  },
+  {
+   "id": "op_b5e1121d78f4aa77f72c56af6879f4c16433a97508da2df070210c0b2caf85ee37d4a47d4923483eee0bd2abef9b865336",
+   "number": "OP12-065",
+   "name": "Emporio.Ivankov (065)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/EmporioIvankov-OP12-065"
+  },
+  {
+   "id": "op_f70f52d5580b81206d0753bfe97066a53488e4a7bc0dc0ee8c8f54e23331d7305137bfcd283ea158542ef42d849f11a7a2",
+   "number": "OP12-066",
+   "name": "Carne",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Carne-OP12-066"
+  },
+  {
+   "id": "op_cb86badbf17e154ebee6391992a37ce73626300ebc0fbc7b0f0af006f3f2375ce444d6338bb0fec1b34c0d281508aeb799",
+   "number": "OP12-067",
+   "name": "Carmen",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Carmen-OP12-067"
+  },
+  {
+   "id": "op_b70b9dfca0122da2ddfa15a0f2efbf9b0a01bd6b20dfa634e0f8ce80ccee91e61d9665a199cab336c4c0672b0ed5165811",
+   "number": "OP12-068",
+   "name": "Gin",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Gin-OP12-068"
+  },
+  {
+   "id": "op_3a22eb7c65bc33d9223861df2f75bb5ecc450bec2f8c331f930d7ea203b399db9811b8dbeef2536abb493346e55fe771f8",
+   "number": "OP12-069",
+   "name": "Crocodile",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Crocodile-OP12-069"
+  },
+  {
+   "id": "op_413df259a13a8592f5a679fd3e4aef3685f2732a351f2b48850396b53f692c53370333158a06628ff8048c10c8017ce8e9",
+   "number": "OP12-070",
+   "name": "Sanji (070) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Sanji-OP12-070-V2"
+  },
+  {
+   "id": "op_f5700f495f59ce874fbe6ccec1f104b4bc17d99adad2e10547a7d072b7575cb8919caffdd9690b5ff33925da9233d842db",
+   "number": "OP12-070",
+   "name": "Sanji (070)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Sanji-OP12-070-V1"
+  },
+  {
+   "id": "op_e42b23cd2d32005b4da880659276f93c451a2ec2043ce464e38688d2a0f78b8e35b0ffe0294b63d5fb433dea681c510029",
+   "number": "OP12-071",
+   "name": "Charlotte Pudding",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Charlotte-Pudding-OP12-071"
+  },
+  {
+   "id": "op_bafcf8dec8b88695c057f6fc4405c1274fd6363091683d135a4c1680de1f28767b4e69edf146fa69b47ea27de69daf1e86",
+   "number": "OP12-072",
+   "name": "Zeff",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Zeff-OP12-072"
+  },
+  {
+   "id": "op_46f29555aba64eed876855f498673d1227bc6d562d99fa27a4e19871d09ba2d587aaff7ee12d664f695110d433a226eca8",
+   "number": "OP12-073",
+   "name": "Trafalgar Law (073) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Trafalgar-Law-OP12-073-V2"
+  },
+  {
+   "id": "op_49dc33ce411b341f45c638e4ddc545b011fed3b938ff36fb5abab91375632782a4ce6f3ff02549f18355c2f69d94359d40",
+   "number": "OP12-073",
+   "name": "Trafalgar Law (073)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Trafalgar-Law-OP12-073-V1"
+  },
+  {
+   "id": "op_10f4f2c5ac6f7da4e0baec9802e4afbb68f529501baabe7c9be9e59954d2ffa0d2e7a7df6ac570dd6af1e478609f0218fd",
+   "number": "OP12-074",
+   "name": "Patty",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Patty-OP12-074"
+  },
+  {
+   "id": "op_f675e13b7f444175b8cfebd0a42f4349eb1c613208a45f46620ba6bc79169fa8a870b2c902307b5824a043804a0d952c68",
+   "number": "OP12-075",
+   "name": "Ms. All Sunday",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Ms-All-Sunday-OP12-075"
+  },
+  {
+   "id": "op_7fcf701a4f25f616db0375fb815f87c4342a68f0fb39da264ae42dd2d33588bfd35bfce5ecafb47815096f8938688a3a32",
+   "number": "OP12-076",
+   "name": "Monet",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Monet-OP12-076"
+  },
+  {
+   "id": "op_c32598f5bb6a3f66c1e0a1f838cdf31e4f7b397de430ac435d597f896b7e646c0a3ddf91ff6263dc6b08961ebf7f70d542",
+   "number": "OP12-077",
+   "name": "The \"Extinguishes All Sound Created by Your Influence\" Technique",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/The-Extinguishes-All-Sound-Created-by-Your-Influence-Technique-OP12-077"
+  },
+  {
+   "id": "op_874bc57247adc3a89b5f7ae310cce344ba3591435e7826beb2757b9ae91cd839cc60723bb19c24f911206d55524b711e19",
+   "number": "OP12-078",
+   "name": "Brochette Blow",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Brochette-Blow-OP12-078"
+  },
+  {
+   "id": "op_e748b48fa082a7d8c8609503602e85ebbeb717751fd12a7483ec22a54d6e2dd13738375b2d55274a2d860a4d3993363d1f",
+   "number": "OP12-079",
+   "name": "Luffy Is the Man Who Will Be King of the Pirates!!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Luffy-Is-the-Man-Who-Will-Be-King-of-the-Pirates-OP12-079"
+  },
+  {
+   "id": "op_9800cbe0f6064d48f1f78bba4752de7ebc2e79e03c5f7f5505a358ea772bfdb7f1b3b0288ad253d4ab206c57faf0cdc8e8",
+   "number": "OP12-080",
+   "name": "Baratie",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Baratie-OP12-080"
+  },
+  {
+   "id": "op_243568a609257babc6ae12d564d8f7e5ef60397e3d9024457a43f4aab41caa2d2087b044e8ad51694e596139dc5c3bfc45",
+   "number": "OP12-081",
+   "name": "Koala (081) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Koala-OP12-081-V2"
+  },
+  {
+   "id": "op_93a5c36a6637d3d22e569924c8ae6157e9f6ec9e48d6867fbe8a5c6a61e39b84c6237aa9fffa5157a0d4c351102eb2c737",
+   "number": "OP12-081",
+   "name": "Koala (081)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Koala-OP12-081-V1"
+  },
+  {
+   "id": "op_2f7d0122b1f4f3231d349882a2a9fe23601b5dbfeca06a3530523e656f06ac4d193222c85902cd6ce66f15265e9d62df8e",
+   "number": "OP12-082",
+   "name": "Issho",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Issho-OP12-082"
+  },
+  {
+   "id": "op_00eaf921e2f7338b9186297be492aeec5ea0a392edb7b934ce3c53264e86056396955152be90d610fc56fc83d6c6724197",
+   "number": "OP12-083",
+   "name": "Inazuma",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Inazuma-OP12-083"
+  },
+  {
+   "id": "op_53ca059f1c462355794e9ad0c2f88f578367e6562a44ffe371b867b9ceb84b4e8b32a69dd561942c4ee78031ef42a8a3f1",
+   "number": "OP12-084",
+   "name": "Emporio.Ivankov (084)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/EmporioIvankov-OP12-084"
+  },
+  {
+   "id": "op_d5f7358f60ed511cd39ff1b90603753007e584f36cf811c277f140c4731feef74c3bcc99c4a1cd6b93803aca7e1777fa95",
+   "number": "OP12-085",
+   "name": "Karasu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Karasu-OP12-085"
+  },
+  {
+   "id": "op_26600760520fd0139ec77664059ba9fecef2cd45e5a6f4ab9172adeaab724d946f28ad914dbf441d8a49a8db52c3406d6e",
+   "number": "OP12-086",
+   "name": "Koala (086) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Koala-OP12-086-V2"
+  },
+  {
+   "id": "op_84cccf889f2fc66950f0b621ac7e26b45b09493f679496afefdc4d431c0062aa3ba6d4fd7a71ec46284808e13575277e90",
+   "number": "OP12-086",
+   "name": "Koala (086)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Koala-OP12-086-V1"
+  },
+  {
+   "id": "op_9e8259bacb9776726f99c90e654f90128aa154997a35c1090b03d2b1f6cb3379f978f2caa8287fcec34060bb3153333bd8",
+   "number": "OP12-087",
+   "name": "Nico Robin",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Nico-Robin-OP12-087-V1"
+  },
+  {
+   "id": "op_ed662cd1537073b34f0be552829fbb8253733c3b35f941add825c1b6e8442b192039d68891623457a89780e5a059f4443e",
+   "number": "OP12-087",
+   "name": "Nico Robin (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Nico-Robin-OP12-087-V2"
+  },
+  {
+   "id": "op_f54722de3180887aef2819b14ba172ac69108f3860284b4e29cedb4e7a445c5b5f4731866355beadf6fe4baef176c038f9",
+   "number": "OP12-088",
+   "name": "Bastille",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Bastille-OP12-088"
+  },
+  {
+   "id": "op_21e021376d4c0dfbb2eb3706fa08f21f08c6b20dfff03519abb307452791197bfb7d880d5c7e240489a2dc34dbe28ee93a",
+   "number": "OP12-089",
+   "name": "Hack",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Hack-OP12-089"
+  },
+  {
+   "id": "op_10a0ecf1f2c149d6150091ed4d67ab5dde50acef2d82f55c1c6a9475cfe446a634e154d5bf70817030526229ffff7ad181",
+   "number": "OP12-090",
+   "name": "Belo Betty",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Belo-Betty-OP12-090"
+  },
+  {
+   "id": "op_c0d6baf52c3d9cad47db4485720c5efc58b0623fd9f7c1b93e1463db26e8bd7854162b962580058905b3b88080e30ce2e1",
+   "number": "OP12-091",
+   "name": "Poker",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Poker-OP12-091"
+  },
+  {
+   "id": "op_f883887dafe359a1075e0e9f5d513cbc1e3b0765d1f6dc903aa6a12ce216f2c42d43af7b4ca197d56bbf649abba12e8ba3",
+   "number": "OP12-092",
+   "name": "Mizerka",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Mizerka-OP12-092"
+  },
+  {
+   "id": "op_335308de59d5410bed33de2da4f77aca9d9d87d5724a9feabd63b83d645864fc4c82997d30891e79a0d4b85493550edcb1",
+   "number": "OP12-093",
+   "name": "Morley",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Morley-OP12-093"
+  },
+  {
+   "id": "op_09c8fc50787efdc8e558358091c7f0d49d3ce23fef7be540fc702211129adffb18723039057c313cf1410888d4f1d41e12",
+   "number": "OP12-094",
+   "name": "Monkey.D.Dragon (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/MonkeyDDragon-OP12-094-V2"
+  },
+  {
+   "id": "op_f0bcd4ed4097e4df4c01a9e7a448cdf6a3c7218fbf75a3e9d51b7e32d4c666afd9ba1f000b5522b5354f3a28bd763fd411",
+   "number": "OP12-094",
+   "name": "Monkey.D.Dragon",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/MonkeyDDragon-OP12-094-V1"
+  },
+  {
+   "id": "op_6e155fc5607b46e15f1da62828c6ba9e9951f64fabb9c054248e452ac50e7421601bd4894465b0afe06649d18528fb1933",
+   "number": "OP12-095",
+   "name": "Lindbergh",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Lindbergh-OP12-095"
+  },
+  {
+   "id": "op_d3df05f3d113f7b10e3f49804e181a2cbd161e6ed5409954af57c85c704b9d79476bb235538bfe0368478f9273beeca178",
+   "number": "OP12-096",
+   "name": "Ursa Shock",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Ursa-Shock-OP12-096"
+  },
+  {
+   "id": "op_aa2d529f05aba8fb3a24c1118bc149cf571e51517b283fddaf3d7810f038feac9111f04e0bbe634100a3ad4aa9839f9aa6",
+   "number": "OP12-097",
+   "name": "Captains Assembled",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Captains-Assembled-OP12-097"
+  },
+  {
+   "id": "op_b90ee083c9df7fed517f271f6e758d1a08b03289dcb3a53aaa09f03d3c09672498fbc94679a3241da3862fa5bde2f25ed6",
+   "number": "OP12-098",
+   "name": "Hair Removal Fist",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Hair-Removal-Fist-OP12-098"
+  },
+  {
+   "id": "op_6c79013904d3b00a3f1739788c735cfdad597df8a89f2dd7c2066382cb597ae4c011fff423f58392b3c12eadcca4448b5c",
+   "number": "OP12-099",
+   "name": "Kalgara",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Kalgara-OP12-099"
+  },
+  {
+   "id": "op_864f472a2899cd6b2ddfc468480c426a01e7cb6972a6494f9e7213c1753fd541be01e7c6d85b695f368f0be9c2958ac31b",
+   "number": "OP12-100",
+   "name": "Sabo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Sabo-OP12-100"
+  },
+  {
+   "id": "op_9be46c5430c24945a2eadaade337b441f2b2cdbb3707c16cb8dbe730a2f91295b72e76e34e932f086cbc6104db62a9bf38",
+   "number": "OP12-101",
+   "name": "Jewelry Bonney (101)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Jewelry-Bonney-OP12-101"
+  },
+  {
+   "id": "op_5a6e4c427bd525345e84175558ae640fc06c440cfbeee5fe5ad5dd75e74ddabc32b14bf481162a6f52e99f5c18be3e4da2",
+   "number": "OP12-102",
+   "name": "Shirahoshi (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Shirahoshi-OP12-102-V2"
+  },
+  {
+   "id": "op_e657c969b1104a5767830e4586d3f2a7d82d7462da4a145ab99c83ac4671a4c0311710967c14ba5e0fdf3a09ec3223dc3c",
+   "number": "OP12-102",
+   "name": "Shirahoshi",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Shirahoshi-OP12-102-V1"
+  },
+  {
+   "id": "op_146e241bb19068002dd973152ffb839bb5cc9e6aabc4c552c1458459e80b32404572c2aa1e6f5b5d327b340e7943ad2f38",
+   "number": "OP12-103",
+   "name": "Seto",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Seto-OP12-103"
+  },
+  {
+   "id": "op_6aad3a752d5d8259fb7eb251c93be23e6bc33f7edb99be4c0ec63bb6b79358fdab4f3a80c33b902fd14ab67f543b1b2a99",
+   "number": "OP12-104",
+   "name": "Sentomaru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Sentomaru-OP12-104"
+  },
+  {
+   "id": "op_aed0217fc921995ad3b5577dddb2849f5be0c5c805740314a55517f303dbfbda05a748376e032e57083876923b7c1da6ea",
+   "number": "OP12-105",
+   "name": "Trafalgar Lammy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Trafalgar-Lammy-OP12-105"
+  },
+  {
+   "id": "op_94288bdde1a24e6856a6442a7a9a4621c42c64b1702bad9316e8df9c3f3a56da8260d28e4c795bd0342f247e10d4efdb25",
+   "number": "OP12-106",
+   "name": "Trafalgar Law (106)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Trafalgar-Law-OP12-106"
+  },
+  {
+   "id": "op_32b2fac59c3c3a9bbcb109c1313b8aee6eafed373e3f896c7ec36e16099554afddc6800e715ffec356531affcc16c74a28",
+   "number": "OP12-107",
+   "name": "Donquixote Doflamingo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Donquixote-Doflamingo-OP12-107"
+  },
+  {
+   "id": "op_2e225f5e38b39706a741d814f6642a3deb0ef07cda99440f73a5f6d0b171178f27762f6c18e488c645ea8e7584307c7732",
+   "number": "OP12-108",
+   "name": "Donquixote Rosinante (108) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Donquixote-Rosinante-OP12-108-V2"
+  },
+  {
+   "id": "op_c8b9742846ed92225d7c51c18b74006abe59351998642df0ceeb442cc3540d715cd78c564a6adbc3150dc7b8bf8bedf3c7",
+   "number": "OP12-108",
+   "name": "Donquixote Rosinante (108)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Donquixote-Rosinante-OP12-108-V1"
+  },
+  {
+   "id": "op_6c618fc1240afed475d4d9df6c4f472c374121dc94ac0661177a829b2986051f397507f490a5f9d92c417eb024355be6ec",
+   "number": "OP12-109",
+   "name": "Pacifista",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Pacifista-OP12-109"
+  },
+  {
+   "id": "op_480a9f5bbe1e69dd7d44a4b2ab24c7f5158fc2f842c910ee2e7b04828364d30ad50913146f11e1c4742de2718dccda0294",
+   "number": "OP12-110",
+   "name": "Buffalo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Buffalo-OP12-110"
+  },
+  {
+   "id": "op_43549e8b7db9ef5a5b48ba24aafede8918ca96a72a1aae28d96abc9cd688f99fa825a471a485c9ca6509c904a305b77c29",
+   "number": "OP12-111",
+   "name": "Baby 5 (111)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Baby-5-OP12-111"
+  },
+  {
+   "id": "op_8f02dbe7d24984800462de4d11c8674281f6d7aa321a16c2cf6611c271016e2c2a132e88994298834f251dce39f79c1a6f",
+   "number": "OP12-112",
+   "name": "Baby 5 (112)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Baby-5-OP12-112"
+  },
+  {
+   "id": "op_58c49f82a42226a3400dea9d6716e591833e441360717c60546c62ef06a1115a50c967f715ff8eaa1b1d03c315c9bf3223",
+   "number": "OP12-113",
+   "name": "Roronoa Zoro (113)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Roronoa-Zoro-OP12-113"
+  },
+  {
+   "id": "op_3c32d012bc5e06217744efd3e1d786da0016eedfc7ccea95a97ad79ba764b2ac518f5acb2bad0bb1e6bae3df6003065e12",
+   "number": "OP12-114",
+   "name": "Wyper",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Wyper-OP12-114"
+  },
+  {
+   "id": "op_1e5feb484346ef69a2611fa72b7e22e89045cd6f309cc72613e302d0491719a3fd7814ba715058056d9199d965e0912b1b",
+   "number": "OP12-115",
+   "name": "I Love You!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/I-Love-You-OP12-115"
+  },
+  {
+   "id": "op_ae74493b512635ac3bbca5166d17e18efe8e4eba7f46fa95a67816386d2dda312222be47fe5378379e7821e1bfa507831b",
+   "number": "OP12-116",
+   "name": "We'll Ring the Bell Waiting for You!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Well-Ring-the-Bell-Waiting-for-You-OP12-116"
+  },
+  {
+   "id": "op_b0ee22d224126ab6061c8982f26a4c0ba554681d081fafbb96a7d672f82b01edf90979d7eca7eeda391a9133ccbbf3f7dd",
+   "number": "OP12-117",
+   "name": "Slam Gibson",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Slam-Gibson-OP12-117"
+  },
+  {
+   "id": "op_04336d8623cc0c30486a830881bf95c74fb1763e472bdbd91c447a3d44385c43be9c1e74f42964b8c64da71d783bdd2805",
+   "number": "OP12-118",
+   "name": "Jewelry Bonney (118) (Manga)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Jewelry-Bonney-OP12-118-V3"
+  },
+  {
+   "id": "op_647573056d0c24f8bee4a32d13a8f63f8932d889e1eccfcf03806b78a7b19c8827a9a58f37f82a287299f0f9cf691299f5",
+   "number": "OP12-118",
+   "name": "Jewelry Bonney (118) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Jewelry-Bonney-OP12-118-V2"
+  },
+  {
+   "id": "op_89992eed6cfd2b0dfd62bfb827bd6c8e1d77e360885eee333a664f03e0b83a0b8c3e2e0b61e3f979be7dea7118a4436809",
+   "number": "OP12-118",
+   "name": "Jewelry Bonney (118)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Jewelry-Bonney-OP12-118-V1"
+  },
+  {
+   "id": "op_0c37a3c97c83ff8adf147a6bf90c4f7f7430a04a95cb718e88c0b49b2cc5d5f4ec2835370bdde90e53c52003c6578e5eb6",
+   "number": "OP12-119",
+   "name": "Bartholomew Kuma",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Bartholomew-Kuma-OP12-119-V1"
+  },
+  {
+   "id": "op_0c5cf7ef4005a433a6a2548d39c83a0548e4f0e6be6ca5560d0841cfbf453317b590bcbcea037c8a2cd5170d43a3363a9e",
+   "number": "OP12-119",
+   "name": "Bartholomew Kuma (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Bartholomew-Kuma-OP12-119-V2"
+  },
+  {
+   "id": "op_9196f8bc30e2b59ba7ff56e0d3a26425596117339f5429af8a681a45f50409e01999429d157552b35a2454daac0975ad82",
+   "number": "ST13-011",
+   "name": "Portgas.D.Ace (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/PortgasDAce-ST13-011"
+  },
+  {
+   "id": "op_adf6e6fddc800c5da2c27d1a1765018b1563ec775ac9fb88fa19d0640841129b74849485ec751ab25d719a6ecff0317297",
+   "number": "ST18-004",
+   "name": "Zoro-Juurou (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Legacy-of-the-Master/Zoro-Juurou-ST18-004"
+  }
+ ]
+}

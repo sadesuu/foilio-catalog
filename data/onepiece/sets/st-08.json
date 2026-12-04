@@ -1,0 +1,129 @@
+{
+ "set": {
+  "id": "ST-08",
+  "name": "Starter Deck 8: Monkey.D.Luffy",
+  "releaseDate": "2023-08-11"
+ },
+ "cards": [
+  {
+   "id": "op_9c3f6dbead47f5a2718a0f8f1f1f80bd0ca8c0b093f812968bb7dcb83ad16f05836d176d9f57d1565693e9491164d93dfa",
+   "number": "ST08-001",
+   "name": "Monkey.D.Luffy (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/MonkeyDLuffy-ST08-001"
+  },
+  {
+   "id": "op_a268fa5e34bc646d1db4862cce526b162d9a059356637c7bc74271358f1ac4ebd2a79db3d9c66badbf578214e604f33749",
+   "number": "ST08-002",
+   "name": "Uta",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Uta-ST08-002"
+  },
+  {
+   "id": "op_feecdcc9bac05a924ecad4fa93cc02f01e97590aa731f875c124a69f7cf647b2568e903d67d880f4fc785c16a969aa6349",
+   "number": "ST08-003",
+   "name": "Gaimon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Gaimon-ST08-003"
+  },
+  {
+   "id": "op_1effeb128de827aa1c3e911b442da237fb814050caaa674e7937f0cf087e54533895fd9237ba93362d0e297e24ae8128b5",
+   "number": "ST08-004",
+   "name": "Koby",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Koby-ST08-004"
+  },
+  {
+   "id": "op_4b028cc02037184766fe75e436b2fac261a11df1aff40d9786a4b2a3fc962b8539789b43d812ae5ce2c2972258a726e4b6",
+   "number": "ST08-005",
+   "name": "Shanks",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Shanks-ST08-005"
+  },
+  {
+   "id": "op_d36e352a07179c8d08e2124917b3eb2c86481a6c1a29d230883a1c1f6ddee728208d5db9372c266a0ed9498d88d7d5fa19",
+   "number": "ST08-006",
+   "name": "Shirahoshi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Shirahoshi-ST08-006"
+  },
+  {
+   "id": "op_1ee8a7ec57b2a00a5cee119af8b93e7ee76198ef25cff2b86be67428bb236bfbad713ef209f6408b6cfbaf59b345026585",
+   "number": "ST08-007",
+   "name": "Nefeltari Vivi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Nefeltari-Vivi-ST08-007"
+  },
+  {
+   "id": "op_abe2bfb0fb96710bc19220160926c5fe2349bf57bb960376717d2afdba551a851e9fe525398041f06756efb90667c3988a",
+   "number": "ST08-008",
+   "name": "Higuma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Higuma-ST08-008"
+  },
+  {
+   "id": "op_e51b2383dca811a31e2a5ecf030be9bcd1e39e6084f7a25c317fb9028fe9cd71b0a7f89ae137933a54e87cafd87bf80ebe",
+   "number": "ST08-009",
+   "name": "Makino",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Makino-ST08-009"
+  },
+  {
+   "id": "op_572382a179ec8594c787bc53e8585dadce3ee6e50210fa7a989332d6466032f2cfc4bd4fa810b624a41ad9ce41211040d2",
+   "number": "ST08-010",
+   "name": "Monkey.D.Garp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/MonkeyDGarp-ST08-010"
+  },
+  {
+   "id": "op_d8fabff9428f6275b4420dd48e45abf68787c41ee6cc88a6c78888f9afb4d1f55956c318ed2d385b4d603d41985d82e699",
+   "number": "ST08-011",
+   "name": "Monkey.D.Luffy (011)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/MonkeyDLuffy-ST08-011"
+  },
+  {
+   "id": "op_88cc22307aae352a9d5a866ec7f0606b2ce7ef9b390e8229352a8827621ac1a8b450a6bc99b851e604e05fc59c7511ca35",
+   "number": "ST08-012",
+   "name": "Laboon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Laboon-ST08-012"
+  },
+  {
+   "id": "op_527bc4fcc86bfd9491d4c3abe656b9819dc195c290ebb95af7445c6bac9b13bb90b139ffadb480a933455a4fa48d69fe09",
+   "number": "ST08-013",
+   "name": "Mr.2.Bon.Kurei (Bentham)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Mr2BonKureiBentham-ST08-013"
+  },
+  {
+   "id": "op_7e0a791e750faf49ea9dc9e893e2ae798c5c145675c0eb1e8cbc108c88ee49e455a4e5728d6989041ed5bb9d4dcd2a81f0",
+   "number": "ST08-014",
+   "name": "Gum-Gum Bell",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Gum-Gum-Bell-ST08-014"
+  },
+  {
+   "id": "op_fae5306a93e70d00467e4b5f3ed70446e05a18ec1ac10b6ba918cf5bc247fd17ce06f62e49c98bc24eaeae4aa17088f52b",
+   "number": "ST08-015",
+   "name": "Gum-Gum Pistol",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-MonkeyDLuffy/Gum-Gum-Pistol-ST08-015"
+  }
+ ]
+}

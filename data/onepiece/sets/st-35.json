@@ -1,0 +1,81 @@
+{
+ "set": {
+  "id": "ST-35",
+  "name": "Starter Deck 35: RED/BLACK Sabo",
+  "releaseDate": "2026-07-31"
+ },
+ "cards": [
+  {
+   "id": "op_7216a88584bc52c59161a44753aa863898bc4fa0b6371c48c3af512b0693d1c7184be66f7db2eb0556659e557c25b7182c",
+   "number": "OP13-004",
+   "name": "Sabo (OP13-004)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Sabo-OP13-004"
+  },
+  {
+   "id": "op_339dd6c47161faebed1a52f88f3864b3352d8c1ef04b7635274c3f026e4db52f4b63aee50f091cee296d8315651d0c2274",
+   "number": "OP13-017",
+   "name": "Monkey.D.Dragon",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/MonkeyDDragon-OP13-017"
+  },
+  {
+   "id": "op_2aba938518cf574f7c439dbab40d48c9f37803a35abafb22d794f39957530c96da95fa11b8390776ca662e3eb53791a1c4",
+   "number": "OP13-019",
+   "name": "But Ace Here Said You Deserved It!!",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/But-Ace-Here-Said-You-Deserved-It-OP13-019"
+  },
+  {
+   "id": "op_dc3c912680e57ca5960faab01db44253e6b058c0bb777890db6861a9906b92ffe52a7c44bed72e90bd053bda07b5",
+   "number": "P-105",
+   "name": "Sabo (P-105)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Sabo-P-105"
+  },
+  {
+   "id": "op_48697866b0abdb5cd8ea1f48907de70304d4bce745cf37e41ffa6c08777ef1fb55ec84f364da4331a5d1583f20bce7e667",
+   "number": "ST35-001",
+   "name": "Hack",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Hack-ST35-001"
+  },
+  {
+   "id": "op_2470a8ffd30dfcebbbdf8e0a2da8cbd0e605f10a36603b988a4d09596fbde7efb7fbee7ab939eb0dc0ac5352eed8207169",
+   "number": "ST35-002",
+   "name": "Lindbergh",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Lindbergh-ST35-002"
+  },
+  {
+   "id": "op_ade39b813ada38a0d4d6a4ad54336aed71283cfbb9d1949448a27971be2fbfaf80adab1136e288f1f61e1339ce3a363121",
+   "number": "ST35-003",
+   "name": "Karasu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Karasu-ST35-003"
+  },
+  {
+   "id": "op_629df41c177353adebf302f1eb3414d6f32c243dbfe40c2c8c559d4793c888eaf23f5c9ffc51db9b1ea09dbfc67d6cb7b5",
+   "number": "ST35-004",
+   "name": "Koala",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Koala-ST35-004"
+  },
+  {
+   "id": "op_6728e464825eec316d7981e60284dc8f4567695fa0e95af66f81ffb30bb122113c65cd9d112730f29e834ef944d2da7d25",
+   "number": "ST35-005",
+   "name": "Bartholomew Kuma",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Bartholomew-Kuma-ST35-005"
+  }
+ ]
+}

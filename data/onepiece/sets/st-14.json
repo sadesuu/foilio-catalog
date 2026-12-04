@@ -1,0 +1,145 @@
+{
+ "set": {
+  "id": "ST-14",
+  "name": "Starter Deck 14: 3D2Y",
+  "releaseDate": "2024-08-16"
+ },
+ "cards": [
+  {
+   "id": "op_fef4a7b23d7508a4549caa640562256286a9b70363cd7a85f9eea7fa7e04b84c4715149ca933e06454f98dd00a03234ad5",
+   "number": "ST14-001",
+   "name": "Monkey.D.Luffy (001)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/MonkeyDLuffy-ST14-001"
+  },
+  {
+   "id": "op_4068d4f9c82e9eb2f21ebe4b6f5fd505944446bf20cc7fc90648217e98bacb4da74ae6a5f925611d67760add865b412a15",
+   "number": "ST14-002",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Usopp-ST14-002"
+  },
+  {
+   "id": "op_9b9b37911dc0e50f028beaa2d08e8e889e85cf6967ae31f114ae75f457f9e316a4f30adce40a8fa17385c0b3e4fa4ae100",
+   "number": "ST14-003",
+   "name": "Sanji",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Sanji-ST14-003"
+  },
+  {
+   "id": "op_8f144c954eec0d17fc9b92c0d6ad6f233fe43616623a28d81e116c001e1093c4de1f06601ef9ca7f66f44e5da5cfc56273",
+   "number": "ST14-004",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Jinbe-ST14-004"
+  },
+  {
+   "id": "op_b6756003d872f9eb7a60641654b6490ca4552f05a35871dcbb0d20f56142299342bc869256cfdd33dae969e9b59cf9d120",
+   "number": "ST14-005",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Tony-TonyChopper-ST14-005"
+  },
+  {
+   "id": "op_7fdfdb657e266f564354e7efb41a871d2f76d029b3d7915b8ce41ed387a49e6dad0e0d804d3207d1bdbfa7bd52d8fe789d",
+   "number": "ST14-006",
+   "name": "Nami",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Nami-ST14-006"
+  },
+  {
+   "id": "op_9d5f71dd76ab8623196d00e89172870db605706bca21dcdd459dcd2452e6d8d8571ceaf262e82e718a112053533bf0ab68",
+   "number": "ST14-007",
+   "name": "Nico Robin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Nico-Robin-ST14-007"
+  },
+  {
+   "id": "op_a1108d0ebb103ae21fa6ac5a0ef39d3b753ca2bdf83de41a37c1f5e11ada932fffe7aaf4775ef6ff965ce331bf47263546",
+   "number": "ST14-008",
+   "name": "Haredas",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Haredas-ST14-008"
+  },
+  {
+   "id": "op_36a9e9a6b3883e03062d5c1088699872ebb461206a1da5eebe01613d632a65c508fa7b6f131ec1eb39a26fda8f70c39df0",
+   "number": "ST14-009",
+   "name": "Franky",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Franky-ST14-009"
+  },
+  {
+   "id": "op_8797c7a4cd492fddbcdf01205a39dd495a75afb6b6569c4ec64db0eca0eaf08ddb8a63aa98c69df458adcc043cc24841fa",
+   "number": "ST14-010",
+   "name": "Brook",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Brook-ST14-010"
+  },
+  {
+   "id": "op_63df6c63c857d36a275dc552b2d0a3f7649d9cddace280cf2abdca7774fd78392fab43ebc35c12bc5f79169b32704b266e",
+   "number": "ST14-011",
+   "name": "Heracles",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Heracles-ST14-011"
+  },
+  {
+   "id": "op_1f1a5985cfc281805b586e556bae6cdd4f45b61b8b248e4a8d2dbfa6774b4d0ca6e0a45d426315f501025c9b963d024dd0",
+   "number": "ST14-012",
+   "name": "Monkey.D.Luffy (012)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/MonkeyDLuffy-ST14-012"
+  },
+  {
+   "id": "op_7246f73ac76e86830c969ff296d003edf047f96f80ea26592b783ff5db6f90ab529275f2f30b1eae2b8bffea508c785fd4",
+   "number": "ST14-013",
+   "name": "Roronoa Zoro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Roronoa-Zoro-ST14-013"
+  },
+  {
+   "id": "op_08d2d4ab82d4c06e2d3fd23952e74779f99a2c24344d810bc0e451a590f172c3daa0b25b26274b341d0c27e12a0b657abe",
+   "number": "ST14-014",
+   "name": "Gum-Gum Giant Rifle",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Gum-Gum-Giant-Rifle-ST14-014"
+  },
+  {
+   "id": "op_456da7d5fda8471c0c7a00ae6eb3d55bac980a17945eb7106787452e26b18c33bbcfcc9f5da2e5ad79b21f8ef7a69a31b7",
+   "number": "ST14-015",
+   "name": "Gum-Gum Diable Three-Swords Style Mouten Jet Six Hundred Pound Phoenix Cannon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Gum-Gum-Diable-Three-Swords-Style-Mouten-Jet-Six-Hundred-Pound-Phoenix-Cannon-ST14-015"
+  },
+  {
+   "id": "op_60f35f8ddfc8478a859ea9e976b16a3e142e0b3145709b537933a628e14504243389d7c61191a78910a6286e274258c106",
+   "number": "ST14-016",
+   "name": "I Have My Crew!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/I-Have-My-Crew-ST14-016"
+  },
+  {
+   "id": "op_3d638362c338c80e0073059a43d1e2eaa8c8f96127d05806360e924d2f90e6435426ef18c804eb97acf111adb7e64cf17a",
+   "number": "ST14-017",
+   "name": "Thousand Sunny",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-3D2Y/Thousand-Sunny-ST14-017"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "set": {
+  "id": "ST-17",
+  "name": "Starter Deck 17: BLUE Donquixote Doflamingo",
+  "releaseDate": "2024-10-25"
+ },
+ "cards": [
+  {
+   "id": "op_c7e6bb6f644f9b97b3db0c5fd4a8d9e60e90e307fb70c6fa9c7a9795e8f0cfaf877f46bc75a0a4e0a903468c9e3f358d15",
+   "number": "OP01-060",
+   "name": "Donquixote Doflamingo (OP01-060)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Donquixote-Doflamingo/Donquixote-Doflamingo-OP01-060"
+  },
+  {
+   "id": "op_a09a1d375e57003752893b58016411c8563368ae9ea06d9b69a6cdbda50f3ac0e2085530a4a6680fb9881ae9d5f6fef4d3",
+   "number": "OP01-073",
+   "name": "Donquixote Doflamingo (OP01-073)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Donquixote-Doflamingo/Donquixote-Doflamingo-OP01-073"
+  },
+  {
+   "id": "op_8e11f745627d39b7a31c2b15c88054c9396a9e81febf1d33b3a57ce449c91be2e1322907126dc39ae92c8c3697f9fea003",
+   "number": "OP02-054",
+   "name": "Gecko Moria (OP02-054)",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_a9d49e6e862bd7f56e610e423b132d3cfc6a05d854f85a1d7c7a209b56b2a2c5e3d7757db41950b0fd89b964a3d11670bf",
+   "number": "OP02-057",
+   "name": "Bartholomew Kuma",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_5328ece556b3566a5cc3eea847bf52d1c69fe196224ca8b815026cd5c9df19ecbae9a3e1302b06a174eb890e36f0",
+   "number": "P-030",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Donquixote-Doflamingo/Jinbe-P-030"
+  },
+  {
+   "id": "op_bcbb6c33c3a0018701cf2ee55e33955cec26acb85c85b8892fb87811ccec08f595af2f26f7a13a3b500d5e99d4d71d2543",
+   "number": "ST17-001",
+   "name": "Crocodile",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Donquixote-Doflamingo/Crocodile-ST17-001"
+  },
+  {
+   "id": "op_e8efbcae9b2610c2b4d95dc632d5d5607ca700f332ee4f2edc3d112c08f8f466785905c4fbbc185852c39878405cb631bb",
+   "number": "ST17-002",
+   "name": "Trafalgar Law (ST17-002)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Donquixote-Doflamingo/Trafalgar-Law-ST17-002"
+  },
+  {
+   "id": "op_bf45fe247f168e9f8fecae10eba0daa88a9039d426e3acb8263236bac9ceb5f8944a12254162691d23bbf4979156e3d280",
+   "number": "ST17-003",
+   "name": "Buggy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Donquixote-Doflamingo/Buggy-ST17-003"
+  },
+  {
+   "id": "op_8261af61b8dcd6828e89a55c91a7dcaf31a0bceaf3757b951d691ac6028c9f4a4acf64530d6d3fa98f6e580d8d17317c42",
+   "number": "ST17-004",
+   "name": "Boa Hancock",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Donquixote-Doflamingo/Boa-Hancock-ST17-004"
+  },
+  {
+   "id": "op_2627dac7eade35be6e19a7829bb092387f187d11338ac3134db796bf5e8e776447a3b5ee9147c480d032c7df061465fe6a",
+   "number": "ST17-005",
+   "name": "Marshall.D.Teach",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Donquixote-Doflamingo/MarshallDTeach-ST17-005"
+  }
+ ]
+}

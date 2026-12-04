@@ -1,0 +1,607 @@
+{
+ "set": {
+  "id": "OP06 PRE",
+  "name": "Wings of the Captain Pre-Release Cards",
+  "releaseDate": "2024-03-08"
+ },
+ "cards": [
+  {
+   "id": "op_ad703445c586d4e353c453f855dbd4d7bda4d0af4724679b3122e37783d791fdd6272da4edb3974c2a187d677e62b93533",
+   "number": "OP06-002",
+   "name": "Inazuma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Inazuma-OP06-002"
+  },
+  {
+   "id": "op_b961c5dfcf056618c2284266137785012392a288f2d1d35da1b05d2b948ca1d1dedc1b34001df1a36713a38963ee7669fa",
+   "number": "OP06-003",
+   "name": "Emporio.Ivankov",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/EmporioIvankov-OP06-003"
+  },
+  {
+   "id": "op_18d5f2096d919ffdb6244ae05c47bc4266ec9035aa9c50c54539768023fbf4602ce954fd3ce0bda6c539c87262c7af28ba",
+   "number": "OP06-004",
+   "name": "Baron Omatsuri",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Baron-Omatsuri-OP06-004"
+  },
+  {
+   "id": "op_2edbe641c5d6cc9318b4f08607e539f31d8313c3368dac96eaefc2d042d27ba8c5a1d5e008856724fe82d4fa7956eced3d",
+   "number": "OP06-005",
+   "name": "Gasparde",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Gasparde-OP06-005"
+  },
+  {
+   "id": "op_3e09eae78a7f92f815797251f81fe9cb4afda7bebb24afd09574fe7ebe62cd2fe003efe2cfa6af4c07ae12a4016bd4381a",
+   "number": "OP06-006",
+   "name": "Saga",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Saga-OP06-006"
+  },
+  {
+   "id": "op_4b2abbc42be4f22f1d6c84cb3b4457d72b24e5838a3f968ca42b70feb67cefe07d71486ceaa6e85bfc5e22a1564ae9e29a",
+   "number": "OP06-008",
+   "name": "Schneider",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Schneider-OP06-008"
+  },
+  {
+   "id": "op_1c337417de24e7b9356e4912926665e983002ae333cd450706fef03af9bb9b08fb3ae7479fff97a5c44030a6ee1fe1c7f7",
+   "number": "OP06-012",
+   "name": "Bear.King",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/BearKing-OP06-012"
+  },
+  {
+   "id": "op_1ba5412c0452cf76e9f6aec4498df9ac0f70ba58b41f68dd0ba2adafc2e3653e5c6c41aca37bbec5ff947e3ed6afe0eae6",
+   "number": "OP06-014",
+   "name": "Ratchet",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Ratchet-OP06-014"
+  },
+  {
+   "id": "op_3c85336a46282480fc123c63b7b45a37d08716e5b3c7edd6842693a0add90f33c76105097435d8a4de46b24c77cd98a106",
+   "number": "OP06-015",
+   "name": "Lily Carnation",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Lily-Carnation-OP06-015"
+  },
+  {
+   "id": "op_98ee5bd849c6f463d0363949fdda5650a931acf44bf30924f7ad30eecaf1e3a691577028a90a7707474938af97a6709a40",
+   "number": "OP06-016",
+   "name": "Raise Max",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Raise-Max-OP06-016"
+  },
+  {
+   "id": "op_ed14fffad24fc420f5a2d43e842b7a92e036964b0018cebbf4464ebaeba54c1e6d0221cf7d21b7b556a61c7661b3f9ab9a",
+   "number": "OP06-017",
+   "name": "Meteor-Strike of Love",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Meteor-Strike-of-Love-OP06-017"
+  },
+  {
+   "id": "op_8384c56e7e7fb5d746f126ef9011c709d7389c7b7b1becf0fa014a1711bc4159d63a1159c4fcbe044b2b150f30320518b5",
+   "number": "OP06-019",
+   "name": "Blue Dragon Seal Water Stream",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Blue-Dragon-Seal-Water-Stream-OP06-019"
+  },
+  {
+   "id": "op_17db626ebf59e776d3ae9a6634610e277bf60fe5d9a92166dbb1e1462e4cca77cf9d1b21507a35e691dbe29b34421b0005",
+   "number": "OP06-024",
+   "name": "Ikaros Much",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Ikaros-Much-OP06-024"
+  },
+  {
+   "id": "op_ad15e8994f01a011b8e4b05c546a27d7906d647afe2c69049447e7e0256728b14d323954d7c39583b1777a067064fc1a4c",
+   "number": "OP06-026",
+   "name": "Koushirou",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Koushirou-OP06-026"
+  },
+  {
+   "id": "op_cdb71a249249e85004150eaed69de46c36412a8d757886243c64e6bf26afc37b320477afb64d4fb64e5b5614e8ecf495bc",
+   "number": "OP06-027",
+   "name": "Gyro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Gyro-OP06-027"
+  },
+  {
+   "id": "op_b403d66740caa032b98a09b32e8528256718537429c2bb9f009fadf0e5e3cece50207316f9bbe8edf0c71696d8ccc894c7",
+   "number": "OP06-028",
+   "name": "Zeo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Zeo-OP06-028"
+  },
+  {
+   "id": "op_9aa31dee163a0163fad7f7de0fd0ba3940591b41ea087e0940685e7be13db97f9cbc9967fa73979262c14316c2e449e9f4",
+   "number": "OP06-029",
+   "name": "Daruma",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Daruma-OP06-029"
+  },
+  {
+   "id": "op_ab4ef02df9a421389b8916e538756a57942a0402b3ce6f3378b667fbf7eca97e61334f53ff92612a1321891bb059d146da",
+   "number": "OP06-030",
+   "name": "Dosun",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Dosun-OP06-030"
+  },
+  {
+   "id": "op_453c5bed21693d15c5c2ce9b9cbe60ef20dd6a2e48d568d70433b8d5ea834753df9fc3e0ed089192b14b1b8cbfea02fff6",
+   "number": "OP06-031",
+   "name": "Hatchan",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Hatchan-OP06-031"
+  },
+  {
+   "id": "op_a3c0033b932d2579b8ae24756cdfce2e97f5807499ea56e99eefe61abf2ff63300aeed50c527c92f15dff47afe7f4c86e4",
+   "number": "OP06-032",
+   "name": "Hammond",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Hammond-OP06-032"
+  },
+  {
+   "id": "op_7ae74222eaea0b56a4550e4d5271581e298c315239f6d3ff96c2bfae9b7ad914ee6161d0d42da34b10268044cf4ebc4a31",
+   "number": "OP06-034",
+   "name": "Hyouzou",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Hyouzou-OP06-034"
+  },
+  {
+   "id": "op_21fd578a12e0199604fdecf50218b685e39fece94a8e5ead56ef24c50eaed9159f50a4c3213090112504eee32c484e713b",
+   "number": "OP06-037",
+   "name": "Wadatsumi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Wadatsumi-OP06-037"
+  },
+  {
+   "id": "op_4394ef014f386ae1d3afd408a2c7cd9b8f7870a774bb919d4290cbc933a97c9cbd01953e872efce80fb09cfd90060f8829",
+   "number": "OP06-038",
+   "name": "The Billion-fold World Trichiliocosm",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/The-Billion-fold-World-Trichiliocosm-OP06-038"
+  },
+  {
+   "id": "op_25ad52fb87967c5404b735a73d98a2ad95bf9a87215adbede04bbee953a399597cd4c43924be4044685ce9757fd1d4e653",
+   "number": "OP06-040",
+   "name": "Shark Arrows",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Shark-Arrows-OP06-040"
+  },
+  {
+   "id": "op_e0b7ab5182bfbaab840c52ca33269d04adec96aeff614e86c85170aebc2f77a0da9ecfa3bdf3301c607c44900874b8cec1",
+   "number": "OP06-041",
+   "name": "The Ark Noah",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/The-Ark-Noah-OP06-041"
+  },
+  {
+   "id": "op_cf7c8992b5ab1a53d14a9559032dde5258e001d44ed5ea66878fa19fa3279ba7c3efd868f7890a004229f7fe418da6304f",
+   "number": "OP06-044",
+   "name": "Gion",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Gion-OP06-044"
+  },
+  {
+   "id": "op_dc941462470839cdb45eabdbde1e036e6599ec69a444bb420abfee493954e6c11af694d137e48de91aa11e4baf3b8e3809",
+   "number": "OP06-045",
+   "name": "Kuzan",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Kuzan-OP06-045"
+  },
+  {
+   "id": "op_94222c66d78963adcc575b7e98419e0559daafed6c4ce0bf0347df90ed44823782c034e8a6892555879a2ed27e8b344a91",
+   "number": "OP06-046",
+   "name": "Sakazuki",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Sakazuki-OP06-046"
+  },
+  {
+   "id": "op_1a740f83ae5ea6a8495d25558b8226f0ba57ec8fed807952037a4b238446aff7e1da7e5ae70abdb1654b724740a7b90a91",
+   "number": "OP06-048",
+   "name": "Zeff",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Zeff-OP06-048"
+  },
+  {
+   "id": "op_f04c50a87a0bf5efe4f36e0646be5ed1e4ccd1cace7a0a24366605b0cdf86e8a9293580cbb2d542d551ecc4db371c059a2",
+   "number": "OP06-049",
+   "name": "Sengoku",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Sengoku-OP06-049"
+  },
+  {
+   "id": "op_9df603a14c24cab1d4cfc1bc0bbe880ddb028007326500c000130eab69a3211d4dba7a159f9adfa9a2083f4a817a6c6b21",
+   "number": "OP06-052",
+   "name": "Tokikake",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Tokikake-OP06-052"
+  },
+  {
+   "id": "op_ac4b79049cdbc22318dfabde2246ada31813a60044b754237a9dfe69eae137c880e4336fa6e3fd2e2cc8612e593f6cb59b",
+   "number": "OP06-053",
+   "name": "Jaguar.D.Saul",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/JaguarDSaul-OP06-053"
+  },
+  {
+   "id": "op_0a790cfcf69d0354e8daa3bc2bd3de39942d4245ade37d326e7fbadecdd34c17e300227f284b98a61d0254d4f62287b6cd",
+   "number": "OP06-054",
+   "name": "Borsalino",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Borsalino-OP06-054"
+  },
+  {
+   "id": "op_4c7ab84d70af7aca91befac767fe729e9960abf14c0ee8be94655c14f5d37a6c7cf2b45800872de7cdfe6ebbff75966ed1",
+   "number": "OP06-055",
+   "name": "Monkey.D.Garp",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/MonkeyDGarp-OP06-055"
+  },
+  {
+   "id": "op_48218ed790e313cdaa877674e1190253267918c10c82304771d5f66aec7cafd77220a95d9662b5439fce098645024f9461",
+   "number": "OP06-056",
+   "name": "Ama no Murakumo Sword",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Ama-no-Murakumo-Sword-OP06-056"
+  },
+  {
+   "id": "op_104da638119b5eac26c09aeb7e8405b800f14f14179348a1c7ef9e758d670b18c06745c4c091a132990a07a65c684dcf4c",
+   "number": "OP06-057",
+   "name": "But I Will Never Doubt a Woman's Tears!!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/But-I-Will-Never-Doubt-a-Womans-Tears-OP06-057"
+  },
+  {
+   "id": "op_ea0e232ee4c2f588fc6131b70301bc6cfb29a8e20e896d866036838aa8c29d1bad4a614d48ecb6ebac5b2091a7317cd41a",
+   "number": "OP06-059",
+   "name": "White Snake",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/White-Snake-OP06-059"
+  },
+  {
+   "id": "op_6be931378e84cd0f209a0193d356f246b322d073b6488fc5fd4a6ae71183d1e2e442b6428a5fec44058d3cccb4fb5cb18b",
+   "number": "OP06-060",
+   "name": "Vinsmoke Ichiji (060)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Vinsmoke-Ichiji-OP06-060"
+  },
+  {
+   "id": "op_a258d2c616d02f4a149224f96686cbeb01db3fa295c1fcda246a51a5c3f85cd140f41040bb6031fb09eb126d8547a5dfdc",
+   "number": "OP06-063",
+   "name": "Vinsmoke Sora",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Vinsmoke-Sora-OP06-063"
+  },
+  {
+   "id": "op_f4050e2a5d5e4c94c3ba39810b5c68ef37a53d97dc487e36cb3e1d550783ead01f4d746fb8e096b7e02f2ad74a9991266a",
+   "number": "OP06-064",
+   "name": "Vinsmoke Niji (064)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Vinsmoke-Niji-OP06-064"
+  },
+  {
+   "id": "op_84b74551c1e984249faa783c9d52d0eb231cfb87e6aa9e00b78e764507021b388280f56daaecf42997e5335ee2a7fb2577",
+   "number": "OP06-066",
+   "name": "Vinsmoke Yonji (066)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Vinsmoke-Yonji-OP06-066"
+  },
+  {
+   "id": "op_aa914acac2e1c204695dab00b9ebf69e8a9d843f5cc49c38a80607b322f373f439fd82f615dc38a6e6bdb441f997bb8cfc",
+   "number": "OP06-068",
+   "name": "Vinsmoke Reiju (068)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Vinsmoke-Reiju-OP06-068"
+  },
+  {
+   "id": "op_858354acbb525794a2da6e422570d25bd9e6d1b87944a8730adf8c974dffeedb098a7a0604f8f881c124d11ac483e4c6d8",
+   "number": "OP06-070",
+   "name": "Eldoraggo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Eldoraggo-OP06-070"
+  },
+  {
+   "id": "op_54dd23d12d4d0ae1105d7f008a08579b5ba643f4229963ae14c8c9e05f1fc5784bdd3feaf5f59f648183c7e93fa74affe8",
+   "number": "OP06-071",
+   "name": "Gild Tesoro",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Gild-Tesoro-OP06-071"
+  },
+  {
+   "id": "op_0dba554c68abccefbadc1176c30c204155a6d79f2281923daccc7fb066e7b65b6ef2afe79cbf9b44e9c7ed182c66cd0740",
+   "number": "OP06-072",
+   "name": "Cosette",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Cosette-OP06-072"
+  },
+  {
+   "id": "op_2a8ee138af9753d82e6fb1f58ba5f15e5f0bf68e7cf7c005325f2532d8feac2944873ee8b7e1b339c05b3ff980c48bbc01",
+   "number": "OP06-073",
+   "name": "Shiki",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Shiki-OP06-073"
+  },
+  {
+   "id": "op_ed655b662ab03b2e805849f341387bf30517c951a120a8dc154b93303dd4c2c76b31fbd3ec45d56fa2ada2c658e9bf04ee",
+   "number": "OP06-075",
+   "name": "Count Battler",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Count-Battler-OP06-075"
+  },
+  {
+   "id": "op_f3425fcd8d2489640e2de64a4674c89661bdaa0d775fb85b1be9a0f6fcf2252c35874dda6ae964d80f6b5374fd654d29a5",
+   "number": "OP06-076",
+   "name": "Hitokiri Kamazo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Hitokiri-Kamazo-OP06-076"
+  },
+  {
+   "id": "op_d38982019be33056bd7d8d76f4e861f4d1fe90923d70d3bd998794b9e08c9d1c6f93edaa49a732f9b63f60b9a9bb95c799",
+   "number": "OP06-078",
+   "name": "GERMA 66",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/GERMA-66-OP06-078"
+  },
+  {
+   "id": "op_f60022f049e4d8047a1de984430a99393756507b7044621f2cc1d16143f957ea75f69927eb37077255bdd5a06d0d0ba3d7",
+   "number": "OP06-079",
+   "name": "Kingdom of GERMA",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Kingdom-of-GERMA-OP06-079"
+  },
+  {
+   "id": "op_354e763c50e2b393d25a56004e979a23f8a4962ddb78cc93e4ce635dfd993b85413fbf010f8919212c3af94e0d4474b8dc",
+   "number": "OP06-082",
+   "name": "Inuppe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Inuppe-OP06-082"
+  },
+  {
+   "id": "op_da635fce61961afc01084800e108106a52fd62312a7548ffc7869b9e9dde06bc8306d6d8632de0801cecd2cf4d2daff4a4",
+   "number": "OP06-083",
+   "name": "Oars",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Oars-OP06-083"
+  },
+  {
+   "id": "op_fc6ab4c96ed552690f4e24b23df1d8bf66c1a6981cb041735b3fa6a0ba6ba9ade0d49a5c312fa00ab4f727199b6392bd75",
+   "number": "OP06-084",
+   "name": "Jigoro of the Wind",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Jigoro-of-the-Wind-OP06-084"
+  },
+  {
+   "id": "op_1456d96d7f6bfae821889ab81e4790f25c0ece713464cf0e060d36015ee7d7e57dbfb2e71eb5a22777622c32f7f45e0106",
+   "number": "OP06-085",
+   "name": "Kumacy",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Kumacy-OP06-085"
+  },
+  {
+   "id": "op_318faffe57451be907be8022c04e3b6afea3ea47fb8046cf9c7def264a2225c471f43a696bf18c2753353d1904c57e913b",
+   "number": "OP06-087",
+   "name": "Cerberus",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Cerberus-OP06-087"
+  },
+  {
+   "id": "op_1ae3d28eeb323040a63d7c3450d16aa68ff01977558ab8cafc8e32c77b01c7afc3a90d7abc519e8004a03cfa52977163bf",
+   "number": "OP06-088",
+   "name": "Sai",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Sai-OP06-088"
+  },
+  {
+   "id": "op_dd5912ffb22723f8b03407c4de09ae149f0d68f8ca72630b1fb098d35edccff8640631ed5d66ea7ed2852c98f42f6faf26",
+   "number": "OP06-089",
+   "name": "Taralan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Taralan-OP06-089"
+  },
+  {
+   "id": "op_6d5da307467ad20991bc629af35139a7f890b0b956992fc03fe9141361fca781a934950f430651da3a1182f6a743114024",
+   "number": "OP06-091",
+   "name": "Victoria Cindry",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Victoria-Cindry-OP06-091"
+  },
+  {
+   "id": "op_c713150be6580185ff25555269a61ca6b609f6583b98d71ed34ae84ab6ddf576b14b417e944bd1c6865f8e7930bf5aa89d",
+   "number": "OP06-094",
+   "name": "Lola",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Lola-OP06-094"
+  },
+  {
+   "id": "op_d6394ee8bf9b6c2d41180e3f0d7d6255df37804d5439b2bf57fc4dbd208bd5b6602692f704ed1f2d7b4221038f3078ef6f",
+   "number": "OP06-095",
+   "name": "Shadows Asgard",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_b03fd93e2eaa857d6044c7a8afa963d9e52192633f7362b2de1b5ac3b1bf8dbeca8d3e52d4ba335b08a0adfde62ae0684d",
+   "number": "OP06-096",
+   "name": "...Nothing...at All!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Nothingat-All-OP06-096"
+  },
+  {
+   "id": "op_a04bf55cedd26c3a427cb2672ef9e74687701722b31d910e75322560a4121e627ab5f0d089623c86bd614b164e59ab6ac8",
+   "number": "OP06-098",
+   "name": "Thriller Bark",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Thriller-Bark-OP06-098"
+  },
+  {
+   "id": "op_2d831b17bdb81e39bd5e955e7eb07e6f7ed1a4e21e5084a7ab3ee462770fffae05610a8eb07b57802f8bcb4fa41e31d239",
+   "number": "OP06-099",
+   "name": "Aisa",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Aisa-OP06-099"
+  },
+  {
+   "id": "op_519c8174e14043f30f29b5dfc9b04c89228c7e0e50508c3f75365c10cbee083c35c8f437fc64096233fcdc4506bd851042",
+   "number": "OP06-100",
+   "name": "Inuarashi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Inuarashi-OP06-100"
+  },
+  {
+   "id": "op_f621b33faef41f214c65eb0485ca6811c19719ef47bddf76e570ec5efda60377d45675e9a20b40b7dc727e0101f42a7483",
+   "number": "OP06-102",
+   "name": "Kamakiri",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Kamakiri-OP06-102"
+  },
+  {
+   "id": "op_2d57270a7a1e69b2177714c34da67cd38bb3d0c176b126afa27041d0eab07717be33a1e165f2767db6f2ebadec9a5bc538",
+   "number": "OP06-103",
+   "name": "Kawamatsu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Kawamatsu-OP06-103"
+  },
+  {
+   "id": "op_f19ddd0742b098faf11077d76caf256b8f6f91dccc13816961a62161441dbfa3ddbc2c27d02724a31dc6f8dcff40c64051",
+   "number": "OP06-105",
+   "name": "Genbo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Genbo-OP06-105"
+  },
+  {
+   "id": "op_8603bea775ec0ea6b9e7bf60dfe48a1eec3c22e1fb605a3c70047bb0875b37f04356706d27e20d5dd4d748d2526045541d",
+   "number": "OP06-108",
+   "name": "Tenguyama Hitetsu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Tenguyama-Hitetsu-OP06-108"
+  },
+  {
+   "id": "op_2620cc6d99ffc80bccbd2ac45a68ddb97c03c9c2373be02b6de229700983cad010ba697ceded0b3f695e92ea1082bfb320",
+   "number": "OP06-109",
+   "name": "Denjiro",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Denjiro-OP06-109"
+  },
+  {
+   "id": "op_ad50515c94201758fa726764a59cdd773cb6c4aac947722af78693784e25b6728992774fe8bb6f6697167cde969b0981bc",
+   "number": "OP06-110",
+   "name": "Nekomamushi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Nekomamushi-OP06-110"
+  },
+  {
+   "id": "op_bf3dbf277e9b42e90a13e511fbc265d78c21e7b968f341d497c64b8fece1cc708cd7231c048cde4593db87ff5e21018380",
+   "number": "OP06-111",
+   "name": "Braham",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Braham-OP06-111"
+  },
+  {
+   "id": "op_cbeb5008433f9e045d83c5e6270e57ec118b035b774615727c4bf1e599dc0d55753a74858dd3771804cac7d24a6ad2d37d",
+   "number": "OP06-112",
+   "name": "Raizo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Raizo-OP06-112"
+  },
+  {
+   "id": "op_8a80bc7807e63ca1c46cb43cfa86de0f14ea88813151e8e7cfb1e9093e690cb930fb773d51c2146323ef6aebe2f0f70a98",
+   "number": "OP06-113",
+   "name": "Raki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Raki-OP06-113"
+  },
+  {
+   "id": "op_f63dc1bb1e4c6bfd1e2acacc8b9a963588daae6d5f0d9ce066b4246fb1d9272ed06337831fef9fb522949a9a3fd0e045ff",
+   "number": "OP06-114",
+   "name": "Wyper",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Wyper-OP06-114"
+  },
+  {
+   "id": "op_a4cae61a9a3ff00b6b25681561e2919558239b49da6384eabf4bc056364369b5d3d604f893bcd155fdf05cfde767ea9a21",
+   "number": "OP06-117",
+   "name": "The Ark Maxim",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/The-Ark-Maxim-OP06-117"
+  }
+ ]
+}

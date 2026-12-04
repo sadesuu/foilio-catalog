@@ -1,0 +1,678 @@
+{
+ "schema": 1,
+ "game": "onePiece",
+ "language": "en",
+ "updatedAt": "2026-12-04T10:23:47Z",
+ "source": {
+  "name": "PokeWallet",
+  "url": "https://pokewallet.io"
+ },
+ "totalCards": 6937,
+ "complete": false,
+ "sets": [
+  {
+   "id": "EB-01",
+   "name": "Extra Booster: Memorial Collection",
+   "cards": 80,
+   "apiCardCount": 80,
+   "hash": "4602ba4d913f7a18",
+   "file": "sets/eb-01.json"
+  },
+  {
+   "id": "EB-02",
+   "name": "Extra Booster: Anime 25th Collection",
+   "cards": 105,
+   "apiCardCount": 105,
+   "hash": "220250d95d2c1b8a",
+   "file": "sets/eb-02.json"
+  },
+  {
+   "id": "EB-03",
+   "name": "Extra Booster: One Piece Heroines Edition",
+   "cards": 94,
+   "apiCardCount": 108,
+   "hash": "941f7665b4facb57",
+   "file": "sets/eb-03.json"
+  },
+  {
+   "id": "EB-03-ASIA",
+   "name": "One Piece Heroines Edition (Asia Region Legal)",
+   "cards": 90,
+   "apiCardCount": 100,
+   "hash": "a9aaad3e2ccc94f0",
+   "file": "sets/eb-03-asia.json"
+  },
+  {
+   "id": "EB-04-ASIA",
+   "name": "Egghead Crisis (Asia Region Legal)",
+   "cards": 85,
+   "apiCardCount": 87,
+   "hash": "0c2a9ebcfabc7736",
+   "file": "sets/eb-04-asia.json"
+  },
+  {
+   "id": "LT-01",
+   "name": "Learn Together Deck Set",
+   "cards": 51,
+   "apiCardCount": 51,
+   "hash": "9703aadeb9d70005",
+   "file": "sets/lt-01.json"
+  },
+  {
+   "id": "OP-PR",
+   "name": "One Piece Promotion Cards",
+   "cards": 1296,
+   "apiCardCount": 1354,
+   "hash": "19d93a8c3e7a246b",
+   "file": "sets/op-pr.json"
+  },
+  {
+   "id": "OP01",
+   "name": "Romance Dawn",
+   "cards": 157,
+   "apiCardCount": 159,
+   "hash": "9648929e7449f3e8",
+   "file": "sets/op01.json"
+  },
+  {
+   "id": "OP02",
+   "name": "Paramount War",
+   "cards": 156,
+   "apiCardCount": 158,
+   "hash": "30cae361a35570e9",
+   "file": "sets/op02.json"
+  },
+  {
+   "id": "OP02 PRE",
+   "name": "Paramount War Pre-Release Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "806bc5edc8353c04",
+   "file": "sets/op02-pre.json"
+  },
+  {
+   "id": "OP03",
+   "name": "Pillars of Strength",
+   "cards": 155,
+   "apiCardCount": 156,
+   "hash": "6f6fbc1d6641f653",
+   "file": "sets/op03.json"
+  },
+  {
+   "id": "OP03 PRE",
+   "name": "Pillars of Strength Pre-Release Cards",
+   "cards": 77,
+   "apiCardCount": 77,
+   "hash": "9c6a6d4a73efd790",
+   "file": "sets/op03-pre.json"
+  },
+  {
+   "id": "OP04",
+   "name": "Kingdoms of Intrigue",
+   "cards": 155,
+   "apiCardCount": 158,
+   "hash": "1dda9ef73631ccb6",
+   "file": "sets/op04.json"
+  },
+  {
+   "id": "OP04 PRE",
+   "name": "Kingdoms of Intrigue Pre-Release Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "5951b6aacee53aa2",
+   "file": "sets/op04-pre.json"
+  },
+  {
+   "id": "OP05",
+   "name": "Awakening of the New Era",
+   "cards": 154,
+   "apiCardCount": 157,
+   "hash": "79fcb2eb9ecad94b",
+   "file": "sets/op05.json"
+  },
+  {
+   "id": "OP05 ANN",
+   "name": "Awakening of the New Era: 1st Anniversary Tournament Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "633dc1a2be24e284",
+   "file": "sets/op05-ann.json"
+  },
+  {
+   "id": "OP06",
+   "name": "Wings of the Captain",
+   "cards": 151,
+   "apiCardCount": 154,
+   "hash": "9fb24746bae31c69",
+   "file": "sets/op06.json"
+  },
+  {
+   "id": "OP06 PRE",
+   "name": "Wings of the Captain Pre-Release Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "3808025b73c9fc92",
+   "file": "sets/op06-pre.json"
+  },
+  {
+   "id": "OP07",
+   "name": "500 Years in the Future",
+   "cards": 151,
+   "apiCardCount": 154,
+   "hash": "e32aefe7f12170f3",
+   "file": "sets/op07.json"
+  },
+  {
+   "id": "OP07 PRE",
+   "name": "500 Years in the Future Pre-Release Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "7cecaea6b851d0e5",
+   "file": "sets/op07-pre.json"
+  },
+  {
+   "id": "OP08",
+   "name": "Two Legends",
+   "cards": 151,
+   "apiCardCount": 154,
+   "hash": "b40e5c40b61030ce",
+   "file": "sets/op08.json"
+  },
+  {
+   "id": "OP08 PRE",
+   "name": "Two Legends Pre-Release Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "fd43274e5b23b843",
+   "file": "sets/op08-pre.json"
+  },
+  {
+   "id": "OP09",
+   "name": "Emperors in the New World",
+   "cards": 159,
+   "apiCardCount": 162,
+   "hash": "2b710cb7da5065c9",
+   "file": "sets/op09.json"
+  },
+  {
+   "id": "OP09 ANN",
+   "name": "Emperors in the New World: 2nd Anniversary Tournament Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "651abd8e6f4c9c66",
+   "file": "sets/op09-ann.json"
+  },
+  {
+   "id": "OP10",
+   "name": "Royal Blood",
+   "cards": 151,
+   "apiCardCount": 153,
+   "hash": "434ac2c1627fd76d",
+   "file": "sets/op10.json"
+  },
+  {
+   "id": "OP10 RE",
+   "name": "Royal Blood Release Event Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "1230959e077b8c98",
+   "file": "sets/op10-re.json"
+  },
+  {
+   "id": "OP11",
+   "name": "A Fist of Divine Speed",
+   "cards": 156,
+   "apiCardCount": 159,
+   "hash": "a57c484c156fb986",
+   "file": "sets/op11.json"
+  },
+  {
+   "id": "OP11 RE",
+   "name": "A Fist of Divine Speed Release Event Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "3972915a953ea287",
+   "file": "sets/op11-re.json"
+  },
+  {
+   "id": "OP12",
+   "name": "Legacy of the Master",
+   "cards": 155,
+   "apiCardCount": 158,
+   "hash": "ced85a13f8155c9f",
+   "file": "sets/op12.json"
+  },
+  {
+   "id": "OP12 RE",
+   "name": "Legacy of the Master Release Event Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "c1eb8a7a58c311b4",
+   "file": "sets/op12-re.json"
+  },
+  {
+   "id": "OP13",
+   "name": "Carrying On His Will",
+   "cards": 175,
+   "apiCardCount": 177,
+   "hash": "455786d44e8d694e",
+   "file": "sets/op13.json"
+  },
+  {
+   "id": "OP13 ANN",
+   "name": "Carrying On His Will: 3rd Anniversary Tournament Cards",
+   "cards": 78,
+   "apiCardCount": 79,
+   "hash": "85b8bd4d91ccc056",
+   "file": "sets/op13-ann.json"
+  },
+  {
+   "id": "OP14",
+   "name": "The Azure Sea's Seven",
+   "cards": 205,
+   "apiCardCount": 211,
+   "hash": "573c3505b7ccc6fa",
+   "file": "sets/op14.json"
+  },
+  {
+   "id": "OP14 RE",
+   "name": "The Azure Sea's Seven Release Event Cards",
+   "cards": 89,
+   "apiCardCount": 89,
+   "hash": "b991cf5ff5d4249f",
+   "file": "sets/op14-re.json"
+  },
+  {
+   "id": "OP15 RE",
+   "name": "Adventure on Kami's Island Release Event Cards",
+   "cards": 90,
+   "apiCardCount": 90,
+   "hash": "1cfe01fdff55104e",
+   "file": "sets/op15-re.json"
+  },
+  {
+   "id": "OP15-EB04",
+   "name": "Adventure on Kami's Island",
+   "cards": 203,
+   "apiCardCount": 207,
+   "hash": "b812edd74dbc790b",
+   "file": "sets/op15-eb04.json"
+  },
+  {
+   "id": "OP16",
+   "name": "The Time of Battle",
+   "cards": 155,
+   "apiCardCount": 159,
+   "hash": "aa8a3453a767cbbb",
+   "file": "sets/op16.json"
+  },
+  {
+   "id": "OP16 RE",
+   "name": "The Time of Battle Release Event Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "f1fdea18eda22f6d",
+   "file": "sets/op16-re.json"
+  },
+  {
+   "id": "OP17 RE",
+   "name": "The World's Strongest Warriors Release Event Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "d8827c788d069c9b",
+   "file": "sets/op17-re.json"
+  },
+  {
+   "id": "OPDD",
+   "name": "One Piece Demo Deck Cards",
+   "cards": 25,
+   "apiCardCount": 26,
+   "hash": "003da02a6fe73367",
+   "file": "sets/opdd.json"
+  },
+  {
+   "id": "OPRP",
+   "name": "Revision Pack Cards",
+   "cards": 41,
+   "apiCardCount": 41,
+   "hash": "b1695ee84d27c0ee",
+   "file": "sets/oprp.json"
+  },
+  {
+   "id": "PRB-01",
+   "name": "Premium Booster -The Best-",
+   "cards": 266,
+   "apiCardCount": 356,
+   "hash": "137bc1e3e4190cc6",
+   "file": "sets/prb-01.json"
+  },
+  {
+   "id": "PRB-02",
+   "name": "Premium Booster -The Best- Vol. 2",
+   "cards": 318,
+   "apiCardCount": 408,
+   "hash": "bc7412ad7d9f89c4",
+   "file": "sets/prb-02.json"
+  },
+  {
+   "id": "ST-01",
+   "name": "Starter Deck 1: Straw Hat Crew",
+   "cards": 17,
+   "apiCardCount": 18,
+   "hash": "07ddf3d0710d2ddc",
+   "file": "sets/st-01.json"
+  },
+  {
+   "id": "ST-01 PRE",
+   "name": "Super Pre-Release Starter Deck 1: Straw Hat Crew",
+   "cards": 17,
+   "apiCardCount": 18,
+   "hash": "c9ff0403e9e7d9c5",
+   "file": "sets/st-01-pre.json"
+  },
+  {
+   "id": "ST-02",
+   "name": "Starter Deck 2: Worst Generation",
+   "cards": 17,
+   "apiCardCount": 17,
+   "hash": "7a3d980ac3b0f6ac",
+   "file": "sets/st-02.json"
+  },
+  {
+   "id": "ST-02 PRE",
+   "name": "Super Pre-Release Starter Deck 2: Worst Generation",
+   "cards": 17,
+   "apiCardCount": 17,
+   "hash": "4ee25c4f6dc041e6",
+   "file": "sets/st-02-pre.json"
+  },
+  {
+   "id": "ST-03",
+   "name": "Starter Deck 3: The Seven Warlords of The Sea",
+   "cards": 17,
+   "apiCardCount": 17,
+   "hash": "527578b61cb36799",
+   "file": "sets/st-03.json"
+  },
+  {
+   "id": "ST-03 PRE",
+   "name": "Super Pre-Release Starter Deck 3: The Seven Warlords of the Sea",
+   "cards": 17,
+   "apiCardCount": 17,
+   "hash": "9a10bb83b7f51b3a",
+   "file": "sets/st-03-pre.json"
+  },
+  {
+   "id": "ST-04",
+   "name": "Starter Deck 4: Animal Kingdom Pirates",
+   "cards": 18,
+   "apiCardCount": 18,
+   "hash": "a021b2df61115695",
+   "file": "sets/st-04.json"
+  },
+  {
+   "id": "ST-04 PRE",
+   "name": "Super Pre-Release Starter Deck 4: Animal Kingdom Pirates",
+   "cards": 17,
+   "apiCardCount": 17,
+   "hash": "c491ce77e6cf0f3d",
+   "file": "sets/st-04-pre.json"
+  },
+  {
+   "id": "ST-05",
+   "name": "Starter Deck 5: Film Edition",
+   "cards": 17,
+   "apiCardCount": 17,
+   "hash": "0d6b07ff3caee0d9",
+   "file": "sets/st-05.json"
+  },
+  {
+   "id": "ST-06",
+   "name": "Starter Deck 6: Absolute Justice",
+   "cards": 17,
+   "apiCardCount": 17,
+   "hash": "c81f93256789c62a",
+   "file": "sets/st-06.json"
+  },
+  {
+   "id": "ST-07",
+   "name": "Starter Deck 7: Big Mom Pirates",
+   "cards": 17,
+   "apiCardCount": 17,
+   "hash": "1e00c6cf15553500",
+   "file": "sets/st-07.json"
+  },
+  {
+   "id": "ST-08",
+   "name": "Starter Deck 8: Monkey.D.Luffy",
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "95749816d4091953",
+   "file": "sets/st-08.json"
+  },
+  {
+   "id": "ST-09",
+   "name": "Starter Deck 9: Yamato",
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "181fe1b9abc726ce",
+   "file": "sets/st-09.json"
+  },
+  {
+   "id": "ST-10",
+   "name": "Ultra Deck: The Three Captains",
+   "cards": 17,
+   "apiCardCount": 18,
+   "hash": "c55fe8caee8d3197",
+   "file": "sets/st-10.json"
+  },
+  {
+   "id": "ST-11",
+   "name": "Starter Deck 11: Uta",
+   "cards": 5,
+   "apiCardCount": 5,
+   "hash": "6c300cb4a695f6eb",
+   "file": "sets/st-11.json"
+  },
+  {
+   "id": "ST-12",
+   "name": "Starter Deck 12: Zoro and Sanji",
+   "cards": 17,
+   "apiCardCount": 17,
+   "hash": "54a603df068a7bf5",
+   "file": "sets/st-12.json"
+  },
+  {
+   "id": "ST-13",
+   "name": "Ultra Deck: The Three Brothers",
+   "cards": 35,
+   "apiCardCount": 35,
+   "hash": "6965721abfdc9e8f",
+   "file": "sets/st-13.json"
+  },
+  {
+   "id": "ST-14",
+   "name": "Starter Deck 14: 3D2Y",
+   "cards": 17,
+   "apiCardCount": 17,
+   "hash": "3fda27f841d9afc9",
+   "file": "sets/st-14.json"
+  },
+  {
+   "id": "ST-15",
+   "name": "Starter Deck 15: RED Edward.Newgate",
+   "cards": 13,
+   "apiCardCount": 13,
+   "hash": "9c3ee6c76e0c2e57",
+   "file": "sets/st-15.json"
+  },
+  {
+   "id": "ST-16",
+   "name": "Starter Deck 16: GREEN Uta",
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "8516da124de833e7",
+   "file": "sets/st-16.json"
+  },
+  {
+   "id": "ST-17",
+   "name": "Starter Deck 17: BLUE Donquixote Doflamingo",
+   "cards": 10,
+   "apiCardCount": 10,
+   "hash": "75df43eb3b288163",
+   "file": "sets/st-17.json"
+  },
+  {
+   "id": "ST-18",
+   "name": "Starter Deck 18: PURPLE Monkey.D.Luffy",
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "5be2ca28bf4702b4",
+   "file": "sets/st-18.json"
+  },
+  {
+   "id": "ST-19",
+   "name": "Starter Deck 19: BLACK Smoker",
+   "cards": 14,
+   "apiCardCount": 14,
+   "hash": "cfea888c043f52e2",
+   "file": "sets/st-19.json"
+  },
+  {
+   "id": "ST-20",
+   "name": "Starter Deck 20: YELLOW Charlotte Katakuri",
+   "cards": 11,
+   "apiCardCount": 11,
+   "hash": "bb4f0cb06d2056dc",
+   "file": "sets/st-20.json"
+  },
+  {
+   "id": "ST-21",
+   "name": "Starter Deck EX: Gear 5",
+   "cards": 32,
+   "apiCardCount": 33,
+   "hash": "b239b2cae89ff3b3",
+   "file": "sets/st-21.json"
+  },
+  {
+   "id": "ST-22",
+   "name": "Starter Deck 22: Ace & Newgate",
+   "cards": 31,
+   "apiCardCount": 31,
+   "hash": "3a4c78515d14a472",
+   "file": "sets/st-22.json"
+  },
+  {
+   "id": "ST-23",
+   "name": "Starter Deck 23: RED Shanks",
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "779ac310fb4b83fb",
+   "file": "sets/st-23.json"
+  },
+  {
+   "id": "ST-24",
+   "name": "Starter Deck 24: GREEN Jewelry Bonney",
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "f153c7568d0c751f",
+   "file": "sets/st-24.json"
+  },
+  {
+   "id": "ST-25",
+   "name": "Starter Deck 25: BLUE Buggy",
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "02e9c79d62da3da6",
+   "file": "sets/st-25.json"
+  },
+  {
+   "id": "ST-26",
+   "name": "Starter Deck 26: PURPLE/BLACK Monkey.D.Luffy",
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "f80c817a538ecb30",
+   "file": "sets/st-26.json"
+  },
+  {
+   "id": "ST-27",
+   "name": "Starter Deck 27: BLACK Marshall.D.Teach",
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "ab77707a3cb67f09",
+   "file": "sets/st-27.json"
+  },
+  {
+   "id": "ST-28",
+   "name": "Starter Deck 28: GREEN/YELLOW Yamato",
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "195f78e772639644",
+   "file": "sets/st-28.json"
+  },
+  {
+   "id": "ST-29",
+   "name": "Starter Deck 29: Egghead",
+   "cards": 31,
+   "apiCardCount": 31,
+   "hash": "39a8c3afda2e0c42",
+   "file": "sets/st-29.json"
+  },
+  {
+   "id": "ST-30",
+   "name": "Starter Deck 30: EX Luffy & Ace",
+   "cards": 34,
+   "apiCardCount": 34,
+   "hash": "35e7c54ebf9d3832",
+   "file": "sets/st-30.json"
+  },
+  {
+   "id": "ST-31",
+   "name": "Starter Deck 31: RED Monkey.D.Luffy",
+   "cards": 10,
+   "apiCardCount": 10,
+   "hash": "cd754666d1282878",
+   "file": "sets/st-31.json"
+  },
+  {
+   "id": "ST-32",
+   "name": "Starter Deck 32: GREEN Roronoa Zoro",
+   "cards": 9,
+   "apiCardCount": 9,
+   "hash": "0c1b968bcdbaee83",
+   "file": "sets/st-32.json"
+  },
+  {
+   "id": "ST-33",
+   "name": "Starter Deck 33: BLUE Kuzan",
+   "cards": 9,
+   "apiCardCount": 9,
+   "hash": "1c2c7302cd0bbd82",
+   "file": "sets/st-33.json"
+  },
+  {
+   "id": "ST-34",
+   "name": "Starter Deck 34: PURPLE Charlotte Katakuri",
+   "cards": 10,
+   "apiCardCount": 10,
+   "hash": "d0d752544ee8f705",
+   "file": "sets/st-34.json"
+  },
+  {
+   "id": "ST-35",
+   "name": "Starter Deck 35: RED/BLACK Sabo",
+   "cards": 9,
+   "apiCardCount": 9,
+   "hash": "41830d86754ee539",
+   "file": "sets/st-35.json"
+  },
+  {
+   "id": "ST-36",
+   "name": "Starter Deck 36: YELLOW Eustass\"Captain\"Kid",
+   "cards": 11,
+   "apiCardCount": 11,
+   "hash": "19d317ebbffe6472",
+   "file": "sets/st-36.json"
+  }
+ ]
+}

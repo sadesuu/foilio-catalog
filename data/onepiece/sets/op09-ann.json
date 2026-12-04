@@ -1,0 +1,609 @@
+{
+ "set": {
+  "id": "OP09 ANN",
+  "name": "Emperors in the New World: 2nd Anniversary Tournament Cards",
+  "releaseDate": "2024-12-06"
+ },
+ "cards": [
+  {
+   "id": "op_426f8361e36f835ceb6cfc7772168cbe7469476a7d4dabb8331320d84482a684ae5771eccc7e1038b2ea8968ab3036a53e",
+   "number": "OP09-003",
+   "name": "Shachi & Penguin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Shachi-Penguin-OP09-003"
+  },
+  {
+   "id": "op_790a9f0e127476b78ac7cd8c636d427bcc9863dbff36a45d637b602c23628905dc49885085d1255b289b218acf29c5cc18",
+   "number": "OP09-006",
+   "name": "Howling Gab",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Howling-Gab-OP09-006"
+  },
+  {
+   "id": "op_14fe772fea61ef940a2f3af749e15abac79c2c3d59761ae25a3c6df1420aa45ed950da418a8bcca242b93c3533ed5c5a18",
+   "number": "OP09-007",
+   "name": "Heat",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Heat-OP09-007"
+  },
+  {
+   "id": "op_159a718ac90ba0cd02d6cd4f3854a463d1c764c14f4be294739674ee57da0eee7f85c2147e1948ee41ceccc0210426ea71",
+   "number": "OP09-008",
+   "name": "Building Snake",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Building-Snake-OP09-008"
+  },
+  {
+   "id": "op_683b9a9a390447ce1162be35a769d69e465faecac017cc6f77ae2f2dcafd522f1261a943743dd6549594450f8615415d36",
+   "number": "OP09-010",
+   "name": "Bonk Punch",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Bonk-Punch-OP09-010"
+  },
+  {
+   "id": "op_b55aa2080346e404999672b4b5f2490c3ca48fe1751f420fccda2c83bc5b870b62161c9b8d575c55af565f315bbfc820cc",
+   "number": "OP09-011",
+   "name": "Hongo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Hongo-OP09-011"
+  },
+  {
+   "id": "op_935e832fda238a8624bb8f09f578710fab30af61d7474c7ece3900df716e94390db16a1ce339b242276c3a648375611f9c",
+   "number": "OP09-012",
+   "name": "Monster",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Monster-OP09-012"
+  },
+  {
+   "id": "op_128a2d7ba7eaacf2d7248318733867cbcf0d35883f537a285be3721560ec64915921b9055abf31004e99ec41bbff532eb4",
+   "number": "OP09-014",
+   "name": "Limejuice",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Limejuice-OP09-014"
+  },
+  {
+   "id": "op_488fe0fb863ccc5ce4a275a1ec138522239e92969b899255491eb660c871c16632789719f5bc310ae65b1eb82962761117",
+   "number": "OP09-016",
+   "name": "Rockstar",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Rockstar-OP09-016"
+  },
+  {
+   "id": "op_9c34027674924436c8dea460ddf1009ffff2274b4e6de2369bd71f3fc2f1fb3699f20ee98d0f9c9e5646dae596a188519d",
+   "number": "OP09-017",
+   "name": "Wire",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Wire-OP09-017"
+  },
+  {
+   "id": "op_e29ad1f51b337cde0b37fd97de0f82f22466ccc5033b0e5f2e4dcc6eaf73336b7f4880f57f7b4a74842a4ba165c8e30399",
+   "number": "OP09-018",
+   "name": "Get Out of Here!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Get-Out-of-Here-OP09-018"
+  },
+  {
+   "id": "op_a6856955f5f7a66fde41f00f5b11e592a8761c47f4e8958b25990670f41f49fa9ae32b3a411a469e476a26368f6fe090a8",
+   "number": "OP09-019",
+   "name": "Nobody Hurts a Friend of Mine!!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Nobody-Hurts-a-Friend-of-Mine-OP09-019"
+  },
+  {
+   "id": "op_e3bf712d9f40300ca45525a779503ae4a8a67a194527e242aaa12b4411e3e9e7df5b2c4de590732397f879ee7129549d16",
+   "number": "OP09-021",
+   "name": "Red Force",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Red-Force-OP09-021"
+  },
+  {
+   "id": "op_946898b721350b66105fdbcc9c3e9774565e46010104c2ee79db1c41e41fd7298b6909605f9bedde64a54a9941c687aee1",
+   "number": "OP09-024",
+   "name": "Usopp (024)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Usopp-OP09-024"
+  },
+  {
+   "id": "op_0c56f17402c1494ea9f254fd8820daaac3a05998af8aee2715a173ab1603b18f5d27c50c89c6f326e813f33a09a40e312e",
+   "number": "OP09-025",
+   "name": "Crocodile (025)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Crocodile-OP09-025"
+  },
+  {
+   "id": "op_e26458411137e68fafe7165d84ed13f53f7dc6c568478e7648aa84865d4188e170a58b8c1fbcf98cf0c5b2f96aa6ef98fd",
+   "number": "OP09-027",
+   "name": "Sabo (027)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Sabo-OP09-027"
+  },
+  {
+   "id": "op_248a86818401f3ce819a94fdd77c12f0d5478441c71a02e8fbff896ad51657d43fa318aa4a0ebd851d88de78ea9c0be00a",
+   "number": "OP09-028",
+   "name": "Sanji (028)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Sanji-OP09-028"
+  },
+  {
+   "id": "op_8fee2a87202b5c7d5da71b62d06777a64e034cb394bfe1c74c7227e8a69e6b61367292509ca0f5b4813a23fbb299a6de9a",
+   "number": "OP09-029",
+   "name": "Tony Tony.Chopper",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Tony-TonyChopper-OP09-029"
+  },
+  {
+   "id": "op_16129476efb7b9bff94f194ace1fc57d67a0a2e1c7cf8223d211c77c9db99f0605b0c2f8a867000ff90a2e09f97145d19e",
+   "number": "OP09-030",
+   "name": "Trafalgar Law",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Trafalgar-Law-OP09-030"
+  },
+  {
+   "id": "op_c0a0d8f51ffe94c0ef504b8890380e515fddb9219758ed9e7d17ac59fc14c17aeb8564bdcc7e8488eb56fd7ac9e6314a2e",
+   "number": "OP09-032",
+   "name": "Donquixote Rosinante (032)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Donquixote-Rosinante-OP09-032"
+  },
+  {
+   "id": "op_c1ae4db6ed2e81c6cb157b7dce38f6bd13e5982e6d2fd67b908ed44f1b7a659fc3493d9f8ff11dc9fbc04efc9d99237b8f",
+   "number": "OP09-033",
+   "name": "Nico Robin (033)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Nico-Robin-OP09-033"
+  },
+  {
+   "id": "op_a37933eab5c0408dc48dc26ecbc722ffa07d075efae44e0b61fee693dd4458b6b4dd253a3c6b9e6d0f0a76b10c3d688e61",
+   "number": "OP09-035",
+   "name": "Portgas.D.Ace",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/PortgasDAce-OP09-035"
+  },
+  {
+   "id": "op_71eabc81313cb5c0928daec22c3803f8368ff5507a1b77b3c5c19ef3772f960cbb193aa1b27cffd56a640a221eaafeae24",
+   "number": "OP09-036",
+   "name": "Monkey.D.Luffy (036)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/MonkeyDLuffy-OP09-036"
+  },
+  {
+   "id": "op_d470efb3b0e67c8196366d88fe29ae1f33442a42e97cbaa996d3951e59b2cc0e064dc7791cfcdea7b5dd555132d873992d",
+   "number": "OP09-038",
+   "name": "Rob Lucci (038)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Rob-Lucci-OP09-038"
+  },
+  {
+   "id": "op_150948b7ac9ad47e52e9a263ebf97aa83ecb37fbf009891a93551f794ac5a03f17f08d8b2d05403a0b38a0e17bff9ab6af",
+   "number": "OP09-040",
+   "name": "Thunder Lance Flip Caliber Phoenix Shot",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Thunder-Lance-Flip-Caliber-Phoenix-Shot-OP09-040"
+  },
+  {
+   "id": "op_0c299c8b9f1eb4da646e1c06eb7c409cc9ab1ed79b9bc7603f677cc08a3375ddce04169c59501718aaf903ff249f3be45d",
+   "number": "OP09-041",
+   "name": "Soul Franky Swing Arm Boxing Solid",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Soul-Franky-Swing-Arm-Boxing-Solid-OP09-041"
+  },
+  {
+   "id": "op_9212dcd39c11b0cc68aac29ecd829bb4a90cda291486a0a38e5335714a3eac541aee16384f51942c06886df16b42dee01a",
+   "number": "OP09-043",
+   "name": "Alvida",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Alvida-OP09-043"
+  },
+  {
+   "id": "op_7d7a1a29c7d7fc5fc623813ebf0571fc345d6033265769ce3dc1d2802370a75153a3281168599a46dc86f232954c9679d1",
+   "number": "OP09-044",
+   "name": "Izo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Izo-OP09-044"
+  },
+  {
+   "id": "op_6ba27cde56b16e5a87281009feb0479d954fae4183c13114cffb86199fec3d59f40e78a5dec66bf0f699c1a0b2b2186264",
+   "number": "OP09-045",
+   "name": "Cabaji",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Cabaji-OP09-045"
+  },
+  {
+   "id": "op_355c27226bf2961e3734ec8879611fc99c175e8fc7b1a043fa448aeec87b72a8cd9254e140033e7cbd491acd70f551b704",
+   "number": "OP09-047",
+   "name": "Kouzuki Oden",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Kouzuki-Oden-OP09-047"
+  },
+  {
+   "id": "op_2ee3b6d64298d6a8a5b35c0066f0714492388a02dc81531f0b14fbb06bea39d102d8375f65cd5a09def2f1a37bb359f098",
+   "number": "OP09-049",
+   "name": "Jozu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Jozu-OP09-049"
+  },
+  {
+   "id": "op_feabfef5a0c829bcea4244ddd6bd65dae233e77f09670ed3c69fcf4023d7907cd1c1ad558603e36f02dac446257cc25964",
+   "number": "OP09-052",
+   "name": "Marco",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Marco-OP09-052"
+  },
+  {
+   "id": "op_5b387de8902481fb20b951f764c236ac647b89aba3d072276c7f63964fe4aa561927dab7f9ea23548d0c167a4e12e52550",
+   "number": "OP09-053",
+   "name": "Mohji",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Mohji-OP09-053"
+  },
+  {
+   "id": "op_c288dc86a8bb4b73d17a43a63560121640ea0cea0b8eeefdf52378cadaf5f727bd918beef3f78143c4ef75da417cbbdcbc",
+   "number": "OP09-054",
+   "name": "Richie",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Richie-OP09-054"
+  },
+  {
+   "id": "op_262e245d87a33f917e25822b331919d1314ff9001cdc70d811c82ff4a03090a6e58fb235007ac0ed3214dbe436e5bdb1e7",
+   "number": "OP09-055",
+   "name": "Mr.1(Daz.Bonez)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Mr1DazBonez-OP09-055"
+  },
+  {
+   "id": "op_e8e6d1e090beaf2aa66fd0fa9ca8b8fa2cd8a2cf0426d616d1c597ca3f722d7f892e4573ec9dd7af6311bc8c5ca1a795ea",
+   "number": "OP09-058",
+   "name": "Special Muggy Ball",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Special-Muggy-Ball-OP09-058"
+  },
+  {
+   "id": "op_0126f2d378e7bf7f46f1a498cc751a94f97b97bc14959445e4c7f28e03f1638c330e567edbc30747ef7560a4f20745793a",
+   "number": "OP09-059",
+   "name": "Murder at the Steam Bath",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Murder-at-the-Steam-Bath-OP09-059"
+  },
+  {
+   "id": "op_6655370d5deb618e20530a6d5a813be093e441a8dc421e8eb47946f49c65decfe8893f480e1169a29008cb7afcd3bb793e",
+   "number": "OP09-060",
+   "name": "Emptee Bluffs Island",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Emptee-Bluffs-Island-OP09-060"
+  },
+  {
+   "id": "op_b9aa8c27da77071ddb5d17fe9beda1e77a5677d1924449fa27b925249c1a13cd2758de910462713083571807a29728661b",
+   "number": "OP09-063",
+   "name": "Usopp (063)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Usopp-OP09-063"
+  },
+  {
+   "id": "op_a62bf8f7a79b7349bffda8de407b9e8e39eb6a3a00d600ffe4f2fbf2b420ef94213902c48d912682ed409302021d435213",
+   "number": "OP09-064",
+   "name": "Killer",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Killer-OP09-064"
+  },
+  {
+   "id": "op_61ec077c0426ffb39cb7c7961362b72cb6d6de130453ac3d949175f9d6effbec3b5ec95e4e306e7cc6befbce9fed9a5f7c",
+   "number": "OP09-066",
+   "name": "Jean Bart",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Jean-Bart-OP09-066"
+  },
+  {
+   "id": "op_8d8a4fa98bd3569dcc272cd9222f1907a911acd8eb4634221f7a8f4bb0b778e156194a12bb9c8db9db425dc358d44d1e2a",
+   "number": "OP09-067",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Jinbe-OP09-067"
+  },
+  {
+   "id": "op_e7dee1a16fd7b464aeda3790d96749d25381f45bbb42ee185fdc21062ef91a3cb7d3d4935186e843c65782b12ba97a737e",
+   "number": "OP09-068",
+   "name": "Tony Tony.Chopper (067)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Tony-TonyChopper-OP09-068"
+  },
+  {
+   "id": "op_cc2483e6e8aaf742527fecc402d2877a8258b14d6ba7c0017c02c6c02168995f7aa3f50010ffc2405ce8d17d73c9443e95",
+   "number": "OP09-070",
+   "name": "Nami (070)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Nami-OP09-070"
+  },
+  {
+   "id": "op_60d5a89d5b1a7ef4dc84bf68bcdf561d8ba18ce2415577d203b069f15f23f3415f3da4af4c42632ddd9d6c650079a644d5",
+   "number": "OP09-071",
+   "name": "Nico Robin (071)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Nico-Robin-OP09-071"
+  },
+  {
+   "id": "op_007efa31eb31c86099e31374f8f7baf01f64df0afaa5302e21754628cb2dc6b34bb1157fbb278cb2686027ba7fbd85ebb2",
+   "number": "OP09-073",
+   "name": "Brook (073)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Brook-OP09-073"
+  },
+  {
+   "id": "op_75ea487cb66e9908aad2875913e8fcf729cc3edca36c45c51cc052e46cce1411f22f798e7df88b6be88c5fdb80bf5946ad",
+   "number": "OP09-074",
+   "name": "Bepo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Bepo-OP09-074"
+  },
+  {
+   "id": "op_6ac1bbc56e7878c47be4db91dd0f412b955074e2d95a16f1cdd27ad250a9ca9181a6ebc714c9a1a5a27cbf2eea7a67a6d7",
+   "number": "OP09-075",
+   "name": "Eustass\"Captain\"Kid",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/EustassCaptainKid-OP09-075"
+  },
+  {
+   "id": "op_0e85a6ee8653d235d40bb35fdac1f91f6f74d36ceacf6fc65a8e3275310d7d87aec52c64ee68c35d3592de8c94b248238c",
+   "number": "OP09-077",
+   "name": "Gum-Gum Lightning",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Gum-Gum-Lightning-OP09-077"
+  },
+  {
+   "id": "op_20de280c111bcc7c16339fabe5c6567355ab104a4879f4b8e953bec999de30831999478227f3d30e7e248c046a1dfb9de8",
+   "number": "OP09-079",
+   "name": "Gum-Gum Jump Rope",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Gum-Gum-Jump-Rope-OP09-079"
+  },
+  {
+   "id": "op_e91d61f62e9ac54e5c7617d1332dbe801e7a010e49df868500c3f16206f137902167698df1aa5d1ef7304a19de1f51abf0",
+   "number": "OP09-080",
+   "name": "Thousand Sunny",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Thousand-Sunny-OP09-080"
+  },
+  {
+   "id": "op_d081e2c786c5567c9e08c8b77ee5374284ac16f8aeeeb9b600ab99da6158b9d18c92f4b694786aa2ec150c212a48d2f578",
+   "number": "OP09-082",
+   "name": "Avalo Pizarro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Avalo-Pizarro-OP09-082"
+  },
+  {
+   "id": "op_accbb55d4582045cba7f4ac107676d13d3da0a9a57419b2f91bb6861ee51a01432585d474bec5e79541b9e7fb006fd95da",
+   "number": "OP09-084",
+   "name": "Catarina Devon",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Catarina-Devon-OP09-084"
+  },
+  {
+   "id": "op_ebe267f3731a2bfd6bc33e7f2a7ccccefb5e7c17e224e5f278f20f0d2c5a6ebc9bc8ce16e8fe6d3a1764ed6fc3fa7ad886",
+   "number": "OP09-085",
+   "name": "Gecko Moria",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Gecko-Moria-OP09-085"
+  },
+  {
+   "id": "op_a0ff72c45190ec238d3271287636f6e57e5d6f358c858e79f9025f805b2caa903b94513cf04a394a745a384025d113f206",
+   "number": "OP09-087",
+   "name": "Charlotte Pudding",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Charlotte-Pudding-OP09-087"
+  },
+  {
+   "id": "op_c955c95bf563fa9663bf9905e52a919cb7a5d47dcf715e7c13963e0575aa1426727f7335517d396c52d8d01fea7cb23a7c",
+   "number": "OP09-088",
+   "name": "Shiryu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Shiryu-OP09-088"
+  },
+  {
+   "id": "op_d3767bb3149e4292b6d9a3105f4877c3bf6bf4e68d30aa8e4c9ee7bf5303f9621be852f3d3dd9f4d401ce6d292ff0da20e",
+   "number": "OP09-089",
+   "name": "Stronger",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Stronger-OP09-089"
+  },
+  {
+   "id": "op_a823aa827b59558b22ebff4bf422adcc9206dd730114f7d7d084ec0ec38a030d21bfc7edb4fefce3118fc9a16c2d2bc4e1",
+   "number": "OP09-091",
+   "name": "Vasco Shot",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Vasco-Shot-OP09-091"
+  },
+  {
+   "id": "op_de7e5b9623afcdeb0f150f7f0998697531f20d9f028a2095150b41e124111f44456d33187dd1eb03b9fb6eb40d982293ab",
+   "number": "OP09-092",
+   "name": "Marshall.D.Teach (092)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/MarshallDTeach-OP09-092"
+  },
+  {
+   "id": "op_e94ec92573f2279e68297cee9d09042bf74567c26a54e62ba919188d50d56467d0b466dcb406e8d9b052f15ea419eb2b53",
+   "number": "OP09-094",
+   "name": "Peachbeard",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Peachbeard-OP09-094"
+  },
+  {
+   "id": "op_f2271b09e6ca99f12ac41ff67bef7af0bba860314e3fbe8bf6c83105d5f8ee0c2c9831867757b5cb6574fe5e78eb9d302d",
+   "number": "OP09-097",
+   "name": "Black Vortex",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Black-Vortex-OP09-097"
+  },
+  {
+   "id": "op_7301cd16254e3f75a1861769db899c69df1a96be32d33f3453804fce87cf278e5d511779b9bc71964cf012c98d39606d7d",
+   "number": "OP09-098",
+   "name": "Black Hole",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Black-Hole-OP09-098"
+  },
+  {
+   "id": "op_a5b005d178044b13285001688b64144cbf87eacbbffff9fb94d38a8fdf0169aa4d3c8ccee9a63b3113d143250bc17c023f",
+   "number": "OP09-099",
+   "name": "Fullalead",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Fullalead-OP09-099"
+  },
+  {
+   "id": "op_b29b9b68586431ef2ce033510ad1948918f02dfa75bbf635075cb3037381eaf5069f59f56718beb7b9b50633cc0b5dc376",
+   "number": "OP09-100",
+   "name": "Karasu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Karasu-OP09-100"
+  },
+  {
+   "id": "op_9222106f141130bdb18abb628cafd4f3ec3c609535de651123964e9548224eb82797049efd8c759fb76968336053fcf04a",
+   "number": "OP09-105",
+   "name": "Sanji (105)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Sanji-OP09-105"
+  },
+  {
+   "id": "op_0c5d451e939ac642cafab9f5d7880c26c8b346bb65f7bdd3c2caabe98ba28464ee08dfc9fd09a9804c2c4bf95e465dc36c",
+   "number": "OP09-106",
+   "name": "Nico Olvia",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Nico-Olvia-OP09-106"
+  },
+  {
+   "id": "op_fd12709dc1c5457f1a9a21e799c245dd759e71fc3de19091a6a83e0d9c74d98e251642723d5b8a25b73464f96036e8d65b",
+   "number": "OP09-108",
+   "name": "Bartholomew Kuma",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Bartholomew-Kuma-OP09-108"
+  },
+  {
+   "id": "op_f458dcfa511979e3b6d7bd008bd48ca9cff06798ef9599686a28486de10dfe16cf0756f5dafdef193ada87b205ed35535a",
+   "number": "OP09-109",
+   "name": "Jaguar.D.Saul",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/JaguarDSaul-OP09-109"
+  },
+  {
+   "id": "op_451e537432c9af0926e27926021b2a047b26dc348727e3fe1cbb41cd6bb7d3613fc26293014897dd44c98cb38356532cb9",
+   "number": "OP09-110",
+   "name": "Pierre",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Pierre-OP09-110"
+  },
+  {
+   "id": "op_9e3c454165f3a70826ab99e5cf8616842fa9c847fd3ff348f7d66d3834eb90da9a674b0ac7a6972e1d13cab992c0a9d864",
+   "number": "OP09-111",
+   "name": "Brook (111)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Brook-OP09-111"
+  },
+  {
+   "id": "op_e6f9269b0aad4d63e17e11a4b12235216705410e3ae940e33c791e83096770bab5b09aba98e14cf301edf5a7ca92364b9b",
+   "number": "OP09-112",
+   "name": "Belo Betty",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Belo-Betty-OP09-112"
+  },
+  {
+   "id": "op_5cf64d38dda50b8e6c0ed4de509f0143d4a1e7e0d44ecaa6800a58e60b79e0df5c06501b87b2a51bc6f336a814ba2cf04d",
+   "number": "OP09-113",
+   "name": "Morley",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Morley-OP09-113"
+  },
+  {
+   "id": "op_e54bad6912bda0a1ee92609c8cdea7f9e9724853b17818531e0b3e8e9539d200ceec938b67afc9dfd838867827e46f6481",
+   "number": "OP09-114",
+   "name": "Lindbergh",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Lindbergh-OP09-114"
+  },
+  {
+   "id": "op_d2fbafbea13ac9b9fe8cd039a71f9460a0505609398594a3790d8339774b65b71504f0c42ef7f21e7eb72f6123b4ab163e",
+   "number": "OP09-115",
+   "name": "Ice Block Partisan",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Ice-Block-Partisan-OP09-115"
+  },
+  {
+   "id": "op_75ec0bdd08b30ee72824912d9fcf881db05af1c6d67ba24b545cc009a6b435185ef2016632ac9c74ef9ae5cccd4d0d3e54",
+   "number": "OP09-116",
+   "name": "Never Underestimate the Power of Miracles!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Emperors-in-the-New-World/Never-Underestimate-the-Power-of-Miracles-OP09-116"
+  }
+ ]
+}

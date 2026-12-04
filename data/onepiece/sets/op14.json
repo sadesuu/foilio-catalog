@@ -1,0 +1,1649 @@
+{
+ "set": {
+  "id": "OP14",
+  "name": "The Azure Sea's Seven",
+  "releaseDate": "2026-01-16"
+ },
+ "cards": [
+  {
+   "id": "op_92684373a225131cb4548b7200b3537fa13b7fef42a60ff6aa15fed53ce446a2e86be6d942d1e2727212f78cc23e8cb7c9",
+   "number": "EB01-003",
+   "name": "Kid & Killer - EB01-003 (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kid-Killer-EB01-003"
+  },
+  {
+   "id": "op_5825fb5946f32890a6f25ffacccc6e6584b69ce96abe190def9b7d0a1327f7d187155bcb4a277df64da6d7c7f5b03ca6aa",
+   "number": "EB01-023",
+   "name": "Edward Weevil - EB01-023 (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Edward-Weevil-EB01-023"
+  },
+  {
+   "id": "op_ee9bbfc3015e4d186a0ca15e6f73d394738b077ff6dfb61ba1cb048d858d8f5d9da33d8d5f3775cc9ae08d52f93eca1812",
+   "number": "EB04-011",
+   "name": "Scaled Neptunian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Scaled-Neptunian-EB04-011"
+  },
+  {
+   "id": "op_82b16330cfa74898d85a26a9d739ed35a56694c84ade7833c42ee700b832098a1b9bb7c8b16e8ca7c0d881fcdd939ed229",
+   "number": "EB04-012",
+   "name": "Kikunojo - EB04-012",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kikunojo-EB04-012-V1"
+  },
+  {
+   "id": "op_a701a72dc7e0385ed648a1402e038eaf9efd34b30c79ff453353927e7b62923dae7aa8a788dea3204bd7a70353e1b0541e",
+   "number": "EB04-012",
+   "name": "Kikunojo - EB04-012 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kikunojo-EB04-012-V2"
+  },
+  {
+   "id": "op_325c63aa82405a3ab2393d33d8c3c8b9d8d0e5f30cf66e038994e47113f9a0c7e838866afe36fa2a5519fab6928ff79b68",
+   "number": "EB04-013",
+   "name": "Carrot (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Carrot-EB04-013-V2"
+  },
+  {
+   "id": "op_cbde08f15b47259f99aa8f79f143051f5173a68c9530b7f7722bc59822ccc3ec9636a60f4b67780ac2ef641a865d3499b0",
+   "number": "EB04-013",
+   "name": "Carrot",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Carrot-EB04-013-V1"
+  },
+  {
+   "id": "op_39a12e408ec26c8bba0b0933aa778f325d0368d78b3ab6fd2642f2a440a98e711eb7499305990d5ffa24f26dd35dd202d1",
+   "number": "EB04-014",
+   "name": "Kouzuki Sukiyaki",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kozuki-Sukiyaki-EB04-014"
+  },
+  {
+   "id": "op_f84b4f4a6dbfb892f41556b37db6440a4f7fb238f177d4c54bb6fab10f41cab12c1027d1ab06f504713c9c4ffc1518af9c",
+   "number": "EB04-015",
+   "name": "Jinbe - EB04-015",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Jinbe-EB04-015"
+  },
+  {
+   "id": "op_aee77f39c10c43f979dd43da8d423bcd665e7b3b95d426e8bdfebd626689ef3cb4fb7820b34fb70cf5009a54eae9f224a6",
+   "number": "EB04-016",
+   "name": "Bird Neptunian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Bird-Neptunian-EB04-016"
+  },
+  {
+   "id": "op_77e9fe26f92578e562a282bd2def3471a286735d8db106893a3ef8d43d84b172a7f3160b95638c631cf69d60de7eaa2976",
+   "number": "EB04-017",
+   "name": "Mystoms",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Mystoms-EB04-017"
+  },
+  {
+   "id": "op_8926bd7782d8a29b9ce540687639dc40c9e1fbb2b518320c33d1db9e73fe0bbd9c25a62083a5dd9d3ace709d3000f9ab39",
+   "number": "EB04-018",
+   "name": "Megalo (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Megalo-EB04-018-V2"
+  },
+  {
+   "id": "op_cb987f6affb75e9807a1a887a3fce3117e7000aaf7f7daa76645938104df7ebbf3e053724f36ca92540d759826782321f2",
+   "number": "EB04-018",
+   "name": "Megalo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Megalo-EB04-018-V1"
+  },
+  {
+   "id": "op_5dea5253040f8874bcf6933c6f4c4e205506384e9d8f945439964c5f8ab1d7a8148104e51df75df8917f5eafd407a10b0f",
+   "number": "EB04-019",
+   "name": "Eleclaw",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Eleclaw-EB04-019"
+  },
+  {
+   "id": "op_03c764da325a6cfc52ad09efbfb19fcf9d82f9ac643759fe9198659ca6f80d091d3d00096e740e6858eb80c41044eedd58",
+   "number": "EB04-020",
+   "name": "Shark Brick Fist",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Shark-Brick-Fist-EB04-020"
+  },
+  {
+   "id": "op_90352898a7aaa7393e7793cb81f50a2caf45e2dbc43ea074b533dff73ec309879a4097c4efe9af99c9160d02e7c74b0da4",
+   "number": "EB04-021",
+   "name": "Igaram",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Igaram-EB04-021"
+  },
+  {
+   "id": "op_a2fc5b33cb27c8dc5bed08717f0df35ec9f8c111a755b68f4d2391e50e3f8f4752642b698548ffa4190ac1aaa6dbea3110",
+   "number": "EB04-022",
+   "name": "Issho - EB04-022",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Issho-EB04-022-V1"
+  },
+  {
+   "id": "op_dc2ae373d557d903ab1752391266439b37df72f65182c58bbb0c5a4b92770fe2ad022f87dd76dd367b2ada0f758a88691c",
+   "number": "EB04-022",
+   "name": "Issho - EB04-022 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Issho-EB04-022-V2"
+  },
+  {
+   "id": "op_034ec76ff7f9b1f1e3045ab18eeb5d17fb457310486259d9bdcfe42221b04c45b8d7fc72fcf4882e29e6b0ebff0601e2f9",
+   "number": "EB04-023",
+   "name": "Chaka & Pell - EB04-023",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Chaka-Pell-EB04-023"
+  },
+  {
+   "id": "op_811aedea3314ffaa5860ffbce857cb0296120408c7c7bceb4562602c1f127e38b398ff9cd21cee74e64d78802a7a49e023",
+   "number": "EB04-024",
+   "name": "Terracotta",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Terracotta-EB04-024"
+  },
+  {
+   "id": "op_a162f49a1dad7fc8f71fcac43261a8c2c4093dd55a48cc321cebb99578b4b1ecbe27dc60f4cf7b38ea9f86ddd1944f5591",
+   "number": "EB04-025",
+   "name": "Nefeltari Vivi (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Nefeltari-Vivi-EB04-025-V2"
+  },
+  {
+   "id": "op_bd91542f11f9a4d3ccf90d01ade539263c589d231e3c66b10f3edc3b5aa71db4738d4df0625b52d2dc5e95fa263a310592",
+   "number": "EB04-025",
+   "name": "Nefeltari Vivi",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Nefeltari-Vivi-EB04-025-V1"
+  },
+  {
+   "id": "op_e1dd617a193bd4814305e813d60ff9e131ba7ad106bd15abcd6fba237261239feb5fad9e11ccc1ce4a8664c99603b80ac3",
+   "number": "EB04-026",
+   "name": "Bluegrass",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Bluegrass-EB04-026"
+  },
+  {
+   "id": "op_360a60d87a86fb2f88fb6e119796b256b17b206a3bd0168bb4f065652a8544902d2a10f9ff0226a7a22be3b9703a67bc1c",
+   "number": "EB04-027",
+   "name": "Boa Hancock - EB04-027",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Boa-Hancock-EB04-027"
+  },
+  {
+   "id": "op_0d30fec36a1136a0345cceb778a02afa0a6aa9fb2d1c62bae367a77478a0ed43f5e740c8eff31eff3497574d137fc98c6b",
+   "number": "EB04-028",
+   "name": "Ice Time",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Ice-Time-EB04-028"
+  },
+  {
+   "id": "op_fd6448d04d13d57cdf61bd19ec4ec6386d45a7b0820e625810f4e9dcde333798b34154bf409613ea9bd42621b809ede631",
+   "number": "EB04-029",
+   "name": "I Heard the Sound...of a Lady's Teardrops Falling",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/I-Heard-the-Soundof-a-Ladys-Teardrops-Falling-EB04-029"
+  },
+  {
+   "id": "op_3b2ebf7cc0fd46c2087ed1349e8b3e50c778c402244fdaab222602f15670e55d4d51666e638e53b452e1b975f16d371744",
+   "number": "EB04-030",
+   "name": "Kaido",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kaido-EB04-030"
+  },
+  {
+   "id": "op_5bf60e435ba691dc4e786578b8c3e69f567a53b000252c5ba07ee43d7d3b130515ab3fb35c5778de4fa80a1503b939d1f8",
+   "number": "EB04-031",
+   "name": "King (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/King-EB04-031-V2"
+  },
+  {
+   "id": "op_bff53b8616d920a31a3130819ae4c306c960c4b14cb92d19f07709fafc62ce469a7e99ebdc2bf14a862542b87828c7b349",
+   "number": "EB04-031",
+   "name": "King",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/King-EB04-031-V1"
+  },
+  {
+   "id": "op_1c5969c3129bdcfed5e8bded5974c6f4eac51dae4cd8c222592b96652e16a21dcac8a2617d77a026ca3ff8d89fec4417f7",
+   "number": "EB04-032",
+   "name": "Queen",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Queen-EB04-032"
+  },
+  {
+   "id": "op_5682f3ee033adc635a025c57ca75e12b1de365f6e681c197d9d03cc9dbc2c056b2adc32c3fe7c0c4a72f583b5ee8c671c1",
+   "number": "EB04-033",
+   "name": "Groggy Monsters",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Groggy-Monsters-EB04-033"
+  },
+  {
+   "id": "op_d495f0277c6006983ab5a134246229bd2bdfda59fc170cd2a1705ee840c56a6075e7c3e1994b830027a7e3ae771886c814",
+   "number": "EB04-034",
+   "name": "Charlotte Pudding",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Charlotte-Pudding-EB04-034"
+  },
+  {
+   "id": "op_eef5f91a2333291cd7680712a92d0a341e59a5070f7d0692ba4cef6ac30517385dfa1d54af001853beeed09a67d8912181",
+   "number": "EB04-035",
+   "name": "Hitokiri Kamazo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Hitokiri-Kamazo-EB04-035"
+  },
+  {
+   "id": "op_2a5a54eedb4003ec5dafe699b22fa023e772edfd7904b3835e046e549c982ab4aea27d7417a89907dcde6d3b5212bccccd",
+   "number": "EB04-036",
+   "name": "Foxy (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Foxy-EB04-036-V2"
+  },
+  {
+   "id": "op_3e823a9ae46bda57c28699619fba40550b472fdde35e4b902e2f1562d4ecc987c5ae5f228d71df0a193b7bcca5ab1e3145",
+   "number": "EB04-036",
+   "name": "Foxy",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Foxy-EB04-036-V1"
+  },
+  {
+   "id": "op_db220fb4b2d6e739fd0fabb7bf06a46c3d87d37c29669cda6487c746767e2ec54c15e977227d8bc2dea9e64c5cbaf2ad64",
+   "number": "EB04-037",
+   "name": "Porche",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Porche-EB04-037"
+  },
+  {
+   "id": "op_2d9ebd707b31b5ccab06a430e43afa9538a2f1dc2dceb465c3a8ffd1b1faed70522585a3264760d01a4a60128e4e6c58a4",
+   "number": "EB04-038",
+   "name": "Rosinante & Law",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Rosinante-Law-EB04-038-V1"
+  },
+  {
+   "id": "op_b19bbefe23dae534a365905bc240711872743445597bcb92abc662226de1d14eaf0bc3a3d5b7b7379f7b170aa003455198",
+   "number": "EB04-038",
+   "name": "Rosinante & Law (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Rosinante-Law-EB04-038-V2"
+  },
+  {
+   "id": "op_6df6d7ccec23015aa73ce5a357a08c173783d5eb710ff4bd034b6b56fa9dd7d2e422604b5690e38e8acd36e0383bed4d71",
+   "number": "EB04-039",
+   "name": "Eustass\"Captain\"Kid - EB04-039 (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/EustassCaptainKid-EB04-039-V2"
+  },
+  {
+   "id": "op_7845da1884eee1867d51027b7b369e8f437a6e64ce9bdcf682b4c668852dbc4d68f777932f1220a44bf4d7041b3671ef86",
+   "number": "EB04-039",
+   "name": "Eustass\"Captain\"Kid - EB04-039",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/EustassCaptainKid-EB04-039-V1"
+  },
+  {
+   "id": "op_70a710edbc2677fdb40ecb3c0b3bcec0b5450227edf0615ed67565cd4689693612c3974523131fb7c7564921af8c6bc667",
+   "number": "EB04-040",
+   "name": "Flame Dragon Torch",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Flame-Dragon-Torch-EB04-040"
+  },
+  {
+   "id": "op_228eb04b6c381b877eaf2dcd2a2eabe046be20456bd591aca02930287d956de4b978e14169d83fdb7180f151d40c2b3e4c",
+   "number": "EB04-041",
+   "name": "Stealth Black",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Stealth-Black-EB04-041"
+  },
+  {
+   "id": "op_c187be293695b01de7fe3a816c2b42bd68579277396f949c139ec1cb991ce13f9986bcdc9a5bc242183e432bbbfd3bcf72",
+   "number": "OP06-093",
+   "name": "Perona - OP06-093 (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Perona-OP06-093"
+  },
+  {
+   "id": "op_466148801fcc3bfd613526f3ebf8a2870291ffc2ad6738abfcedb2e46811308925367669e3c6c8ed45e00b58342fcbdb9d",
+   "number": "OP07-046",
+   "name": "Sengoku - OP07-046 (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Sengoku-OP07-046"
+  },
+  {
+   "id": "op_4ee11cf0160b2beafbdca1f2b2d97c732f5a912040a6a4a075f9b2c1ed9854da4fb60a2a4c742526538004f28bc223a84f",
+   "number": "OP09-051",
+   "name": "Buggy - OP09-051 (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Buggy-OP09-051-V2"
+  },
+  {
+   "id": "op_d39a82bc7d975afff92777c65765e2d18afe816111e98f970c5bcea3ced32859136c51ee478bad5ccb3749158192d6f3c5",
+   "number": "OP09-051",
+   "name": "Buggy - OP09-051 (SP) (Gold)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Buggy-OP09-051-V1"
+  },
+  {
+   "id": "op_9d176127b7d10b267930c83fc9daa0129a3b0ae44e53f9a303fc4ed0fe1e9746d52d33d0c85ce64a5b735ea388ba48d0d1",
+   "number": "OP10-065",
+   "name": "Sugar - OP10-065 (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Sugar-OP10-065"
+  },
+  {
+   "id": "op_df0b21f0b229b3ad254b07d50ee3c3eca3a018029acb206e8bfd61314fa3983e4e43b5a090fe21dc3b37b430f61d1d5573",
+   "number": "OP12-030",
+   "name": "Dracule Mihawk - OP12-030 (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Dracule-Mihawk-OP12-030"
+  },
+  {
+   "id": "op_7ffc247f74e3b2653ec9e8744ebc812c778fbf81f9baba5b053e4963e5bdfd14fb35ad0a4c2de6649110d93ee5e4b841ac",
+   "number": "OP12-108",
+   "name": "Donquixote Rosinante - OP12-108",
+   "subType": "Foil",
+   "rarity": "TR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Donquixote-Rosinante-OP12-108"
+  },
+  {
+   "id": "op_07add9bf1ed1b63f2c2791aa2884b9b32ad2cfefe68cc0b4a88c0d1b9f0024f4e2030e0396f5a399ba6865e4ae991624c5",
+   "number": "OP14-001",
+   "name": "Trafalgar Law - OP14-001",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Trafalgar-Law-OP14-001-V1"
+  },
+  {
+   "id": "op_9636fb601399cf68e6f68dac3ec315fbd980ab3715300b3e7f4a42738220b0f219ec0b6dcb2d4b7a0f247b29c4b413d721",
+   "number": "OP14-001",
+   "name": "Trafalgar Law - OP14-001 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Trafalgar-Law-OP14-001-V2"
+  },
+  {
+   "id": "op_9ff83a33085eb770ff6f45a90446b331e6714e02ffe6fe115c3ad3f4c503b5716745fe4da8db4c930758b31874d4a696b9",
+   "number": "OP14-002",
+   "name": "Urouge",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Urouge-OP14-002"
+  },
+  {
+   "id": "op_4c6ff785771954abde90d5db2ac1734c65adccc848d05038be1df067467eefd1c0a3c861037289d341f20d6af9e685d616",
+   "number": "OP14-003",
+   "name": "Capone\"Gang\"Bege",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/CaponeGangBege-OP14-003"
+  },
+  {
+   "id": "op_2ac3c32bcac451188483692cb1bb503885379b48b72eb5d193d85aa9ff1da56ed8f1b2616fff584214e7f39ea2d39de769",
+   "number": "OP14-004",
+   "name": "Cavendish",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Cavendish-OP14-004"
+  },
+  {
+   "id": "op_917b93d3120f6f0fdbb48428ce5791f43a7f7f750439ea3ae8a28bb2122e74b4ed85dd83b7ec59b35aa060839a8bc97513",
+   "number": "OP14-005",
+   "name": "Killer",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Killer-OP14-005"
+  },
+  {
+   "id": "op_0bdf0f2ff5b673f8775c7bafe319777df59cd049c16fe82550fbb418e2ad7a8ab8a8915b070fc14d27632eb92ef1cc5488",
+   "number": "OP14-006",
+   "name": "Shachi & Penguin",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Shachi-Penguin-OP14-006"
+  },
+  {
+   "id": "op_675c0070a34aa9c1a6deece1d9e818c08e52d415d31b996f17add719388fa1ac5e6449d9530b26936d5dae507dc4907883",
+   "number": "OP14-007",
+   "name": "Jewelry Bonney",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Jewelry-Bonney-OP14-007"
+  },
+  {
+   "id": "op_3a701318e181c418eed18d9077a8c65ee3becc9486a839c25f74792b0b3282a1c2338e2ec842d9978e3be9112a4ba37c12",
+   "number": "OP14-008",
+   "name": "Scratchmen Apoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Scratchmen-Apoo-OP14-008"
+  },
+  {
+   "id": "op_c865e37c01442091e26f6d3572f6fea484af8b603dfd9d87ea6a0becfdea69a23c07b8c6a5e1c3141786c6f78c13c48c03",
+   "number": "OP14-009",
+   "name": "Trafalgar Law - OP14-009 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Trafalgar-Law-OP14-009-V2"
+  },
+  {
+   "id": "op_d4fe48789d7467b98251053e612a796c648bf6604aadd284608b18139031d6e435ac7ee4b3c32aed476b5fb47649ace506",
+   "number": "OP14-009",
+   "name": "Trafalgar Law - OP14-009",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Trafalgar-Law-OP14-009-V1"
+  },
+  {
+   "id": "op_1399dc38b809fbe7c2ac26f4c129c6558cb55fd54fc2967bbfe70eaa52820fa139feee489ffdab9029b8f37d4904d40a9c",
+   "number": "OP14-010",
+   "name": "Basil Hawkins",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Basil-Hawkins-OP14-010"
+  },
+  {
+   "id": "op_30eec18f872e25a8c392707a6cee182d802edde0e4d57018204032028c88e0ba7df282e004c275991d04de1c2a1ded75c4",
+   "number": "OP14-011",
+   "name": "Bartolomeo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Bartolomeo-OP14-011"
+  },
+  {
+   "id": "op_f53610a113078e1282cc234aed56b60c8573f08859ba17ebc53ea86d7b1dea77a06f8850709b6c67f7088ddd1c29637cc8",
+   "number": "OP14-012",
+   "name": "Bepo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Bepo-OP14-012"
+  },
+  {
+   "id": "op_584b92ebf3e8386ca4c2dd9e11429794a6202a80eb6b16903a4e89bcfb47a7b31d3aa8f4398be376baf26de84ef25ed52c",
+   "number": "OP14-013",
+   "name": "Monkey.D.Luffy - OP14-013",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/MonkeyDLuffy-OP14-013-V1"
+  },
+  {
+   "id": "op_ea93903c42cb74df11975ea9d7c2d5dc319d105104443ca3b6bb865000139ecf4593ada1e1b09915a65cbe7cdd1e48fb73",
+   "number": "OP14-013",
+   "name": "Monkey.D.Luffy - OP14-013 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/MonkeyDLuffy-OP14-013-V2"
+  },
+  {
+   "id": "op_9606f8520e58a8d37cdeae84270135e1deb722ce9a3064fc261feecf1abf01d91e954a77bf85bd8cfd52f6d41bc33a1e82",
+   "number": "OP14-014",
+   "name": "Eustass\"Captain\"Kid - OP14-014 (Dash Pack)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/EustassCaptainKid-OP14-014"
+  },
+  {
+   "id": "op_c6106c667aa777cc0718027c29bf2ee61f30c19b8a12e92a78128c80b9ed2cddb6efd38414129e6533007dc15a88338f28",
+   "number": "OP14-014",
+   "name": "Eustass\"Captain\"Kid - OP14-014",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/EustassCaptainKid-OP14-014"
+  },
+  {
+   "id": "op_86b2d0d463eefb805885617af8bb19d9ea64c6b74e54351f3239c8bb75f03093fe0a9569d8398b91efd0ce81faf52d45c3",
+   "number": "OP14-015",
+   "name": "Roronoa Zoro - OP14-015 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Roronoa-Zoro-OP14-015-V2"
+  },
+  {
+   "id": "op_db07de56bb5e135fe84964fb486c681c0cf93b93f9002a1c82418d7c0f60cab94548a990eef0c4f735b78a741648ba3d40",
+   "number": "OP14-015",
+   "name": "Roronoa Zoro - OP14-015",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Roronoa-Zoro-OP14-015-V1"
+  },
+  {
+   "id": "op_0b371cb2691a3e43c9d996279c24850163b54d63b6b686c87d3a4634aa303464081e08e9af6f84daf8d1c6655602714eca",
+   "number": "OP14-016",
+   "name": "X.Drake",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/XDrake-OP14-016"
+  },
+  {
+   "id": "op_fb6a433805ab60262b64dcd9a811e831d71ba583156813dbbe545b25b3748b62cfa70b432952755407cdfb1f756d953b6f",
+   "number": "OP14-017",
+   "name": "Chambres",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Chambres-OP14-017"
+  },
+  {
+   "id": "op_dee5595ada6b5291319aebff6aa18d3043f0186ace4d36dfae10e3062dc57aea4ce192d4719a79e6a61b08d22a32f30583",
+   "number": "OP14-018",
+   "name": "Time for the Counterattack",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Time-for-the-Counterattack-OP14-018"
+  },
+  {
+   "id": "op_0a12ec818e4b24aabbe0a9023a1c67981919f404940346aef2de4f6f02ff508e297f9a3ad851894681d5de826dd1f14170",
+   "number": "OP14-019",
+   "name": "I Have a Plan to Take Down One of the Four Emperors!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/I-Have-a-Plan-to-Take-Down-One-of-the-Four-Emperors-OP14-019"
+  },
+  {
+   "id": "op_6104785c6e7654fc7727a695bb350d427f0740736f16adc4519b5bf5a6cd0cfbff6cc3f65454e0a5303882c43614f4667f",
+   "number": "OP14-020",
+   "name": "Dracule Mihawk - OP14-020 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Dracule-Mihawk-OP14-020-V2"
+  },
+  {
+   "id": "op_baf62fd002e8265340fcaa54197d656190d2c740c8763d107bd4b0b586458c30ba0719d722f8aa961f4c62e3af8cf77a5d",
+   "number": "OP14-020",
+   "name": "Dracule Mihawk - OP14-020",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Dracule-Mihawk-OP14-020-V1"
+  },
+  {
+   "id": "op_cc2270476cd862fad436026d3e36d849021c163ab30bbed15d9a28874e14865baf13076ca5bb9d64304f9b72476312ff5c",
+   "number": "OP14-021",
+   "name": "Issho - OP14-021",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Issho-OP14-021"
+  },
+  {
+   "id": "op_468285c4b124dad5026975c757be2a33f9cfb895b06ee0413cb41c81c1d03a04cb1b094452b4ae1aeccbce153730644b32",
+   "number": "OP14-022",
+   "name": "Usopp",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Usopp-OP14-022"
+  },
+  {
+   "id": "op_4df01451b02a2aba010d2b233d114078387f013cb2f24fab104426bdde87b54ed93e578b238d5f3d13ccc19f088d710ef0",
+   "number": "OP14-023",
+   "name": "Kikunojo - OP14-023",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kikunojo-OP14-023"
+  },
+  {
+   "id": "op_ddd0d3f2562c97ff4923c8f5d3b36f0fba0e0008f68f9990002c56bef3203a4ae7a911ee2ba24fd6c5992d7a1351b0d447",
+   "number": "OP14-024",
+   "name": "Kin'emon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kinemon-OP14-024"
+  },
+  {
+   "id": "op_4036cef0a2df6e1d273fc243b39f97f0f89a309026a27a68d812d5277af997291bbd8e1ab145c08f88ab6de0312543ae31",
+   "number": "OP14-025",
+   "name": "Kuro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kuro-OP14-025"
+  },
+  {
+   "id": "op_73d616266f8d82860c3233f304ab4cbd7c7e0363ed076305ede99b289dfc67d5e8cf2217bec5da80d38d02235c9afd8cc9",
+   "number": "OP14-026",
+   "name": "Kouzuki Oden",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kouzuki-Oden-OP14-026"
+  },
+  {
+   "id": "op_db1be92539032113cf78d8a122cc882c6c8d3a87fd73c424f4a3eae44a36c49304932554a496addcc5156cad4348676e9d",
+   "number": "OP14-027",
+   "name": "Shanks (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Shanks-OP14-027-V2"
+  },
+  {
+   "id": "op_fcb87bef3bc182ac522e9336b256ee84933bd0ffeea0b7561f1ce5cd33f4a143a159d97568ada4bbdf989bd7b99651f5cd",
+   "number": "OP14-027",
+   "name": "Shanks",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Shanks-OP14-027-V1"
+  },
+  {
+   "id": "op_b0e265cc47fb9d5d7292c8e998fce9aebe61b133103de04b53e4ac3309060bda8ec0585a5b3279797958a8c473d2c814e8",
+   "number": "OP14-028",
+   "name": "Johnny",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Johnny-OP14-028"
+  },
+  {
+   "id": "op_0c6fdcf308eb1ccce9d97f176626f2249ed7cfd5d03e041741e0a166ae6d406c56a9dce74821a22cbc4ff86997b487a3f6",
+   "number": "OP14-029",
+   "name": "Tashigi (Dash Pack)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Tashigi-OP14-029"
+  },
+  {
+   "id": "op_7f9ec750ca86d47d6207818899c2b46a0d568e9315f2bab4722bbbce7db827cbd38fe057a6087f0a8f854f3a8776bee20b",
+   "number": "OP14-029",
+   "name": "Tashigi",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Tashigi-OP14-029"
+  },
+  {
+   "id": "op_2d559ac30295b21c3222e5e28f3e7f97df1ea5aedbac4d692df4d3ebe3ffee0a707034296cbe621188afef39e05f76099d",
+   "number": "OP14-030",
+   "name": "Chaka & Pell - OP14-030",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Chaka-Pell-OP14-030"
+  },
+  {
+   "id": "op_1e6c00e40e086f6f64dc7ce07e885993dbb52a217d6fb970aaabff181fe163ca066ea8edfe8d4a5e1fccc5300f4859f051",
+   "number": "OP14-031",
+   "name": "Nami (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Nami-OP14-031-V2"
+  },
+  {
+   "id": "op_bf5cb42246d2804fd5621256ca0b3586a2d9701ad0c904a7fa8f3c2f2b4a2ba419c5a07fe549e77bf61504fc78c0cea4b1",
+   "number": "OP14-031",
+   "name": "Nami",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Nami-OP14-031-V1"
+  },
+  {
+   "id": "op_1234c1e5c073f72315d7f4c47698bf5452739621503dffa9d1be4c3c9f6ed155bdf63fe4b5849c84fd1be4afb36036b36e",
+   "number": "OP14-032",
+   "name": "Humandrill",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Humandrill-OP14-032"
+  },
+  {
+   "id": "op_7d6a0063faeea4b191e8a361e262822500661db117788b5fb9a91a25ef1e9f0b949921d6cfba2dfc2e79084946c38c491b",
+   "number": "OP14-033",
+   "name": "Perona - OP14-033",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Perona-OP14-033-V1"
+  },
+  {
+   "id": "op_bc6bccb1c0b10d77f7447c153a301b98e39f4dbe24bc1a61c07080fabe9ac9b66e162047559f29c77da2478e7942ec6306",
+   "number": "OP14-033",
+   "name": "Perona - OP14-033 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Perona-OP14-033-V2"
+  },
+  {
+   "id": "op_d078225cbb8b11e4efb3a424de53d7f084dcd90c2c0b1f7024c9ae647cc60f685468c3812fc0c8dc5bb375b3f2840f4324",
+   "number": "OP14-034",
+   "name": "Monkey.D.Luffy - OP14-34",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/MonkeyDLuffy-OP14-034"
+  },
+  {
+   "id": "op_e917bb8b42d71fb29e37e2a8407b6a86ab46612be04ea6b96ef00779aa944a2e09f460f98c4c6ee90b4e1c45c6eb869b48",
+   "number": "OP14-035",
+   "name": "Yosaku",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Yosaku-OP14-035"
+  },
+  {
+   "id": "op_c4316068c9137d8ad8665f97147729ed26c1890f3b81661c6f6b3aa606ea98f00804d1a7d24538feb72563e3e0f3dacade",
+   "number": "OP14-036",
+   "name": "Strive to Surpass me, Roronoa Zoro!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Strive-to-Surpass-me-Roronoa-Zoro-OP14-036"
+  },
+  {
+   "id": "op_7ec1e81105b006efcaf5d3c07f4305804b146c5dc438b4df2e2191df1a0d8461907b21555e8f5dea0bd2caba166097575b",
+   "number": "OP14-037",
+   "name": "For Fun",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/For-Fun-OP14-037"
+  },
+  {
+   "id": "op_9542a4a06ad32473da6d7f5715ab1d92763a3cf3feb4f42fb374c0a788056a3f30ebc07c8116aeaa440b272e344f3af43b",
+   "number": "OP14-038",
+   "name": "I Never Bother to Remember the Faces of Trash",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/I-Never-Bother-to-Remember-the-Faces-of-Trash-OP14-038"
+  },
+  {
+   "id": "op_9e274d73375c9e1bcbb29811906643ea8422b31a0ea60cd792c94afdf467f8b71505360a25d7e7e8568d93c45cf9699d90",
+   "number": "OP14-039",
+   "name": "Coffin Boat",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Coffin-Boat-OP14-039"
+  },
+  {
+   "id": "op_1fa04655c20b57ea0cc2b26eaa251c9cd93ca0a6ad42d04fcd6b65f1a8aeb6fca186b3dea0bee445140add9696007ccd12",
+   "number": "OP14-040",
+   "name": "Jinbe - OP14-040",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Jinbe-OP14-040-V1"
+  },
+  {
+   "id": "op_cf40e9ba8c3def7fa1c998a389fe8e1554151c20e19610966f78151e4896f8e0e28b09503b24f0980370ccbe9003d028b0",
+   "number": "OP14-040",
+   "name": "Jinbe - OP14-040 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Jinbe-OP14-040-V2"
+  },
+  {
+   "id": "op_3271a6c1ea91e1d8abad6c4da09c496cb4eef6b6d69c98c0fd54ca5b0c6e9356e3d898b13db8ffea74f4bb558df348aaa1",
+   "number": "OP14-041",
+   "name": "Boa Hancock - OP14-041 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Boa-Hancock-OP14-041-V2"
+  },
+  {
+   "id": "op_982a3a17b4f4b5a7812e14e4070f0772dbb506142aceba63707cceaf0a6e192ac59aab6f2955895930954a807fa7fb0c8c",
+   "number": "OP14-041",
+   "name": "Boa Hancock - OP14-041",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Boa-Hancock-OP14-041-V1"
+  },
+  {
+   "id": "op_ba47e63cba684ca5dd9f3910f804bd3a5ec9caa034368c081f8b9addff6a00540eb82eb5d56d884a8de54e2e2dc81eb01c",
+   "number": "OP14-042",
+   "name": "Arlong (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Arlong-OP14-042-V2"
+  },
+  {
+   "id": "op_e163e6bc0f7e154e4dfffb08158fbacca225477d21b85697bc92dc9ecf2f61a273fc95ae1d786423f0f4bf33b08c0031cb",
+   "number": "OP14-042",
+   "name": "Arlong",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Arlong-OP14-042-V1"
+  },
+  {
+   "id": "op_cd06090fce10c728a0dd6434e888dd72fcec60b8e9c23789d64da96cf918f697558c88114526eff497a55902c63f3aa459",
+   "number": "OP14-043",
+   "name": "Aladine",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Aladine-OP14-043"
+  },
+  {
+   "id": "op_e4e65fec42b63c3f5948b03522a582f21ff48d916412501cd6d121339c200efccc9b2c3117d200618f70dee9ada286adfb",
+   "number": "OP14-043",
+   "name": "Aladine (Dash Pack)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Aladine-OP14-043-V1"
+  },
+  {
+   "id": "op_e9e9b8c6a0d52d5c74195819732fb9a1ad8a747044a6d9e50b4ba13222566f5b8941bf98bca3e7616d2422dd4e80948e27",
+   "number": "OP14-044",
+   "name": "Edward.Newgate",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/EdwardNewgate-OP14-044"
+  },
+  {
+   "id": "op_8ee96d729ed6604da3c7f0a1c5bb368b86abc4e10fcf7548eee6fb3e3483da3c075ddc8a590bf38a89c52a4e4f3d43b2f9",
+   "number": "OP14-045",
+   "name": "Kuroobi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kuroobi-OP14-045"
+  },
+  {
+   "id": "op_fd7bfa5ebbd2fe9d55f7516f01f7d689bfcba40981dc9da5521c6cd1ad75e346d63cfb37722a8dec0d30b339213b225099",
+   "number": "OP14-046",
+   "name": "Koala",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Koala-OP14-046"
+  },
+  {
+   "id": "op_ad5be8b990a0ece7bbec8b36135f5729f38482f18ba8494fa048ada5dee340c67af7c35987b5bf228db6f4794d50a5982a",
+   "number": "OP14-047",
+   "name": "Shirahoshi",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Shirahoshi-OP14-047"
+  },
+  {
+   "id": "op_4fb70610c22c0bd91e46e7c38ca2a45082f7c36ef33108db9d27a7864c2a1e362918d5861dc736e5c9f295e7057075b4ad",
+   "number": "OP14-048",
+   "name": "Shiryu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Shiryu-OP14-048"
+  },
+  {
+   "id": "op_ddfe058d9b57118ce8cc85bd81010bce2a5def6eac86118d5bf0a04a00a4d033cf5edfc356931a6cd980c3f416560332c4",
+   "number": "OP14-049",
+   "name": "Jinbe - OP14-049",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Jinbe-OP14-049-V1"
+  },
+  {
+   "id": "op_fc5ed36d7d3307235de0baef7b264772cc2f2cf61d944213d35ba9678e15cd47082950fe901a1aa28192626de435b1f3c7",
+   "number": "OP14-049",
+   "name": "Jinbe - OP14-049 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Jinbe-OP14-049-V2"
+  },
+  {
+   "id": "op_6f46784f57c011b0f3d5e5f90dd9368f58a7985f8df04e03cab76edf457e4a8bf94a70318cfec1a4fb4b1595da9e75c446",
+   "number": "OP14-050",
+   "name": "Chew",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Chew-OP14-050"
+  },
+  {
+   "id": "op_497240f5a7cceee6982e4d9d85245ec4a6939327312455ca898ce644d8edcae8dcdd2ecbb5a4a73a382837d1914043f9be",
+   "number": "OP14-051",
+   "name": "Hatchan",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Hatchan-OP14-051"
+  },
+  {
+   "id": "op_925d5826835c777ac13f8794724f78df4078bedf3289787a12d64d45260792aabc234e6ecbc5b814980da2fb14aca86ac0",
+   "number": "OP14-052",
+   "name": "Hannyabal",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Hannyabal-OP14-052"
+  },
+  {
+   "id": "op_764b3cc83e59ab8fa9b1db0f6904b3a40fb9179a171efa8404f92336a65a521fb96e3439340684bf5ec9f133ffc759db92",
+   "number": "OP14-053",
+   "name": "Vista",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Vista-OP14-053"
+  },
+  {
+   "id": "op_3e32292e2d76b7e15e4b0f397029bbc6b9bdd28901809cac2e355de4086b37fbf4d5a522e6951fa38dde1e9279b19d8b12",
+   "number": "OP14-054",
+   "name": "Fisher Tiger",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Fisher-Tiger-OP14-054"
+  },
+  {
+   "id": "op_2b8eb1fcd09a686e964a6f7620783f8103872bd6ca70ab5319781397766b8c5415bb36d99b60cf3732253c49d699b03d3c",
+   "number": "OP14-055",
+   "name": "The Macro Gang",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/The-Macro-Gang-OP14-055"
+  },
+  {
+   "id": "op_8a1eefab678818ff71f9e3a670121374ca919f09718f84b4a0e4d34dcf92160ee637964919ddc284aefb7e2cfa7ce00a80",
+   "number": "OP14-056",
+   "name": "Wadatsumi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Wadatsumi-OP14-056"
+  },
+  {
+   "id": "op_094a025da883cc6a29da6af1e74dccb8e4432e3ffc9a9aaa5e76a4bb8ba235980c3e7a75d6db9a96a0d87139454b9ac1c8",
+   "number": "OP14-057",
+   "name": "Don't Worry!! I'm Here!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Dont-Worry-Im-Here-OP14-057"
+  },
+  {
+   "id": "op_edcc207eaf84d4997e20c2f492a13e359690e6c4b570fcf899ccd181b87a43d9892eb52ee91a759c92e60fb55cb5350484",
+   "number": "OP14-058",
+   "name": "Ocean Current Shoulder Throw",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Ocean-Current-Shoulder-Throw-OP14-058"
+  },
+  {
+   "id": "op_fb9032b40b0accdd6c4ddc3ed1bf3eabdc71cf35379136a8ac0c26a5ac9d1d0366611e2a488b15cb29df77d8d7110ea7a1",
+   "number": "OP14-059",
+   "name": "Please Take Me with You!! I Can Be of Great Help to You!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Please-Take-Me-with-You-I-Can-Be-of-Great-Help-to-You-OP14-059"
+  },
+  {
+   "id": "op_350b7b67f408f9feaaa01b04bff48bb1c04501e9ba142e6c941eb015cdaace8db67ec625b600bd926430f03e303b1f483b",
+   "number": "OP14-060",
+   "name": "Donquixote Doflamingo - OP14-060 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Donquixote-Doflamingo-OP14-060-V2"
+  },
+  {
+   "id": "op_830295eff1e0c73cd465272aa21b9585ec9afc3020c800e529ba1ea772347fa91a0e8c7b0a606acc77814b1ae9c21636b6",
+   "number": "OP14-060",
+   "name": "Donquixote Doflamingo - OP14-060",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Donquixote-Doflamingo-OP14-060-V1"
+  },
+  {
+   "id": "op_1b85f44bc7b6ad490031fb5800983dfb31d430c8b09bc0546ae05eb6d23adeb4b9a20f7384d7ba4f1ffa1f4ae878bd34fa",
+   "number": "OP14-061",
+   "name": "Vergo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Vergo-OP14-061-V1"
+  },
+  {
+   "id": "op_b3c52b5bfdfbb8aa559793193847c4980285c056cbaa50ae6bd2cddc9900e191b2197b76a21915bb7328f22c01014efdf9",
+   "number": "OP14-061",
+   "name": "Vergo (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Vergo-OP14-061-V2"
+  },
+  {
+   "id": "op_ed0df6c8dc8d59369f21f1f35a85cb382752c6aab7d68a3f93433e70063e2a429234ffb0f10ba006cf747101438215d99f",
+   "number": "OP14-062",
+   "name": "Gladius",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Gladius-OP14-062"
+  },
+  {
+   "id": "op_554fda7f86a1ead16e0775a385623a6569d7f3fdd93d88894ebea35aa9273b1bd5be114b93a84a99c8f94f165e28d914e9",
+   "number": "OP14-063",
+   "name": "Sugar",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Sugar-OP14-063"
+  },
+  {
+   "id": "op_96203ec4543bd0da2560d258c715ea334d27ef02c748809e8428433a2784e990fd07d278af0e0e9aec0c302635cd980ea0",
+   "number": "OP14-064",
+   "name": "Giolla",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Giolla-OP14-064"
+  },
+  {
+   "id": "op_870e70709966683b5b9c52e89cb4bda84336fba0a025fac2305d7fe44b94e0c948e19a50a83abfc4c4a0dbb9cacc16cda6",
+   "number": "OP14-065",
+   "name": "Senor Pink",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Senor-Pink-OP14-065"
+  },
+  {
+   "id": "op_3a67880792a637454d4c322f905a1b2ada3ec0099eefd4cc2e1d99c9cfafe7052389976176bccf997a9004978c8ffaad35",
+   "number": "OP14-066",
+   "name": "Diamante",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Diamante-OP14-066"
+  },
+  {
+   "id": "op_3a761937270b4321825ad4524c77d04075b7d76c0ea563718dd870ef7ff67f4c24ed648c9a9319b916dfd732f7d883a2db",
+   "number": "OP14-067",
+   "name": "Dellinger",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Dellinger-OP14-067"
+  },
+  {
+   "id": "op_126411b35cec87fb40f9ee9287d39aca4ac2d6dd05e4a0433824389859fe19c7320df63ab31cff5f0fbca594996615bdd8",
+   "number": "OP14-068",
+   "name": "Trebol",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Trebol-OP14-068"
+  },
+  {
+   "id": "op_5647479055ca3644329b224d418aa6181ec18c0286164f40a5c3a140033e6f90d5e3e735fe01c38f57ef08a7c6c3eb2900",
+   "number": "OP14-069",
+   "name": "Donquixote Doflamingo - OP14-069 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Donquixote-Doflamingo-OP14-069-V2"
+  },
+  {
+   "id": "op_c1e7d562a32a86d635666959e42fd0a19afcd401df96f5adee4419fb4d345941fe70a728f2e18c3afad69f9e2b5005ce11",
+   "number": "OP14-069",
+   "name": "Donquixote Doflamingo - OP14-069",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Donquixote-Doflamingo-OP14-069-V1"
+  },
+  {
+   "id": "op_629dc8ac2383fb748576674dd89140738f1b075817b0e5a2fcc9943cf335cc3c76af97d68009b5150809eaf876de41d3d1",
+   "number": "OP14-070",
+   "name": "Buffalo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Buffalo-OP14-070"
+  },
+  {
+   "id": "op_ef8b85a0c684c845efe3fbc6f17ded8a5c513b4643ad98090d3f980c294be831efb30205b928b8de3ee783af1b9cd9f196",
+   "number": "OP14-071",
+   "name": "Pica",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Pica-OP14-071"
+  },
+  {
+   "id": "op_6d1915034ae31e5fe86d378e4d0b64b418c16792423aab09dd81eee953897f054ccb58fd24337e7d8360268b855c5ab075",
+   "number": "OP14-072",
+   "name": "Baby 5",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Baby-5-OP14-072"
+  },
+  {
+   "id": "op_7a4353802460458c0c7bd950e8a776765c4021875895d55c2f053e4861ff943d1e8734447df6d0f0ea629588b09c21ddf7",
+   "number": "OP14-073",
+   "name": "Machvise",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Machvise-OP14-073"
+  },
+  {
+   "id": "op_18f1c53c3d830aef0f3284d3c27c0f1941725b644fb2949248a8b27658e1e3cf35fca67e7cc6aa094974e152ab920e234f",
+   "number": "OP14-074",
+   "name": "Monet",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Monet-OP14-074"
+  },
+  {
+   "id": "op_c713028a4fc32018d1d017577d49527041fd7a9d97d881276e32d8977e7b1e82258efafd88da74da8c9a55790b71b41b6c",
+   "number": "OP14-074",
+   "name": "Monet (Dash Pack)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Monet-OP14-074"
+  },
+  {
+   "id": "op_9755d0b132a5c00863aa0e14d49556f3c31aa46e251135a5049c68ab7bb27b21ccfbc743732911d9c4e0bacb08d1f05eec",
+   "number": "OP14-075",
+   "name": "Lao.G",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/LaoG-OP14-075"
+  },
+  {
+   "id": "op_59f440aa218aaf226764b7adfcb511ef3bddd87412ddfbcd160ab2529c61c11acf45411293949937408bf303696e36ee04",
+   "number": "OP14-076",
+   "name": "Ever White",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Ever-White-OP14-076"
+  },
+  {
+   "id": "op_e588ed83db2bb57b766f8b479a9f7a1fab0ca19ee6cbd0009fae5991c3b311e574c90b811b124299bb668b3466aadc39a6",
+   "number": "OP14-077",
+   "name": "Penta-Chromatic String",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Penta-Chromatic-String-OP14-077"
+  },
+  {
+   "id": "op_cd62f06a534a9c9f8d9f2d5e962a05faac4599b7662eb2698e1881128cf3caa4bedf7a414bac187897e3e55268b537bfdb",
+   "number": "OP14-078",
+   "name": "Bullet String",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Bullet-String-OP14-078"
+  },
+  {
+   "id": "op_0407fd4c01f422c41691ca1e87085c20d4fda26c512601d8d7d44e4add2883bc4df8bb3f343311f9c80878feaad62916d0",
+   "number": "OP14-079",
+   "name": "Crocodile - OP14-079",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Crocodile-OP14-079-V1"
+  },
+  {
+   "id": "op_e46140135cdf5bb5711e4bf4fddf426fcacfb3963e6aa636976ccb530d80b0a1f9bc580c612c5b32f65cab9768e6259fb0",
+   "number": "OP14-079",
+   "name": "Crocodile - OP14-079 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Crocodile-OP14-079-V2"
+  },
+  {
+   "id": "op_054d6d769edfc3f072bbec783679cc8451fecf9064fc3452f7ab8ab83c595b4056abf00c646d777c74bf04e0eba3cade57",
+   "number": "OP14-080",
+   "name": "Gecko Moria - OP14-080",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Gecko-Moria-OP14-080-V1"
+  },
+  {
+   "id": "op_863eaa1e815b337061d7e47a9519ebab7ffe4e15cf58b2c175e600264d723a394268dcf14911e6a4034cbbf459228da39c",
+   "number": "OP14-080",
+   "name": "Gecko Moria - OP14-080 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Gecko-Moria-OP14-080-V2"
+  },
+  {
+   "id": "op_7ef2b1c63c5504e767c783e905f991ee5d0ba557286a3482dca62f00c9690dbf44466f37e672c2038a54453d36aad60f4f",
+   "number": "OP14-081",
+   "name": "Spider Mice",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Spider-Mice-OP14-081"
+  },
+  {
+   "id": "op_a977d2ce8381985bac8bb17246d4cc6cad752ddf4642b3d8dfc15438f97b97725de406842b787582513e0ea5ed593f5722",
+   "number": "OP14-082",
+   "name": "Oinkchuck",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Oinkchuck-OP14-082"
+  },
+  {
+   "id": "op_ecf4fb6d8c822724bad2183838b1abafff50e29f682811ef9aa1c780953826184792f8e7829a09c8cb7f95ea371793e6f4",
+   "number": "OP14-083",
+   "name": "Ms. Wednesday",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Ms-Wednesday-OP14-083"
+  },
+  {
+   "id": "op_61e72a247ea77ce67b49df3b6d83ea430596850509475313d37d73947f125d22df53d9300895ffdbc265acd0eb2c360965",
+   "number": "OP14-084",
+   "name": "Ms. All Sunday (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Ms-All-Sunday-OP14-084-V2"
+  },
+  {
+   "id": "op_9e9eb2d9a90427e98a3662a8d7bce30820acd6a85899f9a881b5b1e1bfbefd80f7bb7eaa5e892a1433c99b38c89103d386",
+   "number": "OP14-084",
+   "name": "Ms. All Sunday",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Ms-All-Sunday-OP14-084-V1"
+  },
+  {
+   "id": "op_3168552a41ba088f8d4e0e754421f55572115eea8cbacffb5805cc932213aac1108a73af6cbb6b6e4affe29c5439c6432d",
+   "number": "OP14-085",
+   "name": "Miss.Goldenweek(Marianne)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/MissGoldenweekMarianne-OP14-085"
+  },
+  {
+   "id": "op_338dbcc1b370076961f4ee2e05f69cf021da7d34e5c004f64515500db5c1b0d00e0fab302aaab4a701b0e2984666bc94ed",
+   "number": "OP14-086",
+   "name": "Miss Doublefinger(Zala)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Miss-DoublefingerZala-OP14-086"
+  },
+  {
+   "id": "op_27681eca8e841558e9310bd864ad50a00f12e45b2deeecfd79369cb7533a836f9aa0a02839f3770a07efd470609a452d82",
+   "number": "OP14-087",
+   "name": "Miss.Valentine(Mikita) (Dash Pack)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/MissValentineMikita-OP14-087"
+  },
+  {
+   "id": "op_48b4f516ba103c327b9b4d6f05a6cd39ac35941778e2b3c4eb153d39dd71c4372b0c52239ab58a9a297f2bdedc2920c528",
+   "number": "OP14-087",
+   "name": "Miss.Valentine(Mikita)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/MissValentineMikita-OP14-087"
+  },
+  {
+   "id": "op_8cc530f7f039829c0dcffd3f0968ed13dd4b9cc3fee3229f97d0016194d99a55aac20696eaa38e1ddf1b8078ece5991e2c",
+   "number": "OP14-088",
+   "name": "Miss.MerryChristmas(Drophy)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/MissMerryChristmasDrophy-OP14-088"
+  },
+  {
+   "id": "op_f089779e44ee816cfab09385f2ca357151328753aa58ef154c5782697360b21ec47e9abb369d79a49f7b56d3b5ab10f0ea",
+   "number": "OP14-089",
+   "name": "Ryuma",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Ryuma-OP14-089"
+  },
+  {
+   "id": "op_6ea98f9ef24a14e44d7dca323cb803a9e47bb51fee4e5e2cd25ddb026206d9333b4a552beccdc98598de3ad2cf26448661",
+   "number": "OP14-090",
+   "name": "Mr.1(Daz.Bonez)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Mr1DazBonez-OP14-090-V1"
+  },
+  {
+   "id": "op_b3725393e2a654ad86c80eb2418baad8296f66913837e27442a26616d36af858a98c0c0cc52a7013e8bd842693d635d1da",
+   "number": "OP14-090",
+   "name": "Mr.1 (Daz.Bonez) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Mr1DazBonez-OP14-090-V2"
+  },
+  {
+   "id": "op_4d0bf5f2650d5e89340469de4b9197f017ddde5337af6297f220f29253a39447ad3dc832fb9ecb83f13e3e495ca31b57bc",
+   "number": "OP14-091",
+   "name": "Mr.2.Bon.Kurei (Bentham)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Mr2BonKureiBentham-OP14-091-V1"
+  },
+  {
+   "id": "op_bac3bb8f2aeb3e9c3b4bc4e6e4c2fbdc160fc1cf685a6bbf3160e284cff698c14a0f1a280eebe13993c0c426cd5645a501",
+   "number": "OP14-091",
+   "name": "Mr.2.Bon.Kurei (Bentham) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Mr2BonKureiBentham-OP14-091-V2"
+  },
+  {
+   "id": "op_f74e068031b882138e18630c47a0b926f79ff001bfe430110c6933c578958cb098e4bda81314054d1bb0553bd5f94b88cb",
+   "number": "OP14-092",
+   "name": "Mr.3(Galdino)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Mr3Galdino-OP14-092"
+  },
+  {
+   "id": "op_e9048b2880728a8f68aedd060da404b5b99eebd04cf8a2d22bb9e182b498c5a5db98cf5f22f6018f9f0c1ea90c67aeea44",
+   "number": "OP14-093",
+   "name": "Mr.4(Babe)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Mr4Babe-OP14-093"
+  },
+  {
+   "id": "op_ca64f700117cdb84445a9de5287939ef8ca115594af43df3034ef9687809e1cc6a03540374580facd40a91ca72e6d44fec",
+   "number": "OP14-094",
+   "name": "Mr.5(Gem)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Mr5Gem-OP14-094"
+  },
+  {
+   "id": "op_c260a9a82beec4eb2c2636cfc2524631306cd72dcadb2245953e7dc85fdaaec17fcc3735d217cb6cb5eb293e7de6037566",
+   "number": "OP14-095",
+   "name": "Mr.9",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Mr9-OP14-095"
+  },
+  {
+   "id": "op_22afe7850a9682bc5cda54efd3fc175127defd60c4424ad1e6f302a29b4ffdfedc3d093ba494dafa5e9e98207c472e45de",
+   "number": "OP14-096",
+   "name": "Ground Death",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Ground-Death-OP14-096-V1"
+  },
+  {
+   "id": "op_e1a27a6976f9d339a46fd852db62383a2f05311567f2043fb1fe1591445acd2ff2a36a12778d45d805337f453144d20106",
+   "number": "OP14-096",
+   "name": "Ground Death (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Ground-Death-OP14-096-V2"
+  },
+  {
+   "id": "op_02a20cc7ae46e1dd9def0cc13a0018a7d0efed10b64b0ec89d79977f064200b812085a666aca42de28488482610ed7e280",
+   "number": "OP14-097",
+   "name": "Hurry Up and Make Me the Pirate King!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Hurry-Up-and-Make-Me-the-Pirate-King-OP14-097"
+  },
+  {
+   "id": "op_be7f10695382dbe9afbacb6ae5714a3ade6dd3d3068e6374acdc89cc84064a904e281ca4ae113604cf8c73cfbf9ca3addb",
+   "number": "OP14-098",
+   "name": "Crescent Cutlass",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Crescent-Cutlass-OP14-098"
+  },
+  {
+   "id": "op_e0cb93456a2dc8a05b60a245b04ff4fa94734f01e5991f1529e1dedc6c05cef5da6cff9a9fd07c79e37235742129f9b1e3",
+   "number": "OP14-099",
+   "name": "Disappointed?",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Disappointed-OP14-099"
+  },
+  {
+   "id": "op_bb8651a2bc800966be487d3b224028e13292f70c289c476e431225d96b8c70b27d3800e9ab632f3f89a5441bab307d65e1",
+   "number": "OP14-100",
+   "name": "Absalom",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Absalom-OP14-100"
+  },
+  {
+   "id": "op_a01a70187caaf4eec4eacbeb3c9d521dc711123d8be43d87cfa09fdc7d8a8e8c0f07044d79d5da8eeae797d26425fdaa58",
+   "number": "OP14-101",
+   "name": "Oars",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Oars-OP14-101"
+  },
+  {
+   "id": "op_c99c2339b68df07e4878d1e2dbd1fd53822e0fa00f0b77ac498cda9d4d1d5e75e7f26712d0215e46b7339cd9734ccaf6c3",
+   "number": "OP14-102",
+   "name": "Kumacy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Kumacy-OP14-102"
+  },
+  {
+   "id": "op_5a09607bac635808c8c35ce902f418c058ab59b8ee84ca606a8b8408da8dba496925c2dd674020643f050ae11bcfbf562b",
+   "number": "OP14-103",
+   "name": "Gloriosa (Grandma Nyon)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Gloriosa-Grandma-Nyon-OP14-103"
+  },
+  {
+   "id": "op_46dd97422bb6d4e5c260a92e02b22d5e01f4aaa29198633ab22d2188e7c851bf2952a4a6cceab0e6e42ba8288ce0d92507",
+   "number": "OP14-104",
+   "name": "Gecko Moria - OP14-104",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Gecko-Moria-OP14-104-V1"
+  },
+  {
+   "id": "op_9b238c3cf487a10c65b839b1f5a6e7cceee92bb0ddbce3191b52d4edeb0ffdedd99aa3e02df3333f247af3ead130e229d7",
+   "number": "OP14-104",
+   "name": "Gecko Moria - OP14-104 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Gecko-Moria-OP14-104-V2"
+  },
+  {
+   "id": "op_d57d517d3263c76588b7caa398bbd830869a36ea6019fd4c05ce6352517cee35248da761ee6561d31d1c5043be1c67a7e5",
+   "number": "OP14-105",
+   "name": "Gorgon Sisters",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Gorgon-Sisters-OP14-105"
+  },
+  {
+   "id": "op_b146d6375a636bddeb2a1ba117b0e6a0c4d749f32b7c3b1f36594281c7f484cf04df142c9dbba5f475b9ee8568c2747b61",
+   "number": "OP14-106",
+   "name": "Salome",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Salome-OP14-106"
+  },
+  {
+   "id": "op_45c0ee7adfb57fb043857b58428e2207ae36e83bb02413b30a089b213cd4e56b5ee118af47f9d594d03ed615ec5a8368a0",
+   "number": "OP14-107",
+   "name": "Shakuyaku",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Shakuyaku-OP14-107"
+  },
+  {
+   "id": "op_04c99827c50fa38765bbd3d17cc8c21a68c95e3c55a9b82c4200d6d4f2b1c29bdb2244d036c62a024be310a037ac0f917b",
+   "number": "OP14-108",
+   "name": "Silvers Rayleigh",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Silvers-Rayleigh-OP14-108"
+  },
+  {
+   "id": "op_be8657cde4e15f2360b60b4be48c3e6ff45bdc765000c7055ae5e5537f3702fbf90f78cdcba2bb6ca97d878552d687dd04",
+   "number": "OP14-108",
+   "name": "Silvers Rayleigh (Dash Pack)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Silvers-Rayleigh-OP14-108"
+  },
+  {
+   "id": "op_d7c8b46e7d3368a926e8d8cdf1604249bf60ef7356d102da9c004a240745b296653155330ec4ce4782a2e31e44c3e2ff66",
+   "number": "OP14-109",
+   "name": "Victoria Cindry",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Victoria-Cindry-OP14-109"
+  },
+  {
+   "id": "op_280bd2786d8df8133a8d9a0ff78e325724257289a6571581629799641041dc0a43bf342a50f92d3254871b06bc78fa0194",
+   "number": "OP14-110",
+   "name": "Dr. Hogback",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Dr-Hogback-OP14-110"
+  },
+  {
+   "id": "op_585cfcb8f282da06ce8850fe3f4707cc8403650a43e4eb511504b4657f0bf6323acd2fafc9bee6099a7cb88febc6ecd192",
+   "number": "OP14-111",
+   "name": "Perona - OP14-111",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Perona-OP14-111-V1"
+  },
+  {
+   "id": "op_f1c83da4d6aa70fff22ec1eb1058ebcaa843c37ec5bd663fbe51e6c2b2fe9910e4ad7776b635b9e5b63d57ae9167c932d0",
+   "number": "OP14-111",
+   "name": "Perona - OP14-111 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Perona-OP14-111-V2"
+  },
+  {
+   "id": "op_33c4a86877f23dad5edff5ceb9813eaa2c6b00e802380693e8415f526afd36315ce8a64204037453f19f624455251bf7b3",
+   "number": "OP14-112",
+   "name": "Boa Hancock - OP14-112 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Boa-Hancock-OP14-112-V2"
+  },
+  {
+   "id": "op_4a9eaa4c46b19eb2aea996f0ec817a34164c29dd172331b9103974af6b3afd3be727edca979e38c8c5a13eac5803bce58c",
+   "number": "OP14-112",
+   "name": "Boa Hancock - OP14-112 (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Boa-Hancock-OP14-112-V3"
+  },
+  {
+   "id": "op_7837d088467defba98c433813a288bbcb5be068ed6abb0a152d174fecefcc7af6c97a2fc16700d21a6e80dd29951cab754",
+   "number": "OP14-112",
+   "name": "Boa Hancock - OP14-112",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Boa-Hancock-OP14-112-V1"
+  },
+  {
+   "id": "op_f5a6d9457ee8dfd9d442de44b98b6901cc3c634324cc463c759f3cf3057874e17e6e752f8d7b7552ebfb1414e6f64eedf9",
+   "number": "OP14-113",
+   "name": "Marguerite",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Marguerite-OP14-113"
+  },
+  {
+   "id": "op_e1f8ba40acccb85c41021d26e4d664dc07b66071bd256c0bc9acc270c304c12270861b49854ae80154608fe6d2ad6fbc50",
+   "number": "OP14-114",
+   "name": "Ran",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Ran-OP14-114"
+  },
+  {
+   "id": "op_ac02cbaf56e17339066470507597f0290b1916a9ab3d6cbcc1df3b30f78a7e7160b10adb5e6a463c39523dcb243af84379",
+   "number": "OP14-115",
+   "name": "Rindo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Rindo-OP14-115"
+  },
+  {
+   "id": "op_1e20b62e250e9169520247cac3a76672f7413ac8bb034e10fb92f9a5d3b21ce99b061db7168f1a564d5524cf1090bcbae3",
+   "number": "OP14-116",
+   "name": "Salamander",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Salamander-OP14-116"
+  },
+  {
+   "id": "op_2a077414cd10ff07355bf8396b5a93f6c1baec434e75b7d0a3c31ab4fa18d1f5b8eb3cbd42c65f20482ae67be54fd76b50",
+   "number": "OP14-117",
+   "name": "Brick Bat",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Brick-Bat-OP14-117"
+  },
+  {
+   "id": "op_44c35ef8b7c77fd49a8cb05102c77128575adb43c1d3c457b1548d305856400246a3113ff2d99a9909efe13b1de5c68cb6",
+   "number": "OP14-118",
+   "name": "You'll Frighten Me...",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Youll-Frighten-Me-OP14-118-V1"
+  },
+  {
+   "id": "op_c03799eab484968e9adf52dd7407beff9fa9c9cde9973d4303e309d6662fef7fbbf2c375dcbdc52e4ec65738003c89ce14",
+   "number": "OP14-118",
+   "name": "You'll Frighten Me... (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Youll-Frighten-Me-OP14-118-V2"
+  },
+  {
+   "id": "op_0186fba9ae3045d8b32dc01e8356df496fb4a975a43231cd746dad658391332408b956c82d8433a47e02b71fde0a52b610",
+   "number": "OP14-119",
+   "name": "Dracule Mihawk - OP14-119 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Dracule-Mihawk-OP14-119-V2"
+  },
+  {
+   "id": "op_20567cde3de33f4053fc32451b648e641916bd5df85ac14a733e343f078a209fa2f144bf7e80d2fe2926cb3b4b49263990",
+   "number": "OP14-119",
+   "name": "Dracule Mihawk (Manga)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Dracule-Mihawk-OP14-119-V3"
+  },
+  {
+   "id": "op_afa2ed6aefc86e9896e6c049244adb07b7d36a3d6470e7fab9143824053e17286bd2b21a57411620f8969e882a4e95084b",
+   "number": "OP14-119",
+   "name": "Dracule Mihawk - OP14-119",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Dracule-Mihawk-OP14-119-V1"
+  },
+  {
+   "id": "op_28abd0ed80af7f173807ad58b74d96c82c36841d5ef722cb7e4e9d6235d3f1b58ac7e0d8c971cc039299f38084dbcd6706",
+   "number": "OP14-120",
+   "name": "Crocodile - OP14-120",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Crocodile-OP14-120-V1"
+  },
+  {
+   "id": "op_d2c0fb0365c12dcfc596f42f8824e3bec7208e298b43fd5ed5e00d21126c0e6ee7a6581a3772dbb2efbfdf1afc6d53d00e",
+   "number": "OP14-120",
+   "name": "Crocodile - OP14-120 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Crocodile-OP14-120-V2"
+  },
+  {
+   "id": "op_ad99c0246a117bd9860e73f71e6248e52078aad60015c8448f35bd1a76aa476e47b8726b342452984a2055e79e2148785038",
+   "number": "PRB02-006",
+   "name": "Roronoa Zoro - PRB02-006 (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Roronoa-Zoro-PRB02-006"
+  }
+ ]
+}

@@ -1,0 +1,1249 @@
+{
+ "set": {
+  "id": "OP03",
+  "name": "Pillars of Strength",
+  "releaseDate": "2023-06-30"
+ },
+ "cards": [
+  {
+   "id": "op_1d10499bbf9b107d5c9c35b1200fa7e986c59cd3ca3ae3a8208796ac599893290f11909e5a028c31a3f87856a10a2fd0c4",
+   "number": "OP01-051",
+   "name": "Eustass\"Captain\"Kid (Wanted Poster)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/EustassCaptainKid-OP01-051"
+  },
+  {
+   "id": "op_56cdb2986ffc0f289ea6f2a463b03f97e2f4fa52699e43acb3b640c2cacf8bd6925e8c7c2d90ba98dc7bebddbd5f103df4",
+   "number": "OP03-001",
+   "name": "Portgas.D.Ace",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/PortgasDAce-OP03-001-V1"
+  },
+  {
+   "id": "op_a006be00a93ab548cf3d43045f3a97743480afd3dd889dcae3d7ab53bf55e5d71876c27387671816efc0bea1532c2e740f",
+   "number": "OP03-001",
+   "name": "Portgas.D.Ace (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/PortgasDAce-OP03-001-V2"
+  },
+  {
+   "id": "op_c769549b73ce1fb021e173ff1271984339eb57a660a90920cd375d25a37fa4d086503ddb85cff5a727fc6bd8bcc38be064",
+   "number": "OP03-002",
+   "name": "Adio",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Adio-OP03-002"
+  },
+  {
+   "id": "op_fe689fef06f9518516210768c9cc03bf826a6a5b407a6286015f190bb81b3f09a27f3c462c56b8c0647a1e2570e171a31f",
+   "number": "OP03-003",
+   "name": "Izo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Izo-OP03-003"
+  },
+  {
+   "id": "op_1ec4e5119cd54b5b7835930562e66544d51b2fef7a59669f3956306369e815a84bcfdb56d6751ca234c6078860d77d5f13",
+   "number": "OP03-004",
+   "name": "Curiel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Curiel-OP03-004"
+  },
+  {
+   "id": "op_d28919f93ecc5aee11356e621eaf93a6f23cf40513bf4d10e2e1f0a21394e7927c979e7131723e66541389b0388768ca55",
+   "number": "OP03-005",
+   "name": "Thatch",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Thatch-OP03-005"
+  },
+  {
+   "id": "op_1a4d3d7bb6108d31421c6c9f859441bbf32b3d6b3966c5f8df485306754f8083ebc31facda2bee38f423782c46a11855ca",
+   "number": "OP03-006",
+   "name": "Speed Jil",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Speed-Jil-OP03-006"
+  },
+  {
+   "id": "op_c28bf58bb078e9e122dc58508120e5f49a1c58e33b3755d4208eb2b03c5fe8d29f7616e81c07a29149bb47d38b9000e91b",
+   "number": "OP03-007",
+   "name": "Namule",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Namule-OP03-007"
+  },
+  {
+   "id": "op_3d948e948364a04ee75c657e532e2b0afbbecffd5268f495ec87be43ec47e4a021b408b4804e6fd5470358e2ba249ba4e8",
+   "number": "OP03-008",
+   "name": "Buggy (008)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Buggy-OP03-008"
+  },
+  {
+   "id": "op_dd038a7a19c483409b8db99246e9ed1dd8939d0f22b138665d4cd9d525c50483dbfc58f614e3f9681eea60374b505e04a0",
+   "number": "OP03-009",
+   "name": "Haruta",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Haruta-OP03-009"
+  },
+  {
+   "id": "op_0e31576e108b3af8a632e871b3a50f6e2c03e7b78f44a9eb2872f372e35e1145cc10a004024e07ddfd055732e4b7427d18",
+   "number": "OP03-010",
+   "name": "Fossa",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Fossa-OP03-010"
+  },
+  {
+   "id": "op_210de82a8ac88a6a7e7e35b4713b0e3646c0072a23f9d2e4e5ca067fa4a61264098ec9bc722064f29000ea715f0c2b24a1",
+   "number": "OP03-011",
+   "name": "Blamenco",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Blamenco-OP03-011"
+  },
+  {
+   "id": "op_e09ddd715763db51b376870b81417705e5beb21fc6aec366be45fa10c66b48f54d50a5ee0eab876d8e0fde3d8e1e1e3fd6",
+   "number": "OP03-012",
+   "name": "Marshall.D.Teach",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/MarshallDTeach-OP03-012"
+  },
+  {
+   "id": "op_3a0adaa70411caaf5efc73bb746d5687ce9bed996922559bffbcc1ebda87ff1cfddce7730b42232d319eaf03bafa2cbb30",
+   "number": "OP03-013",
+   "name": "Marco (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Marco-OP03-013-V2"
+  },
+  {
+   "id": "op_e03c4f103209334a0672607207eb9908dc5570b67b28d7833e918a20afd0dad52add77aaedba1608e2a2709c8decf5019f",
+   "number": "OP03-013",
+   "name": "Marco",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Marco-OP03-013-V1"
+  },
+  {
+   "id": "op_6182a5bd038fc6f288722e89ce62792cb7a6eecfc73820f35c347d5cda329fd63a41acbc8a65c6c7b079fedbbf1ac8cd25",
+   "number": "OP03-014",
+   "name": "Monkey.D.Garp",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/MonkeyDGarp-OP03-014"
+  },
+  {
+   "id": "op_9a90739c645dbf227904f1f49622f4a0528a02ee0fce4cbc32543527b1a657b5083648c2916787d789655ebc72b57baf7d",
+   "number": "OP03-015",
+   "name": "Lim",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Lim-OP03-015"
+  },
+  {
+   "id": "op_8a8b0fbb7f93f5537bb16cefdad47a7a480c71d1c663f0b4d39236fb1a1348c3f1f268f63c3844ca4748a4c846d47d4bf8",
+   "number": "OP03-016",
+   "name": "Flame Emperor",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Flame-Emperor-OP03-016"
+  },
+  {
+   "id": "op_09e4eac392449e6f486b8a81969c9434d423c8bd9a227ba6c8beb84f86c4a94be55cd87bf57463b6a6643eb13bb0d9fab6",
+   "number": "OP03-017",
+   "name": "Cross Fire",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Cross-Fire-OP03-017"
+  },
+  {
+   "id": "op_9307b4275927c7b5b2ba0994180ce99fa50255fb174b9d268ddbfedd39248b1f3930f9cb3598da21822d2bc049138b3632",
+   "number": "OP03-018",
+   "name": "Fire Fist",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Fire-Fist-OP03-018-V1"
+  },
+  {
+   "id": "op_9b0bb44bcfe8f4040a17bc6bbf8ecb2aaaf5b3df8c55129cb514f7a02f38b76320006d3e873d59f5123d5e118f3a96ab74",
+   "number": "OP03-018",
+   "name": "Fire Fist (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Fire-Fist-OP03-018-V2"
+  },
+  {
+   "id": "op_fcc7756c48ee183a821415b6e31643b09b2ee619ce5c78bd2c3fa5d867902562fa87314141d60275e537dc29f796af06ed",
+   "number": "OP03-019",
+   "name": "Fiery Doll",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Fiery-Doll-OP03-019"
+  },
+  {
+   "id": "op_c5d0937599791f11bbf78d0f8836bb63c92b2a7059e194fe61672caa8bf218f5395674863640a2a40b9b77bb27da5fdfc1",
+   "number": "OP03-020",
+   "name": "Striker",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Striker-OP03-020"
+  },
+  {
+   "id": "op_11d15a483ac8313baa4a43e6cd58804eb290b57eca283ca94e59ba41789614dc77dbec06011ca76ee111d0b547570fbaf8",
+   "number": "OP03-021",
+   "name": "Kuro (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kuro-OP03-021-V2"
+  },
+  {
+   "id": "op_90f0f9b78158b3bc53bf2cedaca16f709547afe1b0ff8cb26b3a27c91ba382aea5c4f803223c57ad82844ec23abee6e5ca",
+   "number": "OP03-021",
+   "name": "Kuro",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kuro-OP03-021-V1"
+  },
+  {
+   "id": "op_df014b71f728fe829fde0740ea7ad86114786b06988f8c7ba104e1dec48490e89851b68267419734c6cb2be049b3c08f87",
+   "number": "OP03-022",
+   "name": "Arlong",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Arlong-OP03-022-V1"
+  },
+  {
+   "id": "op_fa993f1f7c628f938dcfc7dc6689cab25fcef653d96c1b7ab4f293617c8165ba7b586fb9130bd6c9a5d17a66598131fcf5",
+   "number": "OP03-022",
+   "name": "Arlong (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Arlong-OP03-022-V2"
+  },
+  {
+   "id": "op_745501e6cf6fbc260986a3bdb172dc432deeb74fa910771594415e9233c644c44df99b0522d789ddf135a5653d3f948744",
+   "number": "OP03-023",
+   "name": "Alvida",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Alvida-OP03-023"
+  },
+  {
+   "id": "op_5cb09984a70ca5e0a3a55a828348f8970bc03a1da7571517c6e1938abbac54094f7be78a566543671df3894bf4a3d581b7",
+   "number": "OP03-024",
+   "name": "Gin",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Gin-OP03-024-V1"
+  },
+  {
+   "id": "op_6d6882471b3d094162aef550bd2fbf08e3c783a889d65977805a275802a40b6c0b4b7129b43d26fc8debf52f7472eba307",
+   "number": "OP03-024",
+   "name": "Gin (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Gin-OP03-024-V2"
+  },
+  {
+   "id": "op_de0d30a1acf26e22a4d078901e832cb2590c16a446d046b03b2535f274d8fe624a97c55b54b3b6d7f0cec63e9426aad1c4",
+   "number": "OP03-025",
+   "name": "Krieg",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Krieg-OP03-025-V1"
+  },
+  {
+   "id": "op_e8e37c882fbbcd6d2a19e6c5a77bfaf6708f3255eab4fbfeb9030ed7aaccf173cc5e2b497bf91e83593328d05d1d19c067",
+   "number": "OP03-025",
+   "name": "Krieg (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Krieg-OP03-025-V2"
+  },
+  {
+   "id": "op_7d9c72b0b0d7352858b7c3809d38e7d5c047ebda7c25b87bec6f98c3e7471d6ec2c704ea30cafb0f51e1477ff4e213c8a2",
+   "number": "OP03-026",
+   "name": "Kuroobi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kuroobi-OP03-026"
+  },
+  {
+   "id": "op_7bbc67bd47f52b119b23f5fd0ebbcbc4fad87c650afafce40a0fa596db03c6f9996599d262acec5b27a187a3505909181f",
+   "number": "OP03-027",
+   "name": "Sham",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Sham-OP03-027"
+  },
+  {
+   "id": "op_1b9201fea8b85efe3e006a0479aa22a728b7683a1be1b5eb1ff9a2c3a75c16d2ba814c992952c7c0cdb1ca007db918b966",
+   "number": "OP03-028",
+   "name": "Jango",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Jango-OP03-028"
+  },
+  {
+   "id": "op_1186476d02742db2e9bbbfc44f39c241182c0f892f7ca0d83786e17e3ca8b2d7f50edb7fa3489cc9d07f7dc76a2d103123",
+   "number": "OP03-029",
+   "name": "Chew",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Chew-OP03-029"
+  },
+  {
+   "id": "op_61440e9d10e885fbe494b437c28609358b73483a3532ef46fd8d830ed07214fd49fe2c3e468043757807e975dd8ffe5054",
+   "number": "OP03-030",
+   "name": "Nami (030)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Nami-OP03-030"
+  },
+  {
+   "id": "op_3aa28020730678f719d9bfe03db50ccf009e7867629737f3c114f4e5ed6f6ca4ff76646411d7939e3b33bdf25d33fbcf95",
+   "number": "OP03-031",
+   "name": "Pearl",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Pearl-OP03-031"
+  },
+  {
+   "id": "op_16f962deb7470f29fdfc96ab73484b0a49c737635cf3eb03b87fedaa5b694679e58e2d508cc130525c9d1ea9248f221fee",
+   "number": "OP03-032",
+   "name": "Buggy (032)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Buggy-OP03-032"
+  },
+  {
+   "id": "op_13872428817d842f970321a17366f1ca02e512d5eaab62e7dabe7fa94ccf300ada967c0538fb0da881d6fa0672da3646c6",
+   "number": "OP03-033",
+   "name": "Hatchan",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Hatchan-OP03-033"
+  },
+  {
+   "id": "op_3bbd53b666b7c0d4fbc8f7896dac961be42a71b898f1157fd10aadcbae08729a9f54fdef363b278529e041e35e2977e177",
+   "number": "OP03-034",
+   "name": "Buchi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Buchi-OP03-034"
+  },
+  {
+   "id": "op_8a0516018dae4c10512a4cc2ea235f1cab2be5fa76df2e8da15333ac276ae889151a84c5e479ba6f2fed2668d0f10789e4",
+   "number": "OP03-035",
+   "name": "Momoo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Momoo-OP03-035"
+  },
+  {
+   "id": "op_08274e3b971b5b502b1396f4e8ca72e8e9c4661f3d68201963fa69a49d93fa9d396af013658de3b0a78183084c589ee127",
+   "number": "OP03-036",
+   "name": "Out-of-the-Bag",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Out-of-the-Bag-OP03-036"
+  },
+  {
+   "id": "op_7cead8933d8aa9b52d208830cdd93cd6b24616a2899438d70d7153c4d25836c2816814032e889e0782aeb2e1a0322d80bd",
+   "number": "OP03-037",
+   "name": "Tooth Attack",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Tooth-Attack-OP03-037"
+  },
+  {
+   "id": "op_03a80fce58c96cbcfa7d6d2cd90dc15237590ddfaa21c82664aa007b2add826e6545b3ed9d2964d8e86b63661c5e582d97",
+   "number": "OP03-038",
+   "name": "Deathly Poison Gas Bomb MH5",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Deathly-Poison-Gas-Bomb-MH5-OP03-038"
+  },
+  {
+   "id": "op_5e73e79cde451b246c57b417d9563b8586005afd48a7555caaa95ed61bc15571b31e0d002e5830fc59a6dfc4d6f2ecb754",
+   "number": "OP03-039",
+   "name": "One, Two, Jango",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/One-Two-Jango-OP03-039"
+  },
+  {
+   "id": "op_1d7ed0d38fb42a3ec0d3eded591091dccd56367a73bb78bd15d4d9408753652765ab9d924597f7450dadec15076442f8b3",
+   "number": "OP03-040",
+   "name": "Nami (040)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Nami-OP03-040-V1"
+  },
+  {
+   "id": "op_5259e0045fb6c59f3cd84bd5ef19965a2748e8e03db146fba667e3b2a42042041ce2ea856a465fea8866857d895a9443a9",
+   "number": "OP03-040",
+   "name": "Nami (040) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Nami-OP03-040-V2"
+  },
+  {
+   "id": "op_6ce1a17c16c0ab671e7971f45ee00c7ec261008061938443e2381e1a7b546cc06d79be7ee063f5e755b3c7b011df4705f0",
+   "number": "OP03-041",
+   "name": "Usopp (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Usopp-OP03-041-V2"
+  },
+  {
+   "id": "op_8d9f7187a5c43828b15642aad35f145efe12e3a4b12339677097ad4d3cab5e33e131dcfb63fc923a0aa34a0f9ded65793c",
+   "number": "OP03-041",
+   "name": "Usopp",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Usopp-OP03-041-V1"
+  },
+  {
+   "id": "op_3d63daae40f13a1c7754eaab598a75b3fc71d236acca18b0c637ef809959ad1befce62f4edc14c0797d8f3340c8ccb62c5",
+   "number": "OP03-042",
+   "name": "Usopp's Pirate Crew",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Usopps-Pirate-Crew-OP03-042"
+  },
+  {
+   "id": "op_377687e2df2a7c6ad11e7637f7bfcc0ca623fea134178c66e872887c11703512e31a6108b8596a81b1a8d4d9e5a396930a",
+   "number": "OP03-043",
+   "name": "Gaimon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Gaimon-OP03-043"
+  },
+  {
+   "id": "op_20a5bc24af6cb94306b4bbbcb7d106bafe5c72585de71828fde3bb9b9fb9462ae2ba49e8256a5e28efbbd36f85a4482ae9",
+   "number": "OP03-044",
+   "name": "Kaya",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kaya-OP03-044"
+  },
+  {
+   "id": "op_08607e373db479380319f79225e79a94c9777274c5187d85ea99eebc58a42490a4d7e5b3c02873147dd67c34763d392cef",
+   "number": "OP03-045",
+   "name": "Carne",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Carne-OP03-045"
+  },
+  {
+   "id": "op_514a868bd2df00f15b10a6c9f941a4d73974ca75d1e6e4f26f3f4839e03980e16d17ecf211125f57e0b20bdabd2314542a",
+   "number": "OP03-046",
+   "name": "Genzo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Genzo-OP03-046"
+  },
+  {
+   "id": "op_9b1d6aef75a339f640d68a5aba5e3f2cb7d5f361d370415b32c82271c0d28accbbdb53520e6187acfe13cf3c43c071350b",
+   "number": "OP03-047",
+   "name": "Zeff",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Zeff-OP03-047-V1"
+  },
+  {
+   "id": "op_c93838d8d7ce8a8f4ea70712659acacd66e24f4d12ccefd75f9cdd462efd25a13c8fd31410012bee71afa9af4884e05a51",
+   "number": "OP03-047",
+   "name": "Zeff (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Zeff-OP03-047-V2"
+  },
+  {
+   "id": "op_d2176dc3668f7d260d85d56d28d72258765a3815c57f7b64991e28f68095a27a8ac512d6cb1c69e00aed9f2acf0b88499a",
+   "number": "OP03-048",
+   "name": "Nojiko",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Nojiko-OP03-048"
+  },
+  {
+   "id": "op_ee803ad92d6878d94fad9105dcdafb20a8c4228cd4d19a0ac82205ed88bf93d0529537a1a3725e09b7ec08b0859d9e8ba2",
+   "number": "OP03-049",
+   "name": "Patty",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Patty-OP03-049"
+  },
+  {
+   "id": "op_eae2209d23161e06857cff3ddbb3400ecfa727aef9365dedc82d4a120f924b6c616715522731e71744c93835d7379e8f0e",
+   "number": "OP03-050",
+   "name": "Boodle",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Boodle-OP03-050"
+  },
+  {
+   "id": "op_a385c607bee122a5591d566dc50fa3a488a0ea28c71eec279769b6bbbc1dc07b7dfd871f2d7f86da60186b6e257ec5f923",
+   "number": "OP03-051",
+   "name": "Bell-mere",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Bell-mere-OP03-051"
+  },
+  {
+   "id": "op_4209e111a392fe9f4c7383e162b0d6abf527f7adf2ae699566d3c89fcd88cfec1fea5497695c6f129f3c98b853913b4847",
+   "number": "OP03-052",
+   "name": "Merry",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Merry-OP03-052"
+  },
+  {
+   "id": "op_49016ea8868971926c229c898968e06ded10e44b75fb04ee1f825a9d673812e9ebb418783e3b67c8af664f0e131dea87d0",
+   "number": "OP03-053",
+   "name": "Yosaku & Johnny",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Yosaku-Johnny-OP03-053"
+  },
+  {
+   "id": "op_b36056bf6ee7775c8d7c2254038b75fdcfbb3fe63e9ca17f99e340300e2e876e7e1e2ff8f1494718d63df272baa577edc0",
+   "number": "OP03-054",
+   "name": "Usopp's Rubber Band of Doom!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Usopps-Rubber-Band-of-Doom-OP03-054"
+  },
+  {
+   "id": "op_a1f7f69addcd54305762acf73e6e97bb5ba2f63ab89dfec059fd4838ff76a5da3218cb8f1e81e6f2f8c814aa283e70e927",
+   "number": "OP03-055",
+   "name": "Gum-Gum Giant Gavel",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Gum-Gum-Giant-Gavel-OP03-055"
+  },
+  {
+   "id": "op_b8cf68ff72d2746ca8115bb05c06bbd95a4b94b31457d04b10849035b4773a74e1f73d60282ca12b609c29d2f43872d4e8",
+   "number": "OP03-056",
+   "name": "Sanji's Pilaf",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Sanjis-Pilaf-OP03-056"
+  },
+  {
+   "id": "op_89a46c17ae675d1dea2393784f311b482f8591edf4b46f73df832df26f04bea810f9757d31219c3867f5800d6244a3cf02",
+   "number": "OP03-057",
+   "name": "Three Thousand Worlds",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Three-Thousand-Worlds-OP03-057"
+  },
+  {
+   "id": "op_6090e10d845a311c413e373a70528d2b24f5650a220dc2d144b08c50836d69e6057c64e5f178147b0ad62817335fd3e75b",
+   "number": "OP03-058",
+   "name": "Iceburg (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Iceburg-OP03-058-V2"
+  },
+  {
+   "id": "op_b489298a0be5b5f91786dcf2dc2ce720502a8220eaba969ccd3659b8b311bc5f476ae387894a05dc42bada70696d9b462a",
+   "number": "OP03-058",
+   "name": "Iceburg",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Iceburg-OP03-058-V1"
+  },
+  {
+   "id": "op_6e718a84b2a6a09a90f6d6f830d13ab0c9aec33e2c00b812035898521f125210485e5e2567a216a9cc45dc48283c2c83e4",
+   "number": "OP03-059",
+   "name": "Kaku (059)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kaku-OP03-059"
+  },
+  {
+   "id": "op_5036b12c4ae5e23d9e5f34755363d5bb5fec59ceb9c1356a8e3b63f123188e734efab68410b15b28c9eaa117d8fd51d05a",
+   "number": "OP03-060",
+   "name": "Kalifa (060)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kalifa-OP03-060"
+  },
+  {
+   "id": "op_238fef8bc6f3eb68045695aebe4a18cbeec0d8ec6eb2dd70697ecdb6df22dae9384eb4f1d08ed4a6ac6b0a12a6cbc136f1",
+   "number": "OP03-061",
+   "name": "Kiwi & Mozu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kiwi-Mozu-OP03-061"
+  },
+  {
+   "id": "op_010a2e1882d4b2af8bc951888d76d7677f2398d9f3f7d6c8bf14358987ffebf32cfedb8b425f34f5e175fbba8847f0da86",
+   "number": "OP03-062",
+   "name": "Kokoro",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kokoro-OP03-062"
+  },
+  {
+   "id": "op_5a63731e2bebceae50cbc0b46163281f7ff4a7b396c1b73df6d5731f149a6704c77d5aa476d02902060eedbdf8f4461c4b",
+   "number": "OP03-063",
+   "name": "Zambai",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Zambai-OP03-063"
+  },
+  {
+   "id": "op_b0d08e242a98beaed4ca695cc03cb9b4dd2c12c7dbd6023dd2206d32862e0d339e60b0b1561db40c00272c914bec191a04",
+   "number": "OP03-064",
+   "name": "Tilestone",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Tilestone-OP03-064"
+  },
+  {
+   "id": "op_5981da544ac5c440e14372bac64812b80431db549369931f57ce3edb25b3d1172fb9f93005109184ac72c08a6abf870cd3",
+   "number": "OP03-065",
+   "name": "Chimney & Gonbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Chimney-Gonbe-OP03-065"
+  },
+  {
+   "id": "op_288afd16c366d687fe9a2edad7cb1669ab822c2839657058ffc848070248e38e02599cd8b6677e751c8ba477939a9e6f04",
+   "number": "OP03-066",
+   "name": "Paulie (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Paulie-OP03-066-V2"
+  },
+  {
+   "id": "op_754f78c5da9907296bd2d53246b40a2846937def1f3d77a643a2176d939819d17748546b68dea1d0d238441a0f67925198",
+   "number": "OP03-066",
+   "name": "Paulie",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Paulie-OP03-066-V1"
+  },
+  {
+   "id": "op_c3e5ff8157246d54dc6895f352bcef377485afca2ee7c9a8cad671a57d2bafe4011849bbfbe87599b5ef888c48cdef0905",
+   "number": "OP03-067",
+   "name": "Peepley Lulu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Peepley-Lulu-OP03-067"
+  },
+  {
+   "id": "op_04af3b0d574859448cb937ddb46e249cca58c3088652bf3c6c41c96b051036a0ca86c1354e3bf1244f12ce1e9188cb173f",
+   "number": "OP03-068",
+   "name": "Minozebra",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Minozebra-OP03-068"
+  },
+  {
+   "id": "op_30d278b354cf44c5c1dfae919a0a2a3a1c60381a0dbf199f294e373f7be4699d18e52bca4427269bb40b70f2b4a6700b9e",
+   "number": "OP03-069",
+   "name": "Minorhinoceros",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Minorhinoceros-OP03-069"
+  },
+  {
+   "id": "op_bae7ec9142fec60be00fa8c8f3bc0f6a5b010b7430efa4b0a3334a80692f5c2697a5e20f0c117e91d13e7cdd4bcb9eb98b",
+   "number": "OP03-070",
+   "name": "Monkey.D.Luffy",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/MonkeyDLuffy-OP03-070"
+  },
+  {
+   "id": "op_e1c7e7328e4e44feb3372e6539c250a08dd5780d019247d333d7e67e42523d4cffce4124ee0efc66167e2f31cb795f591c",
+   "number": "OP03-071",
+   "name": "Rob Lucci (071)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Rob-Lucci-OP03-071"
+  },
+  {
+   "id": "op_484b54cc9e376bb7f333639c5bd22364ff44b2bf91c2f9bbbb0d9bc525309881eeb450147712d03983bff413e14b750ab8",
+   "number": "OP03-072",
+   "name": "Gum-Gum Jet Gatling",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Gum-Gum-Jet-Gatling-OP03-072"
+  },
+  {
+   "id": "op_188776ce1b8ebbd46f78192085d7ec3f7e5cede96aab31677e7abbb556405ee971a5d17b234a747a6a1895e78b9cce0806",
+   "number": "OP03-073",
+   "name": "Hull Dismantler Slash",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Hull-Dismantler-Slash-OP03-073"
+  },
+  {
+   "id": "op_cd0071848d7473646df2c8be0b956cfc0bb684d4a2033c7b8dd222745511fb26055644ea6712f92ee73fb8bed12312f83a",
+   "number": "OP03-074",
+   "name": "Top Knot",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Top-Knot-OP03-074"
+  },
+  {
+   "id": "op_1db32d49802efb07697b8b6e2540cda383d1ba6400dd84530361dde205df420c619a5f1bd65b0a40bb2973e27d4b988384",
+   "number": "OP03-075",
+   "name": "Galley-La Company",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Galley-La-Company-OP03-075"
+  },
+  {
+   "id": "op_216d0d413c3609a78d2fd77ee27944d6dba5add41812d56d455a2c4dbf7e7ecee3f3a77747a93cb2f45f7d1f2dd049aab6",
+   "number": "OP03-076",
+   "name": "Rob Lucci (076) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Rob-Lucci-OP03-076-V2"
+  },
+  {
+   "id": "op_9e5fccf41d9c9f3e18fe64c58427280834283790ff72ad98aed7b30fb68934550735dddd1fe5850d624e340e046278ebd4",
+   "number": "OP03-076",
+   "name": "Rob Lucci (076)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Rob-Lucci-OP03-076-V1"
+  },
+  {
+   "id": "op_db1bce082b624fe175efa6e2d7ec774af772eb12c544d9c1cbf59fe88fa1ab86d8527a0d99e78d4ae80b437d63797c67a1",
+   "number": "OP03-077",
+   "name": "Charlotte Linlin (077) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Linlin-OP03-077-V2"
+  },
+  {
+   "id": "op_fc664907b742df7563781baca6ed204f181ec0a31ea61f7bceb39c391cdb6ba9563e0a950ea58e40cd6fea7447976d7223",
+   "number": "OP03-077",
+   "name": "Charlotte Linlin (077)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Linlin-OP03-077-V1"
+  },
+  {
+   "id": "op_1d6e82a288c95af61fbf5de908e06a84d16ad10093030897210df8ae2cae276ee59792ef9a7ac6076941d4b01c942c1bf1",
+   "number": "OP03-078",
+   "name": "Issho (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Issho-OP03-078-V2"
+  },
+  {
+   "id": "op_ec4c409acd72495cf86029bea484dc41d5728ab2040e3e3d650ff14d2e1d6d3d7928cfc6d0585d0ad3cdb8f07f27f8f3ff",
+   "number": "OP03-078",
+   "name": "Issho",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Issho-OP03-078-V1"
+  },
+  {
+   "id": "op_39a7730d81a8ba7388c6688228189af12564f16b159f24b683794896cf64acd70494fcc2a05fddaf45f1edeea1c8710774",
+   "number": "OP03-079",
+   "name": "Vergo",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Vergo-OP03-079"
+  },
+  {
+   "id": "op_06677003b403c5120f59c2b03fac9c6cc32fc7325c5f7c75be71dd9172ab1f22201af7e3651d1251ecc86bf22b97f97ad2",
+   "number": "OP03-080",
+   "name": "Kaku (080)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kaku-OP03-080-V1"
+  },
+  {
+   "id": "op_1cc967684d5446005e9381da94f8078262b993cdd6c854677ff87b9c8f983e6ee365f822ecc47be096ef16fac820738437",
+   "number": "OP03-080",
+   "name": "Kaku (080) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kaku-OP03-080-V2"
+  },
+  {
+   "id": "op_342c247fca2cfefda90765ca9894e1a69e4b308ebeaa12884ce78ade6f8c1f286e6bcd54e51f171c57a2da35de66ca6cfa",
+   "number": "OP03-081",
+   "name": "Kalifa (081) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kalifa-OP03-081-V2"
+  },
+  {
+   "id": "op_f4805e068818a754bc06522219cb1f845f564cdd0882fd5ebf91d00fe5ce3171d894705e07aa5d27dfca8fab137d9d536a",
+   "number": "OP03-081",
+   "name": "Kalifa (081)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kalifa-OP03-081-V1"
+  },
+  {
+   "id": "op_806ff6bad129ff9efce143a79ade9b8047275a8100926185e8841d7b81947038e38442889051a7e0320824aafcbe62a30c",
+   "number": "OP03-082",
+   "name": "Kumadori",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kumadori-OP03-082"
+  },
+  {
+   "id": "op_38307f55442955239e3972ee5ed6dfd87dff42c15eef0c44770c5b4a27aa4873d97fae2c6bcf4096f4b6a2885ca0687b0d",
+   "number": "OP03-083",
+   "name": "Corgy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Corgy-OP03-083"
+  },
+  {
+   "id": "op_866e3eea2f6367cd479418eb9b55c28e461ec4d53f790f79fd5924a87e38fd4fd214c57f0f662e82255a67b0e0b132035a",
+   "number": "OP03-084",
+   "name": "Jerry",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Jerry-OP03-084"
+  },
+  {
+   "id": "op_8490b135a981598f9044cf35d007c8264a2d8f9a1db9e6833a2e069d67cd844c8b383cfb2217bb7fe2f582309240e79079",
+   "number": "OP03-085",
+   "name": "Jabra",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Jabra-OP03-085"
+  },
+  {
+   "id": "op_5954711bfa6d1b2e9f803c62c9e86a2430584c495ddbe86b4c7023b2f38b6edd98f3b5ec9b3649f0a00f2143c7ac99fe7f",
+   "number": "OP03-086",
+   "name": "Spandam (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Spandam-OP03-086-V2"
+  },
+  {
+   "id": "op_5e8a3d9fcd56e637e60acda4a026e8b49fa62fe3e4c021745dfddef8bdc3fab1ff5a0a032156d6815f89cee9bf5a7d6fba",
+   "number": "OP03-086",
+   "name": "Spandam",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Spandam-OP03-086-V1"
+  },
+  {
+   "id": "op_e50b8cdb0fb9707abc0cdf30f0de9070c9209eca6205b75182bfb08f3b56466e25991d9e4adea02ae630a82472d76222ed",
+   "number": "OP03-087",
+   "name": "Nero",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Nero-OP03-087"
+  },
+  {
+   "id": "op_4d83ad5e48dfced7f77d731aa9c091531c2e51b809b483827f4d7f9412389042b8b9971a59bbfdc7fffe13830fd3cd30c8",
+   "number": "OP03-088",
+   "name": "Fukurou",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Fukurou-OP03-088"
+  },
+  {
+   "id": "op_823cfcb7e1bd0fbf926e2c3c0148a5009a66f815dd86cf5c1b2c0eba4b18b2a10db83786aecb6ce4c54f7a4dca5cfb5c59",
+   "number": "OP03-089",
+   "name": "Brannew",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Brannew-OP03-089"
+  },
+  {
+   "id": "op_feaa9cedccae18b02041cef367a5d70342c4463b10adff786d68dd4a651998cd6c4d8ffab86b38444f099019b7e830c705",
+   "number": "OP03-090",
+   "name": "Blueno",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Blueno-OP03-090"
+  },
+  {
+   "id": "op_b8eae06d9f5a4bac13d2681b5c45e6d6c413368a048e6f4ec2b04ecbbfc6647e386baf4db09aa804ac898159285661098c",
+   "number": "OP03-091",
+   "name": "Helmeppo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Helmeppo-OP03-091"
+  },
+  {
+   "id": "op_098dec034f8fc5af41a37d31e4d8d101f81e71d19cc60d7d7b78085a9512e9456fd01f46de63c7e46ad40d68d0d7741303",
+   "number": "OP03-092",
+   "name": "Rob Lucci (092) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Rob-Lucci-OP03-092-V2"
+  },
+  {
+   "id": "op_a81a5384b76275cbb816f9c7f18d417e5d5662af60527690eea9a60a7a246d83fa38ed305cbf4a5f52cc9db95b9c321f0a",
+   "number": "OP03-092",
+   "name": "Rob Lucci (092)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Rob-Lucci-OP03-092-V1"
+  },
+  {
+   "id": "op_71dd913de6e0bbaa6c7ab647f28478a02936184f6cb046c3b72c278d6fb2a5b61c6763b27e0a78fd75ac4803c6098f9659",
+   "number": "OP03-093",
+   "name": "Wanze",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Wanze-OP03-093"
+  },
+  {
+   "id": "op_c712be3e1b8b1c8a1960d8b00213087c73ced3c757c8048507001c8f842273845326f5fd9578a78628678cc354e299d440",
+   "number": "OP03-094",
+   "name": "Air Door",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Air-Door-OP03-094"
+  },
+  {
+   "id": "op_7d5204f13518e5200ed6459656931700dfbfb1d611f940a2fb9e2babc3e5b8f22d07c5561707a9d778b9feaaca27e52a76",
+   "number": "OP03-095",
+   "name": "Soap Sheep",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Soap-Sheep-OP03-095"
+  },
+  {
+   "id": "op_b01ec15ba78063e437726d3f1082e1d6055a8850d5b97acc3976949876a02dc727d3d0fe743afa5c2c624dd2bd5446004a",
+   "number": "OP03-096",
+   "name": "Tempest Kick Sky Slicer",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Tempest-Kick-Sky-Slicer-OP03-096"
+  },
+  {
+   "id": "op_544f62da1e6e6d46d5c85ce009ec2e7e74b989e07c8c0d60fca41889355ab6e9b56b731befa9430a8a17b65147d5677099",
+   "number": "OP03-097",
+   "name": "Six King Pistol",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Six-King-Pistol-OP03-097"
+  },
+  {
+   "id": "op_e05c671c95ba4c3268729a4f7087e80ab515a3d8d001e41b39bcf6d470d1b2aa82454048ae4a38cfa7a5cdddfae13c81ae",
+   "number": "OP03-098",
+   "name": "Enies Lobby",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Enies-Lobby-OP03-098"
+  },
+  {
+   "id": "op_7153299d03db75442f54709c326654e6acf327e6e2b31fcc906b7a9e7b4eea9daaaeaf5eac172ca589fd2b5ce570a82ad0",
+   "number": "OP03-099",
+   "name": "Charlotte Katakuri (099)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Katakuri-OP03-099-V1"
+  },
+  {
+   "id": "op_dcae9242a26a3d3844e1f1697db51dc0fcd7bdc6114591738248e4234d7d36f5a1ccdd388d6a5c9e2af5337cb0570e6af0",
+   "number": "OP03-099",
+   "name": "Charlotte Katakuri (099) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Katakuri-OP03-099-V2"
+  },
+  {
+   "id": "op_aa6c40226bd280e2411cc4dc282243b6e5702a34d85eca2bf78691ca3ac5d864c0290b231bbf2e91832582ef7ae008758b",
+   "number": "OP03-100",
+   "name": "Kingbaum",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kingbaum-OP03-100"
+  },
+  {
+   "id": "op_87345eb940da4936b0d95ec56c0c343fe13eede20b3c1b463f91302a77af4a7548f960b1424fb4683b510f709de3634a10",
+   "number": "OP03-101",
+   "name": "Camie",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Camie-OP03-101"
+  },
+  {
+   "id": "op_4325223084a51a74da8d2339d29ac5c248becdb96d81e6c37d9bc15a997f5b3f83b515446d32252d3436cf62362f291795",
+   "number": "OP03-102",
+   "name": "Sanji",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Sanji-OP03-102"
+  },
+  {
+   "id": "op_b5c40f3dfa2df788584160165978a57130dcb445721aef5f3971564c8ab8021198731447f9d274d793d63fd25e5ea0cfb4",
+   "number": "OP03-103",
+   "name": "Bobbin the Disposer",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Bobbin-the-Disposer-OP03-103"
+  },
+  {
+   "id": "op_557a9eb0ffad111b5e798bf0edd823d8b4cf872e4990719b7779c280e102620c4cfacd59db57f688b20ff11dee4305d793",
+   "number": "OP03-104",
+   "name": "Shirley",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Shirley-OP03-104"
+  },
+  {
+   "id": "op_b61c7b4a21b4ba0209eec38de5a95191f6115eab9f9103d3edb7a5723a32f54b6338db7c3ae4858d2a01180eba21da87ae",
+   "number": "OP03-105",
+   "name": "Charlotte Oven",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Oven-OP03-105"
+  },
+  {
+   "id": "op_6bc3d1f49ea3a67601bc11ddd7d8c8a5e945c2b823edb31a9c6599a3b053d80d8f10f6d37668364c11555e79264d0ad670",
+   "number": "OP03-106",
+   "name": "Charlotte Opera",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Opera-OP03-106"
+  },
+  {
+   "id": "op_e89c2fb12d3df3995d48f40f4b1f373fa98f42b7803b6a6ad803bd93321c3bb970626eea5791deeaa1d53f1fb7466a070e",
+   "number": "OP03-107",
+   "name": "Charlotte Galette",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Galette-OP03-107"
+  },
+  {
+   "id": "op_262c494d4e5f51ff1585d516198048d1d88277cf6ddcfeedf241d00aea1cf4a51c32e6060a4c0930bef08f33d3f656083a",
+   "number": "OP03-108",
+   "name": "Charlotte Cracker (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Cracker-OP03-108-V2"
+  },
+  {
+   "id": "op_5dcbf125e01068abc7f033559cc6a2898e22739a74dcfbaa0dcc44c9775234655db6a29dd6df6111ebea5471e96d47affc",
+   "number": "OP03-108",
+   "name": "Charlotte Cracker",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Cracker-OP03-108-V1"
+  },
+  {
+   "id": "op_1faadd538d29dfd079bdb19caeb17f44ca8ccd195e6b42c175ade9a171a543f7fe79f40fea27b24637746082441c65ba28",
+   "number": "OP03-109",
+   "name": "Charlotte Chiffon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Chiffon-OP03-109"
+  },
+  {
+   "id": "op_b606bafd69673253e5bd5ce72af707fc501c3fcd3fc678c008c9a6461ff0865c51aa1ad0dd8a3c5a0c2af53b03957293af",
+   "number": "OP03-110",
+   "name": "Charlotte Smoothie",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Smoothie-OP03-110"
+  },
+  {
+   "id": "op_c568bf4e488405615d6b617a86005095488e0178cbf73fd881de1ec700925f360a38d9a4250c22d3d914696dd50ba86059",
+   "number": "OP03-111",
+   "name": "Charlotte Praline",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Praline-OP03-111"
+  },
+  {
+   "id": "op_85196b9e36e3e21312c4e46bd971f12861162504f6876fbd5d9c8bc6036f9eb31660e27a3c053ab2933414d32a5d7f0989",
+   "number": "OP03-112",
+   "name": "Charlotte Pudding (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Pudding-OP03-112-V2"
+  },
+  {
+   "id": "op_afa6b99f6e6701cd95e64868ceab25bd9c5286fee4dc0921707b37bf9624849b06d8a0bc4b8e1275052900dfb0954af521",
+   "number": "OP03-112",
+   "name": "Charlotte Pudding",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Pudding-OP03-112-V1"
+  },
+  {
+   "id": "op_8cf6abdb7783a8b6a97060d6f53ba9aa09573ebc4697fc52fcaaff6305e744b2dc728648984f51864f248ed543427dea00",
+   "number": "OP03-113",
+   "name": "Charlotte Perospero",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Perospero-OP03-113-V1"
+  },
+  {
+   "id": "op_bcfdd59374c3bc973067fa2140024db27e879438ddde57f74f79fcfa9205adaec27e1ab99324b69eb6542f9a3b1ad28565",
+   "number": "OP03-113",
+   "name": "Charlotte Perospero (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Perospero-OP03-113-V2"
+  },
+  {
+   "id": "op_52647f6c22d7edf9b79475a51a92910d8298acc64a05ea6839aa2f4a238473f6a5950f678506744107161b449588b3a648",
+   "number": "OP03-114",
+   "name": "Charlotte Linlin (114)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Linlin-OP03-114-V1"
+  },
+  {
+   "id": "op_d2ffac00b393d4efbdfa60b0474bed02eaf9de1c5e6f4b3f2ef184c5a909e378de049506ebb974bd8966dd47f05b3060df",
+   "number": "OP03-114",
+   "name": "Charlotte Linlin (114) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Linlin-OP03-114-V2"
+  },
+  {
+   "id": "op_00c83c7b65cb0bff8bdeb5ce16a069b80c4f183ae7c04a650afc35ee34752afcbe9d7a29316777e3623a353897c1099eff",
+   "number": "OP03-115",
+   "name": "Streusen",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Streusen-OP03-115"
+  },
+  {
+   "id": "op_ae264a91038c23efb4be04b3461ff173b697d2ffd2410ac4f2febdbc5db37ddf6fb1a68a2f5a00fe2b6a93ce1dd0ba4e9d3358e1dcb6",
+   "number": "OP03-115",
+   "name": "Streusen",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Streusen-OP03-115"
+  },
+  {
+   "id": "op_4f7efbd87222c788c634c80a8974d5b147fb9c2a5b13cbc64e09fa9fd2530278a0cc3f035c9ff1e304a698460250071c6b",
+   "number": "OP03-116",
+   "name": "Shirahoshi",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Shirahoshi-OP03-116"
+  },
+  {
+   "id": "op_671983bd4ae3d538a5598271fa66ff2505c979fbab75ff4d39532753684c06ada68861f705049641172bae8be18d333207",
+   "number": "OP03-117",
+   "name": "Napoleon",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Napoleon-OP03-117"
+  },
+  {
+   "id": "op_ac2306d78b0b61e4f7f432d72e491f70a28804e7fd6d8b5c839876f6813c7d90b8a07cc030aa1156ce5643f2cb9936b145",
+   "number": "OP03-118",
+   "name": "Ikoku Sovereignty",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Ikoku-Sovereignty-OP03-118"
+  },
+  {
+   "id": "op_20950d3c127d99603c86154511642e24c8ba4c455df8dd5cc31ce73479b02b584ad9d32ac2f9fb172d1614a6805e9dfd64",
+   "number": "OP03-119",
+   "name": "Buzz Cut Mochi",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Buzz-Cut-Mochi-OP03-119"
+  },
+  {
+   "id": "op_0abf549ad04dcd57e4e888c9ec443ec6fa7a959009ce63df90e86dadfbfcfbb5de346cd9383dff25704b565955112f530c",
+   "number": "OP03-120",
+   "name": "Tropical Torment",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Tropical-Torment-OP03-120"
+  },
+  {
+   "id": "op_4ea4c2ee2a2fcda17a111ca21e476d8bcdee42fcdcb7b75c67b3fb6fbfb4e3dd56b5d6700c833e6ebf7c06f6af01eeb619",
+   "number": "OP03-121",
+   "name": "Thunder Bolt",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Thunder-Bolt-OP03-121"
+  },
+  {
+   "id": "op_adfa6ce0b7b3207344f5e9659eaed2f25605eb17c6da2a9430195688f824744eeb2bd8c0d9ecbfac44628563d60812ece2",
+   "number": "OP03-122",
+   "name": "Sogeking (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Sogeking-OP03-122-V2"
+  },
+  {
+   "id": "op_d3a85da79dff27432c7b722124b680fadc325dcebe07f01de65f6f9d84bfcc08496316061bb59e6a6a6ac067e1647021ff",
+   "number": "OP03-122",
+   "name": "Sogeking (Alternate Art) (Manga)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Sogeking-OP03-122-V3"
+  },
+  {
+   "id": "op_f6eb20e030c1255af6da30dbc56bbcfef9385a720c054178dfd13d007f2f3f3998d03c17071e165ffa9b1ecbb366a3a252",
+   "number": "OP03-122",
+   "name": "Sogeking",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Sogeking-OP03-122-V1"
+  },
+  {
+   "id": "op_18d1079fa9f303068f05fe7ecc4c4afd8e83ec44f251a3fffc71bd5fbc5d0f5b726152f70cbb86f1448eb50bf4c4585e59",
+   "number": "OP03-123",
+   "name": "Charlotte Katakuri (123)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Katakuri-OP03-123-V1"
+  },
+  {
+   "id": "op_2855eab11a8c0d5615c91167549be635ab18584e8e3e300eec4ef588db310890abfbb3b849010b887f2fc0acdd38a571c8",
+   "number": "OP03-123",
+   "name": "Charlotte Katakuri (123) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Charlotte-Katakuri-OP03-123-V2"
+  },
+  {
+   "id": "op_8023780b9ee96a2d88daf489cf37bd8fa317018ddf38d69b402a11c49f308ead75d5a41c94271e8f73df4cb3fb0e52ba6e",
+   "number": "ST01-012",
+   "name": "Monkey.D.Luffy (Wanted Poster)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/MonkeyDLuffy-ST01-012"
+  },
+  {
+   "id": "op_27cc2e817b962ec4996778a5ad850267c7fb6e6fc86ec02470ccb773cd6560b56b64e515587ef347892cb20d72fbc152ce",
+   "number": "ST03-009",
+   "name": "Donquixote Doflamingo (Wanted Poster)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Donquixote-Doflamingo-ST03-009"
+  },
+  {
+   "id": "op_0f721c3485b26f7cb68fe171519212aafb2f8facdf72e848d975b5e5ad9dd6295c7f9e6bc06975646ac546c62d5da25d3b",
+   "number": "ST04-003",
+   "name": "Kaido (Wanted Poster)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Kaido-ST04-003"
+  }
+ ]
+}

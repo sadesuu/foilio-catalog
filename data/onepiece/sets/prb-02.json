@@ -1,0 +1,2553 @@
+{
+ "set": {
+  "id": "PRB-02",
+  "name": "Premium Booster -The Best- Vol. 2",
+  "releaseDate": "2025-10-03"
+ },
+ "cards": [
+  {
+   "id": "op_bc51a776f53090b3c1a9e59e29ea5ed260b0a49eadfafdea70061043898cb74c4a6cef646b48fd80333e4a37ed4467f0c5",
+   "number": "EB01-009",
+   "name": "Just Shut Up and Come with Us!!!! (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Just-Shut-Up-and-Come-with-Us-EB01-009-V1"
+  },
+  {
+   "id": "op_cfb4a7e9f543de1af0fa8f99b864cccb091bbcdbcd40dc19a95eb5265e74406852a0da7cfe86005ccf0aba7e022129b051",
+   "number": "EB01-009",
+   "name": "Just Shut Up and Come with Us!!!! (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Just-Shut-Up-and-Come-with-Us-EB01-009-V2"
+  },
+  {
+   "id": "op_f87c7085adaea027077845d321d1b499b340496a27c7a196df58277d519a565a9824fe43e8b9433db10f678fb0c8c4bb60",
+   "number": "EB01-012",
+   "name": "Cavendish - EB01-012 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Cavendish-EB01-012"
+  },
+  {
+   "id": "op_694b3ea01a3e1289d1ddbcb695f761d767659888fade81e78c684819fcdcd4b496e11aae1086e985c42cb69f34379951ad",
+   "number": "EB01-015",
+   "name": "Scratchmen Apoo - EB01-015 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Scratchmen-Apoo-EB01-015-V2"
+  },
+  {
+   "id": "op_7258c11e65b3aceb6f106ba7c87e39aa678a414621b6df0ee3f2ac0ba0ad5d673d34078682d08ea55d88c2a07d0c8b7af0",
+   "number": "EB01-015",
+   "name": "Scratchmen Apoo - EB01-015 (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Scratchmen-Apoo-EB01-015-V1"
+  },
+  {
+   "id": "op_78a60b1e499d3857949d7d82b803e6ca42132ed490a72ae8895c275462e6c7b5352415511956fff843d9433205fff75e3c",
+   "number": "EB01-018",
+   "name": "Mountain God (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Mountain-God-EB01-018-V2"
+  },
+  {
+   "id": "op_f0bc16c68228b756d1bdcd2a8392ff36ab8b04f686a5d77b39085ea3a600bf20b03c6624f5e1ca7edce3386e7d50a327fc",
+   "number": "EB01-018",
+   "name": "Mountain God (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Mountain-God-EB01-018-V1"
+  },
+  {
+   "id": "op_43a8930a50200dc75f51ba0d815bcf397068e9cabc68e5b109aaf35435c73af07f39dc4afb743b3df840583ddd60fa0b8b",
+   "number": "EB01-038",
+   "name": "Oh Come My Way (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Oh-Come-My-Way-EB01-038-V1"
+  },
+  {
+   "id": "op_5ed66f566fb7c57d2af43611bc5b497240a48b874bc9e6998621a5196f32c7176a60816eaafc9ecf58e4a697d8fdb35db5",
+   "number": "EB01-038",
+   "name": "Oh Come My Way (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Oh-Come-My-Way-EB01-038-V2"
+  },
+  {
+   "id": "op_b53439cdcacebf0ce369affdcf0707f6f09714097311253d4bd9c47a87db0c4f426e4d28fa1602398c6c18e7468278d6be",
+   "number": "EB01-046",
+   "name": "Brook - EB01-046 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Brook-EB01-046"
+  },
+  {
+   "id": "op_6de56359cdd91d35ad036df4c40a53836ab271a9d151ebfe3263ed82bf3d5a5c34cb1213b2bc60472be873b2788d0dadc8",
+   "number": "EB01-048",
+   "name": "Laboon (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Laboon-EB01-048"
+  },
+  {
+   "id": "op_0048ea7177b5dabe80885feb006b4ad7e9766c26b26ed3e41fd8e083bc8ed8e7561771ff3c4637c51603019e49ce9e75f8",
+   "number": "EB01-051",
+   "name": "Finger Pistol (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Finger-Pistol-EB01-051-V1"
+  },
+  {
+   "id": "op_c57f92b7fabddcb0d1e5e2a9d60a487410cd2d61847ec3728fe5a44ca14fdf2c348bb2c59547b6d7cb302e75dc68620dbc",
+   "number": "EB01-051",
+   "name": "Finger Pistol (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Finger-Pistol-EB01-051-V2"
+  },
+  {
+   "id": "op_58f358c7fa242eb660813ae143886f8ea800ddabdb9f29ef2dc9609b517f563c96ac7bb2d731fe0e0e9446465b6e260d95",
+   "number": "EB01-057",
+   "name": "Shirahoshi (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shirahoshi-EB01-057"
+  },
+  {
+   "id": "op_d4567e8a67b238f09dfbae878a5e0c99073366be58d24eeb88e81d005d728d8eff6075473fbaee3bce38eea008dbf043cd",
+   "number": "EB01-060",
+   "name": "Did Someone Say...Kami? (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Did-Someone-SayKami-EB01-060-V1"
+  },
+  {
+   "id": "op_e9d579dc0b0a9ebcb19a076459f628e923421a971ba330e8ef93498512f61547cd3df1cb47418f19b8a8b7afefce79f709",
+   "number": "EB01-060",
+   "name": "Did Someone Say...Kami? (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Did-Someone-SayKami-EB01-060-V2"
+  },
+  {
+   "id": "op_8a1f249c68387c9bfb51da81dd89c93f95ef1282b8d7dda3824ced5523448ff566c5dba8691da3de016164571fa3de936d",
+   "number": "EB01-061",
+   "name": "Mr.2.Bon.Kurei (Bentham) (Reprint)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Mr2BonKureiBentham-EB01-061"
+  },
+  {
+   "id": "op_6ce855588c442802d266eccd1f2ed2202913d4049440b4dc5061d393cf2c404b94c3bca3229f5f313078b4d1a25759d28a",
+   "number": "EB02-061",
+   "name": "Monkey.D.Luffy - EB02-061 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-EB02-061-V1"
+  },
+  {
+   "id": "op_e629aa55dbc3bc1a058635e8ecb39e7a94b612bcf128cffd6264c412c2c8398e655fa4f432e73b26ad62134c9b782fd734",
+   "number": "EB02-061",
+   "name": "Monkey.D.Luffy - EB02-061 (SP)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-EB02-061-V2"
+  },
+  {
+   "id": "op_7ba7fc4a7a789a370026e2561f8d4e8fb8f188819e7ad59cecd8dcc4a01c189396497979f03d3937f3563b171efa95dc4c",
+   "number": "OP01-039",
+   "name": "Killer (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Killer-OP01-039-V2"
+  },
+  {
+   "id": "op_ab813478fefd653988e1d9d03b518d059caf4caf8b4e579c60f1cd1dd7f9386ef10d37acebdb19953338bdcbbc025a1304",
+   "number": "OP01-039",
+   "name": "Killer (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Killer-OP01-039-V1"
+  },
+  {
+   "id": "op_7a5d5a09b26253dcea761289806594d8e80724c5e7b56cee7a44031d2a0df8512cf5a44cae7139e802695fac751c10933a",
+   "number": "OP01-055",
+   "name": "You Can Be My Samurai!! (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/You-Can-Be-My-Samurai-OP01-055-V1"
+  },
+  {
+   "id": "op_94815dd1ebb2dcc9dfd7de5549595358420c005c94e4364c92cfaa519cf06e4b051948f89fd093c9efeebc2c94cc044191",
+   "number": "OP01-055",
+   "name": "You Can Be My Samurai!! (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/You-Can-Be-My-Samurai-OP01-055-V2"
+  },
+  {
+   "id": "op_6e08f27bd32ac20524ad60f65337cc8a39769780a9a7d3b479f92b6cc5bc3edec3d74d7aaea0b1b00096ac00fa605041e7",
+   "number": "OP02-005",
+   "name": "Curly.Dadan (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/CurlyDadan-OP02-005-V1"
+  },
+  {
+   "id": "op_f9b67b2d7015340bd77b683c88ce47ec8694a43bfbe3de92310ea6f60394e93370cfcc4dd193850f7c56c1285125492fd4",
+   "number": "OP02-005",
+   "name": "Curly.Dadan (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/CurlyDadan-OP02-005-V2"
+  },
+  {
+   "id": "op_8897f2674a85e303d56325de8ce1290df71bd2422a7a4a8f5db2277871e4cfb02ba3e0a239eda7db25a0e1c0b9f9cfb0c6",
+   "number": "OP02-068",
+   "name": "Gum-Gum Rain (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gum-Gum-Rain-OP02-068-V2"
+  },
+  {
+   "id": "op_f18b92d256c0ac1f991a4e3817d7688a8ab07326252c2281b1958940e8b95650360efcf89eec79ff385bfe0d5e9f482240",
+   "number": "OP02-068",
+   "name": "Gum-Gum Rain (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gum-Gum-Rain-OP02-068-V1"
+  },
+  {
+   "id": "op_87f06bb8c7217e5e023123b51680a8c1a93877127541414e1350f6d1fd65ef3f55c141cd70b8c2bca843c8f9b71f97f4ae",
+   "number": "OP03-008",
+   "name": "Buggy - OP03-008 (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Buggy-OP03-008-V1"
+  },
+  {
+   "id": "op_979d21a7d9f05aa2955b7c0ae2abdb2835a91932306b980944192a539a2c2f3b42e8b1609d678f84de5c2be7f4d0bab6e6",
+   "number": "OP03-008",
+   "name": "Buggy - OP03-008 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Buggy-OP03-008-V2"
+  },
+  {
+   "id": "op_bba2105777b5b1be41517e2b45e95dfe7d2f945e4f6456474471c5c2747240260f12f3c79544f07cf22e36d262d1cb5183",
+   "number": "OP03-044",
+   "name": "Kaya (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Kaya-OP03-044"
+  },
+  {
+   "id": "op_105ef3b71576155819d2c0b3ac2ff06eb2c7e1b441c5056a7252ad8035333b3adeac251a7446ae5627ce8cfd1d391a8cc7",
+   "number": "OP03-048",
+   "name": "Nojiko (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Nojiko-OP03-048-V1"
+  },
+  {
+   "id": "op_e14bb8e37c66d7e946329220498f3b88a8e1cf0320bb9fa733573dd7ebe822e98e41525bf1d030b5d479cd40f4901e1136",
+   "number": "OP03-048",
+   "name": "Nojiko (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Nojiko-OP03-048-V2"
+  },
+  {
+   "id": "op_6325a8e40926ce95880bf4d6c62aae8161162905f576f2b0afba975919f1b53c27777ece08d1345750d6d958ea8bb31594",
+   "number": "OP03-072",
+   "name": "Gum-Gum Jet Gatling (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gum-Gum-Jet-Gatling-OP03-072-V1"
+  },
+  {
+   "id": "op_a4156dfbbd246d55c97e4f02706bf0de19906e080512661ca5052626e35dd331ac524480404be52c0292daeda98cf50325",
+   "number": "OP03-072",
+   "name": "Gum-Gum Jet Gatling (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gum-Gum-Jet-Gatling-OP03-072-V2"
+  },
+  {
+   "id": "op_409bc7ac1da0945f8a97a39d8cb8bfc8a8a0590185050ca410600f8e70aba06af18972fef477276004eceb97f030ec12f6",
+   "number": "OP03-097",
+   "name": "Six King Pistol (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Six-King-Pistol-OP03-097"
+  },
+  {
+   "id": "op_5f40bd78ff2d6f7c1ad0cca16c8c22b2cdff52602b6b7162265c652a42b94f883a5799e23cf33b9f952d8554f7c1400e45",
+   "number": "OP04-016",
+   "name": "Bad Manners Kick Course (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Bad-Manners-Kick-Course-OP04-016-V2"
+  },
+  {
+   "id": "op_cfb8d354c3af32dcbf7b5f4b249479ab7edb1bfc5e5edc4d4cdc8f384970e1291a7b5af16c88dc9944fb7ae32faba3c0b9",
+   "number": "OP04-016",
+   "name": "Bad Manners Kick Course (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Bad-Manners-Kick-Course-OP04-016-V1"
+  },
+  {
+   "id": "op_37e4e479ccd772f7cc756df725fc616661446fe133ad51122d67b80ee6ee44f5a692f7225e3ac6a6967eeb7078c47ff4b6",
+   "number": "OP04-077",
+   "name": "Ideo (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Ideo-OP04-077-V1"
+  },
+  {
+   "id": "op_4d39ce792ea8d3b66b12ddf4b345c093e5f1f9b5cbd3266f0d6ca6905c7a49f0286dad5ea3a3980802374e392efbebd845",
+   "number": "OP04-077",
+   "name": "Ideo (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Ideo-OP04-077-V2"
+  },
+  {
+   "id": "op_24e77a2cfa342fbde184940d468f029681770f4e33aaefab0709843ae1f6196fd92245154514f495015d52e38294dbdfec",
+   "number": "OP04-083",
+   "name": "Sabo - OP04-083 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-OP04-083"
+  },
+  {
+   "id": "op_64a09c3ed1edefe66934e71f3fe71a6aa9c4e74065df4fee3ca904cb2cec925d15f585c21dece14cd071d74c363b63dac6",
+   "number": "OP04-096",
+   "name": "Corrida Coliseum (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Corrida-Coliseum-OP04-096-V1"
+  },
+  {
+   "id": "op_7b848d238a3d11ec67cb28bdfdc8c1ed1b7309c9217e632d9b69d4b1b750cc28e4b101e4f4d2985b6fa5eeff5051b18e01",
+   "number": "OP04-096",
+   "name": "Corrida Coliseum (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Corrida-Coliseum-OP04-096-V2"
+  },
+  {
+   "id": "op_0eb0a1bf1c8ef1b659c56fab30a2a7c89a5a0e8b1cc5559bed09205552ed2d3bb6b6d14025dbf0ee4234168a8756265e62",
+   "number": "OP05-004",
+   "name": "Emporio.Ivankov (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/EmporioIvankov-OP05-004-V1"
+  },
+  {
+   "id": "op_fc4ff14c6230d55a2a6a6b9604e5c3219dc30e22e7cc0b7332d4a63040f28019b19823da43182ff2b24699c82a3a0d94f4",
+   "number": "OP05-004",
+   "name": "Emporio.Ivankov (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/EmporioIvankov-OP05-004-V2"
+  },
+  {
+   "id": "op_480755fa1deeafe145fca9bfdde6feeb4374771d4f7aa2c6cdccc4f52f5d0e5b39a97dd64a77963cece588abc6828d6b88",
+   "number": "OP05-021",
+   "name": "Revolutionary Army HQ (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Revolutionary-Army-HQ-OP05-021-V1"
+  },
+  {
+   "id": "op_9f04ef777f717d03fc21effbe0b45fc06a208a5216ef14ecc215b436ffa8f85c1469c1a6a0e015f39652a402a2f851c498",
+   "number": "OP05-021",
+   "name": "Revolutionary Army HQ (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Revolutionary-Army-HQ-OP05-021-V2"
+  },
+  {
+   "id": "op_4c9d540c70ea1350f60dc42575b8ff5664d597c6811bba8b0b7f791d4bdfdbc1d48c8d2cd1147aaff6ff3a96538cf5e551",
+   "number": "OP05-030",
+   "name": "Donquixote Rosinante (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Donquixote-Rosinante-OP05-030-V1"
+  },
+  {
+   "id": "op_9131537776ec20557c1766511c27b44437660813d40d95d9a3b1948fff820562eb3b684e89cd26118b99d82b4490c82113",
+   "number": "OP05-030",
+   "name": "Donquixote Rosinante (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Donquixote-Rosinante-OP05-030-V2"
+  },
+  {
+   "id": "op_0306971d77bfa97c368a00f4ed61d26c614d9821076faad8962e3f485e8097f3314364860d5870e4e8a46d6536ee1a342f",
+   "number": "OP05-036",
+   "name": "Monet (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Monet-OP05-036-V2"
+  },
+  {
+   "id": "op_e7a41098bb6c74d71dc72a61c283237049636b7304be5f7938afba6d6d0200b96b0e013efd73773d0c1059aef90ea9a2e8",
+   "number": "OP05-036",
+   "name": "Monet (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Monet-OP05-036-V1"
+  },
+  {
+   "id": "op_ecf77345ba58585c025ec932f7dd6d738ee849782e107641e104c9d9f8fb0139c5efd0fef02a2d9c8347dccb3e7ef8de9f",
+   "number": "OP05-037",
+   "name": "Because the Side of Justice Will Be Whichever Side Wins!! (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Because-the-Side-of-Justice-Will-Be-Whichever-Side-Wins-OP05-037"
+  },
+  {
+   "id": "op_574aebf45482c101ea648b82ea86cb642d6fe9f87127b1fed337efae1db31d0e89185e28c9985b8e04b7ec560d6b26d5d5",
+   "number": "OP05-052",
+   "name": "Maynard (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Maynard-OP05-052-V2"
+  },
+  {
+   "id": "op_dd232af1ac987f907626a33e33783142bdef9f3b1b0daa60c7a0adc13d681e9be5d7a5a2e0ea5001475c261ac348fba3b0",
+   "number": "OP05-052",
+   "name": "Maynard (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Maynard-OP05-052-V1"
+  },
+  {
+   "id": "op_15228a95b82681dfa72a17d1884a2257e0dbeec3fcef8052eeb02656b8f51b47324ddc92d3afa1148eeab54461627a0747",
+   "number": "OP05-077",
+   "name": "Gamma Knife (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gamma-Knife-OP05-077-V1"
+  },
+  {
+   "id": "op_7b57bc6cf90a5a8ca84fb6c3b56880cf053ae6802ed355789a0ff3a891d3f3bfde3ae5d1ea5881e9ac40f9d0f087cd3446",
+   "number": "OP05-077",
+   "name": "Gamma Knife (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gamma-Knife-OP05-077-V2"
+  },
+  {
+   "id": "op_5ce17840768acfd025ffb57cd65c2a7b363f0b73204cfd20859b2bebe4b5e74804534705f2c9d374f27f0c78f1d17e2401",
+   "number": "OP05-091",
+   "name": "Rebecca (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Rebecca-OP05-091-V1"
+  },
+  {
+   "id": "op_98e7aaf1b7a6515678fb2bdba0a81ba0843f1702f1762c190ac89ab376938041d91dd6d40605298462f3ae54dee294553a",
+   "number": "OP05-091",
+   "name": "Rebecca (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Rebecca-OP05-091-V2"
+  },
+  {
+   "id": "op_6c847b5e132de31b1418a1c9bee238829bcf43002bf635241bfd94dc31368e115081c3ace63fad4d10dea0277f627b92e7",
+   "number": "OP05-097",
+   "name": "Mary Geoise (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Mary-Geoise-OP05-097-V2"
+  },
+  {
+   "id": "op_cdcf0e571dc1ed63f107d9f26095a17421585b196301b7f9205b3b0be1115e7436ebc4a6636fde8dbfc9f4f9a92e605b0d",
+   "number": "OP05-097",
+   "name": "Mary Geoise (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Mary-Geoise-OP05-097-V1"
+  },
+  {
+   "id": "op_d4e5de67df229748e3ca8a9f49dc3ef0a099f2b07d6f174fb05dfc70be82e22d9e8f95d4da62d697bfa8a2ecb3f47a132c",
+   "number": "OP05-097",
+   "name": "Mary Geoise (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Mary-Geoise-OP05-097-V3"
+  },
+  {
+   "id": "op_4bf2d11d1911172e9f99549dba0f5544e96cc19a693d486f1576135215e1b85ba96f296545e4d920dd444817c39d0bf037",
+   "number": "OP05-102",
+   "name": "Gedatsu (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gedatsu-OP05-102"
+  },
+  {
+   "id": "op_0f3c051171eae0df26a5bb35ef3ddf1b83b448e6efbd0a1429ff267901a9618559c00c4399d1946583ee5f2dc643886b17",
+   "number": "OP06-007",
+   "name": "Shanks (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shanks-OP06-007-V1"
+  },
+  {
+   "id": "op_a8751ea42fd6ec177758787ca34536e0c8bcd97e30be36736172f289a3413ad2319085015879d68ebc7fe9ed49bbbe22e4",
+   "number": "OP06-007",
+   "name": "Shanks (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shanks-OP06-007-V2"
+  },
+  {
+   "id": "op_19f41447bd17c283ffb241027f04d092442f5acdc2f86e62f3327feb8337475297f957dc69d9b3c75b908ee88afa041bc0",
+   "number": "OP06-044",
+   "name": "Gion (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gion-OP06-044-V2"
+  },
+  {
+   "id": "op_495b70bf1671f46667da0e6e873d1efacf87965e8eb60444d0f9c0de540d1fbd05548c108a8be61d8f7cc4717905f2a87a",
+   "number": "OP06-044",
+   "name": "Gion (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gion-OP06-044-V1"
+  },
+  {
+   "id": "op_2e8f5c50dbf2e6d6dfda69dbba5032c8e668226849dd8af2be4db65d5c08039702b3219bed63e8866c862009df16667d03",
+   "number": "OP06-047",
+   "name": "Charlotte Pudding (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Charlotte-Pudding-OP06-047-V2"
+  },
+  {
+   "id": "op_ed100178785e4fdc10807168cd19a8b69b9637b09a31a4042ee224c265777ac5f342ef43055a721bdb2952bfe8bb8a0a3d",
+   "number": "OP06-047",
+   "name": "Charlotte Pudding (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Charlotte-Pudding-OP06-047-V1"
+  },
+  {
+   "id": "op_a78d6cc2756a3a3671939d1b48de7ec7efb901afdd80d90c26e7516a1750f02bbbeabb3fa3d037a4c6d9b2ead1ea54d349",
+   "number": "OP06-049",
+   "name": "Sengoku - OP06-049 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sengoku-OP06-049-V2"
+  },
+  {
+   "id": "op_dbd3fc5e272d74cce89c6d2d174491395e7e01f60f7a593a75b589c9f874223ffebb9e2ce69f006614ed9dc48f1b61fe7e",
+   "number": "OP06-049",
+   "name": "Sengoku - OP06-049 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sengoku-OP06-049-V1"
+  },
+  {
+   "id": "op_2023e801d2980621609f354affb2918f7575becf009ca2bbd9847a48fbec094c797b3f7447e91511dfdf4a0b0cc9694eb1",
+   "number": "OP06-056",
+   "name": "Ama no Murakumo Sword (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Ama-no-Murakumo-Sword-OP06-056-V2"
+  },
+  {
+   "id": "op_9fc1bfd322d5f88cce2c0b075b6aaec91f67fb1f3632e03efa3602e31b9e2018f35d7b1b94fc36929f865cd22985608691",
+   "number": "OP06-056",
+   "name": "Ama no Murakumo Sword (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Ama-no-Murakumo-Sword-OP06-056-V1"
+  },
+  {
+   "id": "op_209b20a133b8d6a0f1b1aaaf585d65c2ffd5f56f26103800cf82cfb71509348768732b8fdabdbe896760ff8d7cc7e14425",
+   "number": "OP06-058",
+   "name": "Gravity Blade Raging Tiger (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gravity-Blade-Raging-Tiger-OP06-058-V2"
+  },
+  {
+   "id": "op_23aef1ec466e17f121fb4a6d76e03b95445f3e409a9d5c8b1a9231e428078129ee38a9bbc29c1c3255e4816710fbf5046a",
+   "number": "OP06-058",
+   "name": "Gravity Blade Raging Tiger (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gravity-Blade-Raging-Tiger-OP06-058-V1"
+  },
+  {
+   "id": "op_2e29e44465016fdf14b3eb594d8516aabb8900d08ab2eb223602a13f5a2ecbe4a7a9d7415c7a1f6225786c92332bdbddeb",
+   "number": "OP06-059",
+   "name": "White Snake (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/White-Snake-OP06-059-V1"
+  },
+  {
+   "id": "op_b1a75254a88efe7f50f56c8f305266e3ef8a66bf9a4d55a9654abac55355e95693d2eabeba2c86d380a704744795f119ac",
+   "number": "OP06-059",
+   "name": "White Snake (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/White-Snake-OP06-059-V2"
+  },
+  {
+   "id": "op_5fac2842424299425d619a1031dfab4fc3b289a991b11977d012f2c032c1dfdc6d119f5772012ea4353fd047d507837fd4",
+   "number": "OP06-063",
+   "name": "Vinsmoke Sora (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Vinsmoke-Sora-OP06-063-V2"
+  },
+  {
+   "id": "op_a6a10d7654e6c96ece572b6c3af4f00b28beefcc13511992bcf00e6e12df9b6d543c0f0429991b35a99d1265d3a67ac2be",
+   "number": "OP06-063",
+   "name": "Vinsmoke Sora (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Vinsmoke-Sora-OP06-063-V1"
+  },
+  {
+   "id": "op_db7e915c634a4bfc6084557fda2ae429eac0d28468c317f9358a064a004422a63c9b0b651f96950f15fff4078fa8c01c35",
+   "number": "OP06-073",
+   "name": "Shiki (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shiki-OP06-073-V1"
+  },
+  {
+   "id": "op_efb5ef736bef3be7b4828f11afdfbb486c401c28585ae963f334135db454655afdeb2397b0c13c7b67a167f18c77621799",
+   "number": "OP06-073",
+   "name": "Shiki (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shiki-OP06-073-V2"
+  },
+  {
+   "id": "op_676dec32ab739cd43a16d07b89b4633fd7980fb0b41f419883fa9223ad59f64e2ea87bf80a5d7ec37991d39e52ec1df8c9",
+   "number": "OP06-076",
+   "name": "Hitokiri Kamazo (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Hitokiri-Kamazo-OP06-076-V1"
+  },
+  {
+   "id": "op_ae48f7a28863f5fabaf72b155ff7c3cfcc8e84bacba10c3db59b8ac12d7d54d8c0a21542ef58d060873545e5f9b107cd76",
+   "number": "OP06-076",
+   "name": "Hitokiri Kamazo (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Hitokiri-Kamazo-OP06-076-V2"
+  },
+  {
+   "id": "op_1a0cf9a12d8e3dd3229981573b3e5ba8545b6dc167b763d145fd4e9825ba46f2dfa7a9e84d1211a364dc1fd77751e304fb",
+   "number": "OP06-078",
+   "name": "GERMA 66 (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/GERMA-66-OP06-078-V1"
+  },
+  {
+   "id": "op_5a62e73d2522b49a90ce36a86941b0a41cbca9ff28fb7ac84b2d35936b6d5f8af51af5d98ec8322ac39b095b5d1d64e8b0",
+   "number": "OP06-078",
+   "name": "GERMA 66 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/GERMA-66-OP06-078-V2"
+  },
+  {
+   "id": "op_b48ab8106391cc0be26db93ce1268f4c30fb4e9927eef56fe9e5c38c37519863f6ced91576b490ad1930e29b2559725560",
+   "number": "OP06-107",
+   "name": "Kouzuki Momonosuke (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Kouzuki-Momonosuke-OP06-107"
+  },
+  {
+   "id": "op_11d8f0e16a4be2ff99872e59b8bab5c8562aa8a1462d6d889cdc0426e1a8e3bd9f2ed0ca9fc09b7554fb6d2c62b83daec6",
+   "number": "OP06-115",
+   "name": "You're the One Who Should Disappear (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Youre-the-One-Who-Should-Disappear-OP06-115-V1"
+  },
+  {
+   "id": "op_ac767ef6fde5c675f942d94e6eeea0952dff3c830712b7fd8bbbc7d428991d2dd5c4ee96f9d2023694597c6342e1c8b69b",
+   "number": "OP06-115",
+   "name": "You're the One Who Should Disappear (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Youre-the-One-Who-Should-Disappear-OP06-115-V2"
+  },
+  {
+   "id": "op_0777a5dda84fc7ee31914f85b3069b06db384f906ff333c4486fe4f24292e3364d8e01ad7e6389b4ae04faca03b93cc35215bff6e8c2",
+   "number": "OP06-118",
+   "name": "Roronoa Zoro - OP06-118 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-OP06-118"
+  },
+  {
+   "id": "op_7e87512500acb63458f130b7858fe24c2a0aa8f36e9635a86f9516d50d7029950e665789017f74921c07dceab4d9732788",
+   "number": "OP06-118",
+   "name": "Roronoa Zoro - OP06-118 (Reprint)",
+   "subType": "Normal",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-OP06-118"
+  },
+  {
+   "id": "op_29bdf7999587b1d477ed6b4e207e930a7f289f90e8978ef35e37a649983fcfd7504fa276a4902c1a2794e7762f4529c26d",
+   "number": "OP06-119",
+   "name": "Sanji - OP06-119 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sanji-OP06-119-V1"
+  },
+  {
+   "id": "op_3e9a1e7429bdc55d7826c2cd2fc31f8cacd4c75a96e47db1ff9fbbd56a1fc75b17de86382fcf0634b256129b49444594ac",
+   "number": "OP06-119",
+   "name": "Sanji - OP06-119 (Manga)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sanji-OP06-119-V2"
+  },
+  {
+   "id": "op_2160b0a31f081f3d26ded487923471234f497a210673b75aab5fa799c5b237c3b977ecc9e18da657f9c5601c6573f0292d",
+   "number": "OP07-014",
+   "name": "Moda (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Moda-OP07-014-V2"
+  },
+  {
+   "id": "op_948a3ea07dabf84175574e630357f7b6a9c0c75f928e29da1a3147da8e770da2f2ff19a51d3b3ed1464339b3c4c4c13168",
+   "number": "OP07-014",
+   "name": "Moda (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Moda-OP07-014-V1"
+  },
+  {
+   "id": "op_e852359c5f2b45b724f10521a0d4785158306e9b2ba33b6ebfaeae4cff82106a81bbe201181e9cc8952d6ea8025210e1e2",
+   "number": "OP07-015",
+   "name": "Monkey.D.Dragon (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDDragon-OP07-015"
+  },
+  {
+   "id": "op_2d50db0562ca665552589f180080073b38e47caae79130a86a7ca1f07ff19ae52c63253759e76c43e9e667dc8e783a60f6",
+   "number": "OP07-017",
+   "name": "Dragon Breath (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Dragon-Breath-OP07-017-V2"
+  },
+  {
+   "id": "op_4887bef9a038e50a8cb55cc1706228a77e0f5703b6894895075d2e2a861aae310ebee15288728dc96c6f81d2e1b85db03e",
+   "number": "OP07-017",
+   "name": "Dragon Breath (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Dragon-Breath-OP07-017-V1"
+  },
+  {
+   "id": "op_521da45a6a755b5095ffa74acd51bcc882967f9db793844b414e199a6e3cae29a747e50a45d395ef19186f4cbc34575b4b",
+   "number": "OP07-021",
+   "name": "Urouge (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Urouge-OP07-021-V2"
+  },
+  {
+   "id": "op_90f04baaee81a4659ed41211b4a98c4896fe2ccaaa7749fdb41c32dbd080ec911485ab2caa6ca38523d000c87f1551da5d",
+   "number": "OP07-021",
+   "name": "Urouge (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Urouge-OP07-021-V1"
+  },
+  {
+   "id": "op_7a89e21ff59e374931fd753f44b9f0df073c8a514e3d3c62c4b68c4c5f33742189282ac25a92c00d6506628b4fde6d942c",
+   "number": "OP07-026",
+   "name": "Jewelry Bonney - OP07-026 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jewelry-Bonney-OP07-026"
+  },
+  {
+   "id": "op_4548afbb166395288db407d5098df4d0d1f42e70dbb3b29a1f1e9e2c30382031210384c33c1bebe8ce32b3756578d2b514",
+   "number": "OP07-029",
+   "name": "Basil Hawkins - OP07-029 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Basil-Hawkins-OP07-029"
+  },
+  {
+   "id": "op_87c198e3d1b8cc170291338510a0a2341d61157cf9aab0e39349b0a727945e7d2a1c7851360a801da8fe0bb62cc7d29598",
+   "number": "OP07-031",
+   "name": "Bartolomeo (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Bartolomeo-OP07-031-V1"
+  },
+  {
+   "id": "op_f257df3e078b63197fd790c5f68b6c83ec0cd153619d7ec908d2cafd455a26c70670ab7f83532f6e2e6be8b7e017fbc08f",
+   "number": "OP07-031",
+   "name": "Bartolomeo (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Bartolomeo-OP07-031-V2"
+  },
+  {
+   "id": "op_160a77e77d17ef04cb67d3c8f1f122e4759b3500066fee417b6b8fd8e17e6ec742cec5646d8246b14228060eebb2932ddf",
+   "number": "OP07-040",
+   "name": "Crocodile - OP07-040 (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Crocodile-OP07-040-V1"
+  },
+  {
+   "id": "op_7b865b32aab5a5bd43b2dc7f10bb44c39aef78e23ef6bda589cc3e9af302a553366647d7c4c4276f58659d0a71079f7bda",
+   "number": "OP07-040",
+   "name": "Crocodile - OP07-040 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Crocodile-OP07-040-V3"
+  },
+  {
+   "id": "op_9540986f52703effe4d53a1a4c50a6252de51e33fbce0aef470c7bb39e6885e85d810c3a7455432c7202225bff1ee86d7d",
+   "number": "OP07-040",
+   "name": "Crocodile - OP07-040 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Crocodile-OP07-040-V2"
+  },
+  {
+   "id": "op_84a6953878952fdf0c3136443116f088bdf9ca7990d5c4c592dac007a3b976f03e4a26ef6f3d4aff89aa142c78bf865731",
+   "number": "OP07-056",
+   "name": "Slave Arrow (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Slave-Arrow-OP07-056-V1"
+  },
+  {
+   "id": "op_8876df6ebd4233dc09569de73f271121a0eb22ab8966817b93440026a9001974a7bb1bf3484793e856e4298ce6177494d3",
+   "number": "OP07-056",
+   "name": "Slave Arrow (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Slave-Arrow-OP07-056-V2"
+  },
+  {
+   "id": "op_febc111131812670faed7f5878badb36c818f49c9b5169814829a76a76dcbeed4ec369f2e8248a7d0b7d5e6b581bd31d59",
+   "number": "OP07-064",
+   "name": "Sanji (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sanji-OP07-064"
+  },
+  {
+   "id": "op_58686439c6341f2d9c02f950d00e7999ddf7a4a9ff1414e84843192732181f33c41da1872a5e26c2d8e1afde657bd1cb02",
+   "number": "OP07-076",
+   "name": "Slow-Slow Beam Sword (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Slow-Slow-Beam-Sword-OP07-076-V1"
+  },
+  {
+   "id": "op_9b876d3ab2a84974e3a2d3c6ed2d70f8eab003dbc44abf1670c2f453bf8ae2ad12cded8b55cabdcf60c66e30aa808d5005",
+   "number": "OP07-076",
+   "name": "Slow-Slow Beam Sword (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Slow-Slow-Beam-Sword-OP07-076-V2"
+  },
+  {
+   "id": "op_0a50e34794e682ce4c5b7f51710a0427aea754bf13304dd8f00d318cccd90100dd70d27e92397c5299ebe0b84847014606",
+   "number": "OP07-107",
+   "name": "Franky - OP07-107 (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Franky-OP07-107"
+  },
+  {
+   "id": "op_aad5190de777c28ed12aa89635dd0af999112533fa9af5f9cba8029303b7ba4409cb9c77c4b40ae72ee5758e2d11127e1d",
+   "number": "OP07-109",
+   "name": "Monkey.D.Luffy - OP07-109 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-OP07-109"
+  },
+  {
+   "id": "op_6acc3554e890d1560d5b0db6562e7f3bb112608091c5f19b3d6d6dc72137dc791cfe86e7d545d0478c681809ca52752a28",
+   "number": "OP07-114",
+   "name": "He Possesses the World's Most Brilliant Mind (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/He-Possesses-the-Worlds-Most-Brilliant-Mind-OP07-114-V1"
+  },
+  {
+   "id": "op_7a1b2cf42a816825cdcdade6a4fcddbb853b3a79cf2ad10ba8275451278aa776964e693e7c06e5c770423062f035264aa4",
+   "number": "OP07-114",
+   "name": "He Possesses the World's Most Brilliant Mind (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/He-Possesses-the-Worlds-Most-Brilliant-Mind-OP07-114-V2"
+  },
+  {
+   "id": "op_432384aa92f9fa86afa8ff866d3c9056325494430048b6f53c28f3045c2b6350355af73f47ab3c30edbfedbc189070e811",
+   "number": "OP07-118",
+   "name": "Sabo - OP07-118 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-OP07-118"
+  },
+  {
+   "id": "op_e25a3151920a55d2de8340f340e818e772b28ebcb5dd7a381a1f7f1acd8fa9e66fc659590ff6dd9b1ef3b700323cdd3180",
+   "number": "OP07-119",
+   "name": "Portgas.D.Ace - OP07-119 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/PortgasDAce-OP07-119"
+  },
+  {
+   "id": "op_4d274755309e29d210601cd8c79d621eeddb44152a60c4598ff6d8c82b868ff393e5d2f61fe51b44be0e3cc083087c1f5e",
+   "number": "OP08-023",
+   "name": "Carrot (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Carrot-OP08-023-V2"
+  },
+  {
+   "id": "op_f6b6acdfbeb19848648e3c1ffea9f4c1fa64a5957c03a20b10ea9fcbf94ace201dd548ed56fdb747f28630a12b09933355",
+   "number": "OP08-023",
+   "name": "Carrot (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Carrot-OP08-023-V1"
+  },
+  {
+   "id": "op_ddf4b973ab392f67f1aac98e3bee414e7534a3c4f4de6b58f14373375ba4b1362e2367a9c2432c0f5fb7ddf26a1711a00d",
+   "number": "OP08-067",
+   "name": "Charlotte Pudding - OP08-067 (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Charlotte-Pudding-OP08-067"
+  },
+  {
+   "id": "op_4f1b747f61941d52b84d4db7d59a646afb9af3a13c041b25fcec3b990360f9c4309e6eb438f8b4b9c7953fe4c348a21da3",
+   "number": "OP08-074",
+   "name": "Black Maria (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Black-Maria-OP08-074"
+  },
+  {
+   "id": "op_2595ee3c0e5a1bd2d35d5e14ef8f3cf0b5011dcccafe15c898517ac0fdeb850fae73ba301a209b80fc0eab50957c8e6f47",
+   "number": "OP08-076",
+   "name": "It's to Die For (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Its-to-Die-For-OP08-076-V2"
+  },
+  {
+   "id": "op_77f7c5603454ffd24e3d3ad02c15284fdbf745dc4a7a08fbdd60c21186d85006facea90575836a0b63db754be669f941f5",
+   "number": "OP08-076",
+   "name": "It's to Die For (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Its-to-Die-For-OP08-076-V1"
+  },
+  {
+   "id": "op_658347a1778727dafb49d070bb720d56f1a2102d00ff63314fd0de042e501e18ca834fd74036910382acd18ff3f4b9b307",
+   "number": "OP08-087",
+   "name": "Scratchmen Apoo - OP08-087 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Scratchmen-Apoo-OP08-087-V2"
+  },
+  {
+   "id": "op_7174a97ccfcbc01066fc5fc57ef6c113b30cd7a5620a51fbf776466a3fad0e20c4ad8a2a2756ce617cce89eefa3a4c4471",
+   "number": "OP08-087",
+   "name": "Scratchmen Apoo - OP08-087 (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Scratchmen-Apoo-OP08-087-V1"
+  },
+  {
+   "id": "op_2211d4ee57cff7e67cb3c24440abbc61bfe80680793a29ffa7f272b70fe522f27da7558c33ec45706351941e73ddfe0fc5",
+   "number": "OP08-099",
+   "name": "Kalgara (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Kalgara-OP08-099-V2"
+  },
+  {
+   "id": "op_d794c9f788ef2ca55803e380ce6e1cd6cd3ff0d0bca65c520afcabaf8dd6513da41a46a7fa19a6c21941b18f04f1f8e2a9",
+   "number": "OP08-099",
+   "name": "Kalgara (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Kalgara-OP08-099-V1"
+  },
+  {
+   "id": "op_74d52e97cc2bfefe166386e23bc51f15927177fad7b757f09a8c7992abebddde17101295467b5a30fccb26ca5419dc83be",
+   "number": "OP08-118",
+   "name": "Silvers Rayleigh - OP08-118 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Silvers-Rayleigh-OP08-118"
+  },
+  {
+   "id": "op_6cfafacc5de0e95e97c44bb93f6caf84d14cdcfffd420ab6cf1ddd02451ed0e554b196c34bdb9aada936f271eadf2c156d",
+   "number": "OP09-002",
+   "name": "Uta (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Uta-OP09-002"
+  },
+  {
+   "id": "op_189673fe0b5f9e8a0e41a77e194c8ff421a02110e9da0a9924805d06d6f1bee7a26fe4d170e7458f989e23f32fd53718ad",
+   "number": "OP09-004",
+   "name": "Shanks - OP09-004 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shanks-OP09-004"
+  },
+  {
+   "id": "op_89eb138e6520561b4d86b7537c50332d18a564946e97acd47d6c263e0b40ec9b19fcf24917179eddc2f971ab1c745ac63f",
+   "number": "OP09-005",
+   "name": "Silvers Rayleigh - OP09-005 (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Silvers-Rayleigh-OP09-005"
+  },
+  {
+   "id": "op_0f4b8931b14de7e1a5db6fa87efaba6b02e1d50cfd3602026146536ff9dec29e8503015553fb854895148b525a2f1f3399",
+   "number": "OP09-009",
+   "name": "Benn.Beckman (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/BennBeckman-OP09-009"
+  },
+  {
+   "id": "op_3f6f8da2d8e7ea6b8c9cc86a0b9a65c9bac57b20cc5bf99c4ef3e569d4087b928016784a6730eed60d06490e987c6024a7",
+   "number": "OP09-014",
+   "name": "Limejuice (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Limejuice-OP09-014-V1"
+  },
+  {
+   "id": "op_b0d5b5144c7eaf9d064fc35975e81e8353f4462eecfe68a3ac6dfa6f57a24801fb020c05515932d8fe37c7c8760ed93645",
+   "number": "OP09-014",
+   "name": "Limejuice (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Limejuice-OP09-014-V3"
+  },
+  {
+   "id": "op_ebcd6917824f91a8647078283104513d393630df25e74f31398c177e058629a9d66cc0c64a46440b3b8c97113cd02bec5f",
+   "number": "OP09-014",
+   "name": "Limejuice (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Limejuice-OP09-014-V2"
+  },
+  {
+   "id": "op_0be4d2e33c383ec59d3ebda6e14c1a36ee9718774265bc50466d1006be6508c375527cc7aa82f50962706fc3a53820c799",
+   "number": "OP09-020",
+   "name": "Come On!! We'll Fight You!! (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Come-On-Well-Fight-You-OP09-020-V2"
+  },
+  {
+   "id": "op_7b2a0cd2fb7df71d90a32e1709bf81558eef092e65a49bd9e221a81cce14c6da782419d6cee5fe0f1c73cfe4bb7a352d44",
+   "number": "OP09-020",
+   "name": "Come On!! We'll Fight You!! (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Come-On-Well-Fight-You-OP09-020-V1"
+  },
+  {
+   "id": "op_c62db66f511c20478cac5869c6a33e2a151206d5c8790daca89b84c3f33f26f3a03921d4485dbcdb9c8a5cc7064e8bd9bc",
+   "number": "OP09-027",
+   "name": "Sabo - OP09-027 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-OP09-027-V2"
+  },
+  {
+   "id": "op_e62de4ea787014d22b8411f0f2d77fd6bbfe71de945657fa40b8efbcbc884033ab8bb8c7a76fde91ee1fcacb8b08fcf034",
+   "number": "OP09-027",
+   "name": "Sabo - OP09-027 (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-OP09-027-V1"
+  },
+  {
+   "id": "op_4b7a0c8748929cb85960768121113389bc8ad0fe411a718cf6ac205cb8f2c335c30987a361071db3b9de7f83d1e894a2da",
+   "number": "OP09-033",
+   "name": "Nico Robin - OP09-033 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Nico-Robin-OP09-033-V1"
+  },
+  {
+   "id": "op_fc2146ba70e95bcc5612e23649da96c3edec6eab28ad1f7618952cb3d9bc0237a6019190a85783e1a409e1742f2e685b78",
+   "number": "OP09-033",
+   "name": "Nico Robin - OP09-033 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Nico-Robin-OP09-033-V2"
+  },
+  {
+   "id": "op_343ba11ce914509883f2e35e549ef3b19aa165fe0b4e1ff8a0e9db51e68a55e173598c0c8f4a732c4093da6cf0e69deede",
+   "number": "OP09-046",
+   "name": "Crocodile - OP09-046 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Crocodile-OP09-046"
+  },
+  {
+   "id": "op_024113f12082554b9f4fc30b108dd70fd9d47ef9c2748bec385a54b43c50c7db4df95cfbc79d3be925d5daaf76c28ad574",
+   "number": "OP09-048",
+   "name": "Dracule Mihawk - OP09-048 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Dracule-Mihawk-OP09-048"
+  },
+  {
+   "id": "op_45495aeb7a3db832d5bac2b8aaaaa62d52bae845a5f40454d6bb0365016c3c9463cbea5ab80acb0edfc223abd203cbe852",
+   "number": "OP09-056",
+   "name": "Mr.3(Galdino) - OP09-056 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Mr3Galdino-OP09-056-V2"
+  },
+  {
+   "id": "op_fb25c86fda43f5602efaa5ed4624203ccd99f5b2da31c757122804b1280b47d92b2088cd674d8b6164c724c6176b5262e1",
+   "number": "OP09-056",
+   "name": "Mr.3(Galdino) - OP09-056 (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Mr3Galdino-OP09-056-V1"
+  },
+  {
+   "id": "op_73053d90a11cccf7ace6d3cf4711bc92c24dcb2c676a2fa16f96cda69e2664d63d5165a9fa080a1a0c0d056b15a9542d90",
+   "number": "OP09-057",
+   "name": "Cross Guild (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Cross-Guild-OP09-057-V2"
+  },
+  {
+   "id": "op_c63458cbd61379f52ba98ecb8e38591fa3f525816f8af645c6783ebaa61a4c7b1310fee111c57c6531ea22f7765895b6a7",
+   "number": "OP09-057",
+   "name": "Cross Guild (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Cross-Guild-OP09-057-V1"
+  },
+  {
+   "id": "op_fcd2a4c3f93c16e6426d082618593f6c047c9f937f4dc332cca66a91cb9745f8a1473067de5c6472774865b9cf770bbc39",
+   "number": "OP09-065",
+   "name": "Sanji - OP09-065 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sanji-OP09-065"
+  },
+  {
+   "id": "op_3efd5940e0adcd4e55d4565ed1f566a4a75b90bb8de3f4d775e09b9972af87e00cc1e6bc5c197fdeca4b5519f30f965a2c",
+   "number": "OP09-069",
+   "name": "Trafalgar Law - OP09-069 (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Trafalgar-Law-OP09-069"
+  },
+  {
+   "id": "op_fdb265930d8572485b323a8821df5eaa0668c1852d02fc48eefa6c6cb07376a3dac05d9038f992020694042aaa1ea94528",
+   "number": "OP09-072",
+   "name": "Franky - OP09-072 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Franky-OP09-072"
+  },
+  {
+   "id": "op_0339784af24fe3dd7af08fb2082ca8ac74f8a3d92a952574d5adf225f5bbd1eef7bce8997ecbcbb9712dc50eb2328b4752",
+   "number": "OP09-076",
+   "name": "Roronoa Zoro - OP09-076",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-OP09-076-V1"
+  },
+  {
+   "id": "op_9e050215c07434502968972cc8f4d1b7955a0f38b3b967bc14a7baaff2ebcfba828241cd6b16fcf9d4d80b782bf1b4e4b6",
+   "number": "OP09-076",
+   "name": "Roronoa Zoro - OP09-076 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-OP09-076-V2"
+  },
+  {
+   "id": "op_3a4a49b7c5daed396fb271fdb9923a04c5ef2e3cd0acbb3ba7bd727edd065f9a030ecc5268f9056288f150640fd82484f9",
+   "number": "OP09-077",
+   "name": "Gum-Gum Lightning (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gum-Gum-Lightning-OP09-077-V1"
+  },
+  {
+   "id": "op_dd2e61a567e94d9464b9f51952de5c22833c1425a9038ce0c3d0e7bafd5787c76cb9acb74d90f9d4e31ba892888e1c4459",
+   "number": "OP09-077",
+   "name": "Gum-Gum Lightning (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gum-Gum-Lightning-OP09-077-V2"
+  },
+  {
+   "id": "op_8e9e4979bfc98dbe732d7e3648c1772b0be25abccf4fc7c872d77b1ab927d8e06fa94d42937a0532c503649b7311229e7c",
+   "number": "OP09-078",
+   "name": "Gum-Gum Giant (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gum-Gum-Giant-OP09-078-V1"
+  },
+  {
+   "id": "op_ce612d85e159dec7734b47672663b30d3b28ee682da2bb4ba447589ac79f5a17c47270b4fdf44f9d6e31c6eb91078a148e",
+   "number": "OP09-078",
+   "name": "Gum-Gum Giant (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gum-Gum-Giant-OP09-078-V2"
+  },
+  {
+   "id": "op_44dbc6720ca538aab436f7f780508a91dc15733665a73eb8d84fb5c99418280a3c87b555c0f25fb79216e350934fc0661f",
+   "number": "OP09-079",
+   "name": "Gum-Gum Jump Rope (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gum-Gum-Jump-Rope-OP09-079-V1"
+  },
+  {
+   "id": "op_6833e9af78d6709b1cc45f78b9efcb82b0b2ee0f1179713737b4575c3939569d2f14df087f39c6ca05892c092a94665ce1",
+   "number": "OP09-079",
+   "name": "Gum-Gum Jump Rope (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gum-Gum-Jump-Rope-OP09-079-V2"
+  },
+  {
+   "id": "op_20f7b29ad706e16761243e5441ec25f63ecaa4b1ba85a204b362ffc3a713de11f483061902c946a4f725ab801a481d69d7",
+   "number": "OP09-084",
+   "name": "Catarina Devon (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Catarina-Devon-OP09-084-V1"
+  },
+  {
+   "id": "op_9a59cbc3edd88cb98978224b6889ccb9d9943604d22167a9cfe8c3db72111c47adcef927e0c4a4f038efaf0a1c0d88e72e",
+   "number": "OP09-084",
+   "name": "Catarina Devon (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Catarina-Devon-OP09-084-V2"
+  },
+  {
+   "id": "op_401bf0a8d1f434dbd542bb7ceaee6d48decc7f914676dfdcd7c2688cd80c4b1dc72689ec9d568c8d7b59e24b5ffd5cd72b",
+   "number": "OP09-086",
+   "name": "Jesus Burgess (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jesus-Burgess-OP09-086-V2"
+  },
+  {
+   "id": "op_dfd43290433b4314e0fe0fa479cecdc4ce44c0751bc09d936bf215534739278c5f449ad77559ee0720da022af9b45fb7e5",
+   "number": "OP09-086",
+   "name": "Jesus Burgess (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jesus-Burgess-OP09-086-V1"
+  },
+  {
+   "id": "op_2d6cef14a19e5350e892b19198102d0a83061db86ea5eb16284f72a5b95aca176e01954ee722a06eb00a14e4e862eafba4",
+   "number": "OP09-093",
+   "name": "Marshall.D.Teach - OP09-093 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MarshallDTeach-OP09-093"
+  },
+  {
+   "id": "op_631780bf8221dbf6b3833e5dcf99fc5248500880783716ca30c6360bfab0b5f2f2ccc3524b8cd2872015e09150ab12f7e1",
+   "number": "OP09-096",
+   "name": "My Era...Begins!! (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/My-EraBegins-OP09-096-V2"
+  },
+  {
+   "id": "op_a314079936fa3908e7e629256394453630c2691b56f5494ca48310d56132a3dc3bae971505022a055e66c7faec73dd4607",
+   "number": "OP09-096",
+   "name": "My Era...Begins!! (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/My-EraBegins-OP09-096-V1"
+  },
+  {
+   "id": "op_62ce4fc79a4a5258d1c7a77b8d30e50bab25a26a31449447f593659e736294d61e827aa36a31e6b2ea1b5e600ae16c209c",
+   "number": "OP09-097",
+   "name": "Black Vortex (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Black-Vortex-OP09-097-V2"
+  },
+  {
+   "id": "op_97bbfe6ce3180edb71f79b3a8e5df0a2644068c91345653b98f406b99cb4cd333e29b8e9f4a5fc83aa299bd9f80e54d4e8",
+   "number": "OP09-097",
+   "name": "Black Vortex (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Black-Vortex-OP09-097-V1"
+  },
+  {
+   "id": "op_be2276983997b3682fe76585a156dca17293b5d81c3b38a94b1c061071863dbaa1da00ff3c566f7a861f86f91e5ff0453f",
+   "number": "OP09-098",
+   "name": "Black Hole (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Black-Hole-OP09-098-V1"
+  },
+  {
+   "id": "op_fb5502d0ec092bae147f569f4c9a47d10cb6441f735889d3131e3f149d86828210f807d3a9e3b27feb73a7f9af25bcd163",
+   "number": "OP09-098",
+   "name": "Black Hole (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Black-Hole-OP09-098-V2"
+  },
+  {
+   "id": "op_4000e0088fae662d379a6e7a5a3005ea4246dc689c7ff37ba83d693fba3ead38e2a31f01fb14899c568bfcbd267094b3e1",
+   "number": "OP10-011",
+   "name": "Tony Tony.Chopper (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Tony-TonyChopper-OP10-011-V1"
+  },
+  {
+   "id": "op_fae5a6a1b06ba2b9270810f3df1142dfbf335c2dabfa139710284d85b7c3f4fd2a1d5564415c4934538e995a1a4e0c18ac",
+   "number": "OP10-011",
+   "name": "Tony Tony.Chopper (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Tony-TonyChopper-OP10-011-V2"
+  },
+  {
+   "id": "op_0b4f97314a1ce5d67476a15f064e3283b7b8313a7a60c694552697cf0f65ea8056da57d44dec1fe47399a42fab837045c8",
+   "number": "OP10-018",
+   "name": "Ten-Layer Igloo (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Ten-Layer-Igloo-OP10-018-V1"
+  },
+  {
+   "id": "op_ce917882fb60b627a301a8f4e0a9ddb8be3748b4f14d9ec42b9d36957e0dd5bb71f8f8a45d612bd9da9c4e4d5e7bd2eeef",
+   "number": "OP10-018",
+   "name": "Ten-Layer Igloo (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Ten-Layer-Igloo-OP10-018-V2"
+  },
+  {
+   "id": "op_21d2c4a6e6aaf1531d8426015aa705fc60bf2bb214ec7f25454bbfa497f60c257594806c2cead447fd87e8efb683c4177f",
+   "number": "OP10-032",
+   "name": "Tashigi (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Tashigi-OP10-032"
+  },
+  {
+   "id": "op_2507b9dd707b726f766af3f2497968ddbf12359cd1077d7ff540cdb14be08edc20bfa14783923a8b85d8e186cd91b1d56d",
+   "number": "OP10-046",
+   "name": "Kyros (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Kyros-OP10-046"
+  },
+  {
+   "id": "op_2ce8e28ad3163ddf471197dbdb420a24b2611c291b375223cf8d8a664468964c21ed0a0612db3d8f541a39d8e0920dde53",
+   "number": "OP10-079",
+   "name": "God Thread (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/God-Thread-OP10-079-V2"
+  },
+  {
+   "id": "op_4726ddbff637a090390d95ed324e2dba96877b12a5fbe5fb334d21d89a7b583eea5c2f980a9dbdbfdf48f379a78d7eb202",
+   "number": "OP10-079",
+   "name": "God Thread (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/God-Thread-OP10-079-V1"
+  },
+  {
+   "id": "op_0677a8c08ced1314204d505f47d83529f2f699e536b07c851af167617234e7293ad5c80f64cb18d281a5e7c1030da9eb8a",
+   "number": "OP10-095",
+   "name": "Roronoa Zoro - OP10-095 (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-OP10-095-V1"
+  },
+  {
+   "id": "op_e4dd9861ca01ba090114eb1035cc99022a711bf76e4d6132b1d88543383ce28c3aaf74bda91b1518b9bfb1816e31fb6350",
+   "number": "OP10-095",
+   "name": "Roronoa Zoro - OP10-095 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-OP10-095-V2"
+  },
+  {
+   "id": "op_a8b31f981e65c81d92975dc6657f0d68576c97f029bb775546bca9442a776f09099a4e0e83f7434b904e64c62c83d12341",
+   "number": "OP10-105",
+   "name": "Cavendish - OP10-105 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Cavendish-OP10-105-V2"
+  },
+  {
+   "id": "op_cb292ae04189f5060a180166a7f539bcc424154d44401682aee398de5352b5a12f26a1c5ff9b95b53c11f605d199ce9ae2",
+   "number": "OP10-105",
+   "name": "Cavendish - OP10-105 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Cavendish-OP10-105-V1"
+  },
+  {
+   "id": "op_7d16bfeaf5185c58d23cdd53674536ec91177785ef51b0dd14161408c921cd39e392e524d085914b8b6de0c57cd8f3b66a",
+   "number": "OP10-108",
+   "name": "Scratchmen Apoo - OP10-108 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Scratchmen-Apoo-OP10-108-V2"
+  },
+  {
+   "id": "op_ae77c469206ce3d42ab1eff96cc2a8c38dfe265105ce45f62e0aa06c7ac096e5143bacfbff00ba3bbe7694cd39b10e8a22",
+   "number": "OP10-108",
+   "name": "Scratchmen Apoo - OP10-108 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Scratchmen-Apoo-OP10-108-V1"
+  },
+  {
+   "id": "op_c58d90de44722139ba1472b58b8cd11a031fd7b2914b879547e5ee4821a0aa7ba7f4e0e591cba9eda2219b9752f2f6643aa567231ae70497",
+   "number": "OP10-109",
+   "name": "Basil Hawkins - OP10-109 (Reprint)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Basil-Hawkins-OP10-109-V1"
+  },
+  {
+   "id": "op_cf179f33d541125ab3f4c278e3598868b97aacaf0e9ac7a9cbdbe65b3cd1f6c7dc8a3c85f7e091f363e7e0dd144ab97d1c",
+   "number": "OP10-109",
+   "name": "Basil Hawkins - OP10-109 (Reprint)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Basil-Hawkins-OP10-109-V1"
+  },
+  {
+   "id": "op_ed885798b41066a2a621ce569c6ba1c92626c4dcb38edab3faba402fe91adbabc5ee9135418d23abb813458a7cf3ba4326",
+   "number": "OP10-109",
+   "name": "Basil Hawkins - OP10-109 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Basil-Hawkins-OP10-109-V2"
+  },
+  {
+   "id": "op_bf74b1a47625481692e2cbe5ef0c3e9281b4548ba1508d308d617b8df13f23a80c31ddac973b17a46d99af68121ce73494",
+   "number": "OP10-112",
+   "name": "Eustass\"Captain\"Kid (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/EustassCaptainKid-OP10-112"
+  },
+  {
+   "id": "op_720b6023edce274f1ec935dab40d3929b97da69a5dc28fc4112f4a889ae747b52dfe7b4a5852bf5b043457dab9637dcaa8",
+   "number": "OP10-114",
+   "name": "X.Drake (Reprint)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/XDrake-OP10-114-V1"
+  },
+  {
+   "id": "op_ac39da3870443b9332264e817d974d29b74eef4d99adf383b6370876dc3ccb79aac43137cbe4cd1a05b7be566de9312b9f",
+   "number": "OP10-114",
+   "name": "X.Drake (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/XDrake-OP10-114-V3"
+  },
+  {
+   "id": "op_ca0996b2e6792cef18506ca65ea6892a9b2b9aa9137dcb98d79eb407ffdd9300aadb4bba0e74ea1bd43af778eb54a37184",
+   "number": "OP10-114",
+   "name": "X.Drake (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/XDrake-OP10-114-V2"
+  },
+  {
+   "id": "op_92cf7610d5c5eba6a2d58c590d105a6a1727e3df24cbd7e0e2e5b63cb23d5a4191d96426e6fb3362d33693744c68e4c3fb",
+   "number": "OP10-119",
+   "name": "Trafalgar Law - OP10-119 (SP)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Trafalgar-Law-OP10-119-V2"
+  },
+  {
+   "id": "op_aac863e3d045e11049caae8ab54df80720d334e1c932ef3e7dc3404862992cd35aa19ea7f7e8ae2d5311d2833f4bc4592c",
+   "number": "OP10-119",
+   "name": "Trafalgar Law - OP10-119 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Trafalgar-Law-OP10-119-V1"
+  },
+  {
+   "id": "op_3bb5757c7eda4c64ebe5678e97f3f375412406637c812d85b966c8bc25ac9e2781c8a2e5ebeb5b1beaf0226591c3",
+   "number": "P-044",
+   "name": "Sabo - P-044 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-P-044-V2"
+  },
+  {
+   "id": "op_5d0cd8a067fd3876aa0c4b7541ed24fbb019ba92582825ba0aae8df878f16696343ebe9618f8137601ef000d960f",
+   "number": "P-044",
+   "name": "Sabo - P-044 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-P-044-V1"
+  },
+  {
+   "id": "op_2159c6490ef9f0518bcae0ecc796247e59511ed03d68c3c7a1f2a2dc8f1e31b11f585d3033978b0dddce4087ebac",
+   "number": "P-063",
+   "name": "Jinbe - P-063 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jinbe-P-063-V2"
+  },
+  {
+   "id": "op_43ba971030daa610fb217d904cd7462af7e70f3a60cacda9b539d77df0f1740b89b0e9e9cba0fdbf3c46c4d45df7",
+   "number": "P-063",
+   "name": "Jinbe - P-063 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jinbe-P-063-V3"
+  },
+  {
+   "id": "op_c43d84a2d585f5c32b353f3e76425adcdd3ed962765ac39239ed740f267493319e81f87114cec75659bdaca700a7",
+   "number": "P-063",
+   "name": "Jinbe - P-063 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jinbe-P-063-V1"
+  },
+  {
+   "id": "op_d7507dccbb2e98aad54420c290cebd8bcb2651f869fd4fb34ce6d3e60e68985e342507b2c723c8c22b3737c956ff",
+   "number": "P-068",
+   "name": "Sanji - P-068 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sanji-P-068-V2"
+  },
+  {
+   "id": "op_fa46563ecbac09f31435488b80d27fe34693c2175fd3342683e13307f678fcbb442a24770839665574f452e4dd1c",
+   "number": "P-068",
+   "name": "Sanji - P-068 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sanji-P-068-V1"
+  },
+  {
+   "id": "op_1e8ca9d2a10d7a76bbf13fcb23895b68e569a5c66a2fade5301b2c3f3881212a05b5bd731df38dc0a611663fc370",
+   "number": "P-069",
+   "name": "Koala (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Koala-P-069-V1"
+  },
+  {
+   "id": "op_40ea0224a92d6f79d6398ab0a9ccf234681fe82c9e9faf425f7ccd476c232eacc9d35426350049a66e128eed87fa",
+   "number": "P-069",
+   "name": "Koala (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Koala-P-069-V2"
+  },
+  {
+   "id": "op_b8ca60171be6ab0f08c9674bfbf10929987fd8dde8af0d47d07f7831563dc126d5cd4a0cd209cbfe02902f2c494c",
+   "number": "P-070",
+   "name": "Carrot - P-070 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Carrot-P-070-V1"
+  },
+  {
+   "id": "op_bc102d3495a994a8c33b9965f1ab71ab7deffcb4d5b33f7c0d73c8b3a172115afe9a892d8c348644abab88c99422",
+   "number": "P-070",
+   "name": "Carrot - P-070 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Carrot-P-070-V2"
+  },
+  {
+   "id": "op_22637333499a58181ea93693e2b86d21fade73c34508a45ae3c0ec5c912c2a9a5cefb873864c23d507c67a24f668",
+   "number": "P-073",
+   "name": "Sabo - P-073 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-P-073-V2"
+  },
+  {
+   "id": "op_b1db57098e51246bc8416b92a68e5859db5b804c0e08e5ca9cd7e536a8a107664a5bb1bfcc09da89a383b1f48d1f",
+   "number": "P-073",
+   "name": "Sabo - P-073 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-P-073-V1"
+  },
+  {
+   "id": "op_a1329bb55eace305f9af8b9e7013d813c8963e3d2a3369c3e19fb729c96dbfc3d83be0f2cffbaf4a0724e1097b2c",
+   "number": "P-074",
+   "name": "Portgas.D.Ace - P-074 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/PortgasDAce-P-074-V1"
+  },
+  {
+   "id": "op_a8987a50dd6ca380252f25bf88f7a235cc0aab2573641cd3da12e4a04c5079dff0949d2431ceef3aa29ec0fe6986",
+   "number": "P-074",
+   "name": "Portgas.D.Ace - P-074 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/PortgasDAce-P-074-V2"
+  },
+  {
+   "id": "op_1f9def402760666c239c46c17e3d75fbcf29ca778e560daca9f64874276f6e718660fef759aa2886530413f09c63",
+   "number": "P-075",
+   "name": "Monkey.D.Luffy - P-075 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-P-075-V2"
+  },
+  {
+   "id": "op_3b3261ee0a62b1ad9ca3218647a8abe3bef85971cd4b766f6e7c32daedae0116089392c0844674d11d9ca7877c5d",
+   "number": "P-075",
+   "name": "Monkey.D.Luffy - P-075 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-P-075-V1"
+  },
+  {
+   "id": "op_1fbe480c906d4815d3ffd8839181cd3e6b8bbc2bebcad934f24e0484772df24c70955811086815bafa8bd355678e",
+   "number": "P-078",
+   "name": "Adio",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Adio-P-078-V1"
+  },
+  {
+   "id": "op_8b18a18a410c9924157375238e33434ca6ce47b16e493abb33ed6cf3a0cfb0d8a30389188f8739cebb7f7b752db0",
+   "number": "P-078",
+   "name": "Adio (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Adio-P-078-V2"
+  },
+  {
+   "id": "op_524141c386c6b9fa10b89ba7a8a00f6427027e47c2e45ccfc55896be8c1889f9ce1f82e1f123605f654be753183e",
+   "number": "P-079",
+   "name": "Lim",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Lim-P-079-V1"
+  },
+  {
+   "id": "op_f1bf1002566491e3fd7e7069048c9b553830b0d8d7ea1c5c7279d16ba32d07dadf5b6e710596d1f930b05096382d",
+   "number": "P-079",
+   "name": "Lim (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Lim-P-079-V2"
+  },
+  {
+   "id": "op_31fd82b55bd628c2717fa56fffd9bec41180052f09a098a8c2992d46fd02920e8cfe7455499ebd6592f8b7df00f8",
+   "number": "P-081",
+   "name": "Dracule Mihawk - P-081 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Dracule-Mihawk-P-081-V1"
+  },
+  {
+   "id": "op_fd808a57bcf457c06a998f3e71fe10fdb4cef822dab22dbc37230d3aef31b1cc536d30f5930c5a9537aecf7fa256",
+   "number": "P-081",
+   "name": "Dracule Mihawk - P-081 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Dracule-Mihawk-P-081-V2"
+  },
+  {
+   "id": "op_5056301e871539bcabbf956bc44fc0bcf9b66745d3af56a49449f4e41f255b7b4db2a12fdb5bfcbeac5c68fca499",
+   "number": "P-082",
+   "name": "Crocodile - P-082 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Crocodile-P-082-V1"
+  },
+  {
+   "id": "op_f04520bc360acf99db962296e6d99873f7fe1914effcf09b28de53b2f51f41aa9e13f0cc560e1007cce2180e77f4",
+   "number": "P-082",
+   "name": "Crocodile - P-082 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Crocodile-P-082-V2"
+  },
+  {
+   "id": "op_121018ae921d444ab62c98e1342e0f72f387a82dcdb7201ea72504fabc9963b0e5c77d969f5a426cf99537bed54f",
+   "number": "P-083",
+   "name": "Shanks - P-083 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shanks-P-083-V2"
+  },
+  {
+   "id": "op_bcae769b446356b5a69c702ea438647357a51442026ec5ac783d534816162b87d3ff1ea265b05e9e2bd9e773da58",
+   "number": "P-083",
+   "name": "Shanks - P-083 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shanks-P-083-V1"
+  },
+  {
+   "id": "op_93862406b30756134e39e04a176f450d6c33ad1ee2a965cbc4933a8d6633341fe02b02c3c7a4126fe4eef0b7a763",
+   "number": "P-085",
+   "name": "Jewelry Bonney - P-085 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jewelry-Bonney-P-085-V1"
+  },
+  {
+   "id": "op_dc9d57e56e19c84443686c1e62fa4e6dc03ce266e79d58998d75dfdd74c42a7d8d962c1a6bc9dcdb828513afa3fa",
+   "number": "P-085",
+   "name": "Jewelry Bonney - P-085 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jewelry-Bonney-P-085-V2"
+  },
+  {
+   "id": "op_167b67b2018deb9d3dd85049890051c0919e90a46075f2c7f4ea8288e31b0ce4216166038c0550e205c7d09888ef",
+   "number": "P-088",
+   "name": "Trafalgar Law -  P-088 (Reprint)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Trafalgar-Law-P-088-V1"
+  },
+  {
+   "id": "op_ccfe4171ba7d003bed6d520697c3221ca51c604d0b18d174f6319679dc673b2f02e8c5106b841470b4ed846a91fc",
+   "number": "P-088",
+   "name": "Trafalgar Law -  P-088 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Trafalgar-Law-P-088-V2"
+  },
+  {
+   "id": "op_1db27c8a3e9c80398173b8b51db16ddb6d1ebd7e3d239149a19af361993fc2a34af082c23a61e7fd04689e038925a91fa5d8",
+   "number": "PRB02-001",
+   "name": "Koby (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Koby-PRB02-001-V2"
+  },
+  {
+   "id": "op_c79444fd455552da8e44790f0033fd78fc103f2f45cb80f04d023ae6e2d79dc851ce39e6ea3ed4051885a7a816e7d9fef342",
+   "number": "PRB02-001",
+   "name": "Koby",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Koby-PRB02-001-V1"
+  },
+  {
+   "id": "op_19950f610e43a727aea0cf646c6af34cd84e8432513874a6c72dc4e3398d9e7ed8bb405f21816b528ada0750b848cca43f44",
+   "number": "PRB02-002",
+   "name": "Trafalgar Law - PRB02-002 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Trafalgar-Law-PRB02-002-V2"
+  },
+  {
+   "id": "op_1f193ac72a89b404519e172704b983d9263c8305424b551e1e15bd7932f76d52d9fa127af65ea1fa0bef668e84e48e1a87f9",
+   "number": "PRB02-002",
+   "name": "Trafalgar Law - PRB02-002",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Trafalgar-Law-PRB02-002-V1"
+  },
+  {
+   "id": "op_96090844bc01538985f0521d63eb18b92bdbe66edbe1898820657c6ff2fb08d3d279c99e65919d0dff699c804906bd9598d4",
+   "number": "PRB02-003",
+   "name": "Lucky.Roux",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/LuckyRoux-PRB02-003-V1"
+  },
+  {
+   "id": "op_c1aa257a8b9160560f3b4864a0aed5ff7b4f2e629e53a84fefeac61c2fcc57ddb043b402c23b7ece410ec3dd11940432fb28",
+   "number": "PRB02-003",
+   "name": "Lucky.Roux (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/LuckyRoux-PRB02-003-V2"
+  },
+  {
+   "id": "op_6e9d93bb8e2efa1e95a7abfb7d932bb3b36b3376c82013495901a2289d281283aa9b565c0f4a2df927f315637b4b65f42542",
+   "number": "PRB02-004",
+   "name": "Jewelry Bonney - PRB02-004 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jewelry-Bonney-PRB02-004-V2"
+  },
+  {
+   "id": "op_963e7879b7a1970643a00a20c802ced5a5c3810f1070d0026fd56e105ab5edd560ce6d255cfd9646467f16e7b6c69497915e",
+   "number": "PRB02-004",
+   "name": "Jewelry Bonney -PRB02-004",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jewelry-Bonney-PRB02-004-V1"
+  },
+  {
+   "id": "op_efd623373fd60f3ce349cec50c4e45cbbeb30a5cb1bb598ce9016ecd4bd063119f931f9f6b98dec9c183a4515cc8cdca2d93",
+   "number": "PRB02-005",
+   "name": "Monkey.D.Luffy - PRB02-005 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-PRB02-005-V2"
+  },
+  {
+   "id": "op_fa1d24df16dfd03572198e1542e0404cc7a728d7e943e30706e0551f0e97197523d5b14d9137f0da8be3720a2781c258a706",
+   "number": "PRB02-005",
+   "name": "Monkey.D.Luffy - PRB02-005",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-PRB02-005-V1"
+  },
+  {
+   "id": "op_4b4c032c6590b31cf65bd3f89f8f0560ed7abf568506762e212615597f2948c254a4d1d2218e4691f70476a8afdd591280ec",
+   "number": "PRB02-006",
+   "name": "Roronoa Zoro - PRB02-006",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-PRB02-006-V1"
+  },
+  {
+   "id": "op_9976f31ecc48251305c21b4d4ce7fd20dc2483c7baa071cb26034d1889e1e4ab839f3dbfae506a065e2d77e0c521758a5955",
+   "number": "PRB02-006",
+   "name": "Roronoa Zoro - PRB02-006 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-PRB02-006-V2"
+  },
+  {
+   "id": "op_56ebc76e16f773a7c00fe164747f890700e7fb6cd27fadd5bff4a8ed42aaedf08f1d06f66f63364c6c5d5e3a4df29aafbbd0",
+   "number": "PRB02-007",
+   "name": "Jinbe - PRB02-007(Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jinbe-PRB02-007-V2"
+  },
+  {
+   "id": "op_5b7592ad87a7fc416bbcf6ac267a3f25f35b029c39cc73793b126bf6c94e888e2e71e45466ba14531b491aeece4dab6299fe",
+   "number": "PRB02-007",
+   "name": "Jinbe - PRB02-007",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jinbe-PRB02-007-V1"
+  },
+  {
+   "id": "op_cb1bccdea68e4cd03f24500584a344e7a6a2102edaf4c435866273e7a00338af4810dc387674346fe867ed2917591c5bf173",
+   "number": "PRB02-008",
+   "name": "Marco",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Marco-PRB02-008-V1"
+  },
+  {
+   "id": "op_db56e60cec9c5cf0edc3b18ee5ba505486fffeee72490556991a3af0a468c00bf2212b0f5cfcbc51b9a8005e4138c1c49997",
+   "number": "PRB02-008",
+   "name": "Marco (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Marco-PRB02-008-V2"
+  },
+  {
+   "id": "op_0693f23c2c810061b5aecbe66cb6e1c91776ebe5faf74b457948f575a79d0a643d48279a99133268c6fb1907bc5e9f5ff549",
+   "number": "PRB02-009",
+   "name": "Mr.3(Galdino) - PRB02-009 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Mr3Galdino-PRB02-009-V2"
+  },
+  {
+   "id": "op_6cd9ea42f5baa979f21ed84ee059791c1ac9d37d87b25506e5d838aa269a9ceec66052e4b4c2c0defc0dfcffbc545d307e97",
+   "number": "PRB02-009",
+   "name": "Mr.3(Galdino) - PRB02-009",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Mr3Galdino-PRB02-009-V1"
+  },
+  {
+   "id": "op_28125fbf941d920001e8cbe19b9064988f28cb3d0cda13a3e0e4d5d0adfb7e39da2063497e92d43b6639778d93ce40d40e14",
+   "number": "PRB02-010",
+   "name": "Charlotte Pudding - PRB02-010",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Charlotte-Pudding-PRB02-010-V1"
+  },
+  {
+   "id": "op_3be2956c7cbd8cfc84376d00b49208c874e8edf025fb2d8c03381d396d3855857ffd0f27c47d9a1d1b18ebae89f5699a006d",
+   "number": "PRB02-010",
+   "name": "Charlotte Pudding - PRB02-010 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Charlotte-Pudding-PRB02-010-V2"
+  },
+  {
+   "id": "op_4f610710a3964a3fc1cf4520bdbccdb6788a7e7cd0101f827daedf42c54f2c82a7fa5f2830a4308fa37b29bebc1546ab3fef",
+   "number": "PRB02-011",
+   "name": "Donquixote Doflamingo (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Donquixote-Doflamingo-PRB02-011-V2"
+  },
+  {
+   "id": "op_50aa482c68ff85936efd91067ca4839802d851f27706b58a6cb16388b2eb0a881b19a5f29f2cdbc86f074e0aa4fd9c57d095",
+   "number": "PRB02-011",
+   "name": "Donquixote Doflamingo",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Donquixote-Doflamingo-PRB02-011-V1"
+  },
+  {
+   "id": "op_2f17a16c2d1a4125d675b55d60e19aff4ccdcff0108c844d11ea2165322dea6c57188cc8738bb8601fc8fc3beb12c6f06b79",
+   "number": "PRB02-012",
+   "name": "Nami",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Nami-PRB02-012-V1"
+  },
+  {
+   "id": "op_31cf1d43f28980380b19d327b22ac77cc7590be7682f07afc9694f340a3aa3d40592cf36495b94cf91c45c986d1e08c153cf",
+   "number": "PRB02-012",
+   "name": "Nami (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Nami-PRB02-012-V2"
+  },
+  {
+   "id": "op_7f7c5633001252bc4ad47db6ae60985e36e886b7f40ac4acd9a5134ec5c325152c8d75117e58e28e2e91c1aff761e6cfda1e",
+   "number": "PRB02-013",
+   "name": "Gecko Moria",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gecko-Moria-PRB02-013-V1"
+  },
+  {
+   "id": "op_9e50250eb68f76ab65e789b2667f640503a11a1e16094a00de3d91f0b4c1d4d5e21bf42be6342de7c6408e3b15b016d031a2",
+   "number": "PRB02-013",
+   "name": "Gecko Moria (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Gecko-Moria-PRB02-013-V2"
+  },
+  {
+   "id": "op_3cea02c2e2cace68d6b252162f8b8172e8815dd32ee926773182b99444f38a5cd8b6f2d202e150efe55fc77b261623ec8a7e",
+   "number": "PRB02-014",
+   "name": "Sabo - PRB02-014 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-PRB02-014-V2"
+  },
+  {
+   "id": "op_62e046bdbd03be726ee06052a9bde47b74a37de11a02e594982ff2d0d02777d40769bc52d65b221339814cb5712582e2ace7",
+   "number": "PRB02-014",
+   "name": "Sabo - PRB02-014",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-PRB02-014-V1"
+  },
+  {
+   "id": "op_05a40ef7af73f0ea7ce770391e3fc074b131da9d828442492c7948db0415d60149552f210ba4c2ce8d8a141d0ebf9b0238a1",
+   "number": "PRB02-015",
+   "name": "Shiryu (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shiryu-PRB02-015-V2"
+  },
+  {
+   "id": "op_30e3db44938d944534e05403fcfc58cc6da8d8f1eb55b22a1668a31e2f8f0c0cec15283644d377799c4670a53f1954d2cfc4",
+   "number": "PRB02-015",
+   "name": "Shiryu",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shiryu-PRB02-015-V1"
+  },
+  {
+   "id": "op_2da6648258271ce707d4e212861b31c12dee17f8294ea05f9adde066c5314f52a7b950304b5b26d35573095366db8a6d391e",
+   "number": "PRB02-016",
+   "name": "Otama",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Otama-PRB02-016-V1"
+  },
+  {
+   "id": "op_592d5558b2f32e313d8d8c46b7cddc308b74af93d5159bd9abe74233bb610743b7162a0d920cf92035ffd539dd932926ccf0",
+   "number": "PRB02-016",
+   "name": "Otama (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Otama-PRB02-016-V2"
+  },
+  {
+   "id": "op_54c8b93fee44ae7754e5d40e43d264ffa226773d74849453b009893f650a001310790546e25424df3b84aa2728393aa0760b",
+   "number": "PRB02-017",
+   "name": "Boa Hancock (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Boa-Hancock-PRB02-017-V2"
+  },
+  {
+   "id": "op_a8b881095d15a5767d2046a2fb7c902358664a94e81e160316341c7a0a51e6ff42285efe9ddb1423bb6bbfea16d689f06359",
+   "number": "PRB02-017",
+   "name": "Boa Hancock",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Boa-Hancock-PRB02-017-V1"
+  },
+  {
+   "id": "op_9106eec7e27ed85d3f3c21efe773e9aaab997770da7ddda3709a9c0ec23ada95cf177de263838fab02c445b399a3ab3f0767",
+   "number": "PRB02-018",
+   "name": "Portgas.D.Ace - PRB02-018",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/PortgasDAce-PRB02-018-V1"
+  },
+  {
+   "id": "op_c12db2b8f7ba0d5a33c78656d5131e80bbc43401f0ea52149595b0868f586b0337e313866af3bfed0aa8767a0d12eb675594",
+   "number": "PRB02-018",
+   "name": "Portgas.D.Ace - PRB02-018 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/PortgasDAce-PRB02-018-V2"
+  },
+  {
+   "id": "op_a898e45833ea01c4b58bc8f54f2522766467b4e51185e43a128fc5ff0f1405677b7edd514671ab60e6919554ae1c1ad2d9",
+   "number": "ST01-011",
+   "name": "Brook - ST01-011 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Brook-ST01-011-V2"
+  },
+  {
+   "id": "op_bc47c892efab66f4165679d1547cec875340a48706aac89770c73f9503a6b2dc724e45830786cda5c0d0428665f42f1b64",
+   "number": "ST01-011",
+   "name": "Brook - ST01-011 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Brook-ST01-011-V1"
+  },
+  {
+   "id": "op_1014a9e4066bb9e78a87a6c397a521972d7fa274bacffc2c6369d670eb92e53dc045d415837a9a1df84905c822e8a2c6c0",
+   "number": "ST02-007",
+   "name": "Jewelry Bonney - ST02-007 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jewelry-Bonney-ST02-007-V1"
+  },
+  {
+   "id": "op_fe7378d7df2f70d15ef6c68d056aa8798e7a339eab0f06a647793a797f797bb5f4ceaa01b714169c24e146b4bdafe668a1",
+   "number": "ST02-007",
+   "name": "Jewelry Bonney - ST02-007 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jewelry-Bonney-ST02-007-V2"
+  },
+  {
+   "id": "op_d4bae45141391d215e67766380e887d46c76bf6d42655195174869dc66eb8e0ffffcc87862e0fd970a0d8e6baa8e8b503a",
+   "number": "ST06-008",
+   "name": "Hina (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Hina-ST06-008-V2"
+  },
+  {
+   "id": "op_e9bcc1d0046abd4f3ea8efd7ffd84af5da944dcad8290359bd21026c229c9db61128e2cdc6a1f1612287aa4049fa8b40d1",
+   "number": "ST06-008",
+   "name": "Hina (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Hina-ST06-008-V1"
+  },
+  {
+   "id": "op_11c27086b9a866515152083c61bad7fc5b0ff7488bad5bba01f5a8934c420cc6153db489af0d80f14a83f0d158d4ce44fb",
+   "number": "ST10-005",
+   "name": "Jinbe - ST10-005 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jinbe-ST10-005-V1"
+  },
+  {
+   "id": "op_3d359e2241de8b737e513a3f2a7dcb9287f4afc280ebf5d537677d61590739d658f50819283e12d766897bc09847acf8cd",
+   "number": "ST10-005",
+   "name": "Jinbe - ST10-005 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Jinbe-ST10-005-V2"
+  },
+  {
+   "id": "op_106acc261d3e5848e9a67c1358713f23ed2b952c8673621dfbffbe850a0b3e2023e354e4c068c57c74b87b49ae0892e933",
+   "number": "ST10-008",
+   "name": "Shachi & Penguin (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shachi-Penguin-ST10-008-V2"
+  },
+  {
+   "id": "op_a121cd21256dec970de6222f80046c43fe2da1cf6461c101fc203bf632602e63bcdf5a3fa77862e920c4580402ef68bbbb",
+   "number": "ST10-008",
+   "name": "Shachi & Penguin (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shachi-Penguin-ST10-008-V1"
+  },
+  {
+   "id": "op_00e818de5b39b0164da41afc50c7b47b9356986b3d16d2564f08edcb95dd2863e1115207897aa8888298d408c70fd53ca0",
+   "number": "ST12-005",
+   "name": "Perona (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Perona-ST12-005-V1"
+  },
+  {
+   "id": "op_6ffe2ed4305c2a849441b7c70b8705d41e81f5f783737de5e818468dbc0a4936ebbc40257ab2d7e050bbbe53013b1a549a",
+   "number": "ST12-005",
+   "name": "Perona (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Perona-ST12-005-V2"
+  },
+  {
+   "id": "op_26e74f4c95db74bc8563b71f44cc7a0cd95c55103e4ed3343c1e174b4b67f8ad839ab9b7bfd8a0dd5dc10a1af847504a9d",
+   "number": "ST12-017",
+   "name": "Plastic Surgery Shot - ST12-017 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Plastic-Surgery-Shot-ST12-017-V1"
+  },
+  {
+   "id": "op_5d5a60b41cc6d7d00f7e30e4c18d42ac8564e597476e89fe85827bf1493a46145e6742120db082760fc33237c988be3ba4",
+   "number": "ST12-017",
+   "name": "Plastic Surgery Shot - ST12-017 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Plastic-Surgery-Shot-ST12-017-V2"
+  },
+  {
+   "id": "op_87addeb0a04b33d02d0918b359f1904425c8c52b7121b3bda00963efc8f45c4856aa24c6f947fd56a148297e392c9c55fe",
+   "number": "ST13-004",
+   "name": "Edward.Newgate - ST13-004 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/EdwardNewgate-ST13-004-V2"
+  },
+  {
+   "id": "op_c43329a6c744718d8c68072ff439c7304c63986a706838499e81aa6cf19d93545e8edf030fad02336f40d03a966309c9ce",
+   "number": "ST13-004",
+   "name": "Edward.Newgate - ST13-004 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/EdwardNewgate-ST13-004-V1"
+  },
+  {
+   "id": "op_366d0be0cd8075f66d39d8fc103af5a2e2a9e5d60480b70000f96ba3ae436880353272663a9c046da8bc2943a54fe026cf",
+   "number": "ST13-007",
+   "name": "Sabo - ST13-007 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-ST13-007-V2"
+  },
+  {
+   "id": "op_4f5c736f970102e0b8c3c436b673094e1353de58a7a24a9d25dcf169e6a9b4e7fe6448966e5f72a2f22fa75386283a0a19",
+   "number": "ST13-007",
+   "name": "Sabo - ST13-007 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sabo-ST13-007-V1"
+  },
+  {
+   "id": "op_61aabc4e2f1f46a20cc3bdcca29f58992a057f127742bc12949cd14cc9669b422e85e6ed7a165a4c62bb1a2de96850d355",
+   "number": "ST13-010",
+   "name": "Portgas.D.Ace - ST13-010 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/PortgasDAce-ST13-010-V2"
+  },
+  {
+   "id": "op_d99e50e4dbe51203294a8cddb2804a5f4bfc7c2ac898445707938b27106d68fe37414cfb2f2f8deb770d4832311bed3d78",
+   "number": "ST13-010",
+   "name": "Portgas.D.Ace - ST13-010 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/PortgasDAce-ST13-010-V1"
+  },
+  {
+   "id": "op_241afbc97a88fc8f64d0cfbf2e1e8fd658883317760d0b82aeaba897f4cd69201af2293e282e4068a394d157bcd69cba19",
+   "number": "ST13-014",
+   "name": "Monkey.D.Luffy - ST13-014 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-ST13-014-V2"
+  },
+  {
+   "id": "op_6e9c1b2f67dee03cfcccc6fed7d093c5f753a76626bc587a1120eb50ba5dc8ddd1f561671e0efacbfc4a104b96f9788537",
+   "number": "ST13-014",
+   "name": "Monkey.D.Luffy - ST13-014 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-ST13-014-V1"
+  },
+  {
+   "id": "op_4560dcec12d01a4f0c4fe147cee4870430b87056f041722ff409d3cee59979aa768b91da7de091d868bf52cce6e1254499",
+   "number": "ST13-019",
+   "name": "The Three Brothers' Bond (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/The-Three-Brothers-Bond-ST13-019-V1"
+  },
+  {
+   "id": "op_ab6f2cbee531912b0bd9ef9d02827dd5f143435d19850cfb7fd2a75a754401394fa9f40256a8f744aff98a3dda95a4c6d0",
+   "number": "ST13-019",
+   "name": "The Three Brothers' Bond (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/The-Three-Brothers-Bond-ST13-019-V2"
+  },
+  {
+   "id": "op_75d1f099dd88ef5320bfbe79c8face98621494bd6fc28ab43642a4b2343e20604f17d2d1134a7eaf703fb289fddb2a10d2",
+   "number": "ST14-007",
+   "name": "Nico Robin - ST14-007 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Nico-Robin-ST14-007-V2"
+  },
+  {
+   "id": "op_90762c6c5a914f1efa041c58d55af6353f53c32a51ed994aa4b841088a32827441d23a98c48ff90434d03db3b2cb476c77",
+   "number": "ST14-007",
+   "name": "Nico Robin - ST14-007 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Nico-Robin-ST14-007-V1"
+  },
+  {
+   "id": "op_bd43fee20ea3a3795d399c1e73963e381126d1aeb2f7db3edfc1546de747b11703f63d8c5a18c6aa0ca9c54463bbd1a176",
+   "number": "ST14-010",
+   "name": "Brook - ST14-010 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Brook-ST14-010-V2"
+  },
+  {
+   "id": "op_e87cd5e3594c841ccd8152dc8e5c9fe2c227330d861005391e5434318c844db0716a806db120967827a8189e529111460e",
+   "number": "ST14-010",
+   "name": "Brook - ST14-010 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Brook-ST14-010-V1"
+  },
+  {
+   "id": "op_bd8d79acc25375be6ba424c22fdabf8ce95a3c3945d2c371e4cf2052f916f9294e112163e3349680a1353d5cf6db22c94b",
+   "number": "ST14-013",
+   "name": "Roronoa Zoro - ST14-013 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-ST14-013-V2"
+  },
+  {
+   "id": "op_f5ddb6e8334196e2f6376c546b93c5f1e43feb2fafe53d2d101e7785229903da6707c63cb800473937c443b19755efe363",
+   "number": "ST14-013",
+   "name": "Roronoa Zoro - ST14-013 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-ST14-013-V1"
+  },
+  {
+   "id": "op_0840dea4b0fa67f5ce977684cfb336bb9a299e3c45f729e0a912a57caa12349e1b1ee7a4bafeea01fd5ff819664b9adc90",
+   "number": "ST14-016",
+   "name": "I Have My Crew!! (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/I-Have-My-Crew-ST14-016-V1"
+  },
+  {
+   "id": "op_f353629f3c6e441514f91d560e3ac8486872df25a91038c77fa10b3defa35da2e92b3ba6a78889f296c6793b66ec884ffb",
+   "number": "ST14-016",
+   "name": "I Have My Crew!! (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/I-Have-My-Crewo-ST14-016-V2"
+  },
+  {
+   "id": "op_4dfbb3be7a368a364e8ffbbb3f76bc3162edbf8ee148738e1ee48def3acb08787d76c554496b45bba09c9ab5f196cbdb38",
+   "number": "ST14-017",
+   "name": "Thousand Sunny (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Thousand-Sunny-ST14-017-V2"
+  },
+  {
+   "id": "op_9448ef6dc062623770a293af2b41f16405032e5f9830aa7b04b0c2386646f11d7b297d1f28287038d944902264cbd8cd02",
+   "number": "ST14-017",
+   "name": "Thousand Sunny (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Thousand-Sunny-ST14-017-V1"
+  },
+  {
+   "id": "op_18f07719cb91f855f1fad347b62cb21386007de37f8397c0041dae1703598d0259a0fa5e040fb325009f890154e42d4b79",
+   "number": "ST15-002",
+   "name": "Edward.Newgate - ST15-002 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/EdwardNewgate-ST15-002-V1"
+  },
+  {
+   "id": "op_65014f498c81cfa7c540782f58698f26b46a240b854a3fa57ec191da697c762f7bfc423b041bca57fa851951e597ff77ea",
+   "number": "ST15-002",
+   "name": "Edward.Newgate - ST15-002 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/EdwardNewgate-ST15-002-V2"
+  },
+  {
+   "id": "op_2c6508d37cb314823ebfc5ee75219e069b22be98c4442b5904c5ac29728fa067297cea736ee163a1b6d7695e4a4d11e081",
+   "number": "ST16-003",
+   "name": "Charlotte Katakuri (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Charlotte-Katakuri-ST16-003-V1"
+  },
+  {
+   "id": "op_3e2fa0bc8c5c93723550559e28d5e6bf9f6cb31621bef949a93e4fa16e792b5d78fb1cf4c2a2716d66fe05bd6461c4c2cc",
+   "number": "ST16-003",
+   "name": "Charlotte Katakuri (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Charlotte-Katakuri-ST16-003-V2"
+  },
+  {
+   "id": "op_4390990af650c0d38f73a97e23c0ea8b432d21e413d79503bede80656f3021f36cf1d17d39d7ccd2b2f8137940ff355cff",
+   "number": "ST16-004",
+   "name": "Shanks - ST16-004 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shanks-ST16-004-V1"
+  },
+  {
+   "id": "op_acdde2dc93036aa20ca0d67cd118ec891f6e79acb9bbf1aafa07ac320f6b0ed510841b5defe1397a33308387c3753cd1d5",
+   "number": "ST16-004",
+   "name": "Shanks - ST16-004 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Shanks-ST16-004-V2"
+  },
+  {
+   "id": "op_8ea1b3ad6526365bb2700c4677d84dbd87cc3634d2f6282e5d649e2774f86b29831be4f1c596dd2d6e476b54910e4d19ed",
+   "number": "ST16-005",
+   "name": "Monkey.D.Luffy - ST16-005 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-ST16-005-V1"
+  },
+  {
+   "id": "op_d4e895f85f0e181595a45623a024aa4e28822ceb1c2dd76d91f2ea841dc2d72ff556f7768f89c4a05bfa659e8569673d33",
+   "number": "ST16-005",
+   "name": "Monkey.D.Luffy - ST16-005 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MonkeyDLuffy-ST16-005-V2"
+  },
+  {
+   "id": "op_9aedb9977b49c2febb9058ecba154fb07c76c774879b29fd9458fa952069b24ddb16221fe652d6f262934b9aef60260884",
+   "number": "ST17-002",
+   "name": "Trafalgar Law - ST17-002 (Reprint)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Trafalgar-Law-ST17-002-V1"
+  },
+  {
+   "id": "op_aa5dc2b051d03fce4d66b9cbc8bde067678926ca9e5e7bb381b54f81693529001481bdd72161872c421eaefb3001221508",
+   "number": "ST17-002",
+   "name": "Trafalgar Law - ST17-002 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Trafalgar-Law-ST17-002-V2"
+  },
+  {
+   "id": "op_90d57caca48f1570096d1502900c5cc5f13515d5a2e85733a434b00141c71b667f0c08c116eaa3db497cc3e11e87c85d17",
+   "number": "ST17-003",
+   "name": "Buggy - ST17-003 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Buggy-ST17-003-V1"
+  },
+  {
+   "id": "op_d94e325e1c851d3d8b1bc77f30fd98b70885ea58c0258e1d75311af62470a675acbd4d88875b0a792bee90fc997c31ff9b",
+   "number": "ST17-003",
+   "name": "Buggy - ST17-003 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Buggy-ST17-003-V2"
+  },
+  {
+   "id": "op_7b222756d9ea9e506b6efbab3f96b79dd7231e885fc612380200c7ad3f6d0b48903f750c61a1cbaba1507b7a5624cbb1b3",
+   "number": "ST17-005",
+   "name": "Marshall.D.Teach - ST17-005 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MarshallDTeach-ST17-005-V2"
+  },
+  {
+   "id": "op_7d0894fdfdaee4005930fd77e1d421a12cd4b23ac932a82404142c8bba8ad4c91e667571e1375b3e07405c7da60c74baa6",
+   "number": "ST17-005",
+   "name": "Marshall.D.Teach - ST17-005",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/MarshallDTeach-ST17-005-V1"
+  },
+  {
+   "id": "op_0ab3f65c6bb06a13b04b89bd9d2f31d302eda9934a13eb5e06edd9b3cc33854ff64707a9803bf88323646fe4dac0ab5d60",
+   "number": "ST18-001",
+   "name": "Uso-Hachi (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Uso-Hachi-ST18-001-V3"
+  },
+  {
+   "id": "op_a29c7b952bdad034deb2fb2074d80e13d4055620ca5266fff3a3211c11d816c054c8d22685e2b5349469f4a964bb9dde00",
+   "number": "ST18-001",
+   "name": "Uso-Hachi (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Uso-Hachi-ST18-001-V1"
+  },
+  {
+   "id": "op_f53639b607451fa945d45c0fa6e6da973fd41fa7486f75063f7fb9f4e14b2572608f0f38f0818c3676a6d157d8e1ea60ef",
+   "number": "ST18-001",
+   "name": "Uso-Hachi (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Uso-Hachi-ST18-001-V2"
+  },
+  {
+   "id": "op_8a6685327f10d0dbe95f9ca0122059ff936157226af295f368e64ace351e3cc613b8c10688e6e773cd3fa784b68751ee48",
+   "number": "ST18-002",
+   "name": "O-Nami (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/O-Nami-ST18-002-V1"
+  },
+  {
+   "id": "op_a83033119ddb747c5bfdf3cc2e0de0a50f3d3fd4902353f4de25c7056c46ddc337a2b762e47c4176ece38fc14f85b979c7",
+   "number": "ST18-002",
+   "name": "O-Nami (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/O-Nami-ST18-002-V2"
+  },
+  {
+   "id": "op_061d7ca28d3f9b6095cc3a3d600c50599dc0ce5d3f165283e1ed4d9341718b1d9b94e1b46530e837728d2c8a7031549b0b",
+   "number": "ST18-003",
+   "name": "San-Gorou (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/San-Gorou-ST18-003-V1"
+  },
+  {
+   "id": "op_071fe0d856ba44b337492dd48c617d93b19e5a34d262e59cbdcdea5159ef1fd7719df4d7e4894bff7bed7a7a05e799357d",
+   "number": "ST18-003",
+   "name": "San-Gorou (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/San-Gorou-ST18-003-V2"
+  },
+  {
+   "id": "op_a5537a85e946ed264ce4d669313311da4f195e14f9ccc2e0c7a11c86037e662738bfb14a50050c7391d9f4270c97086692",
+   "number": "ST19-002",
+   "name": "Sengoku - ST19-002 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sengoku-ST19-002-V1"
+  },
+  {
+   "id": "op_cc8255cdab210a1782d4571c86e80577afb7f81d74ebb48ecf2fb9651e7d780b96a72198127e21e24f4ef0aaeb8deab62f",
+   "number": "ST19-002",
+   "name": "Sengoku - ST19-002 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sengoku-ST19-002-V2"
+  },
+  {
+   "id": "op_49a0516b0bd32aa900b7f1e145e17b9b2106dec8f755d337959783c74aa83430ed75877a1bff0bc6d441b855d77724a426",
+   "number": "ST20-003",
+   "name": "Charlotte Brulee (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Charlotte-Brulee-ST20-003-V2"
+  },
+  {
+   "id": "op_59557df96474fe5338197c502907747551c22f516c6a0c75129f19811bba72a4f1247d08a38689360d9b5e1fd8d03b2fab",
+   "number": "ST20-003",
+   "name": "Charlotte Brulee (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Charlotte-Brulee-ST07-007-V1"
+  },
+  {
+   "id": "op_02ca13777eccaaf37de8fcd261552f09049f861341b25fd9b329fb54cac77873254d561009928d04a65525dddd3aa14eed",
+   "number": "ST21-003",
+   "name": "Sanji - ST21-003 (Reprint)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sanji-ST21-003-V1"
+  },
+  {
+   "id": "op_83bb75a401418dadceeacb36169b2436f495a7dcd8b085670c3f1a8fc74e05be0d6dcb9ea48e21832024e4cc0047666fec",
+   "number": "ST21-003",
+   "name": "Sanji - ST21-003 (Pirate Foil)",
+   "subType": "Foil",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Sanji-ST21-003-V2"
+  }
+ ]
+}

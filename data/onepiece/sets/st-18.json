@@ -1,0 +1,123 @@
+{
+ "set": {
+  "id": "ST-18",
+  "name": "Starter Deck 18: PURPLE Monkey.D.Luffy",
+  "releaseDate": "2024-10-25"
+ },
+ "cards": [
+  {
+   "id": "op_6a45d630bd9aaeeb466a47588f80e13666acc5155bce7558ac279e949d1362c228b589e9f1ab8c38457ffb232ae0220d52",
+   "number": "OP05-060",
+   "name": "Monkey.D.Luffy (OP05-060)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Purple-MonkeyDLuffy/MonkeyDLuffy-OP05-060"
+  },
+  {
+   "id": "op_55546fd43050ad67205d1e0d343858d4041f9582ab2af64a5fda4995188fbe85f4c65181b04aaef0ae5369d87fbbc36cdf",
+   "number": "OP05-061",
+   "name": "Uso-Hachi (OP05-061)",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_452c62c7c2008af9320e2c084875d222b2eacbf49c8b737133a1495eef080e1d7c35aec9ecb1188ca84204a5def71ff9bf",
+   "number": "OP05-063",
+   "name": "O-Robi",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_2fae440f661cc9e7130a3273b77360766820dc55b1ceb95e159a71583ced36c550a1debda8f51d03230dd5715a7d9709b3",
+   "number": "OP05-066",
+   "name": "Jinbe",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_a58983ddc296b0b6bf294536c95e83fd74e157c23ba666dd2f363fe0fe29ea60c25db51e4b244e3ba6c59f45773e48682b",
+   "number": "OP05-067",
+   "name": "Zoro-Juurou (OP05-067)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Purple-MonkeyDLuffy/Zoro-Juurou-OP05-067"
+  },
+  {
+   "id": "op_f818d5c9579bb29c88be8fd832aa70543576ca98f4f57f46b6755bf8b56a89a8cdc586a9b5dffa4177c47a5cfa62ea6a64",
+   "number": "OP05-068",
+   "name": "Chopa-Emon",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_a96175084e3141ec1f89be2e952411104c85afd7aa033f2a28a576993b63c1b1f592bfb6aeace5297be23b6c9c16625669",
+   "number": "OP05-070",
+   "name": "Fra-Nosuke",
+   "subType": "Normal",
+   "rarity": "UC"
+  },
+  {
+   "id": "op_d04e0877188af4f2395fbc571a819d408eed31a54373f6a778a09e80682c98f8ac28374b2adf72fe12dccb62c115563988",
+   "number": "OP05-072",
+   "name": "Hone-Kichi",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_a886e3e712cc71a5435a81ee950cc88c2712465b48f08a6ef1058ba772363bb25d765553b6c6d1dcd8ddf8b014aab42530",
+   "number": "OP05-076",
+   "name": "When You're at Sea You Fight against Pirates!!",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Purple-MonkeyDLuffy/When-Youre-at-Sea-You-Fight-against-Pirates-OP05-076"
+  },
+  {
+   "id": "op_c4b68c2ab11d2f3f1dc75d5c2a6f33be84960104c1b09aacf37f3c41526d9bfe8a92699c472291d330cd4a34b0f5",
+   "number": "P-041",
+   "name": "Monkey.D.Luffy (P-041)",
+   "subType": "Normal",
+   "rarity": "PR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Purple-MonkeyDLuffy/MonkeyDLuffy-P-041"
+  },
+  {
+   "id": "op_584a9441c3f4ee7cdb60965bd252078b84787d7915085c9d36cdcd722ef7dda3213d5df7bc11dd71ec50920d491bf97eba",
+   "number": "ST18-001",
+   "name": "Uso-Hachi (ST18-001)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Purple-MonkeyDLuffy/Uso-Hachi-ST18-001"
+  },
+  {
+   "id": "op_11419273fcf0935a933f9824ee3157b20ed61da695090227be8c1d6323c35e02e674b8d40ce84330b33e13abcdf009aee6",
+   "number": "ST18-002",
+   "name": "O-Nami",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Purple-MonkeyDLuffy/O-Nami-ST18-002"
+  },
+  {
+   "id": "op_55e4fff0c074263635c89b9113df4d6b8c371bc94ebec6983038395df886f866c918c9110fa8120a5388b0f54b85338588",
+   "number": "ST18-003",
+   "name": "San-Gorou",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Purple-MonkeyDLuffy/San-Gorou-ST18-003"
+  },
+  {
+   "id": "op_daf1fc94b3f6332ed11ff2b0fc704fab9ef581473b41410305b7436ea084a736b802a324f93a5da4f1821efd22f4b0aab2",
+   "number": "ST18-004",
+   "name": "Zoro-Juurou (ST18-004)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Purple-MonkeyDLuffy/Zoro-Juurou-ST18-004"
+  },
+  {
+   "id": "op_6f78610b3825ce8628220b3228af83f988f6592e269ed0dce610a7d2b7f06cf6ecd64a6eca605cf33da2d3b0de32c5a45b",
+   "number": "ST18-005",
+   "name": "Luffy-Tarou",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Purple-MonkeyDLuffy/Luffy-Tarou-ST18-005"
+  }
+ ]
+}
