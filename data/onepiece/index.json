@@ -2,13 +2,13 @@
  "schema": 1,
  "game": "onePiece",
  "language": "en",
- "updatedAt": "2026-12-04T10:23:47Z",
+ "updatedAt": "2026-12-04T11:33:45Z",
  "source": {
   "name": "PokeWallet",
   "url": "https://pokewallet.io"
  },
- "totalCards": 6937,
- "complete": false,
+ "totalCards": 7371,
+ "complete": true,
  "sets": [
   {
    "id": "EB-01",
@@ -49,6 +49,14 @@
    "apiCardCount": 87,
    "hash": "0c2a9ebcfabc7736",
    "file": "sets/eb-04-asia.json"
+  },
+  {
+   "id": "EB-05",
+   "name": "Extra Booster: One Piece Heroines Edition Vol. 2",
+   "cards": 96,
+   "apiCardCount": 98,
+   "hash": "9dbb01f74028a18d",
+   "file": "sets/eb-05.json"
   },
   {
    "id": "LT-01",
@@ -315,12 +323,28 @@
    "file": "sets/op16-re.json"
   },
   {
+   "id": "OP17",
+   "name": "The world's strongest warriors",
+   "cards": 169,
+   "apiCardCount": 179,
+   "hash": "5233f5aa240cb004",
+   "file": "sets/op17.json"
+  },
+  {
    "id": "OP17 RE",
    "name": "The World's Strongest Warriors Release Event Cards",
    "cards": 75,
    "apiCardCount": 75,
    "hash": "d8827c788d069c9b",
    "file": "sets/op17-re.json"
+  },
+  {
+   "id": "OP18",
+   "name": "The Dominance of God",
+   "cards": 139,
+   "apiCardCount": 139,
+   "hash": "6f9f4a2da247f5ef",
+   "file": "sets/op18.json"
   },
   {
    "id": "OPDD",
@@ -353,6 +377,14 @@
    "apiCardCount": 408,
    "hash": "bc7412ad7d9f89c4",
    "file": "sets/prb-02.json"
+  },
+  {
+   "id": "SD01",
+   "name": "Set Sail Deck Set",
+   "cards": 30,
+   "apiCardCount": 30,
+   "hash": "4b2a1d60870982d0",
+   "file": "sets/sd01.json"
   },
   {
    "id": "ST-01",

@@ -1,0 +1,247 @@
+{
+ "set": {
+  "id": "SD01",
+  "name": "Set Sail Deck Set",
+  "releaseDate": "2026-09-18"
+ },
+ "cards": [
+  {
+   "id": "op_6ac35bdc8a01e2cf449e6922c5442f1c3ae1110b00e7a991c85d7a2c6fec551c0733fc0583ab74f570454b77d8d53b7827",
+   "number": "OP05-106",
+   "name": "Shura (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Shura-OP05-106"
+  },
+  {
+   "id": "op_b526d511a123a4dfa0869e9589147a79b0143cd99c42ecee5ddcd2a4127e3cfccdcbdb9141e496b47ebbe2089f1c0ec010",
+   "number": "OP05-108",
+   "name": "Nola (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Yama-OP05-113"
+  },
+  {
+   "id": "op_b64efe79fa66a905ffc60884a5bfea859b61cc9b497b9bc2dae78c2f61f220da9616b970adb6d1d16a557ed839131b804a",
+   "number": "OP05-113",
+   "name": "Yama (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Hino-Bird-Zap-OP05-116"
+  },
+  {
+   "id": "op_7ca4718b9f749592a721f60f50faf14b5cf81208b7a8551e53cb81e98d9a42b9747c30945a1be0853aa6c171956de6acaa",
+   "number": "OP05-116",
+   "name": "Hino Bird Zap (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
+   "id": "op_680928200c9c88e4ea86ada3065c5ee0e5c8177cfadaf04f0b1cfec8d160522de6b087fc252c46314fe3bad95bffe1a4cf",
+   "number": "OP05-117",
+   "name": "Upper Yard (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Upper-Yard-OP05-117"
+  },
+  {
+   "id": "op_033fd37d32879f4bafadc85369d20d2fb17aabe4c5201e9278bc37c296987daabc2ba6ee5e781a7170702ff35fa707c9ea",
+   "number": "OP12-002",
+   "name": "Edward.Newgate (OP12-002) (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/EdwardNewgate-OP12-002"
+  },
+  {
+   "id": "op_1715eb340f43ae96374597612b696581b269c14cf39dceddd9425facae920192e21689f73abf4707a5c450c5ca08fc1ba6",
+   "number": "OP12-103",
+   "name": "Seto (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Seto-OP12-103"
+  },
+  {
+   "id": "op_79132b27b6ea54e0dcd4d2ba06dfe30c559fd219654735bbb23d9f78ca5631394d7473d63c7f67e2620799e461ba0d0dca",
+   "number": "OP15-098",
+   "name": "Monkey.D.Luffy (OP15-098) (Luffy Deck)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Set-Sail-Deck-Set/MonkeyDLuffy-OP15-098"
+  },
+  {
+   "id": "op_c22841617f15ad60522d25fbd047a2f1e6ab5b1ce3ae4447d78c22befc53daf48daf7147abb9deedaecc1baed0358e4382",
+   "number": "OP15-102",
+   "name": "Gan.Fall (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/GanFall-OP15-102"
+  },
+  {
+   "id": "op_bdc2a54007a175e508a6c00b72408f6726bc38d73d995ba56c819ace80c3c4b69b8f47bcc10b23775a5abf11582106d5a1",
+   "number": "OP15-103",
+   "name": "Genbo (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Genbo-OP15-103"
+  },
+  {
+   "id": "op_b8cd1575668cb650cdf9a831cb2025c19b888684e41319253f29fc7d8b271c7ebd1a52d4f76456dbb36bb0c2db5f4f4a0d",
+   "number": "OP15-107",
+   "name": "Tony Tony.Chopper (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Tony-TonyChopper-OP15-107"
+  },
+  {
+   "id": "op_4ad2f88ae596e00671f5cd5adf2314ac4b7162b4bbb6ac42b13fda663bdbf657ef190612a8528b573b88f628dc07891df1",
+   "number": "OP15-108",
+   "name": "Nami (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Nami-OP15-108"
+  },
+  {
+   "id": "op_92a7146ab412339141f6e80058c0e5983ba5e04a96e93480c9a56ef16685a783c46622f438005bcfab19e3f2487c6b1a4f",
+   "number": "OP15-109",
+   "name": "Nico Robin (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Nico-Robin-OP15-109"
+  },
+  {
+   "id": "op_bb2bd0b7d1b3177b55b78299ebcdc1f95d50eb0f270a0651e9afe61565ec8711c40994c147fdd1a5716f77568aa7378926",
+   "number": "OP15-113",
+   "name": "Roronoa Zoro (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Roronoa-Zoro-OP15-113"
+  },
+  {
+   "id": "op_96d2de45870612fed21a855c590d86c446e156d5bfd5cc015bd359a5f5b8635c5783a1cdc0edac8c8beb0077280b167b65",
+   "number": "OP15-114",
+   "name": "Wyper (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Wyper-OP15-114"
+  },
+  {
+   "id": "op_34abc7995def4129aa2fb7039b3a723d4d03471c45818ab76a07832291baf5f93fdbf9c8e806db69bcd841b01883ce7f92",
+   "number": "OP15-116",
+   "name": "Gum-Gum Golden Rifle (Luffy Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Gum-Gum-Golden-Rifle-OP15-116"
+  },
+  {
+   "id": "op_5f99ae52078d6364890a03fff4a2ec04539d79479ef5ed6bd4da9eac6cb840d6511bb124b27ee1b7d870a850a07cfa9b11",
+   "number": "OP16-001",
+   "name": "Portgas.D.Ace (Ace Deck)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Set-Sail-Deck-Set/PortgasDAce-OP16-001"
+  },
+  {
+   "id": "op_a0452445f2dbf8064aa4e410be7ee73f8d305c839bfa297627ca2a18207397b62dcfcb1d9c28a88af9301b27889066fcbb",
+   "number": "OP16-002",
+   "name": "Izo (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Izo-OP16-002"
+  },
+  {
+   "id": "op_68a4c1d31a2009360eb53890ca774af96bbfe4ed3472ce4d537dd9c80b91ddb95db6364461f2b0cc0366097f52db13d43a",
+   "number": "OP16-003",
+   "name": "Edward.Newgate (OP16-003) (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/EdwardNewgate-OP16-003"
+  },
+  {
+   "id": "op_2779582d083456c050974c47a1a01772278ab757a2b2ea8c4553039d0e424f1b1d417bca7a7dfb1ea524d7578a2c43ae7e",
+   "number": "OP16-004",
+   "name": "Curiel (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Curiel-OP16-004"
+  },
+  {
+   "id": "op_db8663d6517866d2de2a2bc205e6f2eac8c0c4c500c1b46a2969198e8c7139143c89414fe43b88a318c18d5a5b6f0c1fc6",
+   "number": "OP16-005",
+   "name": "Thatch (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Thatch-OP16-005"
+  },
+  {
+   "id": "op_aba360118d25617cd623e40a58e9fa9e11e3bd356aee07a31bee5bc8081e05df92ac7ecf2165cdc9f4838314457f76a271",
+   "number": "OP16-007",
+   "name": "Jozu (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Set-Sail-Deck-Set/Jozu-OP16-007"
+  },
+  {
+   "id": "op_7bc76637da0f07376e66fae419da2423e593eab83dc6a09db35eef64290e6bd3d74eed4c9f4d8ae20d984d776cdffb00df",
+   "number": "OP16-010",
+   "name": "Namule (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Namule-OP16-010"
+  },
+  {
+   "id": "op_59f53773ce05d298c4207ac46593646872ec3d6614e0428b929e9d3e194c9500324417548a0c54202c603428b5ed625a90",
+   "number": "OP16-011",
+   "name": "Vista (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Set-Sail-Deck-Set/Vista-OP16-011"
+  },
+  {
+   "id": "op_dd235d6ea3131768a679b12a3720198437871b29b62b230fc34a31b8b3029f062edf6f37bb11d126ae56e5a608c0da1bdd",
+   "number": "OP16-014",
+   "name": "Marco (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Marco-OP16-014"
+  },
+  {
+   "id": "op_4540d2f983eb37e2fe14d1dc6fa9b7e655455d4d7de62957e430f1960172dc54e5e3e3e754c8852e728954bbe26ae79883",
+   "number": "OP16-015",
+   "name": "Monkey.D.Luffy (OP16-015) (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/MonkeyDLuffy-OP16-015"
+  },
+  {
+   "id": "op_ddb56e63874c2755c4b8035065546d31c463efbe402c83d4f2a33d5c0d338d602504d4b6dad2022d74ae7e5800bf5b2085",
+   "number": "OP16-016",
+   "name": "Ramba (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Ramba-OP16-016"
+  },
+  {
+   "id": "op_5c208cd1d7f60f7371819775a626b0af925bbec0d6839a115251dffaa2f55f45d08668ad83c2d1c988c4a25558f403d7a0",
+   "number": "OP16-017",
+   "name": "LittleOars Jr. (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Set-Sail-Deck-Set/LittleOars-Jr-OP16-017"
+  },
+  {
+   "id": "op_6c72e87a55ae3bfad12b4df2cc5063c58c7d867d411e55facb523b066f18e460dec60b47b3386cb8aa551f7a6198fc0670",
+   "number": "OP16-021",
+   "name": "Moby Dick (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "R"
+  },
+  {
+   "id": "op_2afda9da85ee3d345699ad98aa788bb54ca30b468f40ce5467b822fa1027233c5ac6df850c39de2c94010c987a6a632428",
+   "number": "ST15-003",
+   "name": "Kingdew (Ace Deck)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Kingdew-ST15-003"
+  }
+ ]
+}

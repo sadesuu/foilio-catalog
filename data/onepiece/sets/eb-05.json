@@ -1,0 +1,776 @@
+{
+ "set": {
+  "id": "EB-05",
+  "name": "Extra Booster: One Piece Heroines Edition Vol. 2",
+  "releaseDate": "2026-10-30"
+ },
+ "cards": [
+  {
+   "id": "op_92ff405f2c09aab275c911702a33cc44859091208a97ba21866643850e4c020c0bb62b5e5ebf8f4e00785e99698c0d4f4d",
+   "number": "EB03-001",
+   "name": "Nefeltari Vivi (EB03-001) (Heroine Leader)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nefeltari-Vivi-EB03-001"
+  },
+  {
+   "id": "op_020c0a080f9f4337ba7d7cec5d8a7b766de9eeb5356f4d8450003af41b2f12bba3624c8b6fae2859035ee40fd882269db0",
+   "number": "EB05-001",
+   "name": "Jewelry Bonney (Super Rare Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Jewelry-Bonney-EB05-001-V2"
+  },
+  {
+   "id": "op_0ea135717c52c9569c5e34931d4e40ec3c5e66f7daa324061183ed2974db3eb43ec72f0d2cdbade5d651afd8c3aac88697",
+   "number": "EB05-001",
+   "name": "Jewelry Bonney",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Jewelry-Bonney-EB05-001-V1"
+  },
+  {
+   "id": "op_aabe886aac8bf7cf9cb67c2aeef8287c8f1104671b7e9bda42bba60e736688dba0cc08c76c0eecc2bbeb897614f6918fea",
+   "number": "EB05-002",
+   "name": "Doll",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Doll-EB05-002"
+  },
+  {
+   "id": "op_18bef0697487a6a4590f4365b2bc8c77e200450cf4e0df101d48219cd83ab9bbc9dff2a336383e238110a8d125bfb8118f",
+   "number": "EB05-003",
+   "name": "Pasia",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Pasia-EB05-003"
+  },
+  {
+   "id": "op_769fd56ba3d4bc16e6fee6ff9f4fbf9e55dc2fc305207551401a36294908ba0bca49294b9e2c21267ecea9abdb3cb796cd",
+   "number": "EB05-004",
+   "name": "Baby 5",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Baby-5-EB05-004-V1"
+  },
+  {
+   "id": "op_f6270c3b95105ef87f054ed678338a631210e6bf6e937c892fb22ff0b50d0e59c19af4e5c7c0240cbf61564fd4e18367f5",
+   "number": "EB05-004",
+   "name": "Baby 5 (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Baby-5-EB05-004-V2"
+  },
+  {
+   "id": "op_324c70bd9acee5290ba2ae4c8cd516d18382ce5c15debe94bbd032156c261495690d2b21e473d94a3d96e7864d43bed9a0",
+   "number": "EB05-005",
+   "name": "Belo Betty",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Belo-Betty-EB05-005"
+  },
+  {
+   "id": "op_639aa38a4d73371be0adf921c3740c7cca65a4b7f1d63fd3026503c518b330470a8d89b5aa92274b33b364f1be4931a46b",
+   "number": "EB05-006",
+   "name": "Miss Buckingham Stussy (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Miss-Buckingham-Stussy-EB05-006-V3"
+  },
+  {
+   "id": "op_8d4ac88007e399ccb858563fca43723f1167d47d559a84c2d1d085c36ec760154630c80dd45e267c516f0b120bbe437585",
+   "number": "EB05-006",
+   "name": "Miss Buckingham Stussy",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Miss-Buckingham-Stussy-EB05-006-V1"
+  },
+  {
+   "id": "op_ac339c1f6d3d330057e9d74e9b61a4605d724fbc6306e4cbb54a8a4c79020073f656bdb88936423bda91ea5c6a6493ca90",
+   "number": "EB05-006",
+   "name": "Miss Buckingham Stussy (Super Rare Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Miss-Buckingham-Stussy-EB05-006-V2"
+  },
+  {
+   "id": "op_96063e73236c426eb215732e1c24dffb45b2169cbd2fb15a053181512c180e478cfc565efdcc1ba934a6ed231ded5decce",
+   "number": "EB05-007",
+   "name": "Monet",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Monet-EB05-007"
+  },
+  {
+   "id": "op_cc164ae20993c6a7b6dcd32fb602b38496d868a70e822a367729e44893b4bedc9de5d0739d5a1be9ce17ef871e1a8a9333",
+   "number": "EB05-008",
+   "name": "Luffy, Now's Your Chance",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Luffy-Nows-Your-Chance-EB05-008"
+  },
+  {
+   "id": "op_c6cdfe8955019fb23f41c9c033874775558790d18e366e77b16410301fb14ea2cfb6df04ae0158e5f28255308a1bfd6e36",
+   "number": "EB05-009",
+   "name": "Fight and Die with Me!!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Fight-and-Die-with-Me-EB05-009"
+  },
+  {
+   "id": "op_011e89b25a57837f7ee1e6bf72432076aa68f609706627cedda0d17030ad91238ee89d90efa7d12f3fdcd2246cddc52185",
+   "number": "EB05-010",
+   "name": "Nico Robin (010) (Heroine Leader)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nico-Robin-EB05-010-V2"
+  },
+  {
+   "id": "op_1c4b9d7866c7dc19e7b4c6965fad3cd6f8896504c052b3a339dea6e225abd7a438d81f61353b175da3152f19e89da1ea1a",
+   "number": "EB05-010",
+   "name": "Nico Robin (010) (Super Leader Alternate Art)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nico-Robin-EB05-010-V3"
+  },
+  {
+   "id": "op_4aff161a51dcd3ee83c0a6f5f3f17fa8c3cb2d51135cfeaf7533f8013db34a4ee87faf482dfb4c6a6a37d7a12c331f3486",
+   "number": "EB05-010",
+   "name": "Nico Robin (010)",
+   "subType": "Normal",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nico-Robin-EB05-010-V1"
+  },
+  {
+   "id": "op_f7143cad2d7c7ff92b79fe5bd20fcafdbe9e919fe8b66c1b6d8b5e673eb116585bf57eda4734c0ad3603cc4e52707ba36c",
+   "number": "EB05-011",
+   "name": "Otohime",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Otohime-EB05-011"
+  },
+  {
+   "id": "op_eae959d361f42d84757283f281e1c70820b45f0478529c2e84507ec2fb277a7f2129035fa919e4bd16bf4ec89892840315",
+   "number": "EB05-012",
+   "name": "Camie",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Camie-EB05-012"
+  },
+  {
+   "id": "op_be36bbf027ef9c87e058942bc6c2248171636b814e33255f88ece7471f1e7c33049048d7990cc82b84a429e74666aae4eb",
+   "number": "EB05-013",
+   "name": "Shirley",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Shirley-EB05-013"
+  },
+  {
+   "id": "op_0a14500fede20fee156fcef99c1bb74e225ad82f627f66815348d66c0234cd6e813033dc9699504954f081c3e40174d62d",
+   "number": "EB05-014",
+   "name": "Shirahoshi (Manga)",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Shirahoshi-EB05-014-V3"
+  },
+  {
+   "id": "op_5559d6468e8c016ef7ffa2df02dc856be1b8d75563f45f8aa253221067728b4ae062927ebf5ea728f50cbfdc1253f419b3",
+   "number": "EB05-014",
+   "name": "Shirahoshi (Super Rare Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Shirahoshi-EB05-014-V2"
+  },
+  {
+   "id": "op_adba1a94ce5dd53e63774c8ad5c124db425c7b6b7936f6fdbd507064443672611ba6ea90190e57f6e26d18811f2eb73be0",
+   "number": "EB05-014",
+   "name": "Shirahoshi",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Shirahoshi-EB05-014-V1"
+  },
+  {
+   "id": "op_21ed7b22351caa2c8cf2a9b54a26b29a85592dda053f3af5dadec985e2e8852a1c967c97436380acf37fa358d37e022649",
+   "number": "EB05-015",
+   "name": "Tashigi",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Tashigi-EB05-015"
+  },
+  {
+   "id": "op_8c2ad55a3bfef824ebea14be0a02b3f7d253243dfa32fcf782c07db69015e872ce2269b463af9c646666c9b62fca81174c",
+   "number": "EB05-016",
+   "name": "Nico Robin (016)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nico-Robin-EB05-016-V1"
+  },
+  {
+   "id": "op_b16e498544af96b8b11a386b21f72a6cbc7ace1f2adb2f5603baa832fbfbd3474f22e14b95a957f7c71bf35a248e2ac537",
+   "number": "EB05-016",
+   "name": "Nico Robin (016) (Super Rare Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nico-Robin-EB05-016-V2"
+  },
+  {
+   "id": "op_b644c936100f2215590caaf12da3e46484aa431474333c89077766d3e7b25147dcdecf9cbac9a113f47143c82a96bc50f8",
+   "number": "EB05-016",
+   "name": "Nico Robin (016) (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nico-Robin-EB05-016-V3"
+  },
+  {
+   "id": "op_61a826e813665e3347324180180c3a8d4e5e8cb9843a7b6ad835ddd1e171d51570fbda30618ee797acd9bb2b0a285d3fc4",
+   "number": "EB05-017",
+   "name": "Mermaid Cafe Dancers",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Mermaid-Cafe-Dancers-EB05-017"
+  },
+  {
+   "id": "op_359471a137c15ae3e60703bbd3eabad76cf645b2c182d1883db682cb886b2e36f1dfc8110543b54d4c7292320f651b9a01",
+   "number": "EB05-018",
+   "name": "Rebecca",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Rebecca-EB05-018-V1"
+  },
+  {
+   "id": "op_6e69be7e928648c0a2f0567ef752a111806137827af219aefce378fa964ce4a622a1f2f48758a334b3ada1dd71083eaef9",
+   "number": "EB05-018",
+   "name": "Rebecca (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Rebecca-EB05-018-V2"
+  },
+  {
+   "id": "op_a40a7d8c0b2e173fbf4e787a8c41f5e9f33e5fe9633c5b8f53f1744a266c249643d16e62ee448f191c8344ddb2bc5b1efb",
+   "number": "EB05-019",
+   "name": "I Choose to Open This Country to the World!! I Want to Fight on Your Side!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/I-Choose-to-Open-This-Country-to-the-World-I-Want-to-Fight-on-Your-Side-EB05-019"
+  },
+  {
+   "id": "op_049b60016dff898b1e8da2448777797856bc5f59f339f75d249f0b7a41d21377f7bb6fc7c719a540676f306da74346d0d4",
+   "number": "EB05-020",
+   "name": "My name is Shirahoshi!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/My-name-is-Shirahoshi-EB05-020"
+  },
+  {
+   "id": "op_1f441b283f8bb2be1c236422b5a3aeeab7a0768a5446fbe369daf5c45b11f9e587f880e8e020e0e3192ca5fc6925f392c4",
+   "number": "EB05-021",
+   "name": "Alvida",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Alvida-EB05-021-V1"
+  },
+  {
+   "id": "op_21d61dc0d33c6c466c33704e0c2aa500d2c8cb14cb1689bc0e662f5e58f8b77650f511ef7c84869eea8ad3b7ad16bc403f",
+   "number": "EB05-021",
+   "name": "Alvida (Super Rare Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Alvida-EB05-021-V2"
+  },
+  {
+   "id": "op_03de846611890e2b29b26d71fd8995d335d43eabb6fe3651f212b8f4070ab502d4ab8ca72c332183a31329f6951000b4a2",
+   "number": "EB05-022",
+   "name": "Octopako",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Octopako-EB05-022"
+  },
+  {
+   "id": "op_12766089a5ef35240a16fd0b3561a7560d9d3aee606586f797956dce9b787ae2cc4c948d65b89d0c0bcb6e76280ef60153",
+   "number": "EB05-023",
+   "name": "Osome",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Osome-EB05-023"
+  },
+  {
+   "id": "op_5017905232bbc86166e982048ad4cb5fd17033209ae474afe2cb86c38f9f92f631ad90d26a2f8097678ff58e49c222d076",
+   "number": "EB05-024",
+   "name": "Little Sadi",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Little-Sadi-EB05-024"
+  },
+  {
+   "id": "op_fa15d8196d531a7e45f764fcb4c2c5bec7966cdd81c94d6916b0b60e4de2c7c908b0a4ee93fa2e17b80e99d63276a9b2ec",
+   "number": "EB05-025",
+   "name": "Domino",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Domino-EB05-025"
+  },
+  {
+   "id": "op_ba3ba0cdc0187eff38ec8e5807ed76dda90d3e7cb52898969112a9918c7fc33c65da3b657c0b92d4242a49149ed4c23390",
+   "number": "EB05-026",
+   "name": "Hina",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Hina-EB05-026"
+  },
+  {
+   "id": "op_92fa96b4d5ddd621f170fdc03daa7784eb211d9353637049c717a85021c4909c4826548fb4761006d5b8639798983e271c",
+   "number": "EB05-027",
+   "name": "Hibari",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Hibari-EB05-027"
+  },
+  {
+   "id": "op_1604761e30b546aa3142aad6f15a1998af04058358110dad7f52a86d44b910aab6a594a01977a18725d5e823f0d72909cb",
+   "number": "EB05-028",
+   "name": "Boa Hancock (028)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Boa-Hancock-EB05-028-V1"
+  },
+  {
+   "id": "op_d8fd222e26a39d1085e3997db8bb8c4a6e862f81b74b20b583b7053f0493b0b0f310820e3406baa8617a15ade21e62bcbf",
+   "number": "EB05-028",
+   "name": "Boa Hancock (028) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Boa-Hancock-EB05-028-V2"
+  },
+  {
+   "id": "op_e2dcd46fe6203875a91a363f27f8da1fc7ff6d670e38bc982f28a5a834f3d7c0ca9bc211185b424bac9de28e7bcffb33ea",
+   "number": "EB05-029",
+   "name": "Kimono Sleeve Cage",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Kimono-Sleeve-Cage-EB05-029"
+  },
+  {
+   "id": "op_03836d732aa24f4f3d1152b07fa181dde722c4df8dfbc9c831210bc8f46a08417f69648376f161e4125ad5fdf7a44dc170",
+   "number": "EB05-030",
+   "name": "Take Care, Everybody.",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Take-Care-Everybody-EB05-030"
+  },
+  {
+   "id": "op_60b6a13d22551f05c5f8846282387381da6503b742cd4f0986180874a1680b1fa20ef0b77daf5c2e8bf760ecbdafc0552e",
+   "number": "EB05-031",
+   "name": "Vinsmoke Reiju (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Vinsmoke-Reiju-EB05-031-V2"
+  },
+  {
+   "id": "op_8390f86f51ef81ce3574ad5f4700b483f7fe20b00f1cd8e6fcedf93cf423290d85cfcbc220708660420dfb235852993e9e",
+   "number": "EB05-031",
+   "name": "Vinsmoke Reiju",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Vinsmoke-Reiju-EB05-031-V1"
+  },
+  {
+   "id": "op_b672b739e936bb36e938ac97eb398f7c1bd06b23038afd79d5d3a2d6cc10b3206b9c8e8891c231c0578ebac448ffd7041c",
+   "number": "EB05-032",
+   "name": "Ulti",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Ulti-EB05-032"
+  },
+  {
+   "id": "op_c58b11bbe46c8b7e4e46163b6077da3c12f15cf9c35837a688d80d4322345b935699fbcf3c31600328b5425c5b5c81b17b",
+   "number": "EB05-033",
+   "name": "Nico Robin (033)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nico-Robin-EB05-033"
+  },
+  {
+   "id": "op_64b06283a1825a7d60546c4c31698370236ef139c0566970b1c5d8abc03a4f0248b49aa9ae2fc293adf5d9bd96f7d9aea9",
+   "number": "EB05-034",
+   "name": "Sugar (Super Rare Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Sugar-EB05-034-V2"
+  },
+  {
+   "id": "op_bc84b2420285018980ce967e3a22a1437deb35ee82c562d3409f377e8615baf0202079bfe176e415dd9405b57556cb56cb",
+   "number": "EB05-034",
+   "name": "Sugar",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Sugar-EB05-034-V1"
+  },
+  {
+   "id": "op_e60ed7de42182bca1f70849ad201a2e354a9daf27cae2ffae4be5284ff419dbe02af661ef93f8fb7d0679b6f3eb99e7c7f",
+   "number": "EB05-035",
+   "name": "Speed",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Speed-EB05-035"
+  },
+  {
+   "id": "op_63209090c6e04e13d5641b8798d96df516d9b18b1a5d49ad1b0fc3527288669fb6b0d6975e59b95a27c611da66b166d109",
+   "number": "EB05-036",
+   "name": "Tsuru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Tsuru-EB05-036"
+  },
+  {
+   "id": "op_24aa70a2bdf084b6e5fa9b6f5ac8ba9664f75b0737d3d430ce55c23e0698da2755426bc8e957809f3157a2ec293f6e3faa",
+   "number": "EB05-037",
+   "name": "Black Maria (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Black-Maria-EB05-037-V2"
+  },
+  {
+   "id": "op_8cd80b9d512c814aaa529f40b0f74a5fca1f177afd7828e71ed658c42eb05b17f6ba835e5e5961b828ab327787b9b3fcad",
+   "number": "EB05-037",
+   "name": "Black Maria",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Black-Maria-EB05-037-V1"
+  },
+  {
+   "id": "op_eb1713f451a593a38f2ccbb455367bda83ab5128ec749e74edc0bf7a8e2350d5af2602053152d223d50feb8332743775ca",
+   "number": "EB05-038",
+   "name": "Russian",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Russian-EB05-038"
+  },
+  {
+   "id": "op_831d324a0430f82f37b8bebc75ac10e743605448a973476c4b4f8ffc4536258e20311295cdf90a6574195cea93eed825a7",
+   "number": "EB05-039",
+   "name": "Pink Hornet",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Pink-Hornet-EB05-039"
+  },
+  {
+   "id": "op_e5bfb2bc656a4eb9bac2e9cf2fc07c7a6cf5a772bac0dffed1680e2a420fdb3c338fece41d2b697eeae1967c18adc479fb",
+   "number": "EB05-040",
+   "name": "You Need Me, Don't You?!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/You-Need-Me-Dont-You-EB05-040"
+  },
+  {
+   "id": "op_260a2c7847a1ce128d989b0129ec9c6facb14c38ec638d9f5aa42bfe3cc7950a13d68b0178d6b120b534de11660037fa37",
+   "number": "EB05-041",
+   "name": "Koala",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Koala-EB05-041"
+  },
+  {
+   "id": "op_8f504907014025e5f4575b8ce66badf1654fe822c6f6f0b492bc71ebe5b6bfb67bcd4e5b93084863d5171ab181afb89e0c",
+   "number": "EB05-042",
+   "name": "Shinobu",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Shinobu-EB05-042"
+  },
+  {
+   "id": "op_46c551014f7f14b5dae4197c320f7b581ee12fd7b08e066a39084184827e9b13be4f90768aee6cc25a578b1ecfe9bb804c",
+   "number": "EB05-043",
+   "name": "Perona",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Perona-EB05-043-V1"
+  },
+  {
+   "id": "op_a61c3ef8c890d114f06d19de7fff278cdc21925246ee0ed59ac02b514a20baa8029b90edfc970431b1e9f0a5b6f88afe54",
+   "number": "EB05-043",
+   "name": "Perona (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Perona-EB05-043-V2"
+  },
+  {
+   "id": "op_915771e0fa6aea04fdc7ec3093d8cb21c9a6c6f75e64d6de558de5aad9259ef4144bed7d74d8cb6ea15a214f0b37e772b1",
+   "number": "EB05-044",
+   "name": "Ms. Father's Day",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Ms-Fathers-Day-EB05-044"
+  },
+  {
+   "id": "op_a6f9f1963a3d5dbea940aed884b7462e862cb5fb980e0c998419dfcfe688e39e91b7b107886a68cfa4bee6375f483d5e75",
+   "number": "EB05-045",
+   "name": "Ms. Monday",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Ms-Monday-EB05-045"
+  },
+  {
+   "id": "op_24e6a8754ee4c445e39c542bfd3db4a1701c18b27aea735c18a13c136f8e1f7cecddd34212702a3e43cd2147e8249039d9",
+   "number": "EB05-046",
+   "name": "Yamato (Super Rare Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Yamato-EB05-046-V2"
+  },
+  {
+   "id": "op_ca2926024d06fda4198b6381963569730c6803e952d1ce6a639cc9a9f9c69742a55dce4802769b1dcee3d227b967bc5fdb",
+   "number": "EB05-046",
+   "name": "Yamato",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Yamato-EB05-046-V1"
+  },
+  {
+   "id": "op_fc2fcf1aeb6b8d8896a3d5cdb8dab00a4d678509d541bf0f6a796abe861090df629912f36b2bc4ec8ebee6e33b68408656",
+   "number": "EB05-047",
+   "name": "Ripley",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Ripley-EB05-047"
+  },
+  {
+   "id": "op_83bd418f6827b79b7fed315f1c680ad543ff78027f65b01704e299e3a3cfe2311bbe15e645d42bc3f42a7bdac0fc58385c",
+   "number": "EB05-048",
+   "name": "Hedgehog Stinger",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Hedgehog-Stinger-EB05-048"
+  },
+  {
+   "id": "op_36af481cc113a2a272097b3bc91aa7bec04e8ae4b81af7522a275827bf7eff0dbf3223f584bf787e7cb97b7c607af765b1",
+   "number": "EB05-049",
+   "name": "Special Hollow",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Special-Hollow-EB05-049"
+  },
+  {
+   "id": "op_2c2f5e460d2ee986210a4d9354c2ac33d4473e69b763003f7ed1f81200f31b4cf6343cac659032b030ec5a029e110e2391",
+   "number": "EB05-050",
+   "name": "Atlas",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Atlas-EB05-050"
+  },
+  {
+   "id": "op_b09cb3c6470c28f271908372cb6954088808c9fb2805ca8953bb42bc1f3eddeb1bc6abcb7a1aa47bd0d719afd9b3680216",
+   "number": "EB05-051",
+   "name": "Ahiru",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Ahiru-EB05-051"
+  },
+  {
+   "id": "op_8dd9fab9941d711e33a03c75f8d33374e86cc82e04f4880ca01d112bfd68ff2f733dded412564cadc2ff0add6518adaf77",
+   "number": "EB05-052",
+   "name": "Gloriosa (Super Rare Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Gloriosa-EB05-052-V2"
+  },
+  {
+   "id": "op_f6548485222e09a10160f984e2a24a83ddd88061fb5f3eb9a2eab298fd32b79decc58415350b6cea0524f50f6f04e60e74",
+   "number": "EB05-052",
+   "name": "Gloriosa",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Gloriosa-EB05-052-V1"
+  },
+  {
+   "id": "op_56600daf4036475989bab459d0cf4cdaeaad5fcba5ef0b0718e28bc1ec3b39d849e5ab51c064383c5937ff1b28a613e82d",
+   "number": "EB05-053",
+   "name": "Charlotte Praline",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Charlotte-Praline-EB05-053"
+  },
+  {
+   "id": "op_7bd2dbb9710454b63366fcedee3a5b691b4096672f3c11bbe210f7674824e8042c16017e2325fb013f164e7d98e37f2b41",
+   "number": "EB05-054",
+   "name": "Charlotte Brulee",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Charlotte-Brulee-EB05-054"
+  },
+  {
+   "id": "op_b133eb6e7ee6d91e644b5b31f4853fe30a19ce018884b68919027547f96ca40c50ad69461baaf18bdfe90a6994d231a2ca",
+   "number": "EB05-055",
+   "name": "Nami (055)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nami-EB05-055-V1"
+  },
+  {
+   "id": "op_c2b488e58f259dca4dddff0329bd2956aab05657c53b7e472ffe08226f68fb92b2daf44ac9a2e45c71d0df2a60334489bd",
+   "number": "EB05-055",
+   "name": "Nami (055) (Super Rare Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nami-EB05-055-V2"
+  },
+  {
+   "id": "op_d2dd9e1b378c306ada11d21b8f544818c03ffde07cb7c9135f60dd19bac53342426183ab47339c926b6453b98c70f11330",
+   "number": "EB05-055",
+   "name": "Nami (055) (Kentaro Yabuki)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nami-EB05-055-V3"
+  },
+  {
+   "id": "op_fab1f20ea015580d9a4491536799271f763e5502cfbda9f69ee665c05463d44f4ef2428864950f1531e0107b84e85aa4ba",
+   "number": "EB05-055",
+   "name": "Nami (055) (Kentaro Yabuki) (Gold Stamped)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nami-EB05-055-V4"
+  },
+  {
+   "id": "op_2762717bcb79a900e57f516db75385afbb294fc58823851e67e64db3d327f9dfb4dd462a0948515cb8addb095e6372d99f",
+   "number": "EB05-056",
+   "name": "Nico Olvia",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nico-Olvia-EB05-056"
+  },
+  {
+   "id": "op_1fc06a438a36de9b5e01be9aaf3c4b252bdbeaf62da9b6e595cb1b3767475c592eb05e0adbffd002a10fd01711f0d25faf",
+   "number": "EB05-057",
+   "name": "Nojiko",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nojiko-EB05-057-V1"
+  },
+  {
+   "id": "op_9b43b07b81b1f8a5216b066671bd463a983a94270ae92472f54de73cdd042bdb6f03b4a6b36d6191475c569033293e2950",
+   "number": "EB05-057",
+   "name": "Nojiko (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nojiko-EB05-057-V2"
+  },
+  {
+   "id": "op_912fc8e34215f1fd909cfde593ae31ea5658b6cf1947d285b90e751912113fd52a8fa6b1e3ea131f85b6283788d56d9bc4",
+   "number": "EB05-058",
+   "name": "Bell-mere",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Bell-mere-EB05-058-V2"
+  },
+  {
+   "id": "op_ef8a28dae01a80cbeaf232204e7118e83c368082548fd10610d7b3d62de83cccecdb7d404ef5115a5a8fa8eaaf6dd68569",
+   "number": "EB05-059",
+   "name": "Charlotte Pudding!!",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Charlotte-Pudding-EB05-059"
+  },
+  {
+   "id": "op_8798adaeacac804345dc413fb2b7fdcbf464f9e0b0f9c4f083ab0f390354394ce26b653d48fdacc2bc8db9c11a29bb5dbe",
+   "number": "EB05-060",
+   "name": "Take Care of Lilith!!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Take-Care-of-Lilith-EB05-060"
+  },
+  {
+   "id": "op_494c021eb346cec0db5517e4bf05d20f8f9e53a73b03903e775a1365c9b806a848c5d35d5bafffc0443b722297a999b82e",
+   "number": "EB05-061",
+   "name": "Nami (061)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nami-EB05-061-V1"
+  },
+  {
+   "id": "op_78cb55aa9422ed6f3aebf46ba50e56ba4ad4150d513133d0efc066e9767f8a23d15f83192774a2885ea9b8d7c5f1b48982",
+   "number": "EB05-061",
+   "name": "Nami (061) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nami-EB05-061-V2"
+  },
+  {
+   "id": "op_608c112d0f71b576d4aed3033e3e14b84782ea63f09a24d2f090e3dc9fda7affbb5317e07b8e4e0742e5de3f97bd75553a",
+   "number": "OP01-016",
+   "name": "Nami (OP01-016) (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nami-OP01-016"
+  },
+  {
+   "id": "op_511f7203ec70c2c0486b975c27059a14d44f132f24d4c19a25b6b2bf3dccf1bae65c563222a0bb2f60f8b16b36ebed2b60",
+   "number": "OP11-022",
+   "name": "Shirahoshi (OP11-022) (Heroine Leader)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Shirahoshi-OP11-022"
+  },
+  {
+   "id": "op_ab0f9e3af7b02a5186c479fe03a6951c9606c73452369684c9c812825f8c1afa8dc3702d41785f89c2d7f021496ef56240",
+   "number": "OP11-041",
+   "name": "Nami (OP11-041) (Heroine Leader)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Nami-OP11-041"
+  },
+  {
+   "id": "op_d815c4382a36c7a53d3efebe096061f8f23ae35f3810e50b1d28973058e7929d0cb71b110b15e022981e32eec3390fbc55",
+   "number": "OP13-100",
+   "name": "Jewelry Bonney (100) (Heroine Leader)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Jewelry-Bonney-OP13-100"
+  },
+  {
+   "id": "op_6d7638625d5c81e6dd6d8fb7a6fd5ba0e662727aae9e40729f9387b580735367f7d3ff53f174d47bcb62946619935785d3",
+   "number": "OP14-033",
+   "name": "Perona (OP14-033) (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Perona-OP14-033"
+  },
+  {
+   "id": "op_f2b2f02eed06ad1b733ad438c66c1c1c9c6035eac8b8938e4bef5f910b877284d27da4c0682794f4cd618d8d3995d3b12f",
+   "number": "OP14-041",
+   "name": "Boa Hancock (OP14-041) (Heroine Leader)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Boa-Hancock-OP14-041"
+  },
+  {
+   "id": "op_f98784fe66e934aa1a6f35c63b2679979b7b62c17c47c762ff5f8f61c59b509dbb09be26f12d352d707d55f6e4e9ba3bd2",
+   "number": "OP15-039",
+   "name": "Rebecca (OP15-039) (Heroine Leader)",
+   "subType": "Foil",
+   "rarity": "L",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Rebecca-OP15-039"
+  },
+  {
+   "id": "op_4f927c88c3a1c7cbd638ef92f92cb3dab2d0f8c476ad2738a2aade2a658d109c7a36c87a9c00b65dabe025ed65bff7e6a8",
+   "number": "OP17-081",
+   "name": "Gerd (OP17-081) (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Gerd-OP17-081"
+  },
+  {
+   "id": "op_cd8a92b76f554e01fdc2891fea89e531d4dff3f2fab5f9f327c86805912f769ba81c72a7154dd7b99088b725acaaf5399f",
+   "number": "OP17-109",
+   "name": "Charlotte Pudding (OP17-109) (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Charlotte-Pudding-OP17-109"
+  },
+  {
+   "id": "op_da6631262c3ea81a356834b3b80aa8de4b359af23b3ac407f08b28a986957d714b141b51d3d5a872b5dde18455be02f283",
+   "number": "ST17-004",
+   "name": "Boa Hancock (ST17-004) (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Heroines-Edition-Vol2/Boa-Hancock-ST17-004"
+  }
+ ]
+}
