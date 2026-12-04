@@ -1,0 +1,281 @@
+{
+ "set": {
+  "id": "mfb",
+  "name": "My First Battle",
+  "printedTotal": 48
+ },
+ "cards": [
+  {
+   "id": "mfb-1",
+   "localId": "1",
+   "name": "Bulbasaur",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-10",
+   "localId": "10",
+   "name": "Charmeleon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-11",
+   "localId": "11",
+   "name": "Vulpix",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-12",
+   "localId": "12",
+   "name": "Ninetales",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-13",
+   "localId": "13",
+   "name": "Growlithe",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-14",
+   "localId": "14",
+   "name": "Arcanine",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-15",
+   "localId": "15",
+   "name": "Magmar",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-16",
+   "localId": "16",
+   "name": "Fire Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-17",
+   "localId": "17",
+   "name": "Pikachu",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-18",
+   "localId": "18",
+   "name": "Raichu",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-19",
+   "localId": "19",
+   "name": "Magnemite",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-2",
+   "localId": "2",
+   "name": "Ivysaur",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-20",
+   "localId": "20",
+   "name": "Magneton",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-21",
+   "localId": "21",
+   "name": "Voltorb",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-22",
+   "localId": "22",
+   "name": "Electrode",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-23",
+   "localId": "23",
+   "name": "Electabuzz",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-24",
+   "localId": "24",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-25",
+   "localId": "25",
+   "name": "Squirtle",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-26",
+   "localId": "26",
+   "name": "Wartortle",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-27",
+   "localId": "27",
+   "name": "Poliwag",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-28",
+   "localId": "28",
+   "name": "Poliwhirl",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-29",
+   "localId": "29",
+   "name": "Magikarp",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-3",
+   "localId": "3",
+   "name": "Oddish",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-30",
+   "localId": "30",
+   "name": "Gyarados",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-31",
+   "localId": "31",
+   "name": "Lapras",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-32",
+   "localId": "32",
+   "name": "Water Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-33",
+   "localId": "33",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-34",
+   "localId": "34",
+   "name": "Switch",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-4",
+   "localId": "4",
+   "name": "Gloom",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-5",
+   "localId": "5",
+   "name": "Exeggcute",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-6",
+   "localId": "6",
+   "name": "Exeggutor",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-7",
+   "localId": "7",
+   "name": "Scyther",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-8",
+   "localId": "8",
+   "name": "Grass Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "mfb-9",
+   "localId": "9",
+   "name": "Charmander",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

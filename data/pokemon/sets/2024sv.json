@@ -1,0 +1,129 @@
+{
+ "set": {
+  "id": "2024sv",
+  "name": "McDonald's Collection 2024",
+  "printedTotal": 15
+ },
+ "cards": [
+  {
+   "id": "2024sv-1",
+   "localId": "1",
+   "name": "Charizard",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2024sv-10",
+   "localId": "10",
+   "name": "Hydreigon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2024sv-11",
+   "localId": "11",
+   "name": "Roaring Moon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2024sv-12",
+   "localId": "12",
+   "name": "Dragonite",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2024sv-13",
+   "localId": "13",
+   "name": "Eevee",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2024sv-14",
+   "localId": "14",
+   "name": "Rayquaza",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2024sv-15",
+   "localId": "15",
+   "name": "Drampa",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2024sv-2",
+   "localId": "2",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2024sv-3",
+   "localId": "3",
+   "name": "Miraidon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2024sv-4",
+   "localId": "4",
+   "name": "Jigglypuff",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2024sv-5",
+   "localId": "5",
+   "name": "Hatenna",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2024sv-6",
+   "localId": "6",
+   "name": "Dragapult",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2024sv-7",
+   "localId": "7",
+   "name": "Quagsire",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2024sv-8",
+   "localId": "8",
+   "name": "Koraidon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2024sv-9",
+   "localId": "9",
+   "name": "Umbreon",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

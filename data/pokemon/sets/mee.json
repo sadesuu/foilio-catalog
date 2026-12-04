@@ -1,0 +1,145 @@
+{
+ "set": {
+  "id": "mee",
+  "name": "Mega Evolution Energy",
+  "printedTotal": 16
+ },
+ "cards": [
+  {
+   "id": "mee-001",
+   "localId": "001",
+   "name": "Grass Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ]
+  },
+  {
+   "id": "mee-002",
+   "localId": "002",
+   "name": "Fire Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ]
+  },
+  {
+   "id": "mee-003",
+   "localId": "003",
+   "name": "Water Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ]
+  },
+  {
+   "id": "mee-004",
+   "localId": "004",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ]
+  },
+  {
+   "id": "mee-005",
+   "localId": "005",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ]
+  },
+  {
+   "id": "mee-006",
+   "localId": "006",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ]
+  },
+  {
+   "id": "mee-007",
+   "localId": "007",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ]
+  },
+  {
+   "id": "mee-008",
+   "localId": "008",
+   "name": "Metal Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ]
+  },
+  {
+   "id": "mee-009",
+   "localId": "009",
+   "name": "Basic Grass Energy",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mee-010",
+   "localId": "010",
+   "name": "Basic Fire Energy",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mee-011",
+   "localId": "011",
+   "name": "Basic Water Energy",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mee-012",
+   "localId": "012",
+   "name": "Basic Lightning Energy",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mee-013",
+   "localId": "013",
+   "name": "Basic Psychic Energy",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mee-014",
+   "localId": "014",
+   "name": "Basic Fighting Energy",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mee-015",
+   "localId": "015",
+   "name": "Basic Darkness Energy",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mee-016",
+   "localId": "016",
+   "name": "Basic Metal Energy",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

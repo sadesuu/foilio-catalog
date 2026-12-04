@@ -1,0 +1,629 @@
+{
+ "set": {
+  "id": "base3",
+  "name": "Fossil",
+  "printedTotal": 62
+ },
+ "cards": [
+  {
+   "id": "base3-1",
+   "localId": "1",
+   "name": "Aerodactyl",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/1"
+  },
+  {
+   "id": "base3-10",
+   "localId": "10",
+   "name": "Lapras",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/10"
+  },
+  {
+   "id": "base3-11",
+   "localId": "11",
+   "name": "Magneton",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/11"
+  },
+  {
+   "id": "base3-12",
+   "localId": "12",
+   "name": "Moltres",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/12"
+  },
+  {
+   "id": "base3-13",
+   "localId": "13",
+   "name": "Muk",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/13"
+  },
+  {
+   "id": "base3-14",
+   "localId": "14",
+   "name": "Raichu",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/14"
+  },
+  {
+   "id": "base3-15",
+   "localId": "15",
+   "name": "Zapdos",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/15"
+  },
+  {
+   "id": "base3-16",
+   "localId": "16",
+   "name": "Aerodactyl",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/16"
+  },
+  {
+   "id": "base3-17",
+   "localId": "17",
+   "name": "Articuno",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/17"
+  },
+  {
+   "id": "base3-18",
+   "localId": "18",
+   "name": "Ditto",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/18"
+  },
+  {
+   "id": "base3-19",
+   "localId": "19",
+   "name": "Dragonite",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/19"
+  },
+  {
+   "id": "base3-2",
+   "localId": "2",
+   "name": "Articuno",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/2"
+  },
+  {
+   "id": "base3-20",
+   "localId": "20",
+   "name": "Gengar",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/20"
+  },
+  {
+   "id": "base3-21",
+   "localId": "21",
+   "name": "Haunter",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/21"
+  },
+  {
+   "id": "base3-22",
+   "localId": "22",
+   "name": "Hitmonlee",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/22"
+  },
+  {
+   "id": "base3-23",
+   "localId": "23",
+   "name": "Hypno",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/23"
+  },
+  {
+   "id": "base3-24",
+   "localId": "24",
+   "name": "Kabutops",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/24"
+  },
+  {
+   "id": "base3-25",
+   "localId": "25",
+   "name": "Lapras",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/25"
+  },
+  {
+   "id": "base3-26",
+   "localId": "26",
+   "name": "Magneton",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/26"
+  },
+  {
+   "id": "base3-27",
+   "localId": "27",
+   "name": "Moltres",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/27"
+  },
+  {
+   "id": "base3-28",
+   "localId": "28",
+   "name": "Muk",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/28"
+  },
+  {
+   "id": "base3-29",
+   "localId": "29",
+   "name": "Raichu",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/29"
+  },
+  {
+   "id": "base3-3",
+   "localId": "3",
+   "name": "Ditto",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/3"
+  },
+  {
+   "id": "base3-30",
+   "localId": "30",
+   "name": "Zapdos",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/30"
+  },
+  {
+   "id": "base3-31",
+   "localId": "31",
+   "name": "Arbok",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/31"
+  },
+  {
+   "id": "base3-32",
+   "localId": "32",
+   "name": "Cloyster",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/32"
+  },
+  {
+   "id": "base3-33",
+   "localId": "33",
+   "name": "Gastly",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/33"
+  },
+  {
+   "id": "base3-34",
+   "localId": "34",
+   "name": "Golbat",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/34"
+  },
+  {
+   "id": "base3-35",
+   "localId": "35",
+   "name": "Golduck",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/35"
+  },
+  {
+   "id": "base3-36",
+   "localId": "36",
+   "name": "Golem",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/36"
+  },
+  {
+   "id": "base3-37",
+   "localId": "37",
+   "name": "Graveler",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/37"
+  },
+  {
+   "id": "base3-38",
+   "localId": "38",
+   "name": "Kingler",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/38"
+  },
+  {
+   "id": "base3-39",
+   "localId": "39",
+   "name": "Magmar",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/39"
+  },
+  {
+   "id": "base3-4",
+   "localId": "4",
+   "name": "Dragonite",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/4"
+  },
+  {
+   "id": "base3-40",
+   "localId": "40",
+   "name": "Omastar",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/40"
+  },
+  {
+   "id": "base3-41",
+   "localId": "41",
+   "name": "Sandslash",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/41"
+  },
+  {
+   "id": "base3-42",
+   "localId": "42",
+   "name": "Seadra",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/42"
+  },
+  {
+   "id": "base3-43",
+   "localId": "43",
+   "name": "Slowbro",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/43"
+  },
+  {
+   "id": "base3-44",
+   "localId": "44",
+   "name": "Tentacruel",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/44"
+  },
+  {
+   "id": "base3-45",
+   "localId": "45",
+   "name": "Weezing",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/45"
+  },
+  {
+   "id": "base3-46",
+   "localId": "46",
+   "name": "Ekans",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/46"
+  },
+  {
+   "id": "base3-47",
+   "localId": "47",
+   "name": "Geodude",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/47"
+  },
+  {
+   "id": "base3-48",
+   "localId": "48",
+   "name": "Grimer",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/48"
+  },
+  {
+   "id": "base3-49",
+   "localId": "49",
+   "name": "Horsea",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/49"
+  },
+  {
+   "id": "base3-5",
+   "localId": "5",
+   "name": "Gengar",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/5"
+  },
+  {
+   "id": "base3-50",
+   "localId": "50",
+   "name": "Kabuto",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/50"
+  },
+  {
+   "id": "base3-51",
+   "localId": "51",
+   "name": "Krabby",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/51"
+  },
+  {
+   "id": "base3-52",
+   "localId": "52",
+   "name": "Omanyte",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/52"
+  },
+  {
+   "id": "base3-53",
+   "localId": "53",
+   "name": "Psyduck",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/53"
+  },
+  {
+   "id": "base3-54",
+   "localId": "54",
+   "name": "Shellder",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/54"
+  },
+  {
+   "id": "base3-55",
+   "localId": "55",
+   "name": "Slowpoke",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/55"
+  },
+  {
+   "id": "base3-56",
+   "localId": "56",
+   "name": "Tentacool",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/56"
+  },
+  {
+   "id": "base3-57",
+   "localId": "57",
+   "name": "Zubat",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/57"
+  },
+  {
+   "id": "base3-58",
+   "localId": "58",
+   "name": "Mr. Fuji",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/58"
+  },
+  {
+   "id": "base3-59",
+   "localId": "59",
+   "name": "Energy Search",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/59"
+  },
+  {
+   "id": "base3-6",
+   "localId": "6",
+   "name": "Haunter",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/6"
+  },
+  {
+   "id": "base3-60",
+   "localId": "60",
+   "name": "Gambler",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/60"
+  },
+  {
+   "id": "base3-61",
+   "localId": "61",
+   "name": "Recycle",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/61"
+  },
+  {
+   "id": "base3-62",
+   "localId": "62",
+   "name": "Mysterious Fossil",
+   "variants": [
+    "normal",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/62"
+  },
+  {
+   "id": "base3-7",
+   "localId": "7",
+   "name": "Hitmonlee",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/7"
+  },
+  {
+   "id": "base3-8",
+   "localId": "8",
+   "name": "Hypno",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/8"
+  },
+  {
+   "id": "base3-9",
+   "localId": "9",
+   "name": "Kabutops",
+   "variants": [
+    "holo",
+    "firstEdition"
+   ],
+   "image": "https://assets.tcgdex.net/en/base/base3/9"
+  }
+ ]
+}

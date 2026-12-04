@@ -1,0 +1,105 @@
+{
+ "set": {
+  "id": "2014xy",
+  "name": "McDonald's Collection 2014",
+  "printedTotal": 12
+ },
+ "cards": [
+  {
+   "id": "2014xy-1",
+   "localId": "1",
+   "name": "Weedle",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-10",
+   "localId": "10",
+   "name": "Bunnelby",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-11",
+   "localId": "11",
+   "name": "Fletchling",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-12",
+   "localId": "12",
+   "name": "Furfrou",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-2",
+   "localId": "2",
+   "name": "Chespin",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-3",
+   "localId": "3",
+   "name": "Fennekin",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-4",
+   "localId": "4",
+   "name": "Froakie",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-5",
+   "localId": "5",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-6",
+   "localId": "6",
+   "name": "Inkay",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-7",
+   "localId": "7",
+   "name": "Honedge",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-8",
+   "localId": "8",
+   "name": "Snubbull",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2014xy-9",
+   "localId": "9",
+   "name": "Swirlix",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

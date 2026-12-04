@@ -1,0 +1,961 @@
+{
+ "set": {
+  "id": "mep",
+  "name": "MEP Black Star Promos",
+  "printedTotal": 0
+ },
+ "cards": [
+  {
+   "id": "mep-001",
+   "localId": "001",
+   "name": "Meganium",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-002",
+   "localId": "002",
+   "name": "Inteleon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-003",
+   "localId": "003",
+   "name": "Alakazam",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-004",
+   "localId": "004",
+   "name": "Lunatone",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-005",
+   "localId": "005",
+   "name": "Drifloon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-006",
+   "localId": "006",
+   "name": "Drifblim",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-007",
+   "localId": "007",
+   "name": "Psyduck",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-008",
+   "localId": "008",
+   "name": "Golduck",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-009",
+   "localId": "009",
+   "name": "Alakazam",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-010",
+   "localId": "010",
+   "name": "Riolu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-011",
+   "localId": "011",
+   "name": "Mega Latias ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-012",
+   "localId": "012",
+   "name": "Mega Lucario ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-013",
+   "localId": "013",
+   "name": "Mega Venusaur ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-014",
+   "localId": "014",
+   "name": "Ceruledge",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-015",
+   "localId": "015",
+   "name": "Zacian",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-016",
+   "localId": "016",
+   "name": "Flygon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-017",
+   "localId": "017",
+   "name": "Toxtricity",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-018",
+   "localId": "018",
+   "name": "Cottonee",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-019",
+   "localId": "019",
+   "name": "Whimsicott",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-020",
+   "localId": "020",
+   "name": "Sneasel",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-021",
+   "localId": "021",
+   "name": "Weavile",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-022",
+   "localId": "022",
+   "name": "Charcadet",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-023",
+   "localId": "023",
+   "name": "Mega Charizard X ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-024",
+   "localId": "024",
+   "name": "Oricorio ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-025",
+   "localId": "025",
+   "name": "Mega Kangaskhan ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-026",
+   "localId": "026",
+   "name": "Meloetta",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-027",
+   "localId": "027",
+   "name": "Haunter",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-028",
+   "localId": "028",
+   "name": "Celebratory Fanfare",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-029",
+   "localId": "029",
+   "name": "Mega Charizard X ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-030",
+   "localId": "030",
+   "name": "Mega Charizard Y ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-031",
+   "localId": "031",
+   "name": "N's Zekrom",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-032",
+   "localId": "032",
+   "name": "Mega Gardevoir ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-033",
+   "localId": "033",
+   "name": "Mega Lucario ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-034",
+   "localId": "034",
+   "name": "Mega Meganium ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-035",
+   "localId": "035",
+   "name": "Mega Emboar ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-036",
+   "localId": "036",
+   "name": "Mega Feraligatr ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-037",
+   "localId": "037",
+   "name": "Bulbasaur",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-038",
+   "localId": "038",
+   "name": "Charmander",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-039",
+   "localId": "039",
+   "name": "Squirtle",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-040",
+   "localId": "040",
+   "name": "Turtwig",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-041",
+   "localId": "041",
+   "name": "Chimchar",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-042",
+   "localId": "042",
+   "name": "Piplup",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-043",
+   "localId": "043",
+   "name": "Rowlet",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-044",
+   "localId": "044",
+   "name": "Litten",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-045",
+   "localId": "045",
+   "name": "Popplio",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-046",
+   "localId": "046",
+   "name": "Chikorita",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-047",
+   "localId": "047",
+   "name": "Cyndaquil",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-048",
+   "localId": "048",
+   "name": "Totodile",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-049",
+   "localId": "049",
+   "name": "Snivy",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-050",
+   "localId": "050",
+   "name": "Tepig",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-051",
+   "localId": "051",
+   "name": "Oshawott",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-052",
+   "localId": "052",
+   "name": "Grookey",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-053",
+   "localId": "053",
+   "name": "Scorbunny",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-054",
+   "localId": "054",
+   "name": "Sobble",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-055",
+   "localId": "055",
+   "name": "Treecko",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-056",
+   "localId": "056",
+   "name": "Torchic",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-057",
+   "localId": "057",
+   "name": "Mudkip",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-058",
+   "localId": "058",
+   "name": "Chespin",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-059",
+   "localId": "059",
+   "name": "Fennekin",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-060",
+   "localId": "060",
+   "name": "Froakie",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-061",
+   "localId": "061",
+   "name": "Sprigatito",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-062",
+   "localId": "062",
+   "name": "Fuecoco",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-063",
+   "localId": "063",
+   "name": "Quaxly",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-064",
+   "localId": "064",
+   "name": "Serperior",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-065",
+   "localId": "065",
+   "name": "Barbaracle",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-066",
+   "localId": "066",
+   "name": "Tyrantrum",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-067",
+   "localId": "067",
+   "name": "Doublade",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-068",
+   "localId": "068",
+   "name": "Makuhita",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-069",
+   "localId": "069",
+   "name": "Chikorita",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-070",
+   "localId": "070",
+   "name": "Tyrunt",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-071",
+   "localId": "071",
+   "name": "Mega Zygarde ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-072",
+   "localId": "072",
+   "name": "Mega Clefable ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-073",
+   "localId": "073",
+   "name": "Mega Gengar ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-074",
+   "localId": "074",
+   "name": "Delphox",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-075",
+   "localId": "075",
+   "name": "Ampharos",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-076",
+   "localId": "076",
+   "name": "Crobat",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-077",
+   "localId": "077",
+   "name": "Goodra",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-078",
+   "localId": "078",
+   "name": "Toxel",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-079",
+   "localId": "079",
+   "name": "Charmeleon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-080",
+   "localId": "080",
+   "name": "Fennekin",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-081",
+   "localId": "081",
+   "name": "Mega Greninja ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-082",
+   "localId": "082",
+   "name": "Miraidon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-083",
+   "localId": "083",
+   "name": "Slowbro",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-084",
+   "localId": "084",
+   "name": "Dhelmise",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-085",
+   "localId": "085",
+   "name": "Bastiodon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-086",
+   "localId": "086",
+   "name": "Slowpoke",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-087",
+   "localId": "087",
+   "name": "Binacle",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-088",
+   "localId": "088",
+   "name": "Zarude",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-089",
+   "localId": "089",
+   "name": "Mega Zeraora ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-090",
+   "localId": "090",
+   "name": "Mega Darkrai ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-091",
+   "localId": "091",
+   "name": "Mega Dragonite ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-092",
+   "localId": "092",
+   "name": "Paradise Resort",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-093",
+   "localId": "093",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-094",
+   "localId": "094",
+   "name": "Alolan Exeggutor",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-095",
+   "localId": "095",
+   "name": "Lucario",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-096",
+   "localId": "096",
+   "name": "Moltres",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-097",
+   "localId": "097",
+   "name": "Articuno",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-098",
+   "localId": "098",
+   "name": "Zapdos",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-099",
+   "localId": "099",
+   "name": "Greninja ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-100",
+   "localId": "100",
+   "name": "Sylveon ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-101",
+   "localId": "101",
+   "name": "Nidorina",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-102",
+   "localId": "102",
+   "name": "Victini",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-103",
+   "localId": "103",
+   "name": "Zeraora",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-104",
+   "localId": "104",
+   "name": "Mewtwo",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-105",
+   "localId": "105",
+   "name": "Mew",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-106",
+   "localId": "106",
+   "name": "Ditto",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-107",
+   "localId": "107",
+   "name": "Pikachu ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-108",
+   "localId": "108",
+   "name": "Espeon ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-109",
+   "localId": "109",
+   "name": "Pikachu ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-110",
+   "localId": "110",
+   "name": "Umbreon ex",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-111",
+   "localId": "111",
+   "name": "Masquerain",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-112",
+   "localId": "112",
+   "name": "Magmortar",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-113",
+   "localId": "113",
+   "name": "Enamorus",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-114",
+   "localId": "114",
+   "name": "Kommo-o",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-115",
+   "localId": "115",
+   "name": "Spritzee",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-116",
+   "localId": "116",
+   "name": "Seel",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-117",
+   "localId": "117",
+   "name": "Kyogre",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-120",
+   "localId": "120",
+   "name": "Celebratory Fanfare",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "mep-Museum",
+   "localId": "Museum",
+   "name": "Pikachu at the Museum",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

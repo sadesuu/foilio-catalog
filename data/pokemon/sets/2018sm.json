@@ -1,0 +1,105 @@
+{
+ "set": {
+  "id": "2018sm",
+  "name": "McDonald's Collection 2018",
+  "printedTotal": 12
+ },
+ "cards": [
+  {
+   "id": "2018sm-1",
+   "localId": "1",
+   "name": "Growlithe",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-10",
+   "localId": "10",
+   "name": "Chansey",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-11",
+   "localId": "11",
+   "name": "Eevee",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-12",
+   "localId": "12",
+   "name": "Porygon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-2",
+   "localId": "2",
+   "name": "Psyduck",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-3",
+   "localId": "3",
+   "name": "Horsea",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-4",
+   "localId": "4",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-5",
+   "localId": "5",
+   "name": "Slowpoke",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-6",
+   "localId": "6",
+   "name": "Machop",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-7",
+   "localId": "7",
+   "name": "Cubone",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-8",
+   "localId": "8",
+   "name": "Magnemite",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2018sm-9",
+   "localId": "9",
+   "name": "Dratini",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

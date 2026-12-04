@@ -1,0 +1,233 @@
+{
+ "set": {
+  "id": "cel25",
+  "name": "Celebrations",
+  "printedTotal": 25
+ },
+ "cards": [
+  {
+   "id": "cel25-1",
+   "localId": "1",
+   "name": "Ho-Oh",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/1"
+  },
+  {
+   "id": "cel25-10",
+   "localId": "10",
+   "name": "Zekrom",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/10"
+  },
+  {
+   "id": "cel25-11",
+   "localId": "11",
+   "name": "Mew",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/11"
+  },
+  {
+   "id": "cel25-12",
+   "localId": "12",
+   "name": "Xerneas",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/12"
+  },
+  {
+   "id": "cel25-13",
+   "localId": "13",
+   "name": "Cosmog",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/13"
+  },
+  {
+   "id": "cel25-14",
+   "localId": "14",
+   "name": "Cosmoem",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/14"
+  },
+  {
+   "id": "cel25-15",
+   "localId": "15",
+   "name": "Lunala",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/15"
+  },
+  {
+   "id": "cel25-16",
+   "localId": "16",
+   "name": "Zacian V",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/16"
+  },
+  {
+   "id": "cel25-17",
+   "localId": "17",
+   "name": "Groudon",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/17"
+  },
+  {
+   "id": "cel25-18",
+   "localId": "18",
+   "name": "Zamazenta V",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/18"
+  },
+  {
+   "id": "cel25-19",
+   "localId": "19",
+   "name": "Yveltal",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/19"
+  },
+  {
+   "id": "cel25-2",
+   "localId": "2",
+   "name": "Reshiram",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/2"
+  },
+  {
+   "id": "cel25-20",
+   "localId": "20",
+   "name": "Dialga",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/20"
+  },
+  {
+   "id": "cel25-21",
+   "localId": "21",
+   "name": "Solgaleo",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/21"
+  },
+  {
+   "id": "cel25-22",
+   "localId": "22",
+   "name": "Lugia",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/22"
+  },
+  {
+   "id": "cel25-23",
+   "localId": "23",
+   "name": "Professor's Research (Professor Oak)",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/23"
+  },
+  {
+   "id": "cel25-24",
+   "localId": "24",
+   "name": "Professor's Research (Professor Oak)",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/24"
+  },
+  {
+   "id": "cel25-25",
+   "localId": "25",
+   "name": "Mew",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "cel25-3",
+   "localId": "3",
+   "name": "Kyogre",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/3"
+  },
+  {
+   "id": "cel25-4",
+   "localId": "4",
+   "name": "Palkia",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/4"
+  },
+  {
+   "id": "cel25-5",
+   "localId": "5",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/5"
+  },
+  {
+   "id": "cel25-6",
+   "localId": "6",
+   "name": "Flying Pikachu V",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/6"
+  },
+  {
+   "id": "cel25-7",
+   "localId": "7",
+   "name": "Flying Pikachu VMAX",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/7"
+  },
+  {
+   "id": "cel25-8",
+   "localId": "8",
+   "name": "Surfing Pikachu V",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/8"
+  },
+  {
+   "id": "cel25-9",
+   "localId": "9",
+   "name": "Surfing Pikachu VMAX",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/swsh/cel25/9"
+  }
+ ]
+}

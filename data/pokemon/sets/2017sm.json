@@ -1,0 +1,105 @@
+{
+ "set": {
+  "id": "2017sm",
+  "name": "McDonald's Collection 2017",
+  "printedTotal": 12
+ },
+ "cards": [
+  {
+   "id": "2017sm-1",
+   "localId": "1",
+   "name": "Rowlet",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-10",
+   "localId": "10",
+   "name": "Cutiefly",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-11",
+   "localId": "11",
+   "name": "Pikipek",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-12",
+   "localId": "12",
+   "name": "Yungoos",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-2",
+   "localId": "2",
+   "name": "Grubbin",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-3",
+   "localId": "3",
+   "name": "Litten",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-4",
+   "localId": "4",
+   "name": "Popplio",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-5",
+   "localId": "5",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-6",
+   "localId": "6",
+   "name": "Cosmog",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-7",
+   "localId": "7",
+   "name": "Crabrawler",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-8",
+   "localId": "8",
+   "name": "Alolan Meowth",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2017sm-9",
+   "localId": "9",
+   "name": "Alolan Diglett",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

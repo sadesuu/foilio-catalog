@@ -1,0 +1,1017 @@
+{
+ "set": {
+  "id": "xy6",
+  "name": "Roaring Skies",
+  "printedTotal": 108
+ },
+ "cards": [
+  {
+   "id": "xy6-1",
+   "localId": "1",
+   "name": "Exeggcute",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/1"
+  },
+  {
+   "id": "xy6-10",
+   "localId": "10",
+   "name": "Ninjask",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/10"
+  },
+  {
+   "id": "xy6-100",
+   "localId": "100",
+   "name": "M Gallade EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/100"
+  },
+  {
+   "id": "xy6-101",
+   "localId": "101",
+   "name": "Latios EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/101"
+  },
+  {
+   "id": "xy6-102",
+   "localId": "102",
+   "name": "M Latios EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/102"
+  },
+  {
+   "id": "xy6-103",
+   "localId": "103",
+   "name": "Hydreigon EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/103"
+  },
+  {
+   "id": "xy6-104",
+   "localId": "104",
+   "name": "Rayquaza EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/104"
+  },
+  {
+   "id": "xy6-105",
+   "localId": "105",
+   "name": "M Rayquaza EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/105"
+  },
+  {
+   "id": "xy6-106",
+   "localId": "106",
+   "name": "Shaymin EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/106"
+  },
+  {
+   "id": "xy6-107",
+   "localId": "107",
+   "name": "Wally",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/107"
+  },
+  {
+   "id": "xy6-108",
+   "localId": "108",
+   "name": "Winona",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/108"
+  },
+  {
+   "id": "xy6-109",
+   "localId": "109",
+   "name": "Energy Switch",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/109"
+  },
+  {
+   "id": "xy6-11",
+   "localId": "11",
+   "name": "Shedinja",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/11"
+  },
+  {
+   "id": "xy6-110",
+   "localId": "110",
+   "name": "VS Seeker",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/110"
+  },
+  {
+   "id": "xy6-12",
+   "localId": "12",
+   "name": "Tropius",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/12"
+  },
+  {
+   "id": "xy6-13",
+   "localId": "13",
+   "name": "Victini",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/13"
+  },
+  {
+   "id": "xy6-14",
+   "localId": "14",
+   "name": "Fletchinder",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/14"
+  },
+  {
+   "id": "xy6-15",
+   "localId": "15",
+   "name": "Talonflame",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/15"
+  },
+  {
+   "id": "xy6-16",
+   "localId": "16",
+   "name": "Articuno",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/16"
+  },
+  {
+   "id": "xy6-17",
+   "localId": "17",
+   "name": "Articuno",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/17"
+  },
+  {
+   "id": "xy6-18",
+   "localId": "18",
+   "name": "Wingull",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/18"
+  },
+  {
+   "id": "xy6-19",
+   "localId": "19",
+   "name": "Pelipper",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/19"
+  },
+  {
+   "id": "xy6-2",
+   "localId": "2",
+   "name": "Exeggutor",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/2"
+  },
+  {
+   "id": "xy6-20",
+   "localId": "20",
+   "name": "Pikachu",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/20"
+  },
+  {
+   "id": "xy6-21",
+   "localId": "21",
+   "name": "Voltorb",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/21"
+  },
+  {
+   "id": "xy6-22",
+   "localId": "22",
+   "name": "Electrode",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/22"
+  },
+  {
+   "id": "xy6-23",
+   "localId": "23",
+   "name": "Zapdos",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/23"
+  },
+  {
+   "id": "xy6-24",
+   "localId": "24",
+   "name": "Electrike",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/24"
+  },
+  {
+   "id": "xy6-25",
+   "localId": "25",
+   "name": "Manectric",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/25"
+  },
+  {
+   "id": "xy6-26",
+   "localId": "26",
+   "name": "Thundurus EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/26"
+  },
+  {
+   "id": "xy6-27",
+   "localId": "27",
+   "name": "Natu",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/27"
+  },
+  {
+   "id": "xy6-28",
+   "localId": "28",
+   "name": "Natu",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/28"
+  },
+  {
+   "id": "xy6-29",
+   "localId": "29",
+   "name": "Xatu",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/29"
+  },
+  {
+   "id": "xy6-3",
+   "localId": "3",
+   "name": "Wurmple",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/3"
+  },
+  {
+   "id": "xy6-30",
+   "localId": "30",
+   "name": "Shuppet",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/30"
+  },
+  {
+   "id": "xy6-31",
+   "localId": "31",
+   "name": "Banette",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/31"
+  },
+  {
+   "id": "xy6-32",
+   "localId": "32",
+   "name": "Banette",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/32"
+  },
+  {
+   "id": "xy6-33",
+   "localId": "33",
+   "name": "Deoxys",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/33"
+  },
+  {
+   "id": "xy6-34",
+   "localId": "34",
+   "name": "Gallade EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/34"
+  },
+  {
+   "id": "xy6-35",
+   "localId": "35",
+   "name": "M Gallade EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/35"
+  },
+  {
+   "id": "xy6-36",
+   "localId": "36",
+   "name": "Gligar",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/36"
+  },
+  {
+   "id": "xy6-37",
+   "localId": "37",
+   "name": "Gliscor",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/37"
+  },
+  {
+   "id": "xy6-38",
+   "localId": "38",
+   "name": "Binacle",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/38"
+  },
+  {
+   "id": "xy6-39",
+   "localId": "39",
+   "name": "Hawlucha",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/39"
+  },
+  {
+   "id": "xy6-4",
+   "localId": "4",
+   "name": "Silcoon",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/4"
+  },
+  {
+   "id": "xy6-40",
+   "localId": "40",
+   "name": "Absol",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/40"
+  },
+  {
+   "id": "xy6-41",
+   "localId": "41",
+   "name": "Inkay",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/41"
+  },
+  {
+   "id": "xy6-42",
+   "localId": "42",
+   "name": "Jirachi",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/42"
+  },
+  {
+   "id": "xy6-43",
+   "localId": "43",
+   "name": "Togepi",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/43"
+  },
+  {
+   "id": "xy6-44",
+   "localId": "44",
+   "name": "Togetic",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/44"
+  },
+  {
+   "id": "xy6-45",
+   "localId": "45",
+   "name": "Togekiss",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/45"
+  },
+  {
+   "id": "xy6-46",
+   "localId": "46",
+   "name": "Togekiss",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/46"
+  },
+  {
+   "id": "xy6-47",
+   "localId": "47",
+   "name": "Carbink",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/47"
+  },
+  {
+   "id": "xy6-48",
+   "localId": "48",
+   "name": "Klefki",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/48"
+  },
+  {
+   "id": "xy6-49",
+   "localId": "49",
+   "name": "Dratini",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/49"
+  },
+  {
+   "id": "xy6-5",
+   "localId": "5",
+   "name": "Beautifly",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/5"
+  },
+  {
+   "id": "xy6-50",
+   "localId": "50",
+   "name": "Dragonair",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/50"
+  },
+  {
+   "id": "xy6-51",
+   "localId": "51",
+   "name": "Dragonite",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/51"
+  },
+  {
+   "id": "xy6-52",
+   "localId": "52",
+   "name": "Dragonite",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/52"
+  },
+  {
+   "id": "xy6-53",
+   "localId": "53",
+   "name": "Altaria",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/53"
+  },
+  {
+   "id": "xy6-54",
+   "localId": "54",
+   "name": "Bagon",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/54"
+  },
+  {
+   "id": "xy6-55",
+   "localId": "55",
+   "name": "Bagon",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/55"
+  },
+  {
+   "id": "xy6-56",
+   "localId": "56",
+   "name": "Shelgon",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/56"
+  },
+  {
+   "id": "xy6-57",
+   "localId": "57",
+   "name": "Salamence",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/57"
+  },
+  {
+   "id": "xy6-58",
+   "localId": "58",
+   "name": "Latios EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/58"
+  },
+  {
+   "id": "xy6-59",
+   "localId": "59",
+   "name": "M Latios EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/59"
+  },
+  {
+   "id": "xy6-6",
+   "localId": "6",
+   "name": "Cascoon",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/6"
+  },
+  {
+   "id": "xy6-60",
+   "localId": "60",
+   "name": "Rayquaza EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/60"
+  },
+  {
+   "id": "xy6-61",
+   "localId": "61",
+   "name": "M Rayquaza EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/61"
+  },
+  {
+   "id": "xy6-62",
+   "localId": "62",
+   "name": "Hydreigon EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/62"
+  },
+  {
+   "id": "xy6-63",
+   "localId": "63",
+   "name": "Reshiram",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/63"
+  },
+  {
+   "id": "xy6-64",
+   "localId": "64",
+   "name": "Zekrom",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/64"
+  },
+  {
+   "id": "xy6-65",
+   "localId": "65",
+   "name": "Spearow",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/65"
+  },
+  {
+   "id": "xy6-66",
+   "localId": "66",
+   "name": "Fearow",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/66"
+  },
+  {
+   "id": "xy6-67",
+   "localId": "67",
+   "name": "Meowth",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/67"
+  },
+  {
+   "id": "xy6-68",
+   "localId": "68",
+   "name": "Dunsparce",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/68"
+  },
+  {
+   "id": "xy6-69",
+   "localId": "69",
+   "name": "Skarmory",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/69"
+  },
+  {
+   "id": "xy6-7",
+   "localId": "7",
+   "name": "Dustox",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/7"
+  },
+  {
+   "id": "xy6-70",
+   "localId": "70",
+   "name": "Taillow",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/70"
+  },
+  {
+   "id": "xy6-71",
+   "localId": "71",
+   "name": "Swellow",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/71"
+  },
+  {
+   "id": "xy6-72",
+   "localId": "72",
+   "name": "Swellow",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/72"
+  },
+  {
+   "id": "xy6-73",
+   "localId": "73",
+   "name": "Swablu",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/73"
+  },
+  {
+   "id": "xy6-74",
+   "localId": "74",
+   "name": "Altaria",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/74"
+  },
+  {
+   "id": "xy6-75",
+   "localId": "75",
+   "name": "Rayquaza EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/75"
+  },
+  {
+   "id": "xy6-76",
+   "localId": "76",
+   "name": "M Rayquaza EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/76"
+  },
+  {
+   "id": "xy6-77",
+   "localId": "77",
+   "name": "Shaymin EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/77"
+  },
+  {
+   "id": "xy6-77a",
+   "localId": "77a",
+   "name": "Shaymin EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/77a"
+  },
+  {
+   "id": "xy6-78",
+   "localId": "78",
+   "name": "Pidove",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/78"
+  },
+  {
+   "id": "xy6-79",
+   "localId": "79",
+   "name": "Tranquill",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/79"
+  },
+  {
+   "id": "xy6-8",
+   "localId": "8",
+   "name": "Dustox",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/8"
+  },
+  {
+   "id": "xy6-80",
+   "localId": "80",
+   "name": "Unfezant",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/80"
+  },
+  {
+   "id": "xy6-81",
+   "localId": "81",
+   "name": "Unfezant",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/81"
+  },
+  {
+   "id": "xy6-82",
+   "localId": "82",
+   "name": "Fletchling",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/82"
+  },
+  {
+   "id": "xy6-83",
+   "localId": "83",
+   "name": "Gallade Spirit Link",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/83"
+  },
+  {
+   "id": "xy6-84",
+   "localId": "84",
+   "name": "Healing Scarf",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/84"
+  },
+  {
+   "id": "xy6-85",
+   "localId": "85",
+   "name": "Latios Spirit Link",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/85"
+  },
+  {
+   "id": "xy6-86",
+   "localId": "86",
+   "name": "Mega Turbo",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/86"
+  },
+  {
+   "id": "xy6-87",
+   "localId": "87",
+   "name": "Rayquaza Spirit Link",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/87"
+  },
+  {
+   "id": "xy6-88",
+   "localId": "88",
+   "name": "Revive",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/88"
+  },
+  {
+   "id": "xy6-89",
+   "localId": "89",
+   "name": "Sky Field",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/89"
+  },
+  {
+   "id": "xy6-9",
+   "localId": "9",
+   "name": "Nincada",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/9"
+  },
+  {
+   "id": "xy6-90",
+   "localId": "90",
+   "name": "Steven",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/90"
+  },
+  {
+   "id": "xy6-91",
+   "localId": "91",
+   "name": "Switch",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/91"
+  },
+  {
+   "id": "xy6-92",
+   "localId": "92",
+   "name": "Trainers' Mail",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/92"
+  },
+  {
+   "id": "xy6-92a",
+   "localId": "92a",
+   "name": "Trainers' Mail",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/92a"
+  },
+  {
+   "id": "xy6-93",
+   "localId": "93",
+   "name": "Ultra Ball",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/93"
+  },
+  {
+   "id": "xy6-94",
+   "localId": "94",
+   "name": "Wally",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/94"
+  },
+  {
+   "id": "xy6-95",
+   "localId": "95",
+   "name": "Wide Lens",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/95"
+  },
+  {
+   "id": "xy6-96",
+   "localId": "96",
+   "name": "Winona",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/96"
+  },
+  {
+   "id": "xy6-97",
+   "localId": "97",
+   "name": "Double Dragon Energy",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/97"
+  },
+  {
+   "id": "xy6-98",
+   "localId": "98",
+   "name": "Thundurus EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/98"
+  },
+  {
+   "id": "xy6-99",
+   "localId": "99",
+   "name": "Gallade EX",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/xy/xy6/99"
+  }
+ ]
+}

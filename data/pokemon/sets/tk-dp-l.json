@@ -1,0 +1,97 @@
+{
+ "set": {
+  "id": "tk-dp-l",
+  "name": "DP trainer Kit (Lucario)",
+  "printedTotal": 11
+ },
+ "cards": [
+  {
+   "id": "tk-dp-l-1",
+   "localId": "1",
+   "name": "Geodude",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-dp-l-10",
+   "localId": "10",
+   "name": "Quick Ball",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-dp-l-11",
+   "localId": "11",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-dp-l-2",
+   "localId": "2",
+   "name": "Graveler",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-dp-l-3",
+   "localId": "3",
+   "name": "Lucario",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "tk-dp-l-4",
+   "localId": "4",
+   "name": "Machoke",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-dp-l-5",
+   "localId": "5",
+   "name": "Machop",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-dp-l-6",
+   "localId": "6",
+   "name": "Riolu",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-dp-l-7",
+   "localId": "7",
+   "name": "Starly",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-dp-l-8",
+   "localId": "8",
+   "name": "Energy Search",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-dp-l-9",
+   "localId": "9",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

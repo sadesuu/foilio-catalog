@@ -1,0 +1,17 @@
+{
+ "set": {
+  "id": "miscp",
+  "name": "Miscellaneous Promos",
+  "printedTotal": 1
+ },
+ "cards": [
+  {
+   "id": "miscp-001",
+   "localId": "001",
+   "name": "Ancient Mew",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

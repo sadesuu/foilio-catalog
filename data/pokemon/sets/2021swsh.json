@@ -1,0 +1,234 @@
+{
+ "set": {
+  "id": "2021swsh",
+  "name": "McDonald's Collection 2021",
+  "printedTotal": 25
+ },
+ "cards": [
+  {
+   "id": "2021swsh-1",
+   "localId": "1",
+   "name": "Bulbasaur",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-10",
+   "localId": "10",
+   "name": "Cyndaquil",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-11",
+   "localId": "11",
+   "name": "Torchic",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-12",
+   "localId": "12",
+   "name": "Chimchar",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-13",
+   "localId": "13",
+   "name": "Tepig",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-14",
+   "localId": "14",
+   "name": "Fennekin",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-15",
+   "localId": "15",
+   "name": "Litten",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-16",
+   "localId": "16",
+   "name": "Scorbunny",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-17",
+   "localId": "17",
+   "name": "Squirtle",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-18",
+   "localId": "18",
+   "name": "Totodile",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-19",
+   "localId": "19",
+   "name": "Mudkip",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-2",
+   "localId": "2",
+   "name": "Chikorita",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-20",
+   "localId": "20",
+   "name": "Piplup",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-21",
+   "localId": "21",
+   "name": "Oshawott",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-22",
+   "localId": "22",
+   "name": "Froakie",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-23",
+   "localId": "23",
+   "name": "Popplio",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-24",
+   "localId": "24",
+   "name": "Sobble",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-25",
+   "localId": "25",
+   "name": "Pikachu",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-3",
+   "localId": "3",
+   "name": "Treecko",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-4",
+   "localId": "4",
+   "name": "Turtwig",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-5",
+   "localId": "5",
+   "name": "Snivy",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-6",
+   "localId": "6",
+   "name": "Chespin",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-7",
+   "localId": "7",
+   "name": "Rowlet",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-8",
+   "localId": "8",
+   "name": "Grookey",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "2021swsh-9",
+   "localId": "9",
+   "name": "Charmander",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "set": {
+  "id": "tk-xy-p",
+  "name": "XY trainer Kit (Pikachu Libre)",
+  "printedTotal": 30
+ },
+ "cards": [
+  {
+   "id": "tk-xy-p-1",
+   "localId": "1",
+   "name": "Glameow",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-10",
+   "localId": "10",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-11",
+   "localId": "11",
+   "name": "Electrike",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-12",
+   "localId": "12",
+   "name": "Blitzle",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-13",
+   "localId": "13",
+   "name": "Manectric",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-14",
+   "localId": "14",
+   "name": "Pikachu Libre",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-15",
+   "localId": "15",
+   "name": "Electabuzz",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-16",
+   "localId": "16",
+   "name": "Fletchling",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-17",
+   "localId": "17",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-18",
+   "localId": "18",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-19",
+   "localId": "19",
+   "name": "Purugly",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-2",
+   "localId": "2",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-20",
+   "localId": "20",
+   "name": "Tierno",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-21",
+   "localId": "21",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-22",
+   "localId": "22",
+   "name": "Manectric",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-23",
+   "localId": "23",
+   "name": "Electabuzz",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-24",
+   "localId": "24",
+   "name": "Purugly",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-25",
+   "localId": "25",
+   "name": "Electivire",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-26",
+   "localId": "26",
+   "name": "Blitzle",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-27",
+   "localId": "27",
+   "name": "Glameow",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-28",
+   "localId": "28",
+   "name": "Electrike",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-29",
+   "localId": "29",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-3",
+   "localId": "3",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-30",
+   "localId": "30",
+   "name": "Pikachu Libre",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-4",
+   "localId": "4",
+   "name": "Electivire",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-5",
+   "localId": "5",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-6",
+   "localId": "6",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-7",
+   "localId": "7",
+   "name": "Taillow",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-8",
+   "localId": "8",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-p-9",
+   "localId": "9",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

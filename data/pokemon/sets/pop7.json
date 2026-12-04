@@ -1,0 +1,169 @@
+{
+ "set": {
+  "id": "pop7",
+  "name": "POP Series 7",
+  "printedTotal": 17
+ },
+ "cards": [
+  {
+   "id": "pop7-1",
+   "localId": "1",
+   "name": "Ampharos",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/1"
+  },
+  {
+   "id": "pop7-10",
+   "localId": "10",
+   "name": "Wormadam Sandy Cloak",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/10"
+  },
+  {
+   "id": "pop7-11",
+   "localId": "11",
+   "name": "Burmy Plant Cloak",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/11"
+  },
+  {
+   "id": "pop7-12",
+   "localId": "12",
+   "name": "Burmy Sandy Cloak",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/12"
+  },
+  {
+   "id": "pop7-13",
+   "localId": "13",
+   "name": "Corsola",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/13"
+  },
+  {
+   "id": "pop7-14",
+   "localId": "14",
+   "name": "Mareep",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/14"
+  },
+  {
+   "id": "pop7-15",
+   "localId": "15",
+   "name": "Ralts",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/15"
+  },
+  {
+   "id": "pop7-16",
+   "localId": "16",
+   "name": "Sentret",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/16"
+  },
+  {
+   "id": "pop7-17",
+   "localId": "17",
+   "name": "Spinda",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/17"
+  },
+  {
+   "id": "pop7-2",
+   "localId": "2",
+   "name": "Gallade",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/2"
+  },
+  {
+   "id": "pop7-3",
+   "localId": "3",
+   "name": "Latias",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/3"
+  },
+  {
+   "id": "pop7-4",
+   "localId": "4",
+   "name": "Latios",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/4"
+  },
+  {
+   "id": "pop7-5",
+   "localId": "5",
+   "name": "Mothim",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/5"
+  },
+  {
+   "id": "pop7-6",
+   "localId": "6",
+   "name": "Delibird",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/6"
+  },
+  {
+   "id": "pop7-7",
+   "localId": "7",
+   "name": "Flaaffy",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/7"
+  },
+  {
+   "id": "pop7-8",
+   "localId": "8",
+   "name": "Kirlia",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/8"
+  },
+  {
+   "id": "pop7-9",
+   "localId": "9",
+   "name": "Stantler",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop7/9"
+  }
+ ]
+}

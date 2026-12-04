@@ -1,0 +1,249 @@
+{
+ "set": {
+  "id": "tk-xy-n",
+  "name": "XY trainer Kit (Noivern)",
+  "printedTotal": 30
+ },
+ "cards": [
+  {
+   "id": "tk-xy-n-1",
+   "localId": "1",
+   "name": "Spoink",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-10",
+   "localId": "10",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-11",
+   "localId": "11",
+   "name": "Pumpkaboo",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-12",
+   "localId": "12",
+   "name": "Noibat",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-13",
+   "localId": "13",
+   "name": "Noivern",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-14",
+   "localId": "14",
+   "name": "Pokémon Catcher",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-15",
+   "localId": "15",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-16",
+   "localId": "16",
+   "name": "Ekans",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-17",
+   "localId": "17",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-18",
+   "localId": "18",
+   "name": "Pumpkaboo",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-19",
+   "localId": "19",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-2",
+   "localId": "2",
+   "name": "Gourgeist",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-20",
+   "localId": "20",
+   "name": "Furfrou",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-21",
+   "localId": "21",
+   "name": "Poké Ball",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-22",
+   "localId": "22",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-23",
+   "localId": "23",
+   "name": "Noibat",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-24",
+   "localId": "24",
+   "name": "Professor’s Letter",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-25",
+   "localId": "25",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-26",
+   "localId": "26",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-27",
+   "localId": "27",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-28",
+   "localId": "28",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-29",
+   "localId": "29",
+   "name": "Switch",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-3",
+   "localId": "3",
+   "name": "Arbok",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-30",
+   "localId": "30",
+   "name": "Noivern",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-4",
+   "localId": "4",
+   "name": "Bunnelby",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-5",
+   "localId": "5",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-6",
+   "localId": "6",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-7",
+   "localId": "7",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-8",
+   "localId": "8",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-n-9",
+   "localId": "9",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "set": {
+  "id": "2023sv",
+  "name": "McDonald's Collection 2023",
+  "printedTotal": 15
+ },
+ "cards": [
+  {
+   "id": "2023sv-1",
+   "localId": "1",
+   "name": "Sprigatito",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2023sv-10",
+   "localId": "10",
+   "name": "Sandaconda",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2023sv-11",
+   "localId": "11",
+   "name": "Klawf",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2023sv-12",
+   "localId": "12",
+   "name": "Blissey",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2023sv-13",
+   "localId": "13",
+   "name": "Tandemaus",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2023sv-14",
+   "localId": "14",
+   "name": "Cyclizar",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2023sv-15",
+   "localId": "15",
+   "name": "Kirlia",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2023sv-2",
+   "localId": "2",
+   "name": "Fuecoco",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2023sv-3",
+   "localId": "3",
+   "name": "Quaxly",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2023sv-4",
+   "localId": "4",
+   "name": "Cetoddle",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2023sv-5",
+   "localId": "5",
+   "name": "Cetitan",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2023sv-6",
+   "localId": "6",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2023sv-7",
+   "localId": "7",
+   "name": "Pawmi",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2023sv-8",
+   "localId": "8",
+   "name": "Kilowattrel",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "2023sv-9",
+   "localId": "9",
+   "name": "Flittle",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1630 @@
+{
+ "schema": 1,
+ "game": "pokemon",
+ "language": "en",
+ "updatedAt": "2026-12-04T10:09:19Z",
+ "source": {
+  "name": "TCGdex",
+  "url": "https://tcgdex.dev",
+  "license": "MIT"
+ },
+ "totalCards": 21439,
+ "sets": [
+  {
+   "id": "2011bw",
+   "name": "McDonald's Collection 2011",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "ad086966234face8",
+   "file": "sets/2011bw.json"
+  },
+  {
+   "id": "2012bw",
+   "name": "McDonald's Collection 2012",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "5306e72ba8e22b28",
+   "file": "sets/2012bw.json"
+  },
+  {
+   "id": "2014xy",
+   "name": "McDonald's Collection 2014",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "cf4c5c92ce476620",
+   "file": "sets/2014xy.json"
+  },
+  {
+   "id": "2015xy",
+   "name": "McDonald's Collection 2015",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "042f88d3dff9409d",
+   "file": "sets/2015xy.json"
+  },
+  {
+   "id": "2016xy",
+   "name": "McDonald's Collection 2016",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "78fab5892aa3c969",
+   "file": "sets/2016xy.json"
+  },
+  {
+   "id": "2017sm",
+   "name": "McDonald's Collection 2017",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "210cdf2c5dd84b0b",
+   "file": "sets/2017sm.json"
+  },
+  {
+   "id": "2018sm",
+   "name": "McDonald's Collection 2018",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "dfa36f56277c2df0",
+   "file": "sets/2018sm.json"
+  },
+  {
+   "id": "2019sm",
+   "name": "McDonald's Collection 2019",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "ec3e1dd7e6ead885",
+   "file": "sets/2019sm.json"
+  },
+  {
+   "id": "2021swsh",
+   "name": "McDonald's Collection 2021",
+   "printedTotal": 25,
+   "cards": 25,
+   "hash": "42cf5e5ee511c29a",
+   "file": "sets/2021swsh.json"
+  },
+  {
+   "id": "2022swsh",
+   "name": "McDonald's Collection 2022",
+   "printedTotal": 15,
+   "cards": 15,
+   "hash": "93e47b17a7139283",
+   "file": "sets/2022swsh.json"
+  },
+  {
+   "id": "2023sv",
+   "name": "McDonald's Collection 2023",
+   "printedTotal": 15,
+   "cards": 15,
+   "hash": "595a76c79671a8fe",
+   "file": "sets/2023sv.json"
+  },
+  {
+   "id": "2024sv",
+   "name": "McDonald's Collection 2024",
+   "printedTotal": 15,
+   "cards": 15,
+   "hash": "4aa326beb3cba54d",
+   "file": "sets/2024sv.json"
+  },
+  {
+   "id": "30th",
+   "name": "30th Celebration",
+   "printedTotal": 128,
+   "cards": 161,
+   "hash": "f8becb45ed14c25d",
+   "file": "sets/30th.json"
+  },
+  {
+   "id": "30th-c",
+   "name": "30th Classic Collection",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "48c5ebcac0678dc3",
+   "file": "sets/30th-c.json"
+  },
+  {
+   "id": "base1",
+   "name": "Base Set",
+   "printedTotal": 102,
+   "cards": 102,
+   "hash": "4b38de64c3f6c7eb",
+   "file": "sets/base1.json"
+  },
+  {
+   "id": "base2",
+   "name": "Jungle",
+   "printedTotal": 64,
+   "cards": 64,
+   "hash": "4593f800db7efd6b",
+   "file": "sets/base2.json"
+  },
+  {
+   "id": "base3",
+   "name": "Fossil",
+   "printedTotal": 62,
+   "cards": 62,
+   "hash": "f4aba6e8964cb624",
+   "file": "sets/base3.json"
+  },
+  {
+   "id": "base4",
+   "name": "Base Set 2",
+   "printedTotal": 130,
+   "cards": 130,
+   "hash": "fd59843d2ad80da6",
+   "file": "sets/base4.json"
+  },
+  {
+   "id": "base5",
+   "name": "Team Rocket",
+   "printedTotal": 82,
+   "cards": 83,
+   "hash": "e4675b6505dd414a",
+   "file": "sets/base5.json"
+  },
+  {
+   "id": "basep",
+   "name": "Wizards Black Star Promos",
+   "printedTotal": 53,
+   "cards": 53,
+   "hash": "ab18f2bcb51bb24f",
+   "file": "sets/basep.json"
+  },
+  {
+   "id": "bog",
+   "name": "Best of game",
+   "printedTotal": 9,
+   "cards": 9,
+   "hash": "7f10ae178bbb1747",
+   "file": "sets/bog.json"
+  },
+  {
+   "id": "bw1",
+   "name": "Black & White",
+   "printedTotal": 114,
+   "cards": 115,
+   "hash": "89b966c408ad406a",
+   "file": "sets/bw1.json"
+  },
+  {
+   "id": "bw10",
+   "name": "Plasma Blast",
+   "printedTotal": 101,
+   "cards": 105,
+   "hash": "c8f35e0f9b226958",
+   "file": "sets/bw10.json"
+  },
+  {
+   "id": "bw11",
+   "name": "Legendary Treasures",
+   "printedTotal": 113,
+   "cards": 140,
+   "hash": "c14d1d5d2280dcc2",
+   "file": "sets/bw11.json"
+  },
+  {
+   "id": "bw2",
+   "name": "Emerging Powers",
+   "printedTotal": 98,
+   "cards": 98,
+   "hash": "9e52aa81d1ad63ca",
+   "file": "sets/bw2.json"
+  },
+  {
+   "id": "bw3",
+   "name": "Noble Victories",
+   "printedTotal": 101,
+   "cards": 102,
+   "hash": "01332bebe2812281",
+   "file": "sets/bw3.json"
+  },
+  {
+   "id": "bw4",
+   "name": "Next Destinies",
+   "printedTotal": 99,
+   "cards": 103,
+   "hash": "1230c90649a3780e",
+   "file": "sets/bw4.json"
+  },
+  {
+   "id": "bw5",
+   "name": "Dark Explorers",
+   "printedTotal": 108,
+   "cards": 111,
+   "hash": "a63521ae2c6a5749",
+   "file": "sets/bw5.json"
+  },
+  {
+   "id": "bw6",
+   "name": "Dragons Exalted",
+   "printedTotal": 124,
+   "cards": 128,
+   "hash": "cf825e0821125971",
+   "file": "sets/bw6.json"
+  },
+  {
+   "id": "bw7",
+   "name": "Boundaries Crossed",
+   "printedTotal": 149,
+   "cards": 153,
+   "hash": "a315a8ab086cddb9",
+   "file": "sets/bw7.json"
+  },
+  {
+   "id": "bw8",
+   "name": "Plasma Storm",
+   "printedTotal": 135,
+   "cards": 138,
+   "hash": "d6272ffa129c5a52",
+   "file": "sets/bw8.json"
+  },
+  {
+   "id": "bw9",
+   "name": "Plasma Freeze",
+   "printedTotal": 116,
+   "cards": 122,
+   "hash": "9cdd5f6abf7d2945",
+   "file": "sets/bw9.json"
+  },
+  {
+   "id": "bwp",
+   "name": "BW Black Star Promos",
+   "printedTotal": 101,
+   "cards": 101,
+   "hash": "017b86505bcfc930",
+   "file": "sets/bwp.json"
+  },
+  {
+   "id": "cel25",
+   "name": "Celebrations",
+   "printedTotal": 25,
+   "cards": 25,
+   "hash": "fc1d5692a6551d7e",
+   "file": "sets/cel25.json"
+  },
+  {
+   "id": "cel25cc",
+   "name": "Celebrations Classic Collection",
+   "printedTotal": 25,
+   "cards": 25,
+   "hash": "9ab022d454ab2cbe",
+   "file": "sets/cel25cc.json"
+  },
+  {
+   "id": "col1",
+   "name": "Call of Legends",
+   "printedTotal": 95,
+   "cards": 106,
+   "hash": "595b87e150274516",
+   "file": "sets/col1.json"
+  },
+  {
+   "id": "dc1",
+   "name": "Double Crisis",
+   "printedTotal": 34,
+   "cards": 34,
+   "hash": "c509d92609061071",
+   "file": "sets/dc1.json"
+  },
+  {
+   "id": "det1",
+   "name": "Detective Pikachu",
+   "printedTotal": 18,
+   "cards": 18,
+   "hash": "ed4ac6d117fe9860",
+   "file": "sets/det1.json"
+  },
+  {
+   "id": "dp1",
+   "name": "Diamond & Pearl",
+   "printedTotal": 130,
+   "cards": 130,
+   "hash": "6f65a7002d2161e7",
+   "file": "sets/dp1.json"
+  },
+  {
+   "id": "dp2",
+   "name": "Mysterious Treasures",
+   "printedTotal": 123,
+   "cards": 124,
+   "hash": "d77da53abe0a7a98",
+   "file": "sets/dp2.json"
+  },
+  {
+   "id": "dp3",
+   "name": "Secret Wonders",
+   "printedTotal": 132,
+   "cards": 132,
+   "hash": "0043307708d2ddc3",
+   "file": "sets/dp3.json"
+  },
+  {
+   "id": "dp4",
+   "name": "Great Encounters",
+   "printedTotal": 106,
+   "cards": 106,
+   "hash": "75083a9d0588c43f",
+   "file": "sets/dp4.json"
+  },
+  {
+   "id": "dp5",
+   "name": "Majestic Dawn",
+   "printedTotal": 100,
+   "cards": 100,
+   "hash": "51dbcee33d2d390c",
+   "file": "sets/dp5.json"
+  },
+  {
+   "id": "dp6",
+   "name": "Legends Awakened",
+   "printedTotal": 146,
+   "cards": 146,
+   "hash": "0657060832987a6f",
+   "file": "sets/dp6.json"
+  },
+  {
+   "id": "dp7",
+   "name": "Stormfront",
+   "printedTotal": 100,
+   "cards": 106,
+   "hash": "ceb8c7b41ae864d0",
+   "file": "sets/dp7.json"
+  },
+  {
+   "id": "dpp",
+   "name": "DP Black Star Promos",
+   "printedTotal": 56,
+   "cards": 56,
+   "hash": "3c8e55ee9a7311cd",
+   "file": "sets/dpp.json"
+  },
+  {
+   "id": "dv1",
+   "name": "Dragon Vault",
+   "printedTotal": 20,
+   "cards": 21,
+   "hash": "e02fd4ec11ca06cc",
+   "file": "sets/dv1.json"
+  },
+  {
+   "id": "ecard1",
+   "name": "Expedition Base Set",
+   "printedTotal": 165,
+   "cards": 165,
+   "hash": "9dd2b2547b42b6e6",
+   "file": "sets/ecard1.json"
+  },
+  {
+   "id": "ecard2",
+   "name": "Aquapolis",
+   "printedTotal": 147,
+   "cards": 186,
+   "hash": "089bf9a93751b466",
+   "file": "sets/ecard2.json"
+  },
+  {
+   "id": "ecard3",
+   "name": "Skyridge",
+   "printedTotal": 144,
+   "cards": 182,
+   "hash": "333734306f6eabf9",
+   "file": "sets/ecard3.json"
+  },
+  {
+   "id": "ex1",
+   "name": "Ruby & Sapphire",
+   "printedTotal": 109,
+   "cards": 109,
+   "hash": "816b6c8784c4265c",
+   "file": "sets/ex1.json"
+  },
+  {
+   "id": "ex10",
+   "name": "Unseen Forces",
+   "printedTotal": 115,
+   "cards": 117,
+   "hash": "3f84e80f2277dbb0",
+   "file": "sets/ex10.json"
+  },
+  {
+   "id": "ex11",
+   "name": "Delta Species",
+   "printedTotal": 113,
+   "cards": 114,
+   "hash": "d7315c4a9e54b89c",
+   "file": "sets/ex11.json"
+  },
+  {
+   "id": "ex12",
+   "name": "Legend Maker",
+   "printedTotal": 92,
+   "cards": 93,
+   "hash": "1be88c57380a8b66",
+   "file": "sets/ex12.json"
+  },
+  {
+   "id": "ex13",
+   "name": "Holon Phantoms",
+   "printedTotal": 110,
+   "cards": 111,
+   "hash": "99ef226ec24db6f6",
+   "file": "sets/ex13.json"
+  },
+  {
+   "id": "ex14",
+   "name": "Crystal Guardians",
+   "printedTotal": 100,
+   "cards": 100,
+   "hash": "50c23873f2b80af0",
+   "file": "sets/ex14.json"
+  },
+  {
+   "id": "ex15",
+   "name": "Dragon Frontiers",
+   "printedTotal": 101,
+   "cards": 101,
+   "hash": "ef872a76e528e871",
+   "file": "sets/ex15.json"
+  },
+  {
+   "id": "ex16",
+   "name": "Power Keepers",
+   "printedTotal": 108,
+   "cards": 108,
+   "hash": "2708fe1245a19205",
+   "file": "sets/ex16.json"
+  },
+  {
+   "id": "ex2",
+   "name": "Sandstorm",
+   "printedTotal": 100,
+   "cards": 100,
+   "hash": "84dc477753c204de",
+   "file": "sets/ex2.json"
+  },
+  {
+   "id": "ex3",
+   "name": "Dragon",
+   "printedTotal": 97,
+   "cards": 100,
+   "hash": "46c86f4e4d92f567",
+   "file": "sets/ex3.json"
+  },
+  {
+   "id": "ex4",
+   "name": "Team Magma vs Team Aqua",
+   "printedTotal": 95,
+   "cards": 97,
+   "hash": "938eb4e80eab8b46",
+   "file": "sets/ex4.json"
+  },
+  {
+   "id": "ex5",
+   "name": "Hidden Legends",
+   "printedTotal": 101,
+   "cards": 102,
+   "hash": "a0afc2558889a23c",
+   "file": "sets/ex5.json"
+  },
+  {
+   "id": "ex5.5",
+   "name": "Poké Card Creator Pack",
+   "printedTotal": 5,
+   "cards": 5,
+   "hash": "25d66282ac14585f",
+   "file": "sets/ex5.5.json"
+  },
+  {
+   "id": "ex6",
+   "name": "FireRed & LeafGreen",
+   "printedTotal": 112,
+   "cards": 116,
+   "hash": "4ac5f0566372c353",
+   "file": "sets/ex6.json"
+  },
+  {
+   "id": "ex7",
+   "name": "Team Rocket Returns",
+   "printedTotal": 109,
+   "cards": 111,
+   "hash": "de1604f4382df026",
+   "file": "sets/ex7.json"
+  },
+  {
+   "id": "ex8",
+   "name": "Deoxys",
+   "printedTotal": 107,
+   "cards": 108,
+   "hash": "2dcc476ba50516ac",
+   "file": "sets/ex8.json"
+  },
+  {
+   "id": "ex9",
+   "name": "Emerald",
+   "printedTotal": 106,
+   "cards": 107,
+   "hash": "bc8075254e5a766e",
+   "file": "sets/ex9.json"
+  },
+  {
+   "id": "exu",
+   "name": "Unseen Forces Unown Collection",
+   "printedTotal": 28,
+   "cards": 28,
+   "hash": "1ba56709f47b7958",
+   "file": "sets/exu.json"
+  },
+  {
+   "id": "fut2020",
+   "name": "Pokémon Futsal 2020",
+   "printedTotal": 5,
+   "cards": 5,
+   "hash": "687f1a9e6f84b1b7",
+   "file": "sets/fut2020.json"
+  },
+  {
+   "id": "g1",
+   "name": "Generations",
+   "printedTotal": 83,
+   "cards": 117,
+   "hash": "270d370f7ed72fb4",
+   "file": "sets/g1.json"
+  },
+  {
+   "id": "gym1",
+   "name": "Gym Heroes",
+   "printedTotal": 132,
+   "cards": 132,
+   "hash": "3d9eb85e7380caa2",
+   "file": "sets/gym1.json"
+  },
+  {
+   "id": "gym2",
+   "name": "Gym Challenge",
+   "printedTotal": 132,
+   "cards": 132,
+   "hash": "a9524f12e5e8b625",
+   "file": "sets/gym2.json"
+  },
+  {
+   "id": "hgss1",
+   "name": "HeartGold SoulSilver",
+   "printedTotal": 123,
+   "cards": 124,
+   "hash": "2af8ee99453b195e",
+   "file": "sets/hgss1.json"
+  },
+  {
+   "id": "hgss2",
+   "name": "Unleashed",
+   "printedTotal": 95,
+   "cards": 96,
+   "hash": "f18d26ae747cc32c",
+   "file": "sets/hgss2.json"
+  },
+  {
+   "id": "hgss3",
+   "name": "Undaunted",
+   "printedTotal": 90,
+   "cards": 91,
+   "hash": "66e4f22c7b466121",
+   "file": "sets/hgss3.json"
+  },
+  {
+   "id": "hgss4",
+   "name": "Triumphant",
+   "printedTotal": 102,
+   "cards": 103,
+   "hash": "24ba0af5e0afc94c",
+   "file": "sets/hgss4.json"
+  },
+  {
+   "id": "hgssp",
+   "name": "HGSS Black Star Promos",
+   "printedTotal": 25,
+   "cards": 25,
+   "hash": "3abac9e40579b070",
+   "file": "sets/hgssp.json"
+  },
+  {
+   "id": "lc",
+   "name": "Legendary Collection",
+   "printedTotal": 110,
+   "cards": 110,
+   "hash": "3fc60b8ee961e3d4",
+   "file": "sets/lc.json"
+  },
+  {
+   "id": "me01",
+   "name": "Mega Evolution",
+   "printedTotal": 132,
+   "cards": 188,
+   "hash": "8860e90189efdf7f",
+   "file": "sets/me01.json"
+  },
+  {
+   "id": "me02",
+   "name": "Phantasmal Flames",
+   "printedTotal": 94,
+   "cards": 130,
+   "hash": "53b40063617416ac",
+   "file": "sets/me02.json"
+  },
+  {
+   "id": "me02.5",
+   "name": "Ascended Heroes",
+   "printedTotal": 217,
+   "cards": 295,
+   "hash": "51cac9ee95807dfa",
+   "file": "sets/me02.5.json"
+  },
+  {
+   "id": "me03",
+   "name": "Perfect Order",
+   "printedTotal": 88,
+   "cards": 124,
+   "hash": "e6ac2c1204a93c2b",
+   "file": "sets/me03.json"
+  },
+  {
+   "id": "me04",
+   "name": "Chaos Rising",
+   "printedTotal": 86,
+   "cards": 122,
+   "hash": "6042ca007a9663d6",
+   "file": "sets/me04.json"
+  },
+  {
+   "id": "me05",
+   "name": "Pitch Black",
+   "printedTotal": 84,
+   "cards": 120,
+   "hash": "304b471459f89f1d",
+   "file": "sets/me05.json"
+  },
+  {
+   "id": "me06",
+   "name": "Delta Reign",
+   "printedTotal": 103,
+   "cards": 141,
+   "hash": "c8d78c181354931d",
+   "file": "sets/me06.json"
+  },
+  {
+   "id": "mee",
+   "name": "Mega Evolution Energy",
+   "printedTotal": 16,
+   "cards": 16,
+   "hash": "6bab6208d5961fc3",
+   "file": "sets/mee.json"
+  },
+  {
+   "id": "mep",
+   "name": "MEP Black Star Promos",
+   "printedTotal": 0,
+   "cards": 119,
+   "hash": "6816a8498bf2288d",
+   "file": "sets/mep.json"
+  },
+  {
+   "id": "mfb",
+   "name": "My First Battle",
+   "printedTotal": 48,
+   "cards": 34,
+   "hash": "2bf0618640f522fd",
+   "file": "sets/mfb.json"
+  },
+  {
+   "id": "miscp",
+   "name": "Miscellaneous Promos",
+   "printedTotal": 1,
+   "cards": 1,
+   "hash": "856eae9dab2933a7",
+   "file": "sets/miscp.json"
+  },
+  {
+   "id": "neo1",
+   "name": "Neo Genesis",
+   "printedTotal": 111,
+   "cards": 111,
+   "hash": "3e531949bdefe2dd",
+   "file": "sets/neo1.json"
+  },
+  {
+   "id": "neo2",
+   "name": "Neo Discovery",
+   "printedTotal": 75,
+   "cards": 75,
+   "hash": "633a8bbdca7385a4",
+   "file": "sets/neo2.json"
+  },
+  {
+   "id": "neo3",
+   "name": "Neo Revelation",
+   "printedTotal": 64,
+   "cards": 66,
+   "hash": "8916840a6e7e4ab4",
+   "file": "sets/neo3.json"
+  },
+  {
+   "id": "neo4",
+   "name": "Neo Destiny",
+   "printedTotal": 105,
+   "cards": 113,
+   "hash": "e5667906ee8415d6",
+   "file": "sets/neo4.json"
+  },
+  {
+   "id": "np",
+   "name": "Nintendo Black Star Promos",
+   "printedTotal": 40,
+   "cards": 40,
+   "hash": "6f15e0ac56e7a0aa",
+   "file": "sets/np.json"
+  },
+  {
+   "id": "pl1",
+   "name": "Platinum",
+   "printedTotal": 127,
+   "cards": 133,
+   "hash": "c97683df113c40d1",
+   "file": "sets/pl1.json"
+  },
+  {
+   "id": "pl2",
+   "name": "Rising Rivals",
+   "printedTotal": 111,
+   "cards": 120,
+   "hash": "646f24fa8ea6cf2c",
+   "file": "sets/pl2.json"
+  },
+  {
+   "id": "pl3",
+   "name": "Supreme Victors",
+   "printedTotal": 147,
+   "cards": 153,
+   "hash": "fa20b94f956aad40",
+   "file": "sets/pl3.json"
+  },
+  {
+   "id": "pl4",
+   "name": "Arceus",
+   "printedTotal": 99,
+   "cards": 111,
+   "hash": "768401b3b8a53e8b",
+   "file": "sets/pl4.json"
+  },
+  {
+   "id": "pop1",
+   "name": "POP Series 1",
+   "printedTotal": 17,
+   "cards": 17,
+   "hash": "5c3fd2e10c1e9ac5",
+   "file": "sets/pop1.json"
+  },
+  {
+   "id": "pop2",
+   "name": "POP Series 2",
+   "printedTotal": 17,
+   "cards": 17,
+   "hash": "aa7da670b0e01939",
+   "file": "sets/pop2.json"
+  },
+  {
+   "id": "pop3",
+   "name": "POP Series 3",
+   "printedTotal": 17,
+   "cards": 17,
+   "hash": "3ce5908743374f30",
+   "file": "sets/pop3.json"
+  },
+  {
+   "id": "pop4",
+   "name": "POP Series 4",
+   "printedTotal": 17,
+   "cards": 17,
+   "hash": "7c7155cbed00b816",
+   "file": "sets/pop4.json"
+  },
+  {
+   "id": "pop5",
+   "name": "POP Series 5",
+   "printedTotal": 17,
+   "cards": 17,
+   "hash": "4b6d20ab1bc1fb22",
+   "file": "sets/pop5.json"
+  },
+  {
+   "id": "pop6",
+   "name": "POP Series 6",
+   "printedTotal": 17,
+   "cards": 17,
+   "hash": "28e7e31ee4892f82",
+   "file": "sets/pop6.json"
+  },
+  {
+   "id": "pop7",
+   "name": "POP Series 7",
+   "printedTotal": 17,
+   "cards": 17,
+   "hash": "672e5b266f91a5c9",
+   "file": "sets/pop7.json"
+  },
+  {
+   "id": "pop8",
+   "name": "POP Series 8",
+   "printedTotal": 17,
+   "cards": 17,
+   "hash": "7d7f94dd3368e1ea",
+   "file": "sets/pop8.json"
+  },
+  {
+   "id": "pop9",
+   "name": "POP Series 9",
+   "printedTotal": 17,
+   "cards": 17,
+   "hash": "fb59557cee70fc8b",
+   "file": "sets/pop9.json"
+  },
+  {
+   "id": "ru1",
+   "name": "Pokémon Rumble",
+   "printedTotal": 16,
+   "cards": 16,
+   "hash": "0c5c1c4b5a076efc",
+   "file": "sets/ru1.json"
+  },
+  {
+   "id": "si1",
+   "name": "Southern Islands",
+   "printedTotal": 18,
+   "cards": 18,
+   "hash": "6289ec48cc7f860c",
+   "file": "sets/si1.json"
+  },
+  {
+   "id": "sm1",
+   "name": "Sun & Moon",
+   "printedTotal": 149,
+   "cards": 172,
+   "hash": "3e76b97b93638031",
+   "file": "sets/sm1.json"
+  },
+  {
+   "id": "sm10",
+   "name": "Unbroken Bonds",
+   "printedTotal": 214,
+   "cards": 235,
+   "hash": "82723a3d7eaf8765",
+   "file": "sets/sm10.json"
+  },
+  {
+   "id": "sm11",
+   "name": "Unified Minds",
+   "printedTotal": 236,
+   "cards": 258,
+   "hash": "b5f7b9bbd211730b",
+   "file": "sets/sm11.json"
+  },
+  {
+   "id": "sm115",
+   "name": "Hidden Fates",
+   "printedTotal": 68,
+   "cards": 69,
+   "hash": "8c3c3bdae4d78184",
+   "file": "sets/sm115.json"
+  },
+  {
+   "id": "sm12",
+   "name": "Cosmic Eclipse",
+   "printedTotal": 236,
+   "cards": 271,
+   "hash": "d46bdce53a597ed3",
+   "file": "sets/sm12.json"
+  },
+  {
+   "id": "sm2",
+   "name": "Guardians Rising",
+   "printedTotal": 145,
+   "cards": 169,
+   "hash": "1a4f0c319de8c828",
+   "file": "sets/sm2.json"
+  },
+  {
+   "id": "sm3",
+   "name": "Burning Shadows",
+   "printedTotal": 147,
+   "cards": 169,
+   "hash": "1696cd610f3acbde",
+   "file": "sets/sm3.json"
+  },
+  {
+   "id": "sm3.5",
+   "name": "Shining Legends",
+   "printedTotal": 73,
+   "cards": 78,
+   "hash": "e63ffc318ee9017d",
+   "file": "sets/sm3.5.json"
+  },
+  {
+   "id": "sm4",
+   "name": "Crimson Invasion",
+   "printedTotal": 111,
+   "cards": 125,
+   "hash": "afbc6a76a91d9dda",
+   "file": "sets/sm4.json"
+  },
+  {
+   "id": "sm5",
+   "name": "Ultra Prism",
+   "printedTotal": 156,
+   "cards": 173,
+   "hash": "ae063bf726a59fb9",
+   "file": "sets/sm5.json"
+  },
+  {
+   "id": "sm6",
+   "name": "Forbidden Light",
+   "printedTotal": 131,
+   "cards": 146,
+   "hash": "c5560d04a531e6f0",
+   "file": "sets/sm6.json"
+  },
+  {
+   "id": "sm7",
+   "name": "Celestial Storm",
+   "printedTotal": 168,
+   "cards": 183,
+   "hash": "1d9b6876ce3f824f",
+   "file": "sets/sm7.json"
+  },
+  {
+   "id": "sm7.5",
+   "name": "Dragon Majesty",
+   "printedTotal": 70,
+   "cards": 78,
+   "hash": "8c7d9f8e513ab5ec",
+   "file": "sets/sm7.5.json"
+  },
+  {
+   "id": "sm8",
+   "name": "Lost Thunder",
+   "printedTotal": 214,
+   "cards": 236,
+   "hash": "db7e2003188184e1",
+   "file": "sets/sm8.json"
+  },
+  {
+   "id": "sm9",
+   "name": "Team Up",
+   "printedTotal": 181,
+   "cards": 196,
+   "hash": "e18f15d0472260d9",
+   "file": "sets/sm9.json"
+  },
+  {
+   "id": "sma",
+   "name": "Hidden Fates Shiny Vault",
+   "printedTotal": 94,
+   "cards": 94,
+   "hash": "5bdeb0305b6fe825",
+   "file": "sets/sma.json"
+  },
+  {
+   "id": "smp",
+   "name": "SM Black Star Promos",
+   "printedTotal": 248,
+   "cards": 248,
+   "hash": "708660c2c7cd5be0",
+   "file": "sets/smp.json"
+  },
+  {
+   "id": "sv01",
+   "name": "Scarlet & Violet",
+   "printedTotal": 198,
+   "cards": 258,
+   "hash": "ca8484a06e6146c2",
+   "file": "sets/sv01.json"
+  },
+  {
+   "id": "sv02",
+   "name": "Paldea Evolved",
+   "printedTotal": 193,
+   "cards": 279,
+   "hash": "aeb00458fb532f54",
+   "file": "sets/sv02.json"
+  },
+  {
+   "id": "sv03",
+   "name": "Obsidian Flames",
+   "printedTotal": 197,
+   "cards": 230,
+   "hash": "17677a6f481da6ff",
+   "file": "sets/sv03.json"
+  },
+  {
+   "id": "sv03.5",
+   "name": "151",
+   "printedTotal": 165,
+   "cards": 207,
+   "hash": "f8cc619e2a49acf9",
+   "file": "sets/sv03.5.json"
+  },
+  {
+   "id": "sv04",
+   "name": "Paradox Rift",
+   "printedTotal": 182,
+   "cards": 266,
+   "hash": "d50a2bd100ba0a48",
+   "file": "sets/sv04.json"
+  },
+  {
+   "id": "sv04.5",
+   "name": "Paldean Fates",
+   "printedTotal": 91,
+   "cards": 245,
+   "hash": "9226bc988fea6969",
+   "file": "sets/sv04.5.json"
+  },
+  {
+   "id": "sv05",
+   "name": "Temporal Forces",
+   "printedTotal": 162,
+   "cards": 218,
+   "hash": "3878127e332d3ea1",
+   "file": "sets/sv05.json"
+  },
+  {
+   "id": "sv06",
+   "name": "Twilight Masquerade",
+   "printedTotal": 167,
+   "cards": 226,
+   "hash": "ae91168f8bf9bd23",
+   "file": "sets/sv06.json"
+  },
+  {
+   "id": "sv06.5",
+   "name": "Shrouded Fable",
+   "printedTotal": 64,
+   "cards": 99,
+   "hash": "3f869a6c90448411",
+   "file": "sets/sv06.5.json"
+  },
+  {
+   "id": "sv07",
+   "name": "Stellar Crown",
+   "printedTotal": 142,
+   "cards": 175,
+   "hash": "338c807b745122d4",
+   "file": "sets/sv07.json"
+  },
+  {
+   "id": "sv08",
+   "name": "Surging Sparks",
+   "printedTotal": 191,
+   "cards": 252,
+   "hash": "9ab4caa938a8df72",
+   "file": "sets/sv08.json"
+  },
+  {
+   "id": "sv08.5",
+   "name": "Prismatic Evolutions",
+   "printedTotal": 131,
+   "cards": 180,
+   "hash": "7ce1321ecaa1919d",
+   "file": "sets/sv08.5.json"
+  },
+  {
+   "id": "sv09",
+   "name": "Journey Together",
+   "printedTotal": 159,
+   "cards": 190,
+   "hash": "01d4727150d4f427",
+   "file": "sets/sv09.json"
+  },
+  {
+   "id": "sv10",
+   "name": "Destined Rivals",
+   "printedTotal": 182,
+   "cards": 244,
+   "hash": "a68bbd1ff88a2ff0",
+   "file": "sets/sv10.json"
+  },
+  {
+   "id": "sv10.5b",
+   "name": "Black Bolt",
+   "printedTotal": 86,
+   "cards": 172,
+   "hash": "cf2dcf37dd372c92",
+   "file": "sets/sv10.5b.json"
+  },
+  {
+   "id": "sv10.5w",
+   "name": "White Flare",
+   "printedTotal": 86,
+   "cards": 173,
+   "hash": "e1f2ab785169ef64",
+   "file": "sets/sv10.5w.json"
+  },
+  {
+   "id": "sve",
+   "name": "Scarlet & Violet Energy",
+   "printedTotal": 24,
+   "cards": 24,
+   "hash": "2147e0e4b35fea8f",
+   "file": "sets/sve.json"
+  },
+  {
+   "id": "svp",
+   "name": "SVP Black Star Promos",
+   "printedTotal": 225,
+   "cards": 226,
+   "hash": "e0b93fd4d0f81a2f",
+   "file": "sets/svp.json"
+  },
+  {
+   "id": "swsh1",
+   "name": "Sword & Shield",
+   "printedTotal": 202,
+   "cards": 216,
+   "hash": "f47338133cda0ed0",
+   "file": "sets/swsh1.json"
+  },
+  {
+   "id": "swsh10",
+   "name": "Astral Radiance",
+   "printedTotal": 189,
+   "cards": 216,
+   "hash": "9f8943d81124f506",
+   "file": "sets/swsh10.json"
+  },
+  {
+   "id": "swsh10.5",
+   "name": "Pokémon GO",
+   "printedTotal": 78,
+   "cards": 88,
+   "hash": "605d851bee4a915b",
+   "file": "sets/swsh10.5.json"
+  },
+  {
+   "id": "swsh10tg",
+   "name": "Astral Radiance Trainer Gallery",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "efe8b192f98f4c8d",
+   "file": "sets/swsh10tg.json"
+  },
+  {
+   "id": "swsh11",
+   "name": "Lost Origin",
+   "printedTotal": 196,
+   "cards": 217,
+   "hash": "973288f5c0fed35a",
+   "file": "sets/swsh11.json"
+  },
+  {
+   "id": "swsh11tg",
+   "name": "Lost Origin Trainer Gallery",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "07297a8379655ee5",
+   "file": "sets/swsh11tg.json"
+  },
+  {
+   "id": "swsh12",
+   "name": "Silver Tempest",
+   "printedTotal": 195,
+   "cards": 215,
+   "hash": "290947d01f38bf5a",
+   "file": "sets/swsh12.json"
+  },
+  {
+   "id": "swsh12.5",
+   "name": "Crown Zenith",
+   "printedTotal": 159,
+   "cards": 160,
+   "hash": "b8a01b9afce23b58",
+   "file": "sets/swsh12.5.json"
+  },
+  {
+   "id": "swsh12.5gg",
+   "name": "Crown Zenith Galarian Gallery",
+   "printedTotal": 70,
+   "cards": 70,
+   "hash": "d032b2df45e1ac29",
+   "file": "sets/swsh12.5gg.json"
+  },
+  {
+   "id": "swsh12tg",
+   "name": "Silver Tempest Trainer Gallery",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "46cb4ec067840d05",
+   "file": "sets/swsh12tg.json"
+  },
+  {
+   "id": "swsh2",
+   "name": "Rebel Clash",
+   "printedTotal": 192,
+   "cards": 209,
+   "hash": "711a42893513ad81",
+   "file": "sets/swsh2.json"
+  },
+  {
+   "id": "swsh3",
+   "name": "Darkness Ablaze",
+   "printedTotal": 189,
+   "cards": 201,
+   "hash": "cec870fc8a0b1be6",
+   "file": "sets/swsh3.json"
+  },
+  {
+   "id": "swsh3.5",
+   "name": "Champion's Path",
+   "printedTotal": 73,
+   "cards": 80,
+   "hash": "428da9319ecd6dee",
+   "file": "sets/swsh3.5.json"
+  },
+  {
+   "id": "swsh4",
+   "name": "Vivid Voltage",
+   "printedTotal": 185,
+   "cards": 203,
+   "hash": "cdbf97ffd5747cd0",
+   "file": "sets/swsh4.json"
+  },
+  {
+   "id": "swsh4.5",
+   "name": "Shining Fates",
+   "printedTotal": 72,
+   "cards": 73,
+   "hash": "365defc477854779",
+   "file": "sets/swsh4.5.json"
+  },
+  {
+   "id": "swsh4.5sv",
+   "name": "Shining Fates Shiny Vault",
+   "printedTotal": 122,
+   "cards": 122,
+   "hash": "891430a1b5918b9f",
+   "file": "sets/swsh4.5sv.json"
+  },
+  {
+   "id": "swsh5",
+   "name": "Battle Styles",
+   "printedTotal": 163,
+   "cards": 183,
+   "hash": "c72d385e487daf44",
+   "file": "sets/swsh5.json"
+  },
+  {
+   "id": "swsh6",
+   "name": "Chilling Reign",
+   "printedTotal": 198,
+   "cards": 233,
+   "hash": "8708818037d09af9",
+   "file": "sets/swsh6.json"
+  },
+  {
+   "id": "swsh7",
+   "name": "Evolving Skies",
+   "printedTotal": 203,
+   "cards": 237,
+   "hash": "14e75361c73f4a3a",
+   "file": "sets/swsh7.json"
+  },
+  {
+   "id": "swsh8",
+   "name": "Fusion Strike",
+   "printedTotal": 264,
+   "cards": 284,
+   "hash": "8e15476f0b57c5ab",
+   "file": "sets/swsh8.json"
+  },
+  {
+   "id": "swsh9",
+   "name": "Brilliant Stars",
+   "printedTotal": 172,
+   "cards": 186,
+   "hash": "5c477df3156b5a36",
+   "file": "sets/swsh9.json"
+  },
+  {
+   "id": "swsh9tg",
+   "name": "Brilliant Stars Trainer Gallery",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "cf36e237f15234ba",
+   "file": "sets/swsh9tg.json"
+  },
+  {
+   "id": "swshp",
+   "name": "SWSH Black Star Promos",
+   "printedTotal": 307,
+   "cards": 307,
+   "hash": "fa7fd064278508f9",
+   "file": "sets/swshp.json"
+  },
+  {
+   "id": "tk-bw-e",
+   "name": "BW trainer Kit (Excadrill)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "08af0b19354aba5d",
+   "file": "sets/tk-bw-e.json"
+  },
+  {
+   "id": "tk-bw-z",
+   "name": "BW trainer Kit (Zoroark)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "b561c9dd29152af0",
+   "file": "sets/tk-bw-z.json"
+  },
+  {
+   "id": "tk-dp-l",
+   "name": "DP trainer Kit (Lucario)",
+   "printedTotal": 11,
+   "cards": 11,
+   "hash": "4886139cda0aa7dd",
+   "file": "sets/tk-dp-l.json"
+  },
+  {
+   "id": "tk-dp-m",
+   "name": "DP trainer Kit (Manaphy)",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "071964a1b60c7e37",
+   "file": "sets/tk-dp-m.json"
+  },
+  {
+   "id": "tk-ex-latia",
+   "name": "EX trainer Kit (Latias)",
+   "printedTotal": 10,
+   "cards": 10,
+   "hash": "700c87db9ac8926a",
+   "file": "sets/tk-ex-latia.json"
+  },
+  {
+   "id": "tk-ex-latio",
+   "name": "EX trainer Kit (Latios)",
+   "printedTotal": 10,
+   "cards": 10,
+   "hash": "61a839fc064a5381",
+   "file": "sets/tk-ex-latio.json"
+  },
+  {
+   "id": "tk-ex-m",
+   "name": "EX trainer Kit 2 (Minun)",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "6aa96e572cf7580b",
+   "file": "sets/tk-ex-m.json"
+  },
+  {
+   "id": "tk-ex-p",
+   "name": "EX trainer Kit 2 (Plusle)",
+   "printedTotal": 12,
+   "cards": 12,
+   "hash": "163414a4306f1d6d",
+   "file": "sets/tk-ex-p.json"
+  },
+  {
+   "id": "tk-hs-g",
+   "name": "HS trainer Kit (Gyarados)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "6fcdc82756a87c61",
+   "file": "sets/tk-hs-g.json"
+  },
+  {
+   "id": "tk-hs-r",
+   "name": "HS trainer Kit (Raichu)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "770b1a6a8616aee4",
+   "file": "sets/tk-hs-r.json"
+  },
+  {
+   "id": "tk-sm-l",
+   "name": "SM trainer Kit (Lycanroc)",
+   "printedTotal": 30,
+   "cards": 18,
+   "hash": "46371914ec96b579",
+   "file": "sets/tk-sm-l.json"
+  },
+  {
+   "id": "tk-sm-r",
+   "name": "SM trainer Kit (Alolan Raichu)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "a3c23cbdbce73b3c",
+   "file": "sets/tk-sm-r.json"
+  },
+  {
+   "id": "tk-xy-b",
+   "name": "XY trainer Kit (Bisharp)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "f7a072021f5cda97",
+   "file": "sets/tk-xy-b.json"
+  },
+  {
+   "id": "tk-xy-latia",
+   "name": "XY trainer Kit (Latias)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "9e93c0baf60348a4",
+   "file": "sets/tk-xy-latia.json"
+  },
+  {
+   "id": "tk-xy-latio",
+   "name": "XY trainer Kit (Latios)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "f35ef3fd52d12cfc",
+   "file": "sets/tk-xy-latio.json"
+  },
+  {
+   "id": "tk-xy-n",
+   "name": "XY trainer Kit (Noivern)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "b4eec3ec4eaac522",
+   "file": "sets/tk-xy-n.json"
+  },
+  {
+   "id": "tk-xy-p",
+   "name": "XY trainer Kit (Pikachu Libre)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "32bf1b07d1474e5a",
+   "file": "sets/tk-xy-p.json"
+  },
+  {
+   "id": "tk-xy-su",
+   "name": "XY trainer Kit (Suicune)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "b402c64312c1d2fa",
+   "file": "sets/tk-xy-su.json"
+  },
+  {
+   "id": "tk-xy-sy",
+   "name": "XY trainer Kit (Sylveon)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "2cf67bd26286e57b",
+   "file": "sets/tk-xy-sy.json"
+  },
+  {
+   "id": "tk-xy-w",
+   "name": "XY trainer Kit (Wigglytuff)",
+   "printedTotal": 30,
+   "cards": 30,
+   "hash": "c349ccfc3a52e28e",
+   "file": "sets/tk-xy-w.json"
+  },
+  {
+   "id": "xy0",
+   "name": "Kalos Starter Set",
+   "printedTotal": 39,
+   "cards": 39,
+   "hash": "6e05cfcfd59cca79",
+   "file": "sets/xy0.json"
+  },
+  {
+   "id": "xy1",
+   "name": "XY",
+   "printedTotal": 146,
+   "cards": 146,
+   "hash": "a1309dc8f0a09f8e",
+   "file": "sets/xy1.json"
+  },
+  {
+   "id": "xy10",
+   "name": "Fates Collide",
+   "printedTotal": 124,
+   "cards": 129,
+   "hash": "2e36df0c349cfe3d",
+   "file": "sets/xy10.json"
+  },
+  {
+   "id": "xy11",
+   "name": "Steam Siege",
+   "printedTotal": 114,
+   "cards": 116,
+   "hash": "7a539b206b30ec9e",
+   "file": "sets/xy11.json"
+  },
+  {
+   "id": "xy12",
+   "name": "Evolutions",
+   "printedTotal": 108,
+   "cards": 113,
+   "hash": "2fecf54f5036e38f",
+   "file": "sets/xy12.json"
+  },
+  {
+   "id": "xy2",
+   "name": "Flashfire",
+   "printedTotal": 106,
+   "cards": 110,
+   "hash": "6bdf6274c09e5584",
+   "file": "sets/xy2.json"
+  },
+  {
+   "id": "xy3",
+   "name": "Furious Fists",
+   "printedTotal": 111,
+   "cards": 114,
+   "hash": "a3131b425c3687cf",
+   "file": "sets/xy3.json"
+  },
+  {
+   "id": "xy4",
+   "name": "Phantom Forces",
+   "printedTotal": 119,
+   "cards": 124,
+   "hash": "2bc46f722b727072",
+   "file": "sets/xy4.json"
+  },
+  {
+   "id": "xy5",
+   "name": "Primal Clash",
+   "printedTotal": 160,
+   "cards": 164,
+   "hash": "e9b36cc78d9ee554",
+   "file": "sets/xy5.json"
+  },
+  {
+   "id": "xy6",
+   "name": "Roaring Skies",
+   "printedTotal": 108,
+   "cards": 112,
+   "hash": "fdd2784c4c3b8fa9",
+   "file": "sets/xy6.json"
+  },
+  {
+   "id": "xy7",
+   "name": "Ancient Origins",
+   "printedTotal": 98,
+   "cards": 101,
+   "hash": "85b5d9031d12ce1f",
+   "file": "sets/xy7.json"
+  },
+  {
+   "id": "xy8",
+   "name": "BREAKthrough",
+   "printedTotal": 162,
+   "cards": 165,
+   "hash": "5a35aef35ee2df99",
+   "file": "sets/xy8.json"
+  },
+  {
+   "id": "xy9",
+   "name": "BREAKpoint",
+   "printedTotal": 122,
+   "cards": 126,
+   "hash": "bcbbe0d34e092659",
+   "file": "sets/xy9.json"
+  },
+  {
+   "id": "xya",
+   "name": "Yellow A Alternate",
+   "printedTotal": 6,
+   "cards": 6,
+   "hash": "6033c965f5b32449",
+   "file": "sets/xya.json"
+  },
+  {
+   "id": "xyp",
+   "name": "XY Black Star Promos",
+   "printedTotal": 211,
+   "cards": 216,
+   "hash": "922764af758860dc",
+   "file": "sets/xyp.json"
+  }
+ ]
+}

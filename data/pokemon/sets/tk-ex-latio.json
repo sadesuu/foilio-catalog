@@ -1,0 +1,89 @@
+{
+ "set": {
+  "id": "tk-ex-latio",
+  "name": "EX trainer Kit (Latios)",
+  "printedTotal": 10
+ },
+ "cards": [
+  {
+   "id": "tk-ex-latio-1",
+   "localId": "1",
+   "name": "Electrike",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latio-10",
+   "localId": "10",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latio-2",
+   "localId": "2",
+   "name": "Latios",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "tk-ex-latio-3",
+   "localId": "3",
+   "name": "Linoone",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latio-4",
+   "localId": "4",
+   "name": "Magnemite",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latio-5",
+   "localId": "5",
+   "name": "Magneton",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latio-6",
+   "localId": "6",
+   "name": "Pikachu",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latio-7",
+   "localId": "7",
+   "name": "Zigzagoon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latio-8",
+   "localId": "8",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latio-9",
+   "localId": "9",
+   "name": "Energy Search",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

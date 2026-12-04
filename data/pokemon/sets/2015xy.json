@@ -1,0 +1,105 @@
+{
+ "set": {
+  "id": "2015xy",
+  "name": "McDonald's Collection 2015",
+  "printedTotal": 12
+ },
+ "cards": [
+  {
+   "id": "2015xy-1",
+   "localId": "1",
+   "name": "Treecko",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-10",
+   "localId": "10",
+   "name": "Marill",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-11",
+   "localId": "11",
+   "name": "Zigzagoon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-12",
+   "localId": "12",
+   "name": "Skitty",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-2",
+   "localId": "2",
+   "name": "Lotad",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-3",
+   "localId": "3",
+   "name": "Torchic",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-4",
+   "localId": "4",
+   "name": "Staryu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-5",
+   "localId": "5",
+   "name": "Mudkip",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-6",
+   "localId": "6",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-7",
+   "localId": "7",
+   "name": "Electrike",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-8",
+   "localId": "8",
+   "name": "Rhyhorn",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2015xy-9",
+   "localId": "9",
+   "name": "Meditite",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "set": {
+  "id": "exu",
+  "name": "Unseen Forces Unown Collection",
+  "printedTotal": 28
+ },
+ "cards": [
+  {
+   "id": "exu-!",
+   "localId": "!",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-%3F",
+   "localId": "%3F",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-A",
+   "localId": "A",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-B",
+   "localId": "B",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-C",
+   "localId": "C",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-D",
+   "localId": "D",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-E",
+   "localId": "E",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-F",
+   "localId": "F",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-G",
+   "localId": "G",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-H",
+   "localId": "H",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-I",
+   "localId": "I",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-J",
+   "localId": "J",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-K",
+   "localId": "K",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-L",
+   "localId": "L",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-M",
+   "localId": "M",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-N",
+   "localId": "N",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-O",
+   "localId": "O",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-P",
+   "localId": "P",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-Q",
+   "localId": "Q",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-R",
+   "localId": "R",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-S",
+   "localId": "S",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-T",
+   "localId": "T",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-U",
+   "localId": "U",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-V",
+   "localId": "V",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-W",
+   "localId": "W",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-X",
+   "localId": "X",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-Y",
+   "localId": "Y",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "exu-Z",
+   "localId": "Z",
+   "name": "Unown",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

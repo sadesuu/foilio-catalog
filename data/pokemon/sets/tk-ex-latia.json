@@ -1,0 +1,89 @@
+{
+ "set": {
+  "id": "tk-ex-latia",
+  "name": "EX trainer Kit (Latias)",
+  "printedTotal": 10
+ },
+ "cards": [
+  {
+   "id": "tk-ex-latia-1",
+   "localId": "1",
+   "name": "Bagon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latia-10",
+   "localId": "10",
+   "name": "Fire Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latia-2",
+   "localId": "2",
+   "name": "Combusken",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latia-3",
+   "localId": "3",
+   "name": "Delcatty",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latia-4",
+   "localId": "4",
+   "name": "Latias",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "tk-ex-latia-5",
+   "localId": "5",
+   "name": "Numel",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latia-6",
+   "localId": "6",
+   "name": "Skitty",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latia-7",
+   "localId": "7",
+   "name": "Torchic",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latia-8",
+   "localId": "8",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-latia-9",
+   "localId": "9",
+   "name": "Energy Search",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

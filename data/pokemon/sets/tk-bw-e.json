@@ -1,0 +1,249 @@
+{
+ "set": {
+  "id": "tk-bw-e",
+  "name": "BW trainer Kit (Excadrill)",
+  "printedTotal": 30
+ },
+ "cards": [
+  {
+   "id": "tk-bw-e-1",
+   "localId": "1",
+   "name": "Lillipup",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-10",
+   "localId": "10",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-11",
+   "localId": "11",
+   "name": "Timburr",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-12",
+   "localId": "12",
+   "name": "Audino",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-13",
+   "localId": "13",
+   "name": "Drilbur",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-14",
+   "localId": "14",
+   "name": "Gurdurr",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-15",
+   "localId": "15",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-16",
+   "localId": "16",
+   "name": "PlusPower",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-17",
+   "localId": "17",
+   "name": "Excadrill",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-18",
+   "localId": "18",
+   "name": "Audino",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-19",
+   "localId": "19",
+   "name": "Herdier",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-2",
+   "localId": "2",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-20",
+   "localId": "20",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-21",
+   "localId": "21",
+   "name": "Energy Search",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-22",
+   "localId": "22",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-23",
+   "localId": "23",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-24",
+   "localId": "24",
+   "name": "Pokémon Communication",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-25",
+   "localId": "25",
+   "name": "Drilbur",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-26",
+   "localId": "26",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-27",
+   "localId": "27",
+   "name": "Lillipup",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-28",
+   "localId": "28",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-29",
+   "localId": "29",
+   "name": "Timburr",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-3",
+   "localId": "3",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-30",
+   "localId": "30",
+   "name": "Excadrill",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "tk-bw-e-4",
+   "localId": "4",
+   "name": "Energy Switch",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-5",
+   "localId": "5",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-6",
+   "localId": "6",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-7",
+   "localId": "7",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-8",
+   "localId": "8",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-e-9",
+   "localId": "9",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

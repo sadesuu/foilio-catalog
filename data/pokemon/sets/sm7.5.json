@@ -1,0 +1,633 @@
+{
+ "set": {
+  "id": "sm7.5",
+  "name": "Dragon Majesty",
+  "printedTotal": 70
+ },
+ "cards": [
+  {
+   "id": "sm7.5-1",
+   "localId": "1",
+   "name": "Charmander",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-10",
+   "localId": "10",
+   "name": "Heatmor",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-11",
+   "localId": "11",
+   "name": "Reshiram GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-12",
+   "localId": "12",
+   "name": "Litten",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-13",
+   "localId": "13",
+   "name": "Salandit",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-14",
+   "localId": "14",
+   "name": "Salazzle",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-15",
+   "localId": "15",
+   "name": "Horsea",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-16",
+   "localId": "16",
+   "name": "Horsea",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-17",
+   "localId": "17",
+   "name": "Seadra",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-18",
+   "localId": "18",
+   "name": "Kingdra GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-19",
+   "localId": "19",
+   "name": "Magikarp",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-2",
+   "localId": "2",
+   "name": "Charmeleon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-20",
+   "localId": "20",
+   "name": "Gyarados",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-21",
+   "localId": "21",
+   "name": "Lapras",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-22",
+   "localId": "22",
+   "name": "Totodile",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-23",
+   "localId": "23",
+   "name": "Croconaw",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-24",
+   "localId": "24",
+   "name": "Feraligatr",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-25",
+   "localId": "25",
+   "name": "Wooper",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-26",
+   "localId": "26",
+   "name": "Quagsire",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-27",
+   "localId": "27",
+   "name": "Corsola",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-28",
+   "localId": "28",
+   "name": "Feebas",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-29",
+   "localId": "29",
+   "name": "Milotic",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-3",
+   "localId": "3",
+   "name": "Charizard",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-30",
+   "localId": "30",
+   "name": "Phione",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-31",
+   "localId": "31",
+   "name": "Wishiwashi",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-32",
+   "localId": "32",
+   "name": "Trapinch",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-33",
+   "localId": "33",
+   "name": "Hydreigon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-34",
+   "localId": "34",
+   "name": "Dratini",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-35",
+   "localId": "35",
+   "name": "Dratini",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-36",
+   "localId": "36",
+   "name": "Dragonair",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-37",
+   "localId": "37",
+   "name": "Dragonite GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-38",
+   "localId": "38",
+   "name": "Vibrava",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-39",
+   "localId": "39",
+   "name": "Flygon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-4",
+   "localId": "4",
+   "name": "Torchic",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-40",
+   "localId": "40",
+   "name": "Altaria",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-41",
+   "localId": "41",
+   "name": "Altaria GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-42",
+   "localId": "42",
+   "name": "Bagon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-43",
+   "localId": "43",
+   "name": "Shelgon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-44",
+   "localId": "44",
+   "name": "Salamence GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-45",
+   "localId": "45",
+   "name": "Druddigon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-46",
+   "localId": "46",
+   "name": "Zekrom",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-47",
+   "localId": "47",
+   "name": "Kyurem",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-48",
+   "localId": "48",
+   "name": "White Kyurem GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-49",
+   "localId": "49",
+   "name": "Zygarde",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-5",
+   "localId": "5",
+   "name": "Combusken",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-50",
+   "localId": "50",
+   "name": "Turtonator",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-51",
+   "localId": "51",
+   "name": "Drampa",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-52",
+   "localId": "52",
+   "name": "Jangmo-o",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-53",
+   "localId": "53",
+   "name": "Hakamo-o",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-54",
+   "localId": "54",
+   "name": "Kommo-o",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-55",
+   "localId": "55",
+   "name": "Kangaskhan",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-56",
+   "localId": "56",
+   "name": "Swablu",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-57",
+   "localId": "57",
+   "name": "Swablu",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-58",
+   "localId": "58",
+   "name": "Blaine’s Last Stand",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-59",
+   "localId": "59",
+   "name": "Dragon Talon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-6",
+   "localId": "6",
+   "name": "Blaziken",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-60",
+   "localId": "60",
+   "name": "Fiery Flint",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-61",
+   "localId": "61",
+   "name": "Lance ◇",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-62",
+   "localId": "62",
+   "name": "Switch Raft",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-63",
+   "localId": "63",
+   "name": "Wela Volcano Park",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-64",
+   "localId": "64",
+   "name": "Zinnia",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-65",
+   "localId": "65",
+   "name": "Reshiram GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-66",
+   "localId": "66",
+   "name": "Kingdra GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-67",
+   "localId": "67",
+   "name": "Dragonite GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-68",
+   "localId": "68",
+   "name": "Altaria GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-69",
+   "localId": "69",
+   "name": "Blaine’s Last Stand",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-7",
+   "localId": "7",
+   "name": "Victini ◇",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-70",
+   "localId": "70",
+   "name": "Zinnia",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-71",
+   "localId": "71",
+   "name": "Reshiram GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-72",
+   "localId": "72",
+   "name": "Altaria GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-73",
+   "localId": "73",
+   "name": "Salamence GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-74",
+   "localId": "74",
+   "name": "White Kyurem GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-75",
+   "localId": "75",
+   "name": "Dragon Talon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-76",
+   "localId": "76",
+   "name": "Fiery Flint",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-77",
+   "localId": "77",
+   "name": "Switch Raft",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-78",
+   "localId": "78",
+   "name": "Ultra Necrozma GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-8",
+   "localId": "8",
+   "name": "Darumaka",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm7.5-9",
+   "localId": "9",
+   "name": "Darmanitan",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,249 @@
+{
+ "set": {
+  "id": "tk-xy-w",
+  "name": "XY trainer Kit (Wigglytuff)",
+  "printedTotal": 30
+ },
+ "cards": [
+  {
+   "id": "tk-xy-w-1",
+   "localId": "1",
+   "name": "Swirlix",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-10",
+   "localId": "10",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-11",
+   "localId": "11",
+   "name": "Pidgey",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-12",
+   "localId": "12",
+   "name": "Jigglypuff",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-13",
+   "localId": "13",
+   "name": "Clefairy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-14",
+   "localId": "14",
+   "name": "Wigglytuff",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-15",
+   "localId": "15",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-16",
+   "localId": "16",
+   "name": "Clefable",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-17",
+   "localId": "17",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-18",
+   "localId": "18",
+   "name": "Swirlix",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-19",
+   "localId": "19",
+   "name": "Clefairy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-2",
+   "localId": "2",
+   "name": "Pidgeotto",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-20",
+   "localId": "20",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-21",
+   "localId": "21",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-22",
+   "localId": "22",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-23",
+   "localId": "23",
+   "name": "Pidgeotto",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-24",
+   "localId": "24",
+   "name": "Trevor",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-25",
+   "localId": "25",
+   "name": "Jigglypuff",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-26",
+   "localId": "26",
+   "name": "Tierno",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-27",
+   "localId": "27",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-28",
+   "localId": "28",
+   "name": "Clefable",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-29",
+   "localId": "29",
+   "name": "Pidgey",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-3",
+   "localId": "3",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-30",
+   "localId": "30",
+   "name": "Wigglytuff",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-4",
+   "localId": "4",
+   "name": "Sentret",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-5",
+   "localId": "5",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-6",
+   "localId": "6",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-7",
+   "localId": "7",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-8",
+   "localId": "8",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-xy-w-9",
+   "localId": "9",
+   "name": "Fairy Energy",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

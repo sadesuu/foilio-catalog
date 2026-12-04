@@ -1,0 +1,105 @@
+{
+ "set": {
+  "id": "2012bw",
+  "name": "McDonald's Collection 2012",
+  "printedTotal": 12
+ },
+ "cards": [
+  {
+   "id": "2012bw-1",
+   "localId": "1",
+   "name": "Servine",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-10",
+   "localId": "10",
+   "name": "Scraggy",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-11",
+   "localId": "11",
+   "name": "Klang",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-12",
+   "localId": "12",
+   "name": "Axew",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-2",
+   "localId": "2",
+   "name": "Pansage",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-3",
+   "localId": "3",
+   "name": "Dwebble",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-4",
+   "localId": "4",
+   "name": "Pignite",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-5",
+   "localId": "5",
+   "name": "Dewott",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-6",
+   "localId": "6",
+   "name": "Emolga",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-7",
+   "localId": "7",
+   "name": "Woobat",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-8",
+   "localId": "8",
+   "name": "Drilbur",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2012bw-9",
+   "localId": "9",
+   "name": "Purrloin",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

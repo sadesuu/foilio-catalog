@@ -1,0 +1,49 @@
+{
+ "set": {
+  "id": "ex5.5",
+  "name": "Poké Card Creator Pack",
+  "printedTotal": 5
+ },
+ "cards": [
+  {
+   "id": "ex5.5-1",
+   "localId": "1",
+   "name": "Treecko",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "ex5.5-2",
+   "localId": "2",
+   "name": "Wurmple",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "ex5.5-3",
+   "localId": "3",
+   "name": "Torchic",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "ex5.5-4",
+   "localId": "4",
+   "name": "Mudkip",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "ex5.5-5",
+   "localId": "5",
+   "name": "Pikachu",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

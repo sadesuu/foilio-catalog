@@ -1,0 +1,225 @@
+{
+ "set": {
+  "id": "hgssp",
+  "name": "HGSS Black Star Promos",
+  "printedTotal": 25
+ },
+ "cards": [
+  {
+   "id": "hgssp-HGSS01",
+   "localId": "HGSS01",
+   "name": "Ho-Oh",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS01"
+  },
+  {
+   "id": "hgssp-HGSS02",
+   "localId": "HGSS02",
+   "name": "Lugia",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS02"
+  },
+  {
+   "id": "hgssp-HGSS03",
+   "localId": "HGSS03",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS03"
+  },
+  {
+   "id": "hgssp-HGSS04",
+   "localId": "HGSS04",
+   "name": "Wobbuffet",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS04"
+  },
+  {
+   "id": "hgssp-HGSS05",
+   "localId": "HGSS05",
+   "name": "Hoothoot",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS05"
+  },
+  {
+   "id": "hgssp-HGSS06",
+   "localId": "HGSS06",
+   "name": "Noctowl",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS06"
+  },
+  {
+   "id": "hgssp-HGSS07",
+   "localId": "HGSS07",
+   "name": "Feraligatr",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS07"
+  },
+  {
+   "id": "hgssp-HGSS08",
+   "localId": "HGSS08",
+   "name": "Meganium",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS08"
+  },
+  {
+   "id": "hgssp-HGSS09",
+   "localId": "HGSS09",
+   "name": "Typhlosion",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS09"
+  },
+  {
+   "id": "hgssp-HGSS10",
+   "localId": "HGSS10",
+   "name": "Latias",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS10"
+  },
+  {
+   "id": "hgssp-HGSS11",
+   "localId": "HGSS11",
+   "name": "Latios",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS11"
+  },
+  {
+   "id": "hgssp-HGSS12",
+   "localId": "HGSS12",
+   "name": "Cleffa",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS12"
+  },
+  {
+   "id": "hgssp-HGSS13",
+   "localId": "HGSS13",
+   "name": "Smoochum",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS13"
+  },
+  {
+   "id": "hgssp-HGSS14",
+   "localId": "HGSS14",
+   "name": "Lapras",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS14"
+  },
+  {
+   "id": "hgssp-HGSS15",
+   "localId": "HGSS15",
+   "name": "Shuckle",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS15"
+  },
+  {
+   "id": "hgssp-HGSS16",
+   "localId": "HGSS16",
+   "name": "Plusle",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/hgss/hgssp/HGSS16"
+  },
+  {
+   "id": "hgssp-HGSS17",
+   "localId": "HGSS17",
+   "name": "Minun",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "hgssp-HGSS18",
+   "localId": "HGSS18",
+   "name": "Tropical Tidal Wave",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "hgssp-HGSS19",
+   "localId": "HGSS19",
+   "name": "Raikou",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "hgssp-HGSS20",
+   "localId": "HGSS20",
+   "name": "Entei",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "hgssp-HGSS21",
+   "localId": "HGSS21",
+   "name": "Suicune",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "hgssp-HGSS22",
+   "localId": "HGSS22",
+   "name": "Porygon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "hgssp-HGSS23",
+   "localId": "HGSS23",
+   "name": "Porygon2",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "hgssp-HGSS24",
+   "localId": "HGSS24",
+   "name": "Hitmonchan",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "hgssp-HGSS25",
+   "localId": "HGSS25",
+   "name": "Hitmonlee",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

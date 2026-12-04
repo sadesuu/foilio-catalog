@@ -1,0 +1,105 @@
+{
+ "set": {
+  "id": "2019sm",
+  "name": "McDonald's Collection 2019",
+  "printedTotal": 12
+ },
+ "cards": [
+  {
+   "id": "2019sm-1",
+   "localId": "1",
+   "name": "Caterpie",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-10",
+   "localId": "10",
+   "name": "Alolan Meowth",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-11",
+   "localId": "11",
+   "name": "Alolan Dugtrio",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-12",
+   "localId": "12",
+   "name": "Eevee",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-2",
+   "localId": "2",
+   "name": "Alolan Exeggutor",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-3",
+   "localId": "3",
+   "name": "Magmar",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-4",
+   "localId": "4",
+   "name": "Alolan Sandshrew",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-5",
+   "localId": "5",
+   "name": "Lapras",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-6",
+   "localId": "6",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-7",
+   "localId": "7",
+   "name": "Gastly",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-8",
+   "localId": "8",
+   "name": "Mankey",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2019sm-9",
+   "localId": "9",
+   "name": "Onix",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

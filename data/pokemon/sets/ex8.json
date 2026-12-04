@@ -1,0 +1,1082 @@
+{
+ "set": {
+  "id": "ex8",
+  "name": "Deoxys",
+  "printedTotal": 107
+ },
+ "cards": [
+  {
+   "id": "ex8-1",
+   "localId": "1",
+   "name": "Altaria",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/1"
+  },
+  {
+   "id": "ex8-10",
+   "localId": "10",
+   "name": "Ludicolo",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/10"
+  },
+  {
+   "id": "ex8-100",
+   "localId": "100",
+   "name": "Hariyama ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/100"
+  },
+  {
+   "id": "ex8-101",
+   "localId": "101",
+   "name": "Manectric ex",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/101"
+  },
+  {
+   "id": "ex8-102",
+   "localId": "102",
+   "name": "Rayquaza ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/102"
+  },
+  {
+   "id": "ex8-103",
+   "localId": "103",
+   "name": "Salamence ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/103"
+  },
+  {
+   "id": "ex8-104",
+   "localId": "104",
+   "name": "Sharpedo ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/104"
+  },
+  {
+   "id": "ex8-105",
+   "localId": "105",
+   "name": "Latias ☆",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/105"
+  },
+  {
+   "id": "ex8-106",
+   "localId": "106",
+   "name": "Latios ☆",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/106"
+  },
+  {
+   "id": "ex8-107",
+   "localId": "107",
+   "name": "Rayquaza ☆",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/107"
+  },
+  {
+   "id": "ex8-108",
+   "localId": "108",
+   "name": "Rocket's Raikou ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/108"
+  },
+  {
+   "id": "ex8-11",
+   "localId": "11",
+   "name": "Metagross",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/11"
+  },
+  {
+   "id": "ex8-12",
+   "localId": "12",
+   "name": "Mightyena",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/12"
+  },
+  {
+   "id": "ex8-13",
+   "localId": "13",
+   "name": "Ninjask",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/13"
+  },
+  {
+   "id": "ex8-14",
+   "localId": "14",
+   "name": "Shedinja",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/14"
+  },
+  {
+   "id": "ex8-15",
+   "localId": "15",
+   "name": "Slaking",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/15"
+  },
+  {
+   "id": "ex8-16",
+   "localId": "16",
+   "name": "Deoxys",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/16"
+  },
+  {
+   "id": "ex8-17",
+   "localId": "17",
+   "name": "Deoxys",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/17"
+  },
+  {
+   "id": "ex8-18",
+   "localId": "18",
+   "name": "Deoxys",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/18"
+  },
+  {
+   "id": "ex8-19",
+   "localId": "19",
+   "name": "Ludicolo",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/19"
+  },
+  {
+   "id": "ex8-2",
+   "localId": "2",
+   "name": "Beautifly",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/2"
+  },
+  {
+   "id": "ex8-20",
+   "localId": "20",
+   "name": "Magcargo",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/20"
+  },
+  {
+   "id": "ex8-21",
+   "localId": "21",
+   "name": "Pelipper",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/21"
+  },
+  {
+   "id": "ex8-22",
+   "localId": "22",
+   "name": "Rayquaza",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/22"
+  },
+  {
+   "id": "ex8-23",
+   "localId": "23",
+   "name": "Sableye",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/23"
+  },
+  {
+   "id": "ex8-24",
+   "localId": "24",
+   "name": "Seaking",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/24"
+  },
+  {
+   "id": "ex8-25",
+   "localId": "25",
+   "name": "Shiftry",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/25"
+  },
+  {
+   "id": "ex8-26",
+   "localId": "26",
+   "name": "Skarmory",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/26"
+  },
+  {
+   "id": "ex8-27",
+   "localId": "27",
+   "name": "Tropius",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/27"
+  },
+  {
+   "id": "ex8-28",
+   "localId": "28",
+   "name": "Whiscash",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/28"
+  },
+  {
+   "id": "ex8-29",
+   "localId": "29",
+   "name": "Xatu",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/29"
+  },
+  {
+   "id": "ex8-3",
+   "localId": "3",
+   "name": "Breloom",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/3"
+  },
+  {
+   "id": "ex8-30",
+   "localId": "30",
+   "name": "Donphan",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/30"
+  },
+  {
+   "id": "ex8-31",
+   "localId": "31",
+   "name": "Golbat",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/31"
+  },
+  {
+   "id": "ex8-32",
+   "localId": "32",
+   "name": "Grumpig",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/32"
+  },
+  {
+   "id": "ex8-33",
+   "localId": "33",
+   "name": "Lombre",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/33"
+  },
+  {
+   "id": "ex8-34",
+   "localId": "34",
+   "name": "Lombre",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/34"
+  },
+  {
+   "id": "ex8-35",
+   "localId": "35",
+   "name": "Lotad",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/35"
+  },
+  {
+   "id": "ex8-36",
+   "localId": "36",
+   "name": "Lunatone",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/36"
+  },
+  {
+   "id": "ex8-37",
+   "localId": "37",
+   "name": "Magcargo",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/37"
+  },
+  {
+   "id": "ex8-38",
+   "localId": "38",
+   "name": "Manectric",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/38"
+  },
+  {
+   "id": "ex8-39",
+   "localId": "39",
+   "name": "Masquerain",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/39"
+  },
+  {
+   "id": "ex8-4",
+   "localId": "4",
+   "name": "Camerupt",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/4"
+  },
+  {
+   "id": "ex8-40",
+   "localId": "40",
+   "name": "Metang",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/40"
+  },
+  {
+   "id": "ex8-41",
+   "localId": "41",
+   "name": "Minun",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/41"
+  },
+  {
+   "id": "ex8-42",
+   "localId": "42",
+   "name": "Nosepass",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/42"
+  },
+  {
+   "id": "ex8-43",
+   "localId": "43",
+   "name": "Nuzleaf",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/43"
+  },
+  {
+   "id": "ex8-44",
+   "localId": "44",
+   "name": "Plusle",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/44"
+  },
+  {
+   "id": "ex8-45",
+   "localId": "45",
+   "name": "Shelgon",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/45"
+  },
+  {
+   "id": "ex8-46",
+   "localId": "46",
+   "name": "Silcoon",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/46"
+  },
+  {
+   "id": "ex8-47",
+   "localId": "47",
+   "name": "Solrock",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/47"
+  },
+  {
+   "id": "ex8-48",
+   "localId": "48",
+   "name": "Starmie",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/48"
+  },
+  {
+   "id": "ex8-49",
+   "localId": "49",
+   "name": "Swellow",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/49"
+  },
+  {
+   "id": "ex8-5",
+   "localId": "5",
+   "name": "Claydol",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/5"
+  },
+  {
+   "id": "ex8-50",
+   "localId": "50",
+   "name": "Vigoroth",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/50"
+  },
+  {
+   "id": "ex8-51",
+   "localId": "51",
+   "name": "Weezing",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/51"
+  },
+  {
+   "id": "ex8-52",
+   "localId": "52",
+   "name": "Bagon",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/52"
+  },
+  {
+   "id": "ex8-53",
+   "localId": "53",
+   "name": "Baltoy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/53"
+  },
+  {
+   "id": "ex8-54",
+   "localId": "54",
+   "name": "Barboach",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/54"
+  },
+  {
+   "id": "ex8-55",
+   "localId": "55",
+   "name": "Beldum",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/55"
+  },
+  {
+   "id": "ex8-56",
+   "localId": "56",
+   "name": "Carvanha",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/56"
+  },
+  {
+   "id": "ex8-57",
+   "localId": "57",
+   "name": "Corphish",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/57"
+  },
+  {
+   "id": "ex8-58",
+   "localId": "58",
+   "name": "Duskull",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/58"
+  },
+  {
+   "id": "ex8-59",
+   "localId": "59",
+   "name": "Electrike",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/59"
+  },
+  {
+   "id": "ex8-6",
+   "localId": "6",
+   "name": "Crawdaunt",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/6"
+  },
+  {
+   "id": "ex8-60",
+   "localId": "60",
+   "name": "Electrike",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/60"
+  },
+  {
+   "id": "ex8-61",
+   "localId": "61",
+   "name": "Goldeen",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/61"
+  },
+  {
+   "id": "ex8-62",
+   "localId": "62",
+   "name": "Koffing",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/62"
+  },
+  {
+   "id": "ex8-63",
+   "localId": "63",
+   "name": "Lotad",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/63"
+  },
+  {
+   "id": "ex8-64",
+   "localId": "64",
+   "name": "Magikarp",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/64"
+  },
+  {
+   "id": "ex8-65",
+   "localId": "65",
+   "name": "Makuhita",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/65"
+  },
+  {
+   "id": "ex8-66",
+   "localId": "66",
+   "name": "Natu",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/66"
+  },
+  {
+   "id": "ex8-67",
+   "localId": "67",
+   "name": "Nincada",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/67"
+  },
+  {
+   "id": "ex8-68",
+   "localId": "68",
+   "name": "Numel",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/68"
+  },
+  {
+   "id": "ex8-69",
+   "localId": "69",
+   "name": "Phanpy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/69"
+  },
+  {
+   "id": "ex8-7",
+   "localId": "7",
+   "name": "Dusclops",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/7"
+  },
+  {
+   "id": "ex8-70",
+   "localId": "70",
+   "name": "Poochyena",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/70"
+  },
+  {
+   "id": "ex8-71",
+   "localId": "71",
+   "name": "Seedot",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/71"
+  },
+  {
+   "id": "ex8-72",
+   "localId": "72",
+   "name": "Shroomish",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/72"
+  },
+  {
+   "id": "ex8-73",
+   "localId": "73",
+   "name": "Slakoth",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/73"
+  },
+  {
+   "id": "ex8-74",
+   "localId": "74",
+   "name": "Slugma",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/74"
+  },
+  {
+   "id": "ex8-75",
+   "localId": "75",
+   "name": "Slugma",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/75"
+  },
+  {
+   "id": "ex8-76",
+   "localId": "76",
+   "name": "Spoink",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/76"
+  },
+  {
+   "id": "ex8-77",
+   "localId": "77",
+   "name": "Staryu",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/77"
+  },
+  {
+   "id": "ex8-78",
+   "localId": "78",
+   "name": "Surskit",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/78"
+  },
+  {
+   "id": "ex8-79",
+   "localId": "79",
+   "name": "Swablu",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/79"
+  },
+  {
+   "id": "ex8-8",
+   "localId": "8",
+   "name": "Gyarados",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/8"
+  },
+  {
+   "id": "ex8-80",
+   "localId": "80",
+   "name": "Taillow",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/80"
+  },
+  {
+   "id": "ex8-81",
+   "localId": "81",
+   "name": "Wingull",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/81"
+  },
+  {
+   "id": "ex8-82",
+   "localId": "82",
+   "name": "Wurmple",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/82"
+  },
+  {
+   "id": "ex8-83",
+   "localId": "83",
+   "name": "Zubat",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/83"
+  },
+  {
+   "id": "ex8-84",
+   "localId": "84",
+   "name": "Balloon Berry",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/84"
+  },
+  {
+   "id": "ex8-85",
+   "localId": "85",
+   "name": "Crystal Shard",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/85"
+  },
+  {
+   "id": "ex8-86",
+   "localId": "86",
+   "name": "Energy Charge",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/86"
+  },
+  {
+   "id": "ex8-87",
+   "localId": "87",
+   "name": "Lady Outing",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/87"
+  },
+  {
+   "id": "ex8-88",
+   "localId": "88",
+   "name": "Master Ball",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/88"
+  },
+  {
+   "id": "ex8-89",
+   "localId": "89",
+   "name": "Meteor Falls",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/89"
+  },
+  {
+   "id": "ex8-9",
+   "localId": "9",
+   "name": "Jirachi",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/9"
+  },
+  {
+   "id": "ex8-90",
+   "localId": "90",
+   "name": "Professor Cozmo's Discovery",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/90"
+  },
+  {
+   "id": "ex8-91",
+   "localId": "91",
+   "name": "Space Center",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/91"
+  },
+  {
+   "id": "ex8-92",
+   "localId": "92",
+   "name": "Strength Charm",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/92"
+  },
+  {
+   "id": "ex8-93",
+   "localId": "93",
+   "name": "Boost Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/93"
+  },
+  {
+   "id": "ex8-94",
+   "localId": "94",
+   "name": "Heal Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/94"
+  },
+  {
+   "id": "ex8-95",
+   "localId": "95",
+   "name": "Scramble Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/95"
+  },
+  {
+   "id": "ex8-96",
+   "localId": "96",
+   "name": "Crobat ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/96"
+  },
+  {
+   "id": "ex8-97",
+   "localId": "97",
+   "name": "Deoxys ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/97"
+  },
+  {
+   "id": "ex8-98",
+   "localId": "98",
+   "name": "Deoxys ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/98"
+  },
+  {
+   "id": "ex8-99",
+   "localId": "99",
+   "name": "Deoxys ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex8/99"
+  }
+ ]
+}

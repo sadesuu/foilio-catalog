@@ -1,0 +1,153 @@
+{
+ "set": {
+  "id": "ru1",
+  "name": "Pokémon Rumble",
+  "printedTotal": 16
+ },
+ "cards": [
+  {
+   "id": "ru1-1",
+   "localId": "1",
+   "name": "Venusaur",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/1"
+  },
+  {
+   "id": "ru1-10",
+   "localId": "10",
+   "name": "Mew",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/10"
+  },
+  {
+   "id": "ru1-11",
+   "localId": "11",
+   "name": "Diglett",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/11"
+  },
+  {
+   "id": "ru1-12",
+   "localId": "12",
+   "name": "Lucario",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/12"
+  },
+  {
+   "id": "ru1-13",
+   "localId": "13",
+   "name": "Skuntank",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/13"
+  },
+  {
+   "id": "ru1-14",
+   "localId": "14",
+   "name": "Bastiodon",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/14"
+  },
+  {
+   "id": "ru1-15",
+   "localId": "15",
+   "name": "Rattata",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/15"
+  },
+  {
+   "id": "ru1-16",
+   "localId": "16",
+   "name": "Bibarel",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/16"
+  },
+  {
+   "id": "ru1-2",
+   "localId": "2",
+   "name": "Cherrim",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/2"
+  },
+  {
+   "id": "ru1-3",
+   "localId": "3",
+   "name": "Ninetales",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/3"
+  },
+  {
+   "id": "ru1-4",
+   "localId": "4",
+   "name": "Heatran",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/4"
+  },
+  {
+   "id": "ru1-5",
+   "localId": "5",
+   "name": "Starmie",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/5"
+  },
+  {
+   "id": "ru1-6",
+   "localId": "6",
+   "name": "Gyarados",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/6"
+  },
+  {
+   "id": "ru1-7",
+   "localId": "7",
+   "name": "Pikachu",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/7"
+  },
+  {
+   "id": "ru1-8",
+   "localId": "8",
+   "name": "Zapdos",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/8"
+  },
+  {
+   "id": "ru1-9",
+   "localId": "9",
+   "name": "Mewtwo",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pl/ru1/9"
+  }
+ ]
+}

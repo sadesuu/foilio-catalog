@@ -1,0 +1,249 @@
+{
+ "set": {
+  "id": "tk-sm-r",
+  "name": "SM trainer Kit (Alolan Raichu)",
+  "printedTotal": 30
+ },
+ "cards": [
+  {
+   "id": "tk-sm-r-1",
+   "localId": "1",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-10",
+   "localId": "10",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-11",
+   "localId": "11",
+   "name": "Zubat",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-12",
+   "localId": "12",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-13",
+   "localId": "13",
+   "name": "Spearow",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-14",
+   "localId": "14",
+   "name": "Pikachu",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-15",
+   "localId": "15",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-16",
+   "localId": "16",
+   "name": "Grubbin",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-17",
+   "localId": "17",
+   "name": "Alolan Raichu",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-18",
+   "localId": "18",
+   "name": "Bewear",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-19",
+   "localId": "19",
+   "name": "Hau",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-2",
+   "localId": "2",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-20",
+   "localId": "20",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-21",
+   "localId": "21",
+   "name": "Great Ball",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-22",
+   "localId": "22",
+   "name": "Drowzee",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-23",
+   "localId": "23",
+   "name": "Hau",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-24",
+   "localId": "24",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-25",
+   "localId": "25",
+   "name": "Great Ball",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-26",
+   "localId": "26",
+   "name": "Togedemaru",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-27",
+   "localId": "27",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-28",
+   "localId": "28",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-29",
+   "localId": "29",
+   "name": "Pikachu",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-3",
+   "localId": "3",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-30",
+   "localId": "30",
+   "name": "Alolan Raichu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "tk-sm-r-4",
+   "localId": "4",
+   "name": "Stufful",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-5",
+   "localId": "5",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-6",
+   "localId": "6",
+   "name": "Golbat",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-7",
+   "localId": "7",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-8",
+   "localId": "8",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-r-9",
+   "localId": "9",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

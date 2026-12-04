@@ -1,0 +1,129 @@
+{
+ "set": {
+  "id": "2022swsh",
+  "name": "McDonald's Collection 2022",
+  "printedTotal": 15
+ },
+ "cards": [
+  {
+   "id": "2022swsh-1",
+   "localId": "1",
+   "name": "Ledyba",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-10",
+   "localId": "10",
+   "name": "Tynamo",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-11",
+   "localId": "11",
+   "name": "Cutiefly",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-12",
+   "localId": "12",
+   "name": "Bewear",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-13",
+   "localId": "13",
+   "name": "Pangoro",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-14",
+   "localId": "14",
+   "name": "Drampa",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-15",
+   "localId": "15",
+   "name": "Smeargle",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-2",
+   "localId": "2",
+   "name": "Rowlet",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-3",
+   "localId": "3",
+   "name": "Gossifleur",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-4",
+   "localId": "4",
+   "name": "Growlithe",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-5",
+   "localId": "5",
+   "name": "Victini",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-6",
+   "localId": "6",
+   "name": "Lapras",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-7",
+   "localId": "7",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-8",
+   "localId": "8",
+   "name": "Chinchou",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "2022swsh-9",
+   "localId": "9",
+   "name": "Flaaffy",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

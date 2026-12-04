@@ -1,0 +1,2297 @@
+{
+ "set": {
+  "id": "sv04.5",
+  "name": "Paldean Fates",
+  "printedTotal": 91
+ },
+ "cards": [
+  {
+   "id": "sv04.5-001",
+   "localId": "001",
+   "name": "Pineco",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/001"
+  },
+  {
+   "id": "sv04.5-002",
+   "localId": "002",
+   "name": "Forretress ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/002"
+  },
+  {
+   "id": "sv04.5-003",
+   "localId": "003",
+   "name": "Maractus",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/003"
+  },
+  {
+   "id": "sv04.5-004",
+   "localId": "004",
+   "name": "Toedscool",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/004"
+  },
+  {
+   "id": "sv04.5-005",
+   "localId": "005",
+   "name": "Toedscruel ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/005"
+  },
+  {
+   "id": "sv04.5-006",
+   "localId": "006",
+   "name": "Espathra ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/006"
+  },
+  {
+   "id": "sv04.5-007",
+   "localId": "007",
+   "name": "Charmander",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/007"
+  },
+  {
+   "id": "sv04.5-008",
+   "localId": "008",
+   "name": "Charmeleon",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/008"
+  },
+  {
+   "id": "sv04.5-009",
+   "localId": "009",
+   "name": "Magmar",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/009"
+  },
+  {
+   "id": "sv04.5-010",
+   "localId": "010",
+   "name": "Magmortar",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/010"
+  },
+  {
+   "id": "sv04.5-011",
+   "localId": "011",
+   "name": "Numel",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/011"
+  },
+  {
+   "id": "sv04.5-012",
+   "localId": "012",
+   "name": "Camerupt",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/012"
+  },
+  {
+   "id": "sv04.5-013",
+   "localId": "013",
+   "name": "Heat Rotom",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/013"
+  },
+  {
+   "id": "sv04.5-014",
+   "localId": "014",
+   "name": "Charcadet",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/014"
+  },
+  {
+   "id": "sv04.5-015",
+   "localId": "015",
+   "name": "Armarouge",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/015"
+  },
+  {
+   "id": "sv04.5-016",
+   "localId": "016",
+   "name": "Lapras",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/016"
+  },
+  {
+   "id": "sv04.5-017",
+   "localId": "017",
+   "name": "Frigibax",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/017"
+  },
+  {
+   "id": "sv04.5-018",
+   "localId": "018",
+   "name": "Pikachu",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/018"
+  },
+  {
+   "id": "sv04.5-019",
+   "localId": "019",
+   "name": "Raichu",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/019"
+  },
+  {
+   "id": "sv04.5-020",
+   "localId": "020",
+   "name": "Chinchou",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/020"
+  },
+  {
+   "id": "sv04.5-021",
+   "localId": "021",
+   "name": "Lanturn",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/021"
+  },
+  {
+   "id": "sv04.5-022",
+   "localId": "022",
+   "name": "Kilowattrel",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/022"
+  },
+  {
+   "id": "sv04.5-023",
+   "localId": "023",
+   "name": "Exeggcute",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/023"
+  },
+  {
+   "id": "sv04.5-024",
+   "localId": "024",
+   "name": "Exeggutor",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/024"
+  },
+  {
+   "id": "sv04.5-025",
+   "localId": "025",
+   "name": "Natu",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/025"
+  },
+  {
+   "id": "sv04.5-026",
+   "localId": "026",
+   "name": "Xatu",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/026"
+  },
+  {
+   "id": "sv04.5-027",
+   "localId": "027",
+   "name": "Ralts",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/027"
+  },
+  {
+   "id": "sv04.5-028",
+   "localId": "028",
+   "name": "Kirlia",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/028"
+  },
+  {
+   "id": "sv04.5-029",
+   "localId": "029",
+   "name": "Gardevoir ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/029"
+  },
+  {
+   "id": "sv04.5-030",
+   "localId": "030",
+   "name": "Chimecho",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/030"
+  },
+  {
+   "id": "sv04.5-031",
+   "localId": "031",
+   "name": "Mime Jr.",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/031"
+  },
+  {
+   "id": "sv04.5-032",
+   "localId": "032",
+   "name": "Woobat",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/032"
+  },
+  {
+   "id": "sv04.5-033",
+   "localId": "033",
+   "name": "Swoobat",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/033"
+  },
+  {
+   "id": "sv04.5-034",
+   "localId": "034",
+   "name": "Cottonee",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/034"
+  },
+  {
+   "id": "sv04.5-035",
+   "localId": "035",
+   "name": "Whimsicott",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/035"
+  },
+  {
+   "id": "sv04.5-036",
+   "localId": "036",
+   "name": "Dedenne",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/036"
+  },
+  {
+   "id": "sv04.5-037",
+   "localId": "037",
+   "name": "Mimikyu",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/037"
+  },
+  {
+   "id": "sv04.5-038",
+   "localId": "038",
+   "name": "Fidough",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/038"
+  },
+  {
+   "id": "sv04.5-039",
+   "localId": "039",
+   "name": "Dachsbun",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/039"
+  },
+  {
+   "id": "sv04.5-040",
+   "localId": "040",
+   "name": "Ceruledge",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/040"
+  },
+  {
+   "id": "sv04.5-041",
+   "localId": "041",
+   "name": "Flittle",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/041"
+  },
+  {
+   "id": "sv04.5-042",
+   "localId": "042",
+   "name": "Greavard",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/042"
+  },
+  {
+   "id": "sv04.5-043",
+   "localId": "043",
+   "name": "Houndstone",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/043"
+  },
+  {
+   "id": "sv04.5-044",
+   "localId": "044",
+   "name": "Gimmighoul",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/044"
+  },
+  {
+   "id": "sv04.5-045",
+   "localId": "045",
+   "name": "Mankey",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/045"
+  },
+  {
+   "id": "sv04.5-046",
+   "localId": "046",
+   "name": "Primeape",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/046"
+  },
+  {
+   "id": "sv04.5-047",
+   "localId": "047",
+   "name": "Annihilape",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/047"
+  },
+  {
+   "id": "sv04.5-048",
+   "localId": "048",
+   "name": "Phanpy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/048"
+  },
+  {
+   "id": "sv04.5-049",
+   "localId": "049",
+   "name": "Donphan",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/049"
+  },
+  {
+   "id": "sv04.5-050",
+   "localId": "050",
+   "name": "Barboach",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/050"
+  },
+  {
+   "id": "sv04.5-051",
+   "localId": "051",
+   "name": "Clobbopus",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/051"
+  },
+  {
+   "id": "sv04.5-052",
+   "localId": "052",
+   "name": "Grapploct",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/052"
+  },
+  {
+   "id": "sv04.5-053",
+   "localId": "053",
+   "name": "Great Tusk ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/053"
+  },
+  {
+   "id": "sv04.5-054",
+   "localId": "054",
+   "name": "Charizard ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/054"
+  },
+  {
+   "id": "sv04.5-055",
+   "localId": "055",
+   "name": "Gastly",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/055"
+  },
+  {
+   "id": "sv04.5-056",
+   "localId": "056",
+   "name": "Haunter",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/056"
+  },
+  {
+   "id": "sv04.5-057",
+   "localId": "057",
+   "name": "Gengar",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/057"
+  },
+  {
+   "id": "sv04.5-058",
+   "localId": "058",
+   "name": "Paldean Wooper",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/058"
+  },
+  {
+   "id": "sv04.5-059",
+   "localId": "059",
+   "name": "Paldean Clodsire ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/059"
+  },
+  {
+   "id": "sv04.5-060",
+   "localId": "060",
+   "name": "Scraggy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/060"
+  },
+  {
+   "id": "sv04.5-061",
+   "localId": "061",
+   "name": "Scrafty",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/061"
+  },
+  {
+   "id": "sv04.5-062",
+   "localId": "062",
+   "name": "Maschiff",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/062"
+  },
+  {
+   "id": "sv04.5-063",
+   "localId": "063",
+   "name": "Mabosstiff",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/063"
+  },
+  {
+   "id": "sv04.5-064",
+   "localId": "064",
+   "name": "Varoom",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/064"
+  },
+  {
+   "id": "sv04.5-065",
+   "localId": "065",
+   "name": "Revavroom",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/065"
+  },
+  {
+   "id": "sv04.5-066",
+   "localId": "066",
+   "name": "Iron Treads ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/066"
+  },
+  {
+   "id": "sv04.5-067",
+   "localId": "067",
+   "name": "Gholdengo",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/067"
+  },
+  {
+   "id": "sv04.5-068",
+   "localId": "068",
+   "name": "Noibat",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/068"
+  },
+  {
+   "id": "sv04.5-069",
+   "localId": "069",
+   "name": "Noivern ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/069"
+  },
+  {
+   "id": "sv04.5-070",
+   "localId": "070",
+   "name": "Cyclizar",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/070"
+  },
+  {
+   "id": "sv04.5-071",
+   "localId": "071",
+   "name": "Lechonk",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/071"
+  },
+  {
+   "id": "sv04.5-072",
+   "localId": "072",
+   "name": "Oinkologne",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/072"
+  },
+  {
+   "id": "sv04.5-073",
+   "localId": "073",
+   "name": "Tandemaus",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/073"
+  },
+  {
+   "id": "sv04.5-074",
+   "localId": "074",
+   "name": "Maushold",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/074"
+  },
+  {
+   "id": "sv04.5-075",
+   "localId": "075",
+   "name": "Squawkabilly ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/075"
+  },
+  {
+   "id": "sv04.5-076",
+   "localId": "076",
+   "name": "Artazon",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/076"
+  },
+  {
+   "id": "sv04.5-077",
+   "localId": "077",
+   "name": "Atticus",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/077"
+  },
+  {
+   "id": "sv04.5-078",
+   "localId": "078",
+   "name": "Clive",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/078"
+  },
+  {
+   "id": "sv04.5-079",
+   "localId": "079",
+   "name": "Electric Generator",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/079"
+  },
+  {
+   "id": "sv04.5-080",
+   "localId": "080",
+   "name": "Iono",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/080"
+  },
+  {
+   "id": "sv04.5-081",
+   "localId": "081",
+   "name": "Moonlit Hill",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/081"
+  },
+  {
+   "id": "sv04.5-082",
+   "localId": "082",
+   "name": "Nemona",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/082"
+  },
+  {
+   "id": "sv04.5-083",
+   "localId": "083",
+   "name": "Nemona's Backpack",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/083"
+  },
+  {
+   "id": "sv04.5-084",
+   "localId": "084",
+   "name": "Nest Ball",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/084"
+  },
+  {
+   "id": "sv04.5-085",
+   "localId": "085",
+   "name": "Paldean Student",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/085"
+  },
+  {
+   "id": "sv04.5-086",
+   "localId": "086",
+   "name": "Paldean Student",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/086"
+  },
+  {
+   "id": "sv04.5-087",
+   "localId": "087",
+   "name": "Professor's Research",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/087"
+  },
+  {
+   "id": "sv04.5-088",
+   "localId": "088",
+   "name": "Professor's Research",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/088"
+  },
+  {
+   "id": "sv04.5-089",
+   "localId": "089",
+   "name": "Rare Candy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/089"
+  },
+  {
+   "id": "sv04.5-090",
+   "localId": "090",
+   "name": "Technical Machine: Crisis Punch",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/090"
+  },
+  {
+   "id": "sv04.5-091",
+   "localId": "091",
+   "name": "Ultra Ball",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/091"
+  },
+  {
+   "id": "sv04.5-092",
+   "localId": "092",
+   "name": "Oddish",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/092"
+  },
+  {
+   "id": "sv04.5-093",
+   "localId": "093",
+   "name": "Gloom",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/093"
+  },
+  {
+   "id": "sv04.5-094",
+   "localId": "094",
+   "name": "Vileplume",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/094"
+  },
+  {
+   "id": "sv04.5-095",
+   "localId": "095",
+   "name": "Scyther",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/095"
+  },
+  {
+   "id": "sv04.5-096",
+   "localId": "096",
+   "name": "Hoppip",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/096"
+  },
+  {
+   "id": "sv04.5-097",
+   "localId": "097",
+   "name": "Skiploom",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/097"
+  },
+  {
+   "id": "sv04.5-098",
+   "localId": "098",
+   "name": "Jumpluff",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/098"
+  },
+  {
+   "id": "sv04.5-099",
+   "localId": "099",
+   "name": "Pineco",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/099"
+  },
+  {
+   "id": "sv04.5-100",
+   "localId": "100",
+   "name": "Snover",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/100"
+  },
+  {
+   "id": "sv04.5-101",
+   "localId": "101",
+   "name": "Abomasnow",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/101"
+  },
+  {
+   "id": "sv04.5-102",
+   "localId": "102",
+   "name": "Smoliv",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/102"
+  },
+  {
+   "id": "sv04.5-103",
+   "localId": "103",
+   "name": "Dolliv",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/103"
+  },
+  {
+   "id": "sv04.5-104",
+   "localId": "104",
+   "name": "Arboliva",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/104"
+  },
+  {
+   "id": "sv04.5-105",
+   "localId": "105",
+   "name": "Toedscool",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/105"
+  },
+  {
+   "id": "sv04.5-106",
+   "localId": "106",
+   "name": "Capsakid",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/106"
+  },
+  {
+   "id": "sv04.5-107",
+   "localId": "107",
+   "name": "Scovillain",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/107"
+  },
+  {
+   "id": "sv04.5-108",
+   "localId": "108",
+   "name": "Rellor",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/108"
+  },
+  {
+   "id": "sv04.5-109",
+   "localId": "109",
+   "name": "Charmander",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/109"
+  },
+  {
+   "id": "sv04.5-110",
+   "localId": "110",
+   "name": "Charmeleon",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/110"
+  },
+  {
+   "id": "sv04.5-111",
+   "localId": "111",
+   "name": "Paldean Tauros",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/111"
+  },
+  {
+   "id": "sv04.5-112",
+   "localId": "112",
+   "name": "Entei",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/112"
+  },
+  {
+   "id": "sv04.5-113",
+   "localId": "113",
+   "name": "Oricorio",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/113"
+  },
+  {
+   "id": "sv04.5-114",
+   "localId": "114",
+   "name": "Charcadet",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/114"
+  },
+  {
+   "id": "sv04.5-115",
+   "localId": "115",
+   "name": "Armarouge",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/115"
+  },
+  {
+   "id": "sv04.5-116",
+   "localId": "116",
+   "name": "Slowpoke",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/116"
+  },
+  {
+   "id": "sv04.5-117",
+   "localId": "117",
+   "name": "Slowbro",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/117"
+  },
+  {
+   "id": "sv04.5-118",
+   "localId": "118",
+   "name": "Staryu",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/118"
+  },
+  {
+   "id": "sv04.5-119",
+   "localId": "119",
+   "name": "Starmie",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/119"
+  },
+  {
+   "id": "sv04.5-120",
+   "localId": "120",
+   "name": "Paldean Tauros",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/120"
+  },
+  {
+   "id": "sv04.5-121",
+   "localId": "121",
+   "name": "Wiglett",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/121"
+  },
+  {
+   "id": "sv04.5-122",
+   "localId": "122",
+   "name": "Wugtrio",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/122"
+  },
+  {
+   "id": "sv04.5-123",
+   "localId": "123",
+   "name": "Finizen",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/123"
+  },
+  {
+   "id": "sv04.5-124",
+   "localId": "124",
+   "name": "Palafin",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/124"
+  },
+  {
+   "id": "sv04.5-125",
+   "localId": "125",
+   "name": "Veluza",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/125"
+  },
+  {
+   "id": "sv04.5-126",
+   "localId": "126",
+   "name": "Dondozo",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/126"
+  },
+  {
+   "id": "sv04.5-127",
+   "localId": "127",
+   "name": "Tatsugiri",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/127"
+  },
+  {
+   "id": "sv04.5-128",
+   "localId": "128",
+   "name": "Frigibax",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/128"
+  },
+  {
+   "id": "sv04.5-129",
+   "localId": "129",
+   "name": "Arctibax",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/129"
+  },
+  {
+   "id": "sv04.5-130",
+   "localId": "130",
+   "name": "Baxcalibur",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/130"
+  },
+  {
+   "id": "sv04.5-131",
+   "localId": "131",
+   "name": "Pikachu",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/131"
+  },
+  {
+   "id": "sv04.5-132",
+   "localId": "132",
+   "name": "Raichu",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/132"
+  },
+  {
+   "id": "sv04.5-133",
+   "localId": "133",
+   "name": "Voltorb",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/133"
+  },
+  {
+   "id": "sv04.5-134",
+   "localId": "134",
+   "name": "Electrode",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/134"
+  },
+  {
+   "id": "sv04.5-135",
+   "localId": "135",
+   "name": "Shinx",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/135"
+  },
+  {
+   "id": "sv04.5-136",
+   "localId": "136",
+   "name": "Luxio",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/136"
+  },
+  {
+   "id": "sv04.5-137",
+   "localId": "137",
+   "name": "Luxray",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/137"
+  },
+  {
+   "id": "sv04.5-138",
+   "localId": "138",
+   "name": "Pachirisu",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/138"
+  },
+  {
+   "id": "sv04.5-139",
+   "localId": "139",
+   "name": "Thundurus",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/139"
+  },
+  {
+   "id": "sv04.5-140",
+   "localId": "140",
+   "name": "Toxel",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/140"
+  },
+  {
+   "id": "sv04.5-141",
+   "localId": "141",
+   "name": "Toxtricity",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/141"
+  },
+  {
+   "id": "sv04.5-142",
+   "localId": "142",
+   "name": "Pawmi",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/142"
+  },
+  {
+   "id": "sv04.5-143",
+   "localId": "143",
+   "name": "Pawmo",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/143"
+  },
+  {
+   "id": "sv04.5-144",
+   "localId": "144",
+   "name": "Pawmot",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/144"
+  },
+  {
+   "id": "sv04.5-145",
+   "localId": "145",
+   "name": "Wattrel",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/145"
+  },
+  {
+   "id": "sv04.5-146",
+   "localId": "146",
+   "name": "Kilowattrel",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/146"
+  },
+  {
+   "id": "sv04.5-147",
+   "localId": "147",
+   "name": "Wigglytuff",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/147"
+  },
+  {
+   "id": "sv04.5-148",
+   "localId": "148",
+   "name": "Abra",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/148"
+  },
+  {
+   "id": "sv04.5-149",
+   "localId": "149",
+   "name": "Kadabra",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/149"
+  },
+  {
+   "id": "sv04.5-150",
+   "localId": "150",
+   "name": "Cleffa",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/150"
+  },
+  {
+   "id": "sv04.5-151",
+   "localId": "151",
+   "name": "Natu",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/151"
+  },
+  {
+   "id": "sv04.5-152",
+   "localId": "152",
+   "name": "Xatu",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/152"
+  },
+  {
+   "id": "sv04.5-153",
+   "localId": "153",
+   "name": "Ralts",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/153"
+  },
+  {
+   "id": "sv04.5-154",
+   "localId": "154",
+   "name": "Kirlia",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/154"
+  },
+  {
+   "id": "sv04.5-155",
+   "localId": "155",
+   "name": "Drifloon",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/155"
+  },
+  {
+   "id": "sv04.5-156",
+   "localId": "156",
+   "name": "Drifblim",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/156"
+  },
+  {
+   "id": "sv04.5-157",
+   "localId": "157",
+   "name": "Mime Jr.",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/157"
+  },
+  {
+   "id": "sv04.5-158",
+   "localId": "158",
+   "name": "Spiritomb",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/158"
+  },
+  {
+   "id": "sv04.5-159",
+   "localId": "159",
+   "name": "Klefki",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/159"
+  },
+  {
+   "id": "sv04.5-160",
+   "localId": "160",
+   "name": "Mimikyu",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/160"
+  },
+  {
+   "id": "sv04.5-161",
+   "localId": "161",
+   "name": "Dachsbun",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/161"
+  },
+  {
+   "id": "sv04.5-162",
+   "localId": "162",
+   "name": "Ceruledge",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/162"
+  },
+  {
+   "id": "sv04.5-163",
+   "localId": "163",
+   "name": "Rabsca",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/163"
+  },
+  {
+   "id": "sv04.5-164",
+   "localId": "164",
+   "name": "Flittle",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/164"
+  },
+  {
+   "id": "sv04.5-165",
+   "localId": "165",
+   "name": "Tinkatink",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/165"
+  },
+  {
+   "id": "sv04.5-166",
+   "localId": "166",
+   "name": "Tinkatuff",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/166"
+  },
+  {
+   "id": "sv04.5-167",
+   "localId": "167",
+   "name": "Tinkaton",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/167"
+  },
+  {
+   "id": "sv04.5-168",
+   "localId": "168",
+   "name": "Houndstone",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/168"
+  },
+  {
+   "id": "sv04.5-169",
+   "localId": "169",
+   "name": "Mankey",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/169"
+  },
+  {
+   "id": "sv04.5-170",
+   "localId": "170",
+   "name": "Primeape",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/170"
+  },
+  {
+   "id": "sv04.5-171",
+   "localId": "171",
+   "name": "Annihilape",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/171"
+  },
+  {
+   "id": "sv04.5-172",
+   "localId": "172",
+   "name": "Paldean Tauros",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/172"
+  },
+  {
+   "id": "sv04.5-173",
+   "localId": "173",
+   "name": "Riolu",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/173"
+  },
+  {
+   "id": "sv04.5-174",
+   "localId": "174",
+   "name": "Lucario",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/174"
+  },
+  {
+   "id": "sv04.5-175",
+   "localId": "175",
+   "name": "Hawlucha",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/175"
+  },
+  {
+   "id": "sv04.5-176",
+   "localId": "176",
+   "name": "Nacli",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/176"
+  },
+  {
+   "id": "sv04.5-177",
+   "localId": "177",
+   "name": "Naclstack",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/177"
+  },
+  {
+   "id": "sv04.5-178",
+   "localId": "178",
+   "name": "Garganacl",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/178"
+  },
+  {
+   "id": "sv04.5-179",
+   "localId": "179",
+   "name": "Glimmet",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/179"
+  },
+  {
+   "id": "sv04.5-180",
+   "localId": "180",
+   "name": "Paldean Wooper",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/180"
+  },
+  {
+   "id": "sv04.5-181",
+   "localId": "181",
+   "name": "Murkrow",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/181"
+  },
+  {
+   "id": "sv04.5-182",
+   "localId": "182",
+   "name": "Sneasel",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/182"
+  },
+  {
+   "id": "sv04.5-183",
+   "localId": "183",
+   "name": "Weavile",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/183"
+  },
+  {
+   "id": "sv04.5-184",
+   "localId": "184",
+   "name": "Sableye",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/184"
+  },
+  {
+   "id": "sv04.5-185",
+   "localId": "185",
+   "name": "Pawniard",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/185"
+  },
+  {
+   "id": "sv04.5-186",
+   "localId": "186",
+   "name": "Bisharp",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/186"
+  },
+  {
+   "id": "sv04.5-187",
+   "localId": "187",
+   "name": "Kingambit",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/187"
+  },
+  {
+   "id": "sv04.5-188",
+   "localId": "188",
+   "name": "Mabosstiff",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/188"
+  },
+  {
+   "id": "sv04.5-189",
+   "localId": "189",
+   "name": "Shroodle",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/189"
+  },
+  {
+   "id": "sv04.5-190",
+   "localId": "190",
+   "name": "Grafaiai",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/190"
+  },
+  {
+   "id": "sv04.5-191",
+   "localId": "191",
+   "name": "Scizor",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/191"
+  },
+  {
+   "id": "sv04.5-192",
+   "localId": "192",
+   "name": "Varoom",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/192"
+  },
+  {
+   "id": "sv04.5-193",
+   "localId": "193",
+   "name": "Revavroom",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/193"
+  },
+  {
+   "id": "sv04.5-194",
+   "localId": "194",
+   "name": "Noibat",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/194"
+  },
+  {
+   "id": "sv04.5-195",
+   "localId": "195",
+   "name": "Cyclizar",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/195"
+  },
+  {
+   "id": "sv04.5-196",
+   "localId": "196",
+   "name": "Pidgey",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/196"
+  },
+  {
+   "id": "sv04.5-197",
+   "localId": "197",
+   "name": "Pidgeotto",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/197"
+  },
+  {
+   "id": "sv04.5-198",
+   "localId": "198",
+   "name": "Jigglypuff",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/198"
+  },
+  {
+   "id": "sv04.5-199",
+   "localId": "199",
+   "name": "Doduo",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/199"
+  },
+  {
+   "id": "sv04.5-200",
+   "localId": "200",
+   "name": "Dodrio",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/200"
+  },
+  {
+   "id": "sv04.5-201",
+   "localId": "201",
+   "name": "Ditto",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/201"
+  },
+  {
+   "id": "sv04.5-202",
+   "localId": "202",
+   "name": "Snorlax",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/202"
+  },
+  {
+   "id": "sv04.5-203",
+   "localId": "203",
+   "name": "Wingull",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/203"
+  },
+  {
+   "id": "sv04.5-204",
+   "localId": "204",
+   "name": "Pelipper",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/204"
+  },
+  {
+   "id": "sv04.5-205",
+   "localId": "205",
+   "name": "Skwovet",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/205"
+  },
+  {
+   "id": "sv04.5-206",
+   "localId": "206",
+   "name": "Greedent",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/206"
+  },
+  {
+   "id": "sv04.5-207",
+   "localId": "207",
+   "name": "Lechonk",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/207"
+  },
+  {
+   "id": "sv04.5-208",
+   "localId": "208",
+   "name": "Oinkologne",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/208"
+  },
+  {
+   "id": "sv04.5-209",
+   "localId": "209",
+   "name": "Tandemaus",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/209"
+  },
+  {
+   "id": "sv04.5-210",
+   "localId": "210",
+   "name": "Maushold",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/210"
+  },
+  {
+   "id": "sv04.5-211",
+   "localId": "211",
+   "name": "Flamigo",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/211"
+  },
+  {
+   "id": "sv04.5-212",
+   "localId": "212",
+   "name": "Forretress ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/212"
+  },
+  {
+   "id": "sv04.5-213",
+   "localId": "213",
+   "name": "Toedscruel ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/213"
+  },
+  {
+   "id": "sv04.5-214",
+   "localId": "214",
+   "name": "Espathra ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/214"
+  },
+  {
+   "id": "sv04.5-215",
+   "localId": "215",
+   "name": "Alakazam ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/215"
+  },
+  {
+   "id": "sv04.5-216",
+   "localId": "216",
+   "name": "Mew ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/216"
+  },
+  {
+   "id": "sv04.5-217",
+   "localId": "217",
+   "name": "Gardevoir ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/217"
+  },
+  {
+   "id": "sv04.5-218",
+   "localId": "218",
+   "name": "Glimmora ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/218"
+  },
+  {
+   "id": "sv04.5-219",
+   "localId": "219",
+   "name": "Paldean Clodsire ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/219"
+  },
+  {
+   "id": "sv04.5-220",
+   "localId": "220",
+   "name": "Noivern ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/220"
+  },
+  {
+   "id": "sv04.5-221",
+   "localId": "221",
+   "name": "Pidgeot ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/221"
+  },
+  {
+   "id": "sv04.5-222",
+   "localId": "222",
+   "name": "Wigglytuff ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/222"
+  },
+  {
+   "id": "sv04.5-223",
+   "localId": "223",
+   "name": "Squawkabilly ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/223"
+  },
+  {
+   "id": "sv04.5-224",
+   "localId": "224",
+   "name": "Wugtrio",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/224"
+  },
+  {
+   "id": "sv04.5-225",
+   "localId": "225",
+   "name": "Palafin",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/225"
+  },
+  {
+   "id": "sv04.5-226",
+   "localId": "226",
+   "name": "Pawmi",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/226"
+  },
+  {
+   "id": "sv04.5-227",
+   "localId": "227",
+   "name": "Clive",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/227"
+  },
+  {
+   "id": "sv04.5-228",
+   "localId": "228",
+   "name": "Judge",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/228"
+  },
+  {
+   "id": "sv04.5-229",
+   "localId": "229",
+   "name": "Nemona",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/229"
+  },
+  {
+   "id": "sv04.5-230",
+   "localId": "230",
+   "name": "Paldean Student",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/230"
+  },
+  {
+   "id": "sv04.5-231",
+   "localId": "231",
+   "name": "Paldean Student",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/231"
+  },
+  {
+   "id": "sv04.5-232",
+   "localId": "232",
+   "name": "Mew ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/232"
+  },
+  {
+   "id": "sv04.5-233",
+   "localId": "233",
+   "name": "Gardevoir ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/233"
+  },
+  {
+   "id": "sv04.5-234",
+   "localId": "234",
+   "name": "Charizard ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/234"
+  },
+  {
+   "id": "sv04.5-235",
+   "localId": "235",
+   "name": "Arven",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/235"
+  },
+  {
+   "id": "sv04.5-236",
+   "localId": "236",
+   "name": "Clive",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/236"
+  },
+  {
+   "id": "sv04.5-237",
+   "localId": "237",
+   "name": "Iono",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/237"
+  },
+  {
+   "id": "sv04.5-238",
+   "localId": "238",
+   "name": "Nemona",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/238"
+  },
+  {
+   "id": "sv04.5-239",
+   "localId": "239",
+   "name": "Penny",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/239"
+  },
+  {
+   "id": "sv04.5-240",
+   "localId": "240",
+   "name": "Wo-Chien ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/240"
+  },
+  {
+   "id": "sv04.5-241",
+   "localId": "241",
+   "name": "Chi-Yu ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/241"
+  },
+  {
+   "id": "sv04.5-242",
+   "localId": "242",
+   "name": "Chien-Pao ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/242"
+  },
+  {
+   "id": "sv04.5-243",
+   "localId": "243",
+   "name": "Miraidon ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/243"
+  },
+  {
+   "id": "sv04.5-244",
+   "localId": "244",
+   "name": "Ting-Lu ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/244"
+  },
+  {
+   "id": "sv04.5-245",
+   "localId": "245",
+   "name": "Koraidon ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/sv/sv04.5/245"
+  }
+ ]
+}

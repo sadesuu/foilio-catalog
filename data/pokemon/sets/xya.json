@@ -1,0 +1,57 @@
+{
+ "set": {
+  "id": "xya",
+  "name": "Yellow A Alternate",
+  "printedTotal": 6
+ },
+ "cards": [
+  {
+   "id": "xya-107a",
+   "localId": "107a",
+   "name": "Professor Sycamore",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "xya-24a",
+   "localId": "24a",
+   "name": "M Manectric-EX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "xya-28a",
+   "localId": "28a",
+   "name": "Jolteon-EX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "xya-54a",
+   "localId": "54a",
+   "name": "Zygarde-EX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "xya-55a",
+   "localId": "55a",
+   "name": "M Lucario-EX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "xya-92a",
+   "localId": "92a",
+   "name": "Trainers’ Mail",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

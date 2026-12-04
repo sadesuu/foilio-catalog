@@ -1,0 +1,168 @@
+{
+ "set": {
+  "id": "pop6",
+  "name": "POP Series 6",
+  "printedTotal": 17
+ },
+ "cards": [
+  {
+   "id": "pop6-1",
+   "localId": "1",
+   "name": "Bastiodon",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/1"
+  },
+  {
+   "id": "pop6-10",
+   "localId": "10",
+   "name": "Staravia",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/10"
+  },
+  {
+   "id": "pop6-11",
+   "localId": "11",
+   "name": "Bidoof",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/11"
+  },
+  {
+   "id": "pop6-12",
+   "localId": "12",
+   "name": "Buneary",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/12"
+  },
+  {
+   "id": "pop6-13",
+   "localId": "13",
+   "name": "Cherubi",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "pop6-14",
+   "localId": "14",
+   "name": "Chimchar",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/14"
+  },
+  {
+   "id": "pop6-15",
+   "localId": "15",
+   "name": "Piplup",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/15"
+  },
+  {
+   "id": "pop6-16",
+   "localId": "16",
+   "name": "Starly",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/16"
+  },
+  {
+   "id": "pop6-17",
+   "localId": "17",
+   "name": "Turtwig",
+   "variants": [
+    "normal",
+    "holo"
+   ]
+  },
+  {
+   "id": "pop6-2",
+   "localId": "2",
+   "name": "Lucario",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/2"
+  },
+  {
+   "id": "pop6-3",
+   "localId": "3",
+   "name": "Manaphy",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/3"
+  },
+  {
+   "id": "pop6-4",
+   "localId": "4",
+   "name": "Pachirisu",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/4"
+  },
+  {
+   "id": "pop6-5",
+   "localId": "5",
+   "name": "Rampardos",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/5"
+  },
+  {
+   "id": "pop6-6",
+   "localId": "6",
+   "name": "Drifloon",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/6"
+  },
+  {
+   "id": "pop6-7",
+   "localId": "7",
+   "name": "Gible",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/7"
+  },
+  {
+   "id": "pop6-8",
+   "localId": "8",
+   "name": "Riolu",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/8"
+  },
+  {
+   "id": "pop6-9",
+   "localId": "9",
+   "name": "Pikachu",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop6/9"
+  }
+ ]
+}

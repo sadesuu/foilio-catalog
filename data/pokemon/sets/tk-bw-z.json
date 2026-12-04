@@ -1,0 +1,249 @@
+{
+ "set": {
+  "id": "tk-bw-z",
+  "name": "BW trainer Kit (Zoroark)",
+  "printedTotal": 30
+ },
+ "cards": [
+  {
+   "id": "tk-bw-z-1",
+   "localId": "1",
+   "name": "Purrloin",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-10",
+   "localId": "10",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-11",
+   "localId": "11",
+   "name": "PlusPower",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-12",
+   "localId": "12",
+   "name": "Patrat",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-13",
+   "localId": "13",
+   "name": "Zorua",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-14",
+   "localId": "14",
+   "name": "Pidove",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-15",
+   "localId": "15",
+   "name": "Tranquill",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-16",
+   "localId": "16",
+   "name": "Energy Retrieval",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-17",
+   "localId": "17",
+   "name": "Zoroark",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-18",
+   "localId": "18",
+   "name": "Pokémon Communication",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-19",
+   "localId": "19",
+   "name": "Minccino",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-2",
+   "localId": "2",
+   "name": "Watchog",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-20",
+   "localId": "20",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-21",
+   "localId": "21",
+   "name": "Pidove",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-22",
+   "localId": "22",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-23",
+   "localId": "23",
+   "name": "Zorua",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-24",
+   "localId": "24",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-25",
+   "localId": "25",
+   "name": "Purrloin",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-26",
+   "localId": "26",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-27",
+   "localId": "27",
+   "name": "Energy Search",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-28",
+   "localId": "28",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-29",
+   "localId": "29",
+   "name": "Patrat",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-3",
+   "localId": "3",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-30",
+   "localId": "30",
+   "name": "Zoroark",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "tk-bw-z-4",
+   "localId": "4",
+   "name": "Minccino",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-5",
+   "localId": "5",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-6",
+   "localId": "6",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-7",
+   "localId": "7",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-8",
+   "localId": "8",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-bw-z-9",
+   "localId": "9",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,633 @@
+{
+ "set": {
+  "id": "sm3.5",
+  "name": "Shining Legends",
+  "printedTotal": 73
+ },
+ "cards": [
+  {
+   "id": "sm3.5-1",
+   "localId": "1",
+   "name": "Bulbasaur",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-10",
+   "localId": "10",
+   "name": "Entei GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-11",
+   "localId": "11",
+   "name": "Torkoal",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-12",
+   "localId": "12",
+   "name": "Larvesta",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-13",
+   "localId": "13",
+   "name": "Volcarona",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-14",
+   "localId": "14",
+   "name": "Reshiram",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-15",
+   "localId": "15",
+   "name": "Litten",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-16",
+   "localId": "16",
+   "name": "Torracat",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-17",
+   "localId": "17",
+   "name": "Incineroar",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-18",
+   "localId": "18",
+   "name": "Totodile",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-19",
+   "localId": "19",
+   "name": "Croconaw",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-2",
+   "localId": "2",
+   "name": "Ivysaur",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-20",
+   "localId": "20",
+   "name": "Feraligatr",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-21",
+   "localId": "21",
+   "name": "Qwilfish",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-22",
+   "localId": "22",
+   "name": "Buizel",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-23",
+   "localId": "23",
+   "name": "Floatzel",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-24",
+   "localId": "24",
+   "name": "Palkia",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-25",
+   "localId": "25",
+   "name": "Manaphy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-26",
+   "localId": "26",
+   "name": "Keldeo",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-27",
+   "localId": "27",
+   "name": "Shining Volcanion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-28",
+   "localId": "28",
+   "name": "Pikachu",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-29",
+   "localId": "29",
+   "name": "Raichu GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-3",
+   "localId": "3",
+   "name": "Venusaur",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-30",
+   "localId": "30",
+   "name": "Voltorb",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-31",
+   "localId": "31",
+   "name": "Electrode",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-32",
+   "localId": "32",
+   "name": "Raikou",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-33",
+   "localId": "33",
+   "name": "Plusle",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-34",
+   "localId": "34",
+   "name": "Minun",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-35",
+   "localId": "35",
+   "name": "Zekrom",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-36",
+   "localId": "36",
+   "name": "Ekans",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-37",
+   "localId": "37",
+   "name": "Arbok",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-38",
+   "localId": "38",
+   "name": "Jynx",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-39",
+   "localId": "39",
+   "name": "Mewtwo GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-4",
+   "localId": "4",
+   "name": "Shroomish",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-40",
+   "localId": "40",
+   "name": "Shining Mew",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-41",
+   "localId": "41",
+   "name": "Latios",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-42",
+   "localId": "42",
+   "name": "Shining Jirachi",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-43",
+   "localId": "43",
+   "name": "Golett",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-44",
+   "localId": "44",
+   "name": "Golurk",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-45",
+   "localId": "45",
+   "name": "Marshadow",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-46",
+   "localId": "46",
+   "name": "Stunfisk",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-47",
+   "localId": "47",
+   "name": "Spiritomb",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-48",
+   "localId": "48",
+   "name": "Purrloin",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-49",
+   "localId": "49",
+   "name": "Liepard",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-5",
+   "localId": "5",
+   "name": "Breloom",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-50",
+   "localId": "50",
+   "name": "Scraggy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-51",
+   "localId": "51",
+   "name": "Scrafty",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-52",
+   "localId": "52",
+   "name": "Zorua",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-53",
+   "localId": "53",
+   "name": "Zoroark GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-54",
+   "localId": "54",
+   "name": "Yveltal",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-55",
+   "localId": "55",
+   "name": "Hoopa",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-56",
+   "localId": "56",
+   "name": "Shining Rayquaza",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-57",
+   "localId": "57",
+   "name": "Shining Arceus",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-58",
+   "localId": "58",
+   "name": "Damage Mover",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-59",
+   "localId": "59",
+   "name": "Energy Retrieval",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-6",
+   "localId": "6",
+   "name": "Carnivine",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-60",
+   "localId": "60",
+   "name": "Great Ball",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-61",
+   "localId": "61",
+   "name": "Hau",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-62",
+   "localId": "62",
+   "name": "Lillie",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-63",
+   "localId": "63",
+   "name": "Pokémon Breeder",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-64",
+   "localId": "64",
+   "name": "Pokémon Catcher",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-65",
+   "localId": "65",
+   "name": "Sophocles",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-66",
+   "localId": "66",
+   "name": "Super Scoop Up",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-67",
+   "localId": "67",
+   "name": "Switch",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-68",
+   "localId": "68",
+   "name": "Ultra Ball",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-69",
+   "localId": "69",
+   "name": "Double Colorless Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-7",
+   "localId": "7",
+   "name": "Shaymin",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-70",
+   "localId": "70",
+   "name": "Warp Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-71",
+   "localId": "71",
+   "name": "Entei GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-72",
+   "localId": "72",
+   "name": "Mewtwo GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-73",
+   "localId": "73",
+   "name": "Pokémon Breeder",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-74",
+   "localId": "74",
+   "name": "Entei GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-75",
+   "localId": "75",
+   "name": "Raichu GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-76",
+   "localId": "76",
+   "name": "Mewtwo GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-77",
+   "localId": "77",
+   "name": "Zoroark GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-78",
+   "localId": "78",
+   "name": "Mewtwo GX",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-8",
+   "localId": "8",
+   "name": "Virizion",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "sm3.5-9",
+   "localId": "9",
+   "name": "Shining Genesect",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

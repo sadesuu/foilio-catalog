@@ -1,0 +1,153 @@
+{
+ "set": {
+  "id": "tk-sm-l",
+  "name": "SM trainer Kit (Lycanroc)",
+  "printedTotal": 30
+ },
+ "cards": [
+  {
+   "id": "tk-sm-l-1",
+   "localId": "1",
+   "name": "Caterpie",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-11",
+   "localId": "11",
+   "name": "Fletchling",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-12",
+   "localId": "12",
+   "name": "Yungoos",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-13",
+   "localId": "13",
+   "name": "Fletchinder",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-14",
+   "localId": "14",
+   "name": "Rockruff",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-15",
+   "localId": "15",
+   "name": "Pikipek",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-16",
+   "localId": "16",
+   "name": "Lycanroc",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-18",
+   "localId": "18",
+   "name": "Makuhita",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-19",
+   "localId": "19",
+   "name": "Hau",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-21",
+   "localId": "21",
+   "name": "Great Ball",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-22",
+   "localId": "22",
+   "name": "Toucannon",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-23",
+   "localId": "23",
+   "name": "Hau",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-25",
+   "localId": "25",
+   "name": "Great Ball",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-27",
+   "localId": "27",
+   "name": "Big Malasada",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-29",
+   "localId": "29",
+   "name": "Rockruff",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-30",
+   "localId": "30",
+   "name": "Lycanroc",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "tk-sm-l-4",
+   "localId": "4",
+   "name": "Trumbeak",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-sm-l-5",
+   "localId": "5",
+   "name": "Fighting Energy",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1168 @@
+{
+ "set": {
+  "id": "ex10",
+  "name": "Unseen Forces",
+  "printedTotal": 115
+ },
+ "cards": [
+  {
+   "id": "ex10-1",
+   "localId": "1",
+   "name": "Ampharos",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/1"
+  },
+  {
+   "id": "ex10-10",
+   "localId": "10",
+   "name": "Octillery",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/10"
+  },
+  {
+   "id": "ex10-100",
+   "localId": "100",
+   "name": "Warp Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/100"
+  },
+  {
+   "id": "ex10-101",
+   "localId": "101",
+   "name": "Blissey ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/101"
+  },
+  {
+   "id": "ex10-102",
+   "localId": "102",
+   "name": "Espeon ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/102"
+  },
+  {
+   "id": "ex10-103",
+   "localId": "103",
+   "name": "Feraligatr ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/103"
+  },
+  {
+   "id": "ex10-104",
+   "localId": "104",
+   "name": "Ho-Oh ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/104"
+  },
+  {
+   "id": "ex10-105",
+   "localId": "105",
+   "name": "Lugia ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/105"
+  },
+  {
+   "id": "ex10-106",
+   "localId": "106",
+   "name": "Meganium ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/106"
+  },
+  {
+   "id": "ex10-107",
+   "localId": "107",
+   "name": "Politoed ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/107"
+  },
+  {
+   "id": "ex10-108",
+   "localId": "108",
+   "name": "Scizor ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/108"
+  },
+  {
+   "id": "ex10-109",
+   "localId": "109",
+   "name": "Steelix ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/109"
+  },
+  {
+   "id": "ex10-11",
+   "localId": "11",
+   "name": "Poliwrath",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/11"
+  },
+  {
+   "id": "ex10-110",
+   "localId": "110",
+   "name": "Typhlosion ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/110"
+  },
+  {
+   "id": "ex10-111",
+   "localId": "111",
+   "name": "Tyranitar ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/111"
+  },
+  {
+   "id": "ex10-112",
+   "localId": "112",
+   "name": "Umbreon ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/112"
+  },
+  {
+   "id": "ex10-113",
+   "localId": "113",
+   "name": "Entei ☆",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/113"
+  },
+  {
+   "id": "ex10-114",
+   "localId": "114",
+   "name": "Raikou ☆",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/114"
+  },
+  {
+   "id": "ex10-115",
+   "localId": "115",
+   "name": "Suicune ☆",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/115"
+  },
+  {
+   "id": "ex10-116",
+   "localId": "116",
+   "name": "Rocket's Persian ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/116"
+  },
+  {
+   "id": "ex10-117",
+   "localId": "117",
+   "name": "Celebi ex",
+   "variants": [
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/117"
+  },
+  {
+   "id": "ex10-12",
+   "localId": "12",
+   "name": "Porygon2",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/12"
+  },
+  {
+   "id": "ex10-13",
+   "localId": "13",
+   "name": "Slowbro",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/13"
+  },
+  {
+   "id": "ex10-14",
+   "localId": "14",
+   "name": "Slowking",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/14"
+  },
+  {
+   "id": "ex10-15",
+   "localId": "15",
+   "name": "Sudowoodo",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/15"
+  },
+  {
+   "id": "ex10-16",
+   "localId": "16",
+   "name": "Sunflora",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/16"
+  },
+  {
+   "id": "ex10-17",
+   "localId": "17",
+   "name": "Typhlosion",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/17"
+  },
+  {
+   "id": "ex10-18",
+   "localId": "18",
+   "name": "Ursaring",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/18"
+  },
+  {
+   "id": "ex10-19",
+   "localId": "19",
+   "name": "Vaporeon",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/19"
+  },
+  {
+   "id": "ex10-2",
+   "localId": "2",
+   "name": "Ariados",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/2"
+  },
+  {
+   "id": "ex10-20",
+   "localId": "20",
+   "name": "Chansey",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/20"
+  },
+  {
+   "id": "ex10-21",
+   "localId": "21",
+   "name": "Cleffa",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/21"
+  },
+  {
+   "id": "ex10-22",
+   "localId": "22",
+   "name": "Electabuzz",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/22"
+  },
+  {
+   "id": "ex10-23",
+   "localId": "23",
+   "name": "Elekid",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/23"
+  },
+  {
+   "id": "ex10-24",
+   "localId": "24",
+   "name": "Hitmonchan",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/24"
+  },
+  {
+   "id": "ex10-25",
+   "localId": "25",
+   "name": "Hitmonlee",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/25"
+  },
+  {
+   "id": "ex10-26",
+   "localId": "26",
+   "name": "Hitmontop",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/26"
+  },
+  {
+   "id": "ex10-27",
+   "localId": "27",
+   "name": "Ho-Oh",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/27"
+  },
+  {
+   "id": "ex10-28",
+   "localId": "28",
+   "name": "Jynx",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/28"
+  },
+  {
+   "id": "ex10-29",
+   "localId": "29",
+   "name": "Lugia",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/29"
+  },
+  {
+   "id": "ex10-3",
+   "localId": "3",
+   "name": "Bellossom",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/3"
+  },
+  {
+   "id": "ex10-30",
+   "localId": "30",
+   "name": "Murkrow",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/30"
+  },
+  {
+   "id": "ex10-31",
+   "localId": "31",
+   "name": "Smoochum",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/31"
+  },
+  {
+   "id": "ex10-32",
+   "localId": "32",
+   "name": "Stantler",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/32"
+  },
+  {
+   "id": "ex10-33",
+   "localId": "33",
+   "name": "Tyrogue",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/33"
+  },
+  {
+   "id": "ex10-34",
+   "localId": "34",
+   "name": "Aipom",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/34"
+  },
+  {
+   "id": "ex10-35",
+   "localId": "35",
+   "name": "Bayleef",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/35"
+  },
+  {
+   "id": "ex10-36",
+   "localId": "36",
+   "name": "Clefable",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/36"
+  },
+  {
+   "id": "ex10-37",
+   "localId": "37",
+   "name": "Corsola",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/37"
+  },
+  {
+   "id": "ex10-38",
+   "localId": "38",
+   "name": "Croconaw",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/38"
+  },
+  {
+   "id": "ex10-39",
+   "localId": "39",
+   "name": "Granbull",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/39"
+  },
+  {
+   "id": "ex10-4",
+   "localId": "4",
+   "name": "Feraligatr",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/4"
+  },
+  {
+   "id": "ex10-40",
+   "localId": "40",
+   "name": "Lanturn",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/40"
+  },
+  {
+   "id": "ex10-41",
+   "localId": "41",
+   "name": "Magcargo",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/41"
+  },
+  {
+   "id": "ex10-42",
+   "localId": "42",
+   "name": "Miltank",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/42"
+  },
+  {
+   "id": "ex10-43",
+   "localId": "43",
+   "name": "Noctowl",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/43"
+  },
+  {
+   "id": "ex10-44",
+   "localId": "44",
+   "name": "Quagsire",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/44"
+  },
+  {
+   "id": "ex10-45",
+   "localId": "45",
+   "name": "Quilava",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/45"
+  },
+  {
+   "id": "ex10-46",
+   "localId": "46",
+   "name": "Scyther",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/46"
+  },
+  {
+   "id": "ex10-47",
+   "localId": "47",
+   "name": "Shuckle",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/47"
+  },
+  {
+   "id": "ex10-48",
+   "localId": "48",
+   "name": "Smeargle",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/48"
+  },
+  {
+   "id": "ex10-49",
+   "localId": "49",
+   "name": "Xatu",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/49"
+  },
+  {
+   "id": "ex10-5",
+   "localId": "5",
+   "name": "Flareon",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/5"
+  },
+  {
+   "id": "ex10-50",
+   "localId": "50",
+   "name": "Yanma",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/50"
+  },
+  {
+   "id": "ex10-51",
+   "localId": "51",
+   "name": "Chikorita",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/51"
+  },
+  {
+   "id": "ex10-52",
+   "localId": "52",
+   "name": "Chinchou",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/52"
+  },
+  {
+   "id": "ex10-53",
+   "localId": "53",
+   "name": "Clefairy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/53"
+  },
+  {
+   "id": "ex10-54",
+   "localId": "54",
+   "name": "Cyndaquil",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/54"
+  },
+  {
+   "id": "ex10-55",
+   "localId": "55",
+   "name": "Eevee",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/55"
+  },
+  {
+   "id": "ex10-56",
+   "localId": "56",
+   "name": "Flaaffy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/56"
+  },
+  {
+   "id": "ex10-57",
+   "localId": "57",
+   "name": "Gligar",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/57"
+  },
+  {
+   "id": "ex10-58",
+   "localId": "58",
+   "name": "Gloom",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/58"
+  },
+  {
+   "id": "ex10-59",
+   "localId": "59",
+   "name": "Hoothoot",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/59"
+  },
+  {
+   "id": "ex10-6",
+   "localId": "6",
+   "name": "Forretress",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/6"
+  },
+  {
+   "id": "ex10-60",
+   "localId": "60",
+   "name": "Houndour",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/60"
+  },
+  {
+   "id": "ex10-61",
+   "localId": "61",
+   "name": "Larvitar",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/61"
+  },
+  {
+   "id": "ex10-62",
+   "localId": "62",
+   "name": "Mareep",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/62"
+  },
+  {
+   "id": "ex10-63",
+   "localId": "63",
+   "name": "Natu",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/63"
+  },
+  {
+   "id": "ex10-64",
+   "localId": "64",
+   "name": "Oddish",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/64"
+  },
+  {
+   "id": "ex10-65",
+   "localId": "65",
+   "name": "Onix",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/65"
+  },
+  {
+   "id": "ex10-66",
+   "localId": "66",
+   "name": "Pineco",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/66"
+  },
+  {
+   "id": "ex10-67",
+   "localId": "67",
+   "name": "Poliwag",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/67"
+  },
+  {
+   "id": "ex10-68",
+   "localId": "68",
+   "name": "Poliwhirl",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/68"
+  },
+  {
+   "id": "ex10-69",
+   "localId": "69",
+   "name": "Porygon",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/69"
+  },
+  {
+   "id": "ex10-7",
+   "localId": "7",
+   "name": "Houndoom",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/7"
+  },
+  {
+   "id": "ex10-70",
+   "localId": "70",
+   "name": "Pupitar",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/70"
+  },
+  {
+   "id": "ex10-71",
+   "localId": "71",
+   "name": "Remoraid",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/71"
+  },
+  {
+   "id": "ex10-72",
+   "localId": "72",
+   "name": "Slowpoke",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/72"
+  },
+  {
+   "id": "ex10-73",
+   "localId": "73",
+   "name": "Slugma",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/73"
+  },
+  {
+   "id": "ex10-74",
+   "localId": "74",
+   "name": "Snubbull",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/74"
+  },
+  {
+   "id": "ex10-75",
+   "localId": "75",
+   "name": "Spinarak",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/75"
+  },
+  {
+   "id": "ex10-76",
+   "localId": "76",
+   "name": "Sunkern",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/76"
+  },
+  {
+   "id": "ex10-77",
+   "localId": "77",
+   "name": "Teddiursa",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/77"
+  },
+  {
+   "id": "ex10-78",
+   "localId": "78",
+   "name": "Totodile",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/78"
+  },
+  {
+   "id": "ex10-79",
+   "localId": "79",
+   "name": "Wooper",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/79"
+  },
+  {
+   "id": "ex10-8",
+   "localId": "8",
+   "name": "Jolteon",
+   "variants": [
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/8"
+  },
+  {
+   "id": "ex10-80",
+   "localId": "80",
+   "name": "Curse Powder",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/80"
+  },
+  {
+   "id": "ex10-81",
+   "localId": "81",
+   "name": "Energy Recycle System",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/81"
+  },
+  {
+   "id": "ex10-82",
+   "localId": "82",
+   "name": "Energy Removal 2",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/82"
+  },
+  {
+   "id": "ex10-83",
+   "localId": "83",
+   "name": "Energy Root",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/83"
+  },
+  {
+   "id": "ex10-84",
+   "localId": "84",
+   "name": "Energy Switch",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/84"
+  },
+  {
+   "id": "ex10-85",
+   "localId": "85",
+   "name": "Fluffy Berry",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/85"
+  },
+  {
+   "id": "ex10-86",
+   "localId": "86",
+   "name": "Mary's Request",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/86"
+  },
+  {
+   "id": "ex10-87",
+   "localId": "87",
+   "name": "Poké Ball",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/87"
+  },
+  {
+   "id": "ex10-88",
+   "localId": "88",
+   "name": "Pokémon Reversal",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/88"
+  },
+  {
+   "id": "ex10-89",
+   "localId": "89",
+   "name": "Professor Elm's Training Method",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/89"
+  },
+  {
+   "id": "ex10-9",
+   "localId": "9",
+   "name": "Meganium",
+   "variants": [
+    "normal",
+    "holo",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/9"
+  },
+  {
+   "id": "ex10-90",
+   "localId": "90",
+   "name": "Protective Orb",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/90"
+  },
+  {
+   "id": "ex10-91",
+   "localId": "91",
+   "name": "Sitrus Berry",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/91"
+  },
+  {
+   "id": "ex10-92",
+   "localId": "92",
+   "name": "Solid Rage",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/92"
+  },
+  {
+   "id": "ex10-93",
+   "localId": "93",
+   "name": "Warp Point",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/93"
+  },
+  {
+   "id": "ex10-94",
+   "localId": "94",
+   "name": "Energy Search",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/94"
+  },
+  {
+   "id": "ex10-95",
+   "localId": "95",
+   "name": "Potion",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/95"
+  },
+  {
+   "id": "ex10-96",
+   "localId": "96",
+   "name": "Darkness Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/96"
+  },
+  {
+   "id": "ex10-97",
+   "localId": "97",
+   "name": "Metal Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/97"
+  },
+  {
+   "id": "ex10-98",
+   "localId": "98",
+   "name": "Boost Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/98"
+  },
+  {
+   "id": "ex10-99",
+   "localId": "99",
+   "name": "Cyclone Energy",
+   "variants": [
+    "normal",
+    "reverse"
+   ],
+   "image": "https://assets.tcgdex.net/en/ex/ex10/99"
+  }
+ ]
+}

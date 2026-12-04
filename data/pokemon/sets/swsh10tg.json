@@ -1,0 +1,249 @@
+{
+ "set": {
+  "id": "swsh10tg",
+  "name": "Astral Radiance Trainer Gallery",
+  "printedTotal": 30
+ },
+ "cards": [
+  {
+   "id": "swsh10tg-TG01",
+   "localId": "TG01",
+   "name": "Abomasnow",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG02",
+   "localId": "TG02",
+   "name": "Flapple",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG03",
+   "localId": "TG03",
+   "name": "Kingdra",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG04",
+   "localId": "TG04",
+   "name": "Frosmoth",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG05",
+   "localId": "TG05",
+   "name": "Gardevoir",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG06",
+   "localId": "TG06",
+   "name": "Wyrdeer",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG07",
+   "localId": "TG07",
+   "name": "Falinks",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG08",
+   "localId": "TG08",
+   "name": "Kleavor",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG09",
+   "localId": "TG09",
+   "name": "Mightyena",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG10",
+   "localId": "TG10",
+   "name": "Galarian Obstagoon",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG11",
+   "localId": "TG11",
+   "name": "Bronzong",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG12",
+   "localId": "TG12",
+   "name": "Hoothoot",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG13",
+   "localId": "TG13",
+   "name": "Starmie V",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG14",
+   "localId": "TG14",
+   "name": "Ice Rider Calyrex V",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG15",
+   "localId": "TG15",
+   "name": "Ice Rider Calyrex VMAX",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG16",
+   "localId": "TG16",
+   "name": "Galarian Articuno V",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG17",
+   "localId": "TG17",
+   "name": "Shadow Rider Calyrex V",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG18",
+   "localId": "TG18",
+   "name": "Shadow Rider Calyrex VMAX",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG19",
+   "localId": "TG19",
+   "name": "Galarian Zapdos V",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG20",
+   "localId": "TG20",
+   "name": "Galarian Moltres V",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG21",
+   "localId": "TG21",
+   "name": "Zacian V",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG22",
+   "localId": "TG22",
+   "name": "Zamazenta V",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG23",
+   "localId": "TG23",
+   "name": "Garchomp V",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG24",
+   "localId": "TG24",
+   "name": "Allister",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG25",
+   "localId": "TG25",
+   "name": "Bea",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG26",
+   "localId": "TG26",
+   "name": "Melony",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG27",
+   "localId": "TG27",
+   "name": "Milo",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG28",
+   "localId": "TG28",
+   "name": "Piers",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG29",
+   "localId": "TG29",
+   "name": "Ice Rider Calyrex VMAX",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "swsh10tg-TG30",
+   "localId": "TG30",
+   "name": "Shadow Rider Calyrex VMAX",
+   "variants": [
+    "holo"
+   ]
+  }
+ ]
+}

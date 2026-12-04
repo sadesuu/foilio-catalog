@@ -1,0 +1,169 @@
+{
+ "set": {
+  "id": "pop2",
+  "name": "POP Series 2",
+  "printedTotal": 17
+ },
+ "cards": [
+  {
+   "id": "pop2-1",
+   "localId": "1",
+   "name": "Entei",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/1"
+  },
+  {
+   "id": "pop2-10",
+   "localId": "10",
+   "name": "Pokémon Park",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/10"
+  },
+  {
+   "id": "pop2-11",
+   "localId": "11",
+   "name": "TV Reporter",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/11"
+  },
+  {
+   "id": "pop2-12",
+   "localId": "12",
+   "name": "Bulbasaur",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/12"
+  },
+  {
+   "id": "pop2-13",
+   "localId": "13",
+   "name": "Cacnea",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/13"
+  },
+  {
+   "id": "pop2-14",
+   "localId": "14",
+   "name": "Luvdisc",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/14"
+  },
+  {
+   "id": "pop2-15",
+   "localId": "15",
+   "name": "Phanpy",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/15"
+  },
+  {
+   "id": "pop2-16",
+   "localId": "16",
+   "name": "Pikachu",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/16"
+  },
+  {
+   "id": "pop2-17",
+   "localId": "17",
+   "name": "Celebi ex",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/17"
+  },
+  {
+   "id": "pop2-2",
+   "localId": "2",
+   "name": "Pidgeot",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/2"
+  },
+  {
+   "id": "pop2-3",
+   "localId": "3",
+   "name": "Raikou",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/3"
+  },
+  {
+   "id": "pop2-4",
+   "localId": "4",
+   "name": "Suicune",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/4"
+  },
+  {
+   "id": "pop2-5",
+   "localId": "5",
+   "name": "Tauros",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/5"
+  },
+  {
+   "id": "pop2-6",
+   "localId": "6",
+   "name": "Venusaur",
+   "variants": [
+    "normal",
+    "holo"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/6"
+  },
+  {
+   "id": "pop2-7",
+   "localId": "7",
+   "name": "Ivysaur",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/7"
+  },
+  {
+   "id": "pop2-8",
+   "localId": "8",
+   "name": "Mr. Briney's Compassion",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/8"
+  },
+  {
+   "id": "pop2-9",
+   "localId": "9",
+   "name": "Multi Technical Machine 01",
+   "variants": [
+    "normal"
+   ],
+   "image": "https://assets.tcgdex.net/en/pop/pop2/9"
+  }
+ ]
+}

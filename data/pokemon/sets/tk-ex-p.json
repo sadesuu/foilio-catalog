@@ -1,0 +1,105 @@
+{
+ "set": {
+  "id": "tk-ex-p",
+  "name": "EX trainer Kit 2 (Plusle)",
+  "printedTotal": 12
+ },
+ "cards": [
+  {
+   "id": "tk-ex-p-1",
+   "localId": "1",
+   "name": "Beldum",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-p-10",
+   "localId": "10",
+   "name": "Professor Cozmo's Discovery",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-p-11",
+   "localId": "11",
+   "name": "Lightning Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-p-12",
+   "localId": "12",
+   "name": "Psychic Energy",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-p-2",
+   "localId": "2",
+   "name": "Electrike",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-p-3",
+   "localId": "3",
+   "name": "Grumpig",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-p-4",
+   "localId": "4",
+   "name": "Meowth",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-p-5",
+   "localId": "5",
+   "name": "Metang",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-p-6",
+   "localId": "6",
+   "name": "Plusle",
+   "variants": [
+    "holo"
+   ]
+  },
+  {
+   "id": "tk-ex-p-7",
+   "localId": "7",
+   "name": "Spoink",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-p-8",
+   "localId": "8",
+   "name": "Energy Search",
+   "variants": [
+    "normal"
+   ]
+  },
+  {
+   "id": "tk-ex-p-9",
+   "localId": "9",
+   "name": "Potion",
+   "variants": [
+    "normal"
+   ]
+  }
+ ]
+}
