@@ -6,12 +6,48 @@
  },
  "cards": [
   {
+   "id": "op_92b0832a946ff80db6c3371349d181b5b09ea441179467ed7436dd2c2aeb4b5d5d05b5f1c41fa38472c34090",
+   "number": "1.0",
+   "name": "Monkey.D.Luffy (P-001) (V.4)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-001-V4"
+  },
+  {
+   "id": "op_c44c624c7aa5d4779f80418b108eb8d5cb8e1de499ae3e9a5aba3f486ba463eb965bf2320f18fe37801f6707",
+   "number": "1.0",
+   "name": "Monkey.D.Luffy (P-001) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-001-V2"
+  },
+  {
    "id": "op_d3dfbc44274186004e3c1b03da4e16b25beec12b1113680e7f3f4bde4e9e365f64f5084431f9241a65a4e813f32941",
    "number": "1/1000",
    "name": "Monkey.D.Luffy (Certificate of our crew) (Oversized)",
    "subType": "Normal",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/MonkeyDLuffy-P-001"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-001-V3"
+  },
+  {
+   "id": "op_f0b2baef02710cd7fb1c88daf3d58380b5f710310dbb3b4de0ee340f3bc7e5c704fd6b1f06b8df16167af1c2be",
+   "number": "30.0",
+   "name": "Jinbe (P-030) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Jinbe-P-030-V2"
+  },
+  {
+   "id": "op_52604b74e861c02ab1b3c18c708f75bec50f586bcd0b4dd56e673c315ffdc725d2b39befc4e84e378a47f1152c",
+   "number": "78.0",
+   "name": "Adio (P-078)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Adio-P-078"
+  },
+  {
+   "id": "op_67a2047589dc08e48ed605b7fc7d02e2af052d2d8fd5c74bb7bf910fb7664edeffb3c0f2f2e29699a96ae15f8a",
+   "number": "89.0",
+   "name": "Tony Tony.Chopper (P-089) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-P-089-V1"
+  },
+  {
+   "id": "op_961e7e883aaf1f61d636c3ef68691202ee719433b9066a9b060131cb33ef4b8c0e27ce04fb6120c96be1ebf6fa",
+   "number": "89.0",
+   "name": "Tony Tony.Chopper (P-089) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-P-089-V2"
   },
   {
    "id": "op_1ad7e9aa9e27c22147a5fd85c3b7b69fd3dc41563bcd15771c1352d1a285e354d16b4ada6f7ca9475542aa059c19e2e4fc",
@@ -74,7 +110,7 @@
    "name": "Yamato (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Yamato-EB01-007"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Yamato-EB01-007-V1"
   },
   {
    "id": "op_87f9e578db278f8ddfbe0e3b502c91ce2492f89e4807f746a4c3daf313cb21055e4ad3c4acec11cf45c84648fd9ece6d41",
@@ -290,7 +326,7 @@
    "name": "Merry Go (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Merry-Go-EB02-041-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Merry-Go-EB02-041-V1"
   },
   {
    "id": "op_118b08f028d6e8d3de8a8ec4c483ef60d6dc3f41f67f3ad1bae65116eb7312c55434dd9e825b5f60f1cc2631a7e762dc8b",
@@ -307,6 +343,55 @@
    "subType": "Foil",
    "rarity": "R",
    "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Jinbe-EB02-055-V2"
+  },
+  {
+   "id": "op_18c57ca98b52cf9e2bbd9298aa2855d158b4708d7a16b15372948903017ac8670618bb572797ab0351825612a3c733ace8",
+   "number": "EB03-006",
+   "name": "Nami (Gift Collection -ONE PIECE Heroines- Set)",
+   "subType": "Foil",
+   "rarity": "R"
+  },
+  {
+   "id": "op_9fd74a4711f84c92111d11d79cfce9a22bc512865cb3c352373463022acd2e3a4669050d2eb7186c36da3138b6ae5211c9",
+   "number": "EB03-006",
+   "name": "Nami (Heroines Battle Vol.2)",
+   "subType": "Normal",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_be3894aa7fd8b1f61d570f55ebeeb81b3edc8e9a7cf347bb1fcaa3f5b9bb56bdf0c27ad0ccb597d7551c8b80dfa7d6d625",
+   "number": "EB03-006",
+   "name": "Nami (Heroines Battle Vol.2 Winner)",
+   "subType": "Foil",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_5fcd8656854345f1fee88aace13fff44d3b824bbe7d0d38dfe0a07b683403dd2c1abdda0ceaa68b7cee4d69360a8d540af",
+   "number": "EB03-025",
+   "name": "Hina (Gift Collection -ONE PIECE Heroines- Set)",
+   "subType": "Foil",
+   "rarity": "R"
+  },
+  {
+   "id": "op_acb19002ee81bbd91cf29e8ea257516185e2b2d5e7c7cc529986088a9926f4fe9feb52873e7e709d4d13e42d28056ca58a",
+   "number": "EB03-042",
+   "name": "Koala (Gift Collection -ONE PIECE Heroines- Set)",
+   "subType": "Foil",
+   "rarity": "SR"
+  },
+  {
+   "id": "op_54ffe01bc3785fcc17f811e0a5611bc7c8b2887283bdb910ea44da4e8e128f574888fb2f9b6a7cba753eaf1f9e966232f6",
+   "number": "EB03-048",
+   "name": "Rebecca (Gift Collection -ONE PIECE Heroines- Set)",
+   "subType": "Foil",
+   "rarity": "R"
+  },
+  {
+   "id": "op_f05147d2d0b642e93c893a7c6efbf6913467257bb29646dc263614324c43004139e09fb7f2d2aa0afa616fdf0f436e0347",
+   "number": "EB03-052",
+   "name": "Shirahoshi (Gift Collection -ONE PIECE Heroines- Set)",
+   "subType": "Foil",
+   "rarity": "R"
   },
   {
    "id": "op_3bc2722306cae7eab397ecaec4f4d2092cd22bbe2c70d3d73dc05229adb3d39f840a83a2c23c8cc21d0c8bdce32f62d6e9",
@@ -344,12 +429,19 @@
    "rarity": "R"
   },
   {
+   "id": "op_d81dca6386e858ef6f66eaea693f3c52ed30f2a1b60ebec6d49f333e144c0f54342bdcde17efb14fbd37b6174c8920ebdc",
+   "number": "EB04-027",
+   "name": "Boa Hancock (Gift Collection -ONE PIECE Heroines- Set)",
+   "subType": "Foil",
+   "rarity": "R"
+  },
+  {
    "id": "op_94d237649d10cdf765503d215cb73f6f0e7e3b34b14f6f35f35018412e1f96d3cec289f486a9926d8bbfeceefb6363fbfe",
    "number": "EB04-028",
    "name": "Ice Time (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Ice-Time-EB04-028-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/Ice-Time-EB04-028"
   },
   {
    "id": "op_4555b6ac1627c6a81cbb2cfe6c0be7b09a50f5f3975ced31451bf93459c8e848fa1c8fee4a7ae2521949c0a202b38206d7",
@@ -357,6 +449,12 @@
    "name": "Kaido (4th Anniversary Treasure Campaign Pack)",
    "subType": "Foil",
    "rarity": "R"
+  },
+  {
+   "id": "op_10854f1802a591ebd7825cc28c4f475387a7f9eb7f453d969754fc93783a03aa2954b23cc08514c479c0572391d9a1251e",
+   "number": "EB04-034",
+   "name": "Charlotte Pudding (Illustration Box Vol.9)",
+   "rarity": "C"
   },
   {
    "id": "op_1017f38bd6c79d1319d6cb3c942f33ffaad5d66f5afd4fc9a244cd4559cc9f2b6d6c2da853d93dfb375695278dac218f1a",
@@ -731,7 +829,7 @@
    "name": "Radical Beam!! (Premium Card Collection -Best Selection Vol. 1-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Radical-Beam-OP01-029"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Radical-Beam-OP01-029"
   },
   {
    "id": "op_ded4c2f745891b027db333803605de2bc88568b3c9198796a12ae4b4d5489ea44c8039e7bdd65df04eeffcd69a71836ffc",
@@ -904,7 +1002,7 @@
    "name": "Paradise Waterfall (Premium Card Collection -Best Selection Vol. 1-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Paradise-Waterfall-OP01-057"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Paradise-Waterfall-OP01-057"
   },
   {
    "id": "op_3b925a09d83f91fc920e703882a09e7f1be471c390d49bd795a08e5892ca32293e2d6b3993a36e16156a47d16dca814353",
@@ -1073,7 +1171,7 @@
    "name": "Shanks (Championship 2023) [Serial Number]",
    "subType": "Foil",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/Shanks-OP01-120"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Shanks-OP01-120"
   },
   {
    "id": "op_c86df4769e73e1fd1a261adbdfa66bd12a7f6e59f7ce74a0d0e0e817f9d49007cdd84f2cb927fe60ceae4423421cfe505a",
@@ -1103,7 +1201,7 @@
    "name": "Curly.Dadan (Premium Card Collection -Best Selection Vol. 1-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/CurlyDadan-OP02-005"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/CurlyDadan-OP02-005"
   },
   {
    "id": "op_69c7b8d78cef2a0a72c8fe0bed71d288c0541737391dfb1b98bd986d0384cc9244298a0e1fca932e9e115eb0367023ce48",
@@ -1517,7 +1615,7 @@
    "name": "Ice Age (Premium Card Collection -Best Selection Vol. 1-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Ice-Age-OP02-117"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Ice-Age-OP02-117"
   },
   {
    "id": "op_53802f7c1c75f84718fcfea2def82fa379005b3df432d163ac1d5f38c29dc0e8a1a4e6e98c907267933efd56a1af30b8f4",
@@ -2090,7 +2188,7 @@
    "name": "Thunder Bolt (Premium Card Collection -Best Selection Vol. 1-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Thunder-Bolt-OP03-121"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Thunder-Bolt-OP03-121"
   },
   {
    "id": "op_93a2ac76f2c10a4b4638bf64aac6d391c228887638e13655ca9e92d18e9b8e6c25c308b84179105c2b2157762ab98ab5d0",
@@ -2272,7 +2370,7 @@
    "name": "Charlotte Amande (Premium Card Collection -Best Selection Vol. 1-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Charlotte-Amande-OP04-105"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Charlotte-Amande-OP04-105"
   },
   {
    "id": "op_4a48d34c374cf28ba26f2e87eb49134bb9739ed71d0117ec88f110c7967c8bf4d34cce93c052add45e798fdce1a61a7ba2",
@@ -2581,7 +2679,7 @@
    "name": "Rob Lucci (Illustration Box EX)",
    "subType": "Foil",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Rob-Lucci-OP05-093-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Rob-Lucci-OP05-093-V1"
   },
   {
    "id": "op_d7929fa5a94bbb1b420c2db6fc8edb22ea179065267dcb19ffa7d13673326015098a17939a3ddb5f1bc77b36ba4f3853ce",
@@ -3103,7 +3201,7 @@
    "name": "Monkey.D.Luffy - OP07-033 (3rd Anniversary Treasure Campaign Pack)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/MonkeyDLuffy-OP07-033-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/MonkeyDLuffy-OP07-033-V1"
   },
   {
    "id": "op_832b8d07b07f59cbfcb747a24752613a7c09951ccc0bace27d7a04d8c35b3ad59a36cd621c7e946a905a6c65f0babc0e9b",
@@ -3111,7 +3209,7 @@
    "name": "More Pizza!! (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/More-Pizza-OP07-037"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/More-Pizza-OP07-037-V1"
   },
   {
    "id": "op_60e7bd4e66cfdab205ad30965c96617b0ae29be6f6e874d4373f8f42e898134e5eb7df09451352a633812825b0a28c4058",
@@ -3159,7 +3257,7 @@
    "name": "Dracule Mihawk (Seven Warlords of the Sea Binder Set)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Dracule-Mihawk-OP07-044-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Dracule-Mihawk-OP07-044-V1"
   },
   {
    "id": "op_106b0bdbba7383f8edfe62272db16753e80a6ca42b6ba6499eacf17286205ad43d410caa781c2e3379e9657265e01fab67",
@@ -3222,7 +3320,7 @@
    "name": "Trafalgar Law (Seven Warlords of the Sea Binder Set)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Trafalgar-Law-OP07-047-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Trafalgar-Law-OP07-047-V3"
   },
   {
    "id": "op_51d8cf1fbeb9b61b4d3a7221f31d05529f0f02cb759f19e866b14888c48433e84fc767cc5e36ffe7fc9caf55cdbfdc4774",
@@ -3238,7 +3336,7 @@
    "name": "Donquixote Doflamingo (Seven Warlords of the Sea Binder Set)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Donquixote-Doflamingo-OP07-048-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Donquixote-Doflamingo-OP07-048-V1"
   },
   {
    "id": "op_db9d7b896e7d204bdf42ed4831458ebb44485e48741fbe51d12d484a16428cb728256d671a327b2039367dc9c0342d202e",
@@ -3286,7 +3384,7 @@
    "name": "Portgas.D.Ace - OP07-053 (3rd Anniversary Treasure Campaign Pack)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/PortgasDAce-OP07-053-V4"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/PortgasDAce-OP07-053-V5"
   },
   {
    "id": "op_e3f6dc5dc2b206a2b9aeda0ad5b120f2bfec019eb670d406216d3be95a465da6d23b45e1b6da305b0d0dbf41defd69e56e",
@@ -3302,7 +3400,7 @@
    "name": "Perfume Femur (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Perfume-Femur-OP07-057"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Perfume-Femur-OP07-057-V1"
   },
   {
    "id": "op_0918e7d0224d3a73917fe46a765451fa9a1e6f59c32e2bd44584e6a1d27ece768ea79213acda4a520e9ac27605637703bf",
@@ -3480,7 +3578,7 @@
    "number": "OP07-109",
    "name": "Monkey.D.Luffy (Championship 2024 World Final 3rd Place)",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/MonkeyDLuffy-OP07-109-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-OP07-109-V1"
   },
   {
    "id": "op_839ad6ffed254f4aaf569ba124c55df3e43acbd9e4cca7eddb5ce88e94c9fdcb46273a734dbdbb359f34758e53b8cbdfd4",
@@ -3501,14 +3599,14 @@
    "number": "OP07-109",
    "name": "Monkey.D.Luffy (Championship 2024 World Final 2nd Place)",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/MonkeyDLuffy-OP07-109-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-OP07-109-V2"
   },
   {
    "id": "op_d050de38e96e08c80bdd5916ae974071e2d970368a13a08c8892ae963b84ebc7b783db0bca26585abfe20a24a1eaa9d68f",
    "number": "OP07-109",
    "name": "Monkey.D.Luffy (Championship 2024 World Final 1st Place)",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/MonkeyDLuffy-OP07-109-V3"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-OP07-109-V3"
   },
   {
    "id": "op_d25381e3f91aa9d2f19a144b37bd5c0b1a453bff8cf39994f492feb34ab850daac5742f16721e96b51c4d6deeee1156cbb",
@@ -3562,7 +3660,7 @@
    "name": "Blaze Slice (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Blaze-Slice-OP07-116-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Blaze-Slice-OP07-116-V1"
   },
   {
    "id": "op_7bf99ce54c48085bb0ffccb5d7cfcc003312ff989c2dbea0ee9fe6a88d1905bd46f61ad5b9c75417d2cba094340b61643d",
@@ -3578,7 +3676,7 @@
    "name": "Portgas.D.Ace (Serial Numbered)",
    "subType": "Foil",
    "rarity": "SEC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/PortgasDAce-OP07-119"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/PortgasDAce-OP07-119"
   },
   {
    "id": "op_979b0c24bc921a07588b2bcb58006753c7a65230fa198dd3443b7f4b1bd3919edc0260fd07db5dbd731d1b41b34d9bcb31",
@@ -3616,7 +3714,7 @@
    "name": "Electrical Luna (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Electrical-Luna-OP08-036-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Electrical-Luna-OP08-036-V1"
   },
   {
    "id": "op_5dc89647af3743d92f33304824c43fc85047764060c3fa17d75606619db6450dca5edc6748eab7c815bee3baba0c6a66af",
@@ -3713,7 +3811,7 @@
    "name": "Kalgara (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Kalgara-OP08-099"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Kalgara-OP08-099-V1"
   },
   {
    "id": "op_efe061c7fcb02b8e5f1d8a9d2a7669d88a2a1748ceb2dfc17e77655d24d5103da05bec1f220c6f98eba4988c60a838bb68",
@@ -3721,7 +3819,7 @@
    "name": "Jewelry Bonney (Illustration Box EX)",
    "subType": "Foil",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Jewelry-Bonney-OP08-105-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Jewelry-Bonney-OP08-105-V1"
   },
   {
    "id": "op_93d5d2a32df0ec979767613dc17b5e380874556cb7e2fe49de3266b0cbf991e0a169e35247842e7b449899c6cd5af93f49",
@@ -3781,7 +3879,8 @@
    "id": "op_bb03818f1cbdf61a3b8b54e12f79a61e2a752832dc6c410de4064ffbb7c9b54517669da700da86cb205797fd67ed4f2dd5",
    "number": "OP09-002",
    "name": "Uta (Treasure Cup 2025)",
-   "rarity": "R"
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Uta-OP09-002-V1"
   },
   {
    "id": "op_c55c0351ddab73c3119d6ea07b2147c65d7cd0a39b0b2c0ab15fe2d9442efca5289036a2ee12d608b97494b1295fa13151",
@@ -3820,7 +3919,7 @@
    "name": "Building Snake (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Building-Snake-OP09-008"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Building-Snake-OP09-008-V1"
   },
   {
    "id": "op_7494e83cf23abdabb003b5ca9ff83e541e0761496f98d5beeac54f5e9fca4337cd60064f7d6f98744a7ec9e76d4257c0a7",
@@ -4011,7 +4110,7 @@
    "name": "Nami (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Nami-OP09-070"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Nami-OP09-070-V1"
   },
   {
    "id": "op_51c71a8cb01a3902974b8b44afb0ee533a72d4fded0399d1ac117ba7b8f68274513abe4c19bd55075f9d8192e3d4658d1e",
@@ -4035,7 +4134,7 @@
    "name": "Gum-Gum Lightning (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Gum-Gum-Lightning-OP09-077"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Gum-Gum-Lightning-OP09-077-V1"
   },
   {
    "id": "op_cc89f7308b7af6d20f5f6a3a28eb6e7c63c90e402a06909daeb9b5cf2d6347a5da285e92d783fe53b5c8339da79811335d",
@@ -4088,7 +4187,21 @@
    "name": "Laffitte (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Laffitte-OP09-095"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Laffitte-OP09-095-V1"
+  },
+  {
+   "id": "op_9e7a1f8719c259b950553e3e2e5076ba20a0accdd698fb42655621cf2825e5184b3c3173bb4a9bba3b0da15fd395b3935e",
+   "number": "OP09-099",
+   "name": "Fullalead (Winner Pack 2026 Vol. 4)",
+   "subType": "Foil",
+   "rarity": "C"
+  },
+  {
+   "id": "op_d8ff072f505333d90cf7cbdf1741a12c5b8c5fccf4aabe1dacb6f82bfbab5fd4142fb1d1784295e80b56be15215ac7718b",
+   "number": "OP09-099",
+   "name": "Fullalead (Tournament Pack 2026 Vol. 4)",
+   "subType": "Normal",
+   "rarity": "C"
   },
   {
    "id": "op_00bee28c4861bbf2ad9659d9cb39ffc5d769dd5b91d6b1266e4517d2ed45f29fffbb3b2faa8c6daa2b3ceee7e45ff84d52",
@@ -4160,7 +4273,7 @@
    "name": "Dereshi! (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Dereshi-OP09-117"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Dereshi-OP09-117-V1"
   },
   {
    "id": "op_eb0bf5da6bd7f03f10a488ace1cda055a606d45e189e213145ac13cc2eef0969e6cb9074c38931e2e4d55be68b1bc2628e",
@@ -4214,7 +4327,7 @@
    "name": "Kouzuki Momonosuke (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Kouzuki-Momonosuke-OP10-028"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Kouzuki-Momonosuke-OP10-028-V1"
   },
   {
    "id": "op_02a332bc50ea3eb150ad087afc9cea255f8879f88a5360dd97ea107f7243e8ede68a1fa038c86e866d09cd60ff11c54aae",
@@ -4281,7 +4394,7 @@
    "name": "Sabo (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Sabo-OP10-049"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Sabo-OP10-049-V1"
   },
   {
    "id": "op_403864a7f4dd6cae6903cf10eac7bd1d9d84158270baecbf4bfd87c7c5f98bccbfd914bf5feb794f97b61777740934129e",
@@ -4305,6 +4418,12 @@
    "subType": "Foil",
    "rarity": "R",
    "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Leo-OP10-057"
+  },
+  {
+   "id": "op_88f4825a0e1482d80d7eda9d54683291a6608634cf8fc53a55e442b1b46a19318151aeef1b333d73cf33fa98767d778c36",
+   "number": "OP10-063",
+   "name": "Vinsmoke Sanji (Illustration Box Vol.9)",
+   "rarity": "R"
   },
   {
    "id": "op_572107c2bf2f254c866024f0ad6cb2ad25c2c0fbdd79cfce53dc36b66b46935dc21a0adfa66f1cac4857540befd4dde02a",
@@ -4358,7 +4477,7 @@
    "name": "Perona (Premium Card Collection -Best Selection Vol. 4-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Perona-OP10-092"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Perona-OP10-092-V1"
   },
   {
    "id": "op_9673049f44d15f26bd7c2a6cb72dae4a796b502a1107ac740675d49ebdd9bb38a45af2111f23fca414c9e242055286cbca",
@@ -4404,7 +4523,7 @@
    "name": "Scratchmen Apoo (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Scratchmen-Apoo-OP10-108-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/Scratchmen-Apoo-OP10-108-V1"
   },
   {
    "id": "op_42ab40403eb53cd6bc15fa9a7797077c615e83697641b790a278ebbde955418fc216416f8d98d57805b0616e2797bcf320",
@@ -4543,6 +4662,12 @@
    "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Shirahoshi-OP11-030-V1"
   },
   {
+   "id": "op_4e47eb57c88b668a86370659fc45254d7bafca617bff2c08b35724290dbe7e6cd9c17a5f5eb4744bd53d573d33b9c22815",
+   "number": "OP11-040",
+   "name": "Monkey.D.Luffy (Large Scale Extra Grand Battle 2026)",
+   "rarity": "L"
+  },
+  {
    "id": "op_28dbdc1688950723be74fb10ebff612955dff54102752346cf1591f05bceaf31ea5f844fab63b2f7a9f1ac0dea75cbfbc3",
    "number": "OP11-041",
    "name": "Nami (Whole Cake Island Arc)",
@@ -4579,7 +4704,7 @@
    "name": "Let's Crash This Wedding!!! (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Lets-Crash-This-Wedding-OP11-060"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Lets-Crash-This-Wedding-OP11-060-V1"
   },
   {
    "id": "op_9b430f31192b73f5e5c9725b2e22bc7f91678e4e5c79c7b82ca35bf2d8c52f33148f4eafe432ab1710e3e7219f570157a8",
@@ -4668,7 +4793,21 @@
    "name": "Shakuyaku (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Shakuyaku-OP12-006-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Shakuyaku-OP12-006-V1"
+  },
+  {
+   "id": "op_19f1f5473bc2eb6a2e148361cde3e1048780fde26d5429d0002af46429201fe748e9fe5c0fba110238d495f75e1b82e0ac",
+   "number": "OP12-008",
+   "name": "Shanks (OP12-008) (Mini Case Set Vol. 3 Sunohara Artwork)",
+   "subType": "Foil",
+   "rarity": "R"
+  },
+  {
+   "id": "op_7c233e9f2309671f21d12f78e477790b1c7841039ea7b5fec29c882c954500283994e1e0d21cd7787a3d5f4e37e6aea66d",
+   "number": "OP12-008",
+   "name": "Shanks (OP12-008) (Mini Case Set Vol. 3 Ryuda Artwork)",
+   "subType": "Foil",
+   "rarity": "R"
   },
   {
    "id": "op_97cc5c69efed3d4c2e23dbe4ee6114bdbddfb1857bc07eefde6afe31b89402df0242abeb4b969f18639ae328bc53903dbf",
@@ -4697,8 +4836,7 @@
    "id": "op_7780f774bf25313eeea85b6c29f8582cc891974d493b1790d0866adc475d740f13bfd641f5411901291974fd19fdf98045",
    "number": "OP12-020",
    "name": "Roronoa Zoro (Serial Numbered)",
-   "rarity": "L",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/Roronoa-Zoro-OP12-020-V1"
+   "rarity": "L"
   },
   {
    "id": "op_77f06a47988587fb8d2648decff15fe6dfb3df07c0394f13c585ce83095873afea129dd36274ffc40f51c2708fc595361b",
@@ -4713,7 +4851,7 @@
    "name": "Kuina (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Kuina-OP12-026-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Kuina-OP12-026-V1"
   },
   {
    "id": "op_f054fa1dc8f9562b94215d0049535daf017db83870cdd3193e98132159ffac40b576cddcea9a4479273deafab37e9d6bda",
@@ -4804,7 +4942,7 @@
    "name": "Hina (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Hina-OP12-051-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Hina-OP12-051-V1"
   },
   {
    "id": "op_3e08adf86428827a03232bb7b3fe605463c5de0b90a8acd3503c98d2c69af6a63c70a6486b6b5d74d79e511461512f93dd",
@@ -4827,6 +4965,13 @@
    "name": "Vinsmoke Sora (CS 26-27 Celebration Pack)",
    "subType": "Foil",
    "rarity": "R"
+  },
+  {
+   "id": "op_cd1b8cc22f470e9d9c8a2d614f7f0270b00fc13c4702c84de7f3859ad40f85d955cb7ac4fbf104f37096f82d17724a9be3",
+   "number": "OP12-063",
+   "name": "Vinsmoke Reiju (Gift Collection -ONE PIECE Heroines- Set)",
+   "subType": "Foil",
+   "rarity": "SR"
   },
   {
    "id": "op_61f198e5ce3c041d3078b32de7734a232a3feea2f1619090361ee0977b46883ba5ef663e3215555bfb7ee7423e73615811",
@@ -4955,7 +5100,7 @@
    "name": "Hair Removal Fist (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Hair-Removal-Fist-OP12-098-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Hair-Removal-Fist-OP12-098-V1"
   },
   {
    "id": "op_62bf508f5d65add42b59c6afdb38b74998af76f401813dc96d18fe582ae943d7cddf77bd9bd79e04b4f16a3fd16dadfadd",
@@ -4977,7 +5122,7 @@
    "name": "Baby 5 (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Baby-5-OP12-112-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Baby-5-OP12-112-V3"
   },
   {
    "id": "op_4066af85182b64102e499a3a464c88f6756950f14ec98a7e8ca7ea855f9a868dbd51c154774192b9e63e950276103584b0",
@@ -5008,6 +5153,13 @@
    "subType": "Normal",
    "rarity": "R",
    "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Baby-5-OP12-112-V1"
+  },
+  {
+   "id": "op_691fbf70c40164df54c787ee9ede182531b9d8f8370f4eedefc396e87254ee3c7aee548745576c521c37953416cfea39fc",
+   "number": "OP12-118",
+   "name": "Jewelry Bonney (Gift Collection -ONE PIECE Heroines- Set)",
+   "subType": "Foil",
+   "rarity": "SEC"
   },
   {
    "id": "op_23ea2ac291acb829cda2d6143fb521f988163909d2411419ffd15a4313a7a37783f4b0f1f4d7683030cbc0ff5a876b4632",
@@ -5042,6 +5194,13 @@
    "id": "op_1b22bc8370af2efbcc90e6860524173cef3a2ebe845d1d51df0e0e43fd9d2404ff8410c5320c3516a6eae4982ecdb4d01a",
    "number": "OP13-002",
    "name": "Portgas.D.Ace (Sound Loader Ace and Sabo Edition 2026)",
+   "subType": "Foil",
+   "rarity": "L"
+  },
+  {
+   "id": "op_bc971e3ac467d1f20fdc9450a8311c6124c97c9a3e9d2b6cdd23729b2525acb7ce145c174984d67c12f8af0e25dfc97572",
+   "number": "OP13-002",
+   "name": "Portgas.D.Ace (Large Scale Extra Grand Battle 2026)",
    "subType": "Foil",
    "rarity": "L"
   },
@@ -5128,7 +5287,14 @@
    "name": "Roronoa Zoro (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Roronoa-Zoro-OP13-037-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/Roronoa-Zoro-OP13-037-V1"
+  },
+  {
+   "id": "op_5f3152d4292c076b79a59949fbe82c354de4a1676a8b794a3227a9b120cb51128494180b82745f8b7011b5d7d16c30a533",
+   "number": "OP13-040",
+   "name": "I Know You're Strong... So I'll Go All Out from the Very Start!!! (Winner Pack 2026 Vol. 4)",
+   "subType": "Foil",
+   "rarity": "R"
   },
   {
    "id": "op_d8151dced1fee7b0ec8a80d11219911558621669ac084ae392cb97fde28207f27c605b29125d03d4ee240d5b3e8e4b94a3",
@@ -5138,12 +5304,19 @@
    "rarity": "R"
   },
   {
+   "id": "op_fe477956bbc6a634a9c6aba69ab314294214fab1c59a1ab5abcdd4375e5352aedef154d09ac5b36952d8a07a98a83e881d",
+   "number": "OP13-040",
+   "name": "I Know You're Strong... So I'll Go All Out from the Very Start!!! (Tournament Pack 2026 Vol. 4)",
+   "subType": "Normal",
+   "rarity": "R"
+  },
+  {
    "id": "op_0dac7bc6a7d5dc5045dfabb0499c51a574d6ced626a91dc79677837fac65e16efcb60a23b9d2f086b1ea992c8099c6ec4d",
    "number": "OP13-043",
    "name": "Otama (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Otama-OP13-043-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/Otama-OP13-043-V1"
   },
   {
    "id": "op_3ce17daa971502e9f727e3323e57f64ee7ac6766f66bae885b09bb370ac61e7676764fe2ef58a5ee4464ef8439d89534b4",
@@ -5176,6 +5349,20 @@
    "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Vista-OP13-046-V1"
   },
   {
+   "id": "op_6a1eb2434756f9cc64bf9242509d70ecae3f3bcddaf0637473c96dfd8ec06a3ef0d70fcbdac5c03e2cd0a7ecebaf586ae1",
+   "number": "OP13-051",
+   "name": "Boa Hancock (OP13-051) (Mini Case Set Vol. 3 Sunohara Artwork)",
+   "subType": "Foil",
+   "rarity": "R"
+  },
+  {
+   "id": "op_b7b750f3f5fac1ae91deb4ccd0490ab2ad5f1621a4645254df8ee304950b119b6b8b49910a88b1f4738dce8687e26ad3fd",
+   "number": "OP13-051",
+   "name": "Boa Hancock (OP13-051) (Mini Case Set Vol. 3 Ryuda Artwork)",
+   "subType": "Foil",
+   "rarity": "R"
+  },
+  {
    "id": "op_837c7b6768fd9d9be238c2e71323b7e86f109096bfe08f96d0fc0759fb52bdf1f4f35d529a8fac9dff953cd63c3f5f825c",
    "number": "OP13-057",
    "name": "If I Bowed Down to Power, What's the Point in Living? (3rd Anniversary Treasure Campaign Pack)",
@@ -5188,7 +5375,7 @@
    "name": "Kouzuki Oden (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Kouzuki-Oden-OP13-063-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Kouzuki-Oden-OP13-063-V1"
   },
   {
    "id": "op_8a867e5dc77b97cc90ce2280f5b5ec96c048dd0e466cdf6b50842a10428cfb73fedf4f93dfa068e6fad40f329644da794b",
@@ -5219,7 +5406,7 @@
    "name": "Buggy (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Buggy-OP13-072-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/Buggy-OP13-072-V1"
   },
   {
    "id": "op_4a7c19d7ac77c48fd222922ee0caecb58a5b7fe2c59d6585a4cae333f999b257e51df8f37a44e31ac505519a5d43d96310",
@@ -5227,7 +5414,7 @@
    "name": "Saint Shalria (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Saint-Shalria-OP13-086-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Saint-Shalria-OP13-086-V1"
   },
   {
    "id": "op_0360359184115bfc9da0b8ce722ce99ada43a0378325c0d94e0237cecba44f85281da820a7b3d6b4bc78fbb19c359fe79b",
@@ -5257,7 +5444,7 @@
    "name": "Saint Mjosgard (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Saint-Mjosgard-OP13-092-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/Saint-Mjosgard-OP13-092-V1"
   },
   {
    "id": "op_ad026b2779efb9172c56bfbb157dd952629165c50a7a5ae9650a9fd35745fedb5f4f821ba8becfcd410ccb3c3aad7f7eaf",
@@ -5340,7 +5527,7 @@
    "name": "Eustass\"Captain\"Kid (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/EustassCaptainKid-OP14-014-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/EustassCaptainKid-OP14-014-V1"
   },
   {
    "id": "op_4a6c5e49dc0aaa2bb76254a2bc019e7373a38f314586d37c82baf8911404e3a92fb5b4f20616e5021cfff82f163f186eff",
@@ -5407,6 +5594,13 @@
    "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Perona-OP14-033-V1"
   },
   {
+   "id": "op_eaf01e16536c2e548693ea501cc5c2098c7fd6e25bbfcd0cffae0732fc62d86c33eb3c5a2c0e29435a1541dc44fef5d6a3",
+   "number": "OP14-033",
+   "name": "Perona (Large Scale Extra Grand Battle 2026)",
+   "subType": "Foil",
+   "rarity": "SR"
+  },
+  {
    "id": "op_fae83d72f85f89ca89eb964bcd206ad40fe6a9dd836adc2ca11b23133bb26547109e837e9ea768364dbd9a3c287ff83acf",
    "number": "OP14-033",
    "name": "Perona (Extra Grand Battle for Stores Fall 2026)",
@@ -5419,7 +5613,7 @@
    "name": "For Fun (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/For-Fun-OP14-037-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/For-Fun-OP14-037-V1"
   },
   {
    "id": "op_a42f96b89491b015cb0c438e9fd0bfe27424fcdc48365f26e8f947805bb4e7b04d90e48da18a227132921f3acb42be3aa5",
@@ -5460,7 +5654,7 @@
    "name": "Disappointed? (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Disappointed-OP14-099-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/Disappointed-OP14-099-V1"
   },
   {
    "id": "op_1be036c024ed9cad6e5b5836e6e6b9667bea1fdb5cc5e1462552f66e45ef1e47a25c07c90a7d66a47f3ebf39bf5298b6ff",
@@ -5513,6 +5707,13 @@
    "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Silvers-Rayleigh-OP14-108-V2"
   },
   {
+   "id": "op_c53161c173ad9b91a93d752a0a83332ceb57ada3fe38e41d121d8be6a859c6cba05b182391d512950f169a1c33f9ad7e77",
+   "number": "OP14-111",
+   "name": "Perona (Gift Collection -ONE PIECE Heroines- Set)",
+   "subType": "Foil",
+   "rarity": "R"
+  },
+  {
    "id": "op_e4c6b724a30a4b888b9a5670a4b41e8002a4fa8eecb29af19ee7f1b0ada42667692e4b6f5ae087612fa1da357f5a5062a0",
    "number": "OP14-112",
    "name": "Boa Hancock (CS 26-27 Regionals Season 1)",
@@ -5563,12 +5764,26 @@
    "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Enel-OP15-060-V1"
   },
   {
+   "id": "op_71f0c31bf9ee0d7423864c5e47e9e88e874c8d3cdb2ebcc16a6c65e49ad2f49b0d0ccc7b16e9f529ce81f2b6fe2480ba42",
+   "number": "OP15-066",
+   "name": "Satori (Tournament Pack 2026 Vol. 4)",
+   "subType": "Normal",
+   "rarity": "R"
+  },
+  {
+   "id": "op_80eb2f33e4808767abc2d1913d8c81a86862843066bb3201af820ad734783ec72ff2ba5e7c95ee0a6a252cb87b44a3c42b",
+   "number": "OP15-066",
+   "name": "Satori (Winner Pack 2026 Vol. 4)",
+   "subType": "Foil",
+   "rarity": "R"
+  },
+  {
    "id": "op_936f729512761dbb6e87b6f2442f4a4be5eefba59297f1b7d133d9dbfce1284102c98ce5d766c7bca5c0a1ff893e635ebb",
    "number": "OP15-075",
    "name": "El Thor (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/El-Thor-OP15-075-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/El-Thor-OP15-075-V1"
   },
   {
    "id": "op_4ee59562927be5853a1c6445ed05a90b6b668a00626140b8585afac8faced41b0a322ba01f2eafb4ff7be853ababfcbde6",
@@ -5583,7 +5798,7 @@
    "name": "Nami (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Nami-OP15-108-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/Nami-OP15-108-V1"
   },
   {
    "id": "op_5b8ee7406c32a4ee5bc155b208030ba58bb58355a419e8acc0cfc272e9d1ff95daa20611b85007625064ade3aea97eb722",
@@ -5611,6 +5826,18 @@
    "name": "Portgas.D.Ace (Official Playmat - Flame-Flame Fruit Coliseum Edition)",
    "subType": "Foil",
    "rarity": "L"
+  },
+  {
+   "id": "op_e9bd5f44fbed5fffb856870be07532fed98eea15313a1b6d928c6cbea262aeba971d4457c546cff86065cbe45a8a25e727",
+   "number": "OP16-006",
+   "name": "Shanks (Illustration Box Vol.10)",
+   "rarity": "C"
+  },
+  {
+   "id": "op_faf701d7c9145e937cad3b3fc62f78ed5940036d8f6953fff39bb89077d6e591f9232a8d43a7438f13696c4859899b530a",
+   "number": "OP16-012",
+   "name": "Benn.Beckman (Illustration Box Vol.10)",
+   "rarity": "R"
   },
   {
    "id": "op_081c8a9c23709a5cdb2efce0a97b90bde1706bbc6651e5c8d7dc17fa29c0dbe15f3ae759bba5e1ea8402ca846c45062b16",
@@ -5646,31 +5873,27 @@
    "id": "op_2bbe3a6715229834d074efcba8870e2e86feb182764a500bdf4017ffbe7a1aef8646caac65dff445eb7cdf9824fc",
    "number": "P-001",
    "name": "Monkey.D.Luffy (001) (Online Regional 2024 Vol. 2) [Winner]",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/MonkeyDLuffy-P-001"
+   "rarity": "PR"
   },
   {
    "id": "op_4f697ee8a15757c18062444e3719197cbaf833c7635e091eebcf82a1e3725cceb934e3d8bb67984b8cb188e1edd9",
    "number": "P-001",
    "name": "Monkey.D.Luffy (001) (Offline Regional 2024 Vol. 2) [Finalist]",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-001-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_510e38bbe3d87b9654a515cd3b93b5357d5a5b2af8a0d446c5879acd04c3de8bd9a070b715da4d00fe0c61214d34",
    "number": "P-001",
    "name": "Monkey.D.Luffy (001) (Online Regional 2024 Vol. 2) [Participant]",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-001-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_590f6ead39e7476fd8027098485ac8c9cbd7f3a56d67bb5e72411dee51588f45a6a67afe56b6e1767c9c9abb7869",
    "number": "P-001",
    "name": "Monkey.D.Luffy (001) (Online Regional 2024 Vol. 2) [Finalist]",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/MonkeyDLuffy-P-001"
+   "rarity": "PR"
   },
   {
    "id": "op_70e676e9a0bc325cdb03262b169bbec044f38dc4bb10e360a399678400466010f0017bde4b54596aa9c7bea80700",
@@ -5678,22 +5901,20 @@
    "name": "Monkey.D.Luffy (Promotion Pack 2022)",
    "subType": "Normal",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/MonkeyDLuffy-P-001"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/MonkeyDLuffy-P-001-V6"
   },
   {
    "id": "op_910010f48295cf76e702efd39d70bb10d3d35db8877035ff9367948071e3d9cc4105526c3cb1f0e06f397aaa7074",
    "number": "P-001",
    "name": "Monkey.D.Luffy (001) (Offline Regional 2024 Vol. 2) [Participant]",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-001-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_c81accba0f64a9b0753215e287443c3c28ca6e166081b8b78c585f72d783bbb4fdc909be12d30480209b11b472f3",
    "number": "P-001",
    "name": "Monkey.D.Luffy (001) (Offline Regional 2024 Vol. 2) [Winner]",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournament-Promos-Japanese/MonkeyDLuffy-P-001"
+   "rarity": "PR"
   },
   {
    "id": "op_d86306367f4f5d76780a54ba22757a5eaae03135caeaf93aacf6f00014e26729a40f058fb43bf38eb34915fc5f75",
@@ -5740,16 +5961,14 @@
    "number": "P-003",
    "name": "Eustass\"Captain\"Kid (Offline Regional 2024 Vol. 2) [Participant]",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/EustassCaptainKid-P-003-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_4ad8ca32f714c3290c729393aec6998db95b4b488698b4c0e88d218473add13052b43185e7d8ef3b2b71c6d8c953",
    "number": "P-003",
    "name": "Eustass\"Captain\"Kid (Offline Regional 2024 Vol. 2) [Finalist]",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/EustassCaptainKid-P-003-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_634aad6e323d20f677d1a9bbd8ab53283833a5b97622727736c99e5e95549829bc09c57069cc3a746e44efeb9cdb",
@@ -5771,8 +5990,7 @@
    "id": "op_add50d46f00f3e2defafb79d0ece4274cca6f42e0ef4d8400dc81dc882163effda95f87e6139ce5908eccd4495cd",
    "number": "P-003",
    "name": "Eustass\"Captain\"Kid (Offline Regional 2024 Vol. 2) [Winner]",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/EustassCaptainKid-P-003"
+   "rarity": "PR"
   },
   {
    "id": "op_d84e4eae7e38c8e135a7f188429d2a97b2f4ffcec0f31bea0545061ff4b77dc10bcc54a520a41ddde48de6b6ec57",
@@ -6011,7 +6229,7 @@
    "name": "Trafalgar Law (Tournament Pack Vol. 7)",
    "subType": "Normal",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/Trafalgar-Law-P-017-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/Trafalgar-Law-P-017-V2"
   },
   {
    "id": "op_8a03915fbb463df1c692ff7b7956320f0869e1a40d190264f78e21380a3554554d19b39db0218f585f5e7cb59f3d",
@@ -6201,7 +6419,7 @@
    "number": "P-028",
    "name": "Portgas.D.Ace (CS 2023 Event Pack Finalist Ver.)",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/PortgasDAce-P-028-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/PortgasDAce-P-028-V2"
   },
   {
    "id": "op_1b226eece46ee9ea298da199bcaa5f78930dff6a6e948f01bbff185eeb8602cc7040f6a02a46e2f0044fb2a56f45",
@@ -6224,7 +6442,7 @@
    "number": "P-029",
    "name": "Bartolomeo (CS 2023 Event Pack Finalist Ver.)",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Bartolomeo-P-029-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Bartolomeo-P-029-V2"
   },
   {
    "id": "op_1fff94e379a46dc265e6c72ba1486c89b49bee117090838b0039d485147764173e68ea2b8a85dbdd0b84b2107c25",
@@ -6247,15 +6465,13 @@
    "number": "P-030",
    "name": "Jinbe (Premium Card Collection -BANDAI CARD GAMES Fest. 23-24 Edition-)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Jinbe-P-030-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_c5befc7c8bc0e4c0278a28cfeef59673fd169189d70293275b92eca820ee1e592bb08da0b705429ad3373203dc88",
    "number": "P-030",
    "name": "Jinbe (CS 2023 Event Pack Finalist Ver.)",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Jinbe-P-030-V1"
+   "rarity": "PR"
   },
   {
    "id": "op_d1481552be0cf9033a3afc23de60940ec126e43cf7896250cd31c25a1b6a467711b05a3eee9ff482adfad3e799ba",
@@ -6278,7 +6494,7 @@
    "number": "P-031",
    "name": "Uta (CS 2023 Event Pack Finalist Ver.)",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Uta-P-031-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Uta-P-031-V2"
   },
   {
    "id": "op_d18cb1f6d8ecd59a0b305414e9a839f3391b0a016825cfa63773a7f9594ae57915ba946edc5871c9052240cbb041",
@@ -6309,7 +6525,7 @@
    "number": "P-032",
    "name": "Sengoku (CS 2023 Event Pack Finalist Ver.)",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Sengoku-P-032-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Sengoku-P-032-V2"
   },
   {
    "id": "op_c8d09d32ea262535c37d8ac70e3074e818d34361b170b2f7410b9a9a3fc334eb68303249d7328b13f09384a6ea35",
@@ -6324,7 +6540,7 @@
    "number": "P-033",
    "name": "Monkey.D.Luffy (CS 2023 Event Pack Finalist Ver.)",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-033-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-033-V2"
   },
   {
    "id": "op_8121dd7dfaed858095802f72d85c256cbfa6785f2d92a0534479977d7c9e7a48ab77ccaa1cea5df97847aa3c896a",
@@ -6332,7 +6548,7 @@
    "name": "Monkey.D.Luffy (Event Pack Vol. 2)",
    "subType": "Foil",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/MonkeyDLuffy-P-033-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/MonkeyDLuffy-P-033"
   },
   {
    "id": "op_913ff05dc285ba8c6fa0f0282ceb7ef9bbbfd211f824651ca5bf025b3ce3dd0e22e1bb0d0d9923cc8227759361f0",
@@ -6347,7 +6563,7 @@
    "number": "P-034",
    "name": "Sanji (CS 2023 Event Pack Finalist Ver.)",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Sanji-P-034-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Sanji-P-034-V2"
   },
   {
    "id": "op_32efd0b6f38d99fd7f65c006f6743cbfbff10b65b1d2ef18aae0d96c90f9068f85cff0abfed26ebd93eed6cfaffa",
@@ -6463,16 +6679,14 @@
    "id": "op_5197cb4776c1c5340a6419e7dd86f8ae9a98ff80b9b3f16dfea6f296aa2c4bb840c223a9e93e0a9cba8dfc4cdb98",
    "number": "P-041",
    "name": "Monkey.D.Luffy (041) (Offline Regional 2024 Vol. 2) [Winner]",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-041-V4"
+   "rarity": "PR"
   },
   {
    "id": "op_6ef605653ba2d397d4009dd852e924ab032a4729b9cdc5f5118eaae1b756c9bb1efe2ba2bc9a09333afb4491f3a6",
    "number": "P-041",
    "name": "Monkey.D.Luffy (041) (Offline Regional 2024 Vol. 2) [Participant]",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-041-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_731f2d85fd930b49801bf4cb5b0ceada0dd5746d02c4585287981da526531e4748689ebf7ccb74b7eca962e087d9",
@@ -6480,7 +6694,7 @@
    "name": "Monkey.D.Luffy (041)",
    "subType": "Normal",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/MonkeyDLuffy-P-041-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/MonkeyDLuffy-P-041-V1"
   },
   {
    "id": "op_809daa22d65a9a64b4ad36999a1daad458530dffde01073e1e5e05a84cf66bf79d35c139e45881773581a542d0db",
@@ -6502,8 +6716,7 @@
    "id": "op_b1eda3543344942e63743df00aa792824abe8be380749168cefc6f776baa9f8c099a5d48aa5d55946adf65df441c",
    "number": "P-041",
    "name": "Monkey.D.Luffy (041) (Offline Regional 2024 Vol. 2) [Finalist]",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-P-041-V4"
+   "rarity": "PR"
   },
   {
    "id": "op_d4199e79c051b20a0b915c7859cb4910fc9652185085e6f766231286b4db718b20f8d25867ac753681dd6d77bafd",
@@ -6601,16 +6814,14 @@
    "number": "P-045",
    "name": "Roronoa Zoro (ST15 - ST20 Release Event Winner Pack)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Roronoa-Zoro-P-045"
+   "rarity": "PR"
   },
   {
    "id": "op_6756eee4df8ba63aa20cdfccc8b15352db92eca3d132682ca5452a51c929943ad8d677c998fe2f0955d02ca40e58",
    "number": "P-045",
    "name": "Roronoa Zoro (ST15 - ST20 Release Event Pack)",
    "subType": "Normal",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Roronoa-Zoro-P-045"
+   "rarity": "PR"
   },
   {
    "id": "op_8b982399ae63df00a692b9d6594f43e744fc4c49e94c4afb74fa7d833c52057ba56fbf4f827e215769e0cd97ce0a",
@@ -6944,15 +7155,14 @@
    "name": "Boa Hancock (Sealed Battle 2024 Vol. 2)",
    "subType": "Normal",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/Boa-Hancock-P-066-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/Boa-Hancock-P-066-V1"
   },
   {
    "id": "op_b4863a8766889f531efc0944dc1e1b043c97966afafa57bf887b5de7b7929510e2bf2f1455daf6042f41aec4a799",
    "number": "P-066",
    "name": "Boa Hancock (Sealed Battle 2024 Vol. 2)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/Boa-Hancock-P-066-V1"
+   "rarity": "PR"
   },
   {
    "id": "op_a25c41200b5fa08eaef96dd0358d392a2ac4eab8b7b8620f0340d626af8d393473ad1e3cf55c3c5fb234e733e22e",
@@ -7077,7 +7287,7 @@
    "name": "Sabo (Premium Card Collection -Best Selection Vol. 3-)",
    "subType": "Foil",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/Sabo-P-073-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/Sabo-P-073-V1"
   },
   {
    "id": "op_cf18d60770e70c78c088890bf557d740df2d359a47a4ddf2a6ece3dad667ecf32eeddd2678d6f12e77522910872b",
@@ -7152,30 +7362,26 @@
    "id": "op_15fc72a9c327436d82e5c7aa2e3dd574e910a7cd5bbde0854169d659b1771742207c8f4d7617a8d14328e16a818c",
    "number": "P-078",
    "name": "Adio (Offline Regional Champion Card Set 2025 Vol.1)",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Adio-P-078"
+   "rarity": "PR"
   },
   {
    "id": "op_26c221725f771ac2867c50135330a5413705c3d7b6aa788ee1b3bdf0d78112afd187d04464da44850ebb2d528d10",
    "number": "P-078",
    "name": "Adio (Online Regional Champion Card Set 2025 Vol.1)",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Adio-P-078"
+   "rarity": "PR"
   },
   {
    "id": "op_45b5c56a12c7caa3bd81a77498a9541477351911c33ae9e3d06668e001bc5fd569766765893e55192e8c764348f3",
    "number": "P-078",
    "name": "Adio (Online Regional Participation Pack 2025 Vol.1)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Adio-P-078"
+   "rarity": "PR"
   },
   {
    "id": "op_80cc3e598e0ede653d12a07060bd99e05f37b6c2e5b07f4f63b91ea51fcc37d89fba7eb723085645bd082e664a8b",
    "number": "P-078",
    "name": "Adio (Online Regional Finalist Card Set 2025 Vol.1)",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Adio-P-078"
+   "rarity": "PR"
   },
   {
    "id": "op_a40dad90a7fd2f1f55164623c67a87fac139c4a4bf67fd5a0b28f5ffb60a00f0f280b162537528ce4b1c0eb997d5",
@@ -7263,7 +7469,7 @@
    "name": "Shanks (Event Pack Vol. 6)",
    "subType": "Foil",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/Shanks-P-083"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/Shanks-P-083-V1"
   },
   {
    "id": "op_6df38a014688bc327e97c6b11df46078dd50431d3ed4b5f97260e1ef12d0ee96b89f1ad58a724722d4b7c15697cf",
@@ -7308,30 +7514,26 @@
    "number": "P-085",
    "name": "Jewelry Bonney (Online Regional Participation Pack 2025 Vol.2)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Jewelry-Bonney-P-085-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_a0bcc20febf1927ac304dff3a4a4c1e2778df04e9a65d207b1fb73d62aeb45fc2107afa8f7a710602768b7612f6f",
    "number": "P-085",
    "name": "Jewelry Bonney (Offline Regional Finalist Card Set 2025 Vol.2)",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Jewelry-Bonney-P-085-V1"
+   "rarity": "PR"
   },
   {
    "id": "op_c295a5a7d9e8db4d3224ad82c2d0d733df167cadf4ea22d46321522553030cce3cd8003b954d9cb06d9c2e935662",
    "number": "P-085",
    "name": "Jewelry Bonney (Online Regional Champion Card Set 2025 Vol.2)",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Jewelry-Bonney-P-085-V1"
+   "rarity": "PR"
   },
   {
    "id": "op_cceecc2e59a5cf40c90799faac4ba571665667cd0b3a1856d381f55f824df48cc35a6e28e7bad86ce8b5468ff7dc",
    "number": "P-085",
    "name": "Jewelry Bonney (CS 25-26 Regionals Textured Chase Promo)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Jewelry-Bonney-P-085-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_e5938c6f24db3921a6d80285577ddcda50d65352439c62d5f5b93b80f7a8d40168350148ba2d4e8f38f8c43fe8c1",
@@ -7375,60 +7577,53 @@
    "name": "Trafalgar Law (Event Pack Vol. 7)",
    "subType": "Foil",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/Trafalgar-Law-P-088"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/Trafalgar-Law-P-088-V1"
   },
   {
    "id": "op_1cab19302463e16b839e95ca660236e652e51538b9c3794c9b10277fb8b2789e93d8dda9f793b5d7b35f2323b55d",
    "number": "P-089",
    "name": "Tony Tony.Chopper (Online Regional Finalist Card Set 2025 Vol.2)",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-P-089-V1"
+   "rarity": "PR"
   },
   {
    "id": "op_4ee2c0c7bfa3aaca49d0879c1302843c4e7f34ab84b53f32524ac6d2726738765ddbd57a24703e05611d5139a7e9",
    "number": "P-089",
    "name": "Tony Tony.Chopper (CS 25-26 Regionals Textured Chase Promo)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-P-089-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_8b3465f44103307b5721a732bf85c55977eed6e9269902936b1524bad86724aa9b2d27693645acaf8db10247a097",
    "number": "P-089",
    "name": "Tony Tony.Chopper (Offline Regional Participation Pack 2025 Vol.2)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-P-089-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_a5320751173edfd9a07f6f33a08b82feda01e0f5e2472a87cf6175dd45cb928a820e87718d6de8f82af89aa252df",
    "number": "P-089",
    "name": "Tony Tony.Chopper (Online Regional Champion Card Set 2025 Vol.2)",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-P-089-V1"
+   "rarity": "PR"
   },
   {
    "id": "op_ae3a7ce3dbcd3bfb5fd5bd5a61e29f01599469b8b05a7c0908129e700a65ef91387255535444f1941c4ef43a19f3",
    "number": "P-089",
    "name": "Tony Tony.Chopper (Offline Regional Champion Card Set 2025 Vol.2)",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-P-089-V1"
+   "rarity": "PR"
   },
   {
    "id": "op_f1512c02d5fd14bd2fe22f88c3649e65b0f59b1f1b3042942fb2608a0cef2a2a46a2cd3c38a89dcc4d47281cab65",
    "number": "P-089",
    "name": "Tony Tony.Chopper (Online Regional Participation Pack 2025 Vol.2)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-P-089-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_f6a717867481670d0404eb35224d42f5f264a9ad3b0e072a3079d979bb4ec9d0a50c8cd949e834d4751323d128a0",
    "number": "P-089",
    "name": "Tony Tony.Chopper (Offline Regional Finalist Card Set 2025 Vol.2)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-P-089-V2"
+   "rarity": "PR"
   },
   {
    "id": "op_0939e63dc5ad7ec73b17ad6e7baf8730489ccb53a46480346ac60d7b6659a68e99b8756768edf7c61c130a3c2a1a",
@@ -7479,8 +7674,7 @@
    "number": "P-092",
    "name": "Koby (CS 26-27 Event Pack)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Koby-P-092-V1"
+   "rarity": "PR"
   },
   {
    "id": "op_452e22c213e509bfb33a9a4751d2586649b8c4c1feb5f0c781b557381c7fe6eac04f18f259e17bbf4dd10f29f8f9",
@@ -7503,8 +7697,7 @@
    "number": "P-092",
    "name": "Koby (CS 26-27 Event Pack Finalist Ver.)",
    "subType": "Foil",
-   "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Koby-P-092-V1"
+   "rarity": "PR"
   },
   {
    "id": "op_f0d4745575ceefac31130efb93fd4998bfca81280b645d11595c9fd0cf89e614d952e8a155d417e6864f8cef9b3d",
@@ -7535,7 +7728,7 @@
    "name": "Girl (OP14 Release Event)",
    "subType": "Normal",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/Girl-P-096"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/Girl-P-096-V1"
   },
   {
    "id": "op_2fc6cb12ba94cdd11ecf3e226070eb765f23e49d388b054d660c9addaa155f21672ce3418f39c9034e474b8e4b09",
@@ -7557,7 +7750,7 @@
    "name": "Shanks (Event Pack Vol. 8)",
    "subType": "Foil",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/Shanks-P-097-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/Shanks-P-097-V1"
   },
   {
    "id": "op_2ef60b2a706dfd27215a1ef1ecd3403add1a6a129134c7d3943b05a264f53e2fb3387d326d43c3fad770c1b64ebf",
@@ -7565,7 +7758,7 @@
    "name": "Buggy (Event Pack Vol. 8)",
    "subType": "Foil",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/Buggy-P-098-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/Buggy-P-098-V1"
   },
   {
    "id": "op_3d9012f414770149fe3fc874d4869bc4c0b4f5e23ab16e783d961a2ff2799f467e33a1728a211510f2f8b945a196",
@@ -7608,7 +7801,7 @@
    "name": "Monkey.D.Luffy (Event Pack Vol. 8)",
    "subType": "Foil",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/MonkeyDLuffy-P-099-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/MonkeyDLuffy-P-099-V1"
   },
   {
    "id": "op_6828ffe8c0bad770570bbb25543d51a9b6d3d65a410607b691d35c0e5065f3387f0bbe3e2856f857cf5fe96a1aa5",
@@ -7616,7 +7809,7 @@
    "name": "Marshall.D.Teach (Event Pack Vol. 8)",
    "subType": "Foil",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/MarshallDTeach-P-100-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/MarshallDTeach-P-100-V1"
   },
   {
    "id": "op_6924d4082c1c50b38f3f474cef58cd88e38327e75be580e6e778cb97c4698564ddd74c123d48840703779367625f",
@@ -7827,9 +8020,23 @@
    "rarity": "PR"
   },
   {
+   "id": "op_174902ad3a309e37e0119d9943a3048eafba07047a21c98d1dcd59e695eb0c236d57671aff1a6fda7c73995c31df",
+   "number": "P-108",
+   "name": "Monkey.D.Luffy (P-108) (Mini Case Set Vol. 3 Ryuda Artwork)",
+   "subType": "Foil",
+   "rarity": "PR"
+  },
+  {
    "id": "op_64b3c7ed5a8cb88e872bc8eea60c2674e3722d2424e05e6ade33a6b96dab78dafee7a622b9c5c53636bc1fb61fd6",
    "number": "P-108",
    "name": "Monkey.D.Luffy (Event Pack Vol. 9)",
+   "subType": "Foil",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_f047e38f319e09fa4c768fea14913558b4a094efa1eb40f56ca066cfcf634340fcf7434b9115acd9dff1906a3947",
+   "number": "P-108",
+   "name": "Monkey.D.Luffy (P-108) (Mini Case Set Vol. 3 Sunohara Artwork)",
    "subType": "Foil",
    "rarity": "PR"
   },
@@ -7844,6 +8051,13 @@
    "id": "op_d76e797655f75fac3164e39972a107324694026109ec86d3de17970a0cdc0e3e0a16ac22a0bb0fd5d738ae17d3d1",
    "number": "P-110",
    "name": "Monkey.D.Luffy (4th Anniversary) (Winner)",
+   "subType": "Foil",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_85fea8a9e4a73042278a7de27bf56d38665d91865ec3de4b386b8c20ec5ebb947784f01a424bfa5f264c164cb36e",
+   "number": "P-111",
+   "name": "Nico Robin (Gift Collection -ONE PIECE Heroines- Set)",
    "subType": "Foil",
    "rarity": "PR"
   },
@@ -7945,7 +8159,7 @@
    "name": "Portgas.D.Ace (Pirates Party 2026 Vol. 1)",
    "subType": "Normal",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Japanese/PortgasDAce-P-119-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos/PortgasDAce-P-119-V1"
   },
   {
    "id": "op_452643fd5f2f037ddb798954623d159b8a704ef58c4b3e1901a45cfd2746b2ee5211cca87efd963ad0bfb5326017",
@@ -8091,6 +8305,27 @@
    "id": "op_6c483d1c788b4b1053b338f3484c09f5a68bb3ccf07ea1cb2057fba860cb97dff8af318ba3b9afe3c850e4a32e64",
    "number": "P-157",
    "name": "Monkey.D.Luffy (Pirates Party 2026 Vol. 3)",
+   "subType": "Normal",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_b5b791c5bec002e6e3762a603b4ff4b2352f09d5205ee5180a952c9c9d340313484587ca69cb5c90d48b8317e01f",
+   "number": "P-160",
+   "name": "Nefeltari Vivi (Pirates Party 2026 Vol. 4)",
+   "subType": "Foil",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_19f2bd4c2410952e058a970ee7c4973689911e5daf66c03af91261c80160a24413b4d949a0c667a4abb7c62143cf",
+   "number": "P-161",
+   "name": "Monkey.D.Luffy (OP18 4th Anniversary) (Winner)",
+   "subType": "Foil",
+   "rarity": "PR"
+  },
+  {
+   "id": "op_c98ca01fcf8170e7931506ddc2c0ab58f81dcc86ce9b14325f5da7c622c805b9c8a76b525fc0a9e5b5c352353459",
+   "number": "P-161",
+   "name": "Monkey.D.Luffy (OP18 4th Anniversary)",
    "subType": "Normal",
    "rarity": "PR"
   },
@@ -8821,8 +9056,7 @@
    "number": "ST03-008",
    "name": "Trafalgar Law (Event Pack Vol. 3)",
    "subType": "Foil",
-   "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Trafalgar-Law-ST03-008-V1"
+   "rarity": "C"
   },
   {
    "id": "op_8d4f004dc41ca2e9c5a201987e5d9f55bf96992e87d7e945d2f12eff579996bbcb369cb22dcb83ceeb98bc7fa87da5c862",
@@ -8882,7 +9116,7 @@
    "name": "Pacifista (Premium Card Collection -Best Selection Vol. 1-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Pacifista-ST03-012"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Pacifista-ST03-012"
   },
   {
    "id": "op_e45214499cd22ad2399f13790364bb17cf5ab5ed9a34104a969a0294debca0ced69c81bccd6300aabb95fa2404c9157130",
@@ -8952,7 +9186,7 @@
    "name": "Love-Love Mellow (Premium Card Collection -Best Selection Vol. 1-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Love-Love-Mellow-ST03-017"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Love-Love-Mellow-ST03-017"
   },
   {
    "id": "op_752bd3fee68711d1ff621a7e2434b5a0c1f3d7e350a123fadb92445cbf0d783d92c0f52df5a2cd275dbfea0e6d70c1f1d1",
@@ -9146,7 +9380,7 @@
    "name": "Blast Breath (Premium Card Collection -Best Selection Vol. 1-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Blast-Breath-ST04-016"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Blast-Breath-ST04-016"
   },
   {
    "id": "op_60ef6e104bf9afc5d401679602e6c929939f6f6ab4c20842c46cc65af251cf02e881ac240355c90089d4a96d1aead2cd2f",
@@ -9194,7 +9428,7 @@
    "name": "Buena Festa (Premium Card Collection -Best Selection Vol. 1-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Buena-Festa-ST05-014"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Buena-Festa-ST05-014"
   },
   {
    "id": "op_efdf59e9aa1876e3a410c4d55d37f03e59abfda2d58bca96e8998f7835177ab05eeae024f457ac85914917d9d214f19024",
@@ -9416,6 +9650,13 @@
    "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Store-Tournament-Promos/Shachi-Penguin-ST10-008-V1"
   },
   {
+   "id": "op_75dbdc642bd9ad0eff74134edd3bf0bf83d2f083682edfebd35d01e0637ca83f78b0266571eb7860f43b12d1c42de4aee0",
+   "number": "ST10-008",
+   "name": "Shachi & Penguin (CS 26-27 Celebration Pack)",
+   "subType": "Foil",
+   "rarity": "C"
+  },
+  {
    "id": "op_d1f97568cabd3c9dfd2dd3b35dcbf5162685d80717e3d40be2b549a8bbe7edd092edd6df1b3c65124790d8f9a239d32a61",
    "number": "ST10-008",
    "name": "Shachi & Penguin (Winner Pack 2025 Vol. 4)",
@@ -9633,6 +9874,20 @@
    "rarity": "SR"
   },
   {
+   "id": "op_328efdf71d57d0fc63485f0f02266904c3c9349b217fd7be754b4995976859516336f076353a31879229aca28674914561",
+   "number": "ST15-004",
+   "name": "Thatch (Winner Pack 2026 Vol. 4)",
+   "subType": "Foil",
+   "rarity": "C"
+  },
+  {
+   "id": "op_bb6bf5f54f2187896dd2bb0a2b2fa92bfd4d3577f8b1b7cdf3397d3fb15123710667c5f36fdfffa0334a166266ccdc37ac",
+   "number": "ST15-004",
+   "name": "Thatch (Tournament Pack 2026 Vol. 4)",
+   "subType": "Normal",
+   "rarity": "C"
+  },
+  {
    "id": "op_146305d1c7fd41fbce4e27f5fd8a76064ac22da3065df434386c046200529c08b056709efa54b5c4f5b50982bb88a3ab95",
    "number": "ST15-005",
    "name": "Portgas.D.Ace (Illustration Box Vol.5)",
@@ -9782,7 +10037,7 @@
    "name": "Sanji (Premium Card Collection -Best Selection Vol. 6-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Sanji-ST21-003-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Premium-Bandai-Products/Sanji-ST21-003-V1"
   },
   {
    "id": "op_aab6b72732fb0a67468df1074935ad2d02d9adc8b662dfb34707cb029f90e73d81a1499ddf3f3b83ec9a8acd30844b5dd7",
@@ -9805,7 +10060,7 @@
    "name": "Monkey.D.Luffy - ST21-014 (3rd Anniversary Treasure Campaign Pack)",
    "subType": "Foil",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/MonkeyDLuffy-ST21-014-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-ST21-014-V1"
   },
   {
    "id": "op_4a41b6c5f87c00dbd5726fe5014b5b10b929a89be01071130bd5b6e823a4ff43ae975f66502c5751cc3f8305088b3087d1",
@@ -9841,7 +10096,7 @@
    "name": "Gum-Gum Mole Pistol (Premium Card Collection -Best Selection Vol. 5-)",
    "subType": "Foil",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Gum-Gum-Mole-Pistol-ST21-017-V1"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Gum-Gum-Mole-Pistol-ST21-017-V1"
   },
   {
    "id": "op_96aafdba2a60a09d160a2c9682cfaa74e221d1cee6e646bf3d8e371f6efdbf798cd0feaedf4282ad0d816e2667ec021cc4",

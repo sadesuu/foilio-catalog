@@ -6,12 +6,18 @@
  },
  "cards": [
   {
+   "id": "op_56579bd1659b900c4b2633d3e243eb7d34c8334e02fbbe33aea505140e6e4d36867adbfaa8fb7688561a12",
+   "number": "1.0",
+   "name": "Crocodile (ST03-001) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Crocodile-ST03-001-V3"
+  },
+  {
    "id": "op_7ffdc802b6dfef55d48c208df95b9657103d60293ebd6188ed08a5a7874e25f7a453d6ded38a052d17150e0e0a99db52",
    "number": "ST03-001",
    "name": "Crocodile (001)",
    "subType": "Foil",
    "rarity": "L",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Crocodile-ST03-001-V3"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-The-Seven-Warlords-of-the-Sea/Crocodile-ST03-001-V1"
   },
   {
    "id": "op_dc1ff3020aef42c4f39c855435efeb87df45f8b2f0ab1d64c091bf66d40e370a097a5be2fe212bd1eb2d21d4daa1000c",

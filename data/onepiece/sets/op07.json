@@ -6,6 +6,54 @@
  },
  "cards": [
   {
+   "id": "op_191f9252a46de1d66a40b06b6f5f7722e7d775b9f618c6ec3ecb2ce68f0479ca349406c94717929e991456cddf",
+   "number": "21.0",
+   "name": "Urouge (OP07-021)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Urouge-OP07-021"
+  },
+  {
+   "id": "op_06262875386f3ffbc4e1eaa33da87765be03a7c2475f9f4f42cb4cc24d074951094efffd4153cc7812b5292caa",
+   "number": "47.0",
+   "name": "Trafalgar Law (OP07-047) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Trafalgar-Law-OP07-047-V1"
+  },
+  {
+   "id": "op_1f248afa147b9a76600b3157985aa302ccd4db329de36efeccc95bd41d7099d07f89ee130c614066bf7ca18fab",
+   "number": "47.0",
+   "name": "Trafalgar Law (OP07-047) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Trafalgar-Law-OP07-047-V2"
+  },
+  {
+   "id": "op_114d090d46ee6816f20ed17c895f7888560cf61be16b550ee1a58a9114cbc130faba42284e58c6c11d3870daaf",
+   "number": "64.0",
+   "name": "Sanji (OP07-064) (V.5)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Sanji-OP07-064-V5"
+  },
+  {
+   "id": "op_cf603e96c319bebe99b1d294a2afaf5131d45c99ebed9fcd7ab279b9dac72528a1cce12b49c989473bebf6e0a6",
+   "number": "64.0",
+   "name": "Sanji (OP07-064) (V.6)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Sanji-OP07-064-V6"
+  },
+  {
+   "id": "op_1953439ba9fc0d3cbaabe9ae67f2bd998427ac61216f406372aeee783b2f1209971dec9c040bd3221212d302fd",
+   "number": "91.0",
+   "name": "Monkey.D.Luffy (OP07-091) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-OP07-091-V3"
+  },
+  {
+   "id": "op_22421f7b7b5aeb3cedff381bf887f85afdf1eeed556affd8c2e88168406140b8e46ebaac8c2b4060b4401f1eaa",
+   "number": "91.0",
+   "name": "Monkey.D.Luffy (OP07-091) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-OP07-091-V2"
+  },
+  {
+   "id": "op_86c3d076e6b40c843ada87c50ff1169ca67b5f8d338d77e4b7ef1c88026d567dcd558b24b7826a054604ceef54",
+   "number": "91.0",
+   "name": "Monkey.D.Luffy (OP07-091) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/MonkeyDLuffy-OP07-091-V1"
+  },
+  {
    "id": "op_df5aec0ca5cc1ae9f60b08a02b94b44ce8b69c2ed53342199a31339ae7507c7285802423cc53b142aeb78881082e56092a",
    "number": "OP01-035",
    "name": "Okiku (SP)",
@@ -891,7 +939,7 @@
    "name": "Spandam",
    "subType": "Normal",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/500-Years-into-the-Future-Japanese/Spandam-OP07-086"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/500-Years-into-the-Future/Spandam-OP07-086"
   },
   {
    "id": "op_a2db4f0009e5f9349dfbeff28c332f1a190b4496e195edced8a14dc43f5dd33df5b90167d84a272bdcf0367d94c5143d9d",

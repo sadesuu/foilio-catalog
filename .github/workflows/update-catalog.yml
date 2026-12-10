@@ -1,7 +1,7 @@
 name: Update catalog
 
-# Every two weeks (1st and 15th) the catalog is read again from the source. Only what changed is
-# committed: with nothing new, the repository stays exactly as it is.
+# Every two weeks (1st and 15th) the cards and their prices are read again from the sources. Only
+# what changed is committed: with nothing new, the repository stays exactly as it is.
 on:
   schedule:
     - cron: "17 4 1,15 * *"
@@ -22,7 +22,13 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    # The Pokémon prices are one request per card (about 21,000) and PokéWallet may need to wait for
+    # its hourly quota.
+    timeout-minutes: 150
+    env:
+      # On a push (to test the scripts) prices read in the last 7 days are not asked again; on the
+      # schedule and on a manual run everything is read again.
+      PRICES_MAX_AGE_DAYS: ${{ github.event_name == 'push' && '7' || '0' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -33,9 +39,13 @@ jobs:
       - name: Read the Pokémon catalog from TCGdex
         run: python scripts/update_pokemon.py
 
+      # One request per card, a few at a time: TCGdex only gives prices card by card.
+      - name: Read the Pokémon prices from TCGdex
+        run: python scripts/update_pokemon_prices.py
+
       # Needs the repository secret POKEWALLET_API_KEY; without it this step does nothing.
-      # Only new or changed sets are asked for, and it stops before the hourly quota runs out.
-      - name: Read the One Piece catalog from PokéWallet
+      # About 90 requests (cards and prices come together); it waits for the hourly quota if needed.
+      - name: Read the One Piece catalog and prices from PokéWallet
         env:
           POKEWALLET_API_KEY: ${{ secrets.POKEWALLET_API_KEY }}
         run: python scripts/update_onepiece.py

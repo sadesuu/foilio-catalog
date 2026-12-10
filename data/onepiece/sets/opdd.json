@@ -6,6 +6,12 @@
  },
  "cards": [
   {
+   "id": "op_a4982c0c3905e5ac9aaf31f03e850b30cdc037d63bff8a4f28808b44e47a4601f16db46acf619b1d28c2ef0d",
+   "number": "4.0",
+   "name": "Usopp (OP01-004)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Demo-Decks/Usopp-OP01-004"
+  },
+  {
    "id": "op_36987f43607e3efdd43ff13397e9ce73b89fb229c827846ec929c742b4de50352cd924dc60afbc44fcd599a7bd9caf8ab0",
    "number": "OP01-001",
    "name": "Roronoa Zoro",

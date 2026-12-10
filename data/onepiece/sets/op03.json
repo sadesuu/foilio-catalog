@@ -6,6 +6,48 @@
  },
  "cards": [
   {
+   "id": "op_2c5e92c2395f8dcc8f2b18f8c433aa01ad3608698facec16a04e368b585623aba73b0d7561148a595cc1f9ee17d5",
+   "number": "116.0",
+   "name": "Shirahoshi (OP03-116) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Shirahoshi-OP03-116-V1"
+  },
+  {
+   "id": "op_8dd75e6a61e69e6373da7daa17799ddfb65f3a15de91694d2e2ccd2d16e1147c31368e1e16023400543ae7a36c",
+   "number": "33.0",
+   "name": "Hatchan (OP03-033)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Hatchan-OP03-033"
+  },
+  {
+   "id": "op_2a943d80db80c35c0f30d298a84d8bba1cd1ac6c85ab66f37d3371d3ff1ae7209c96ce6a161a8f6b5799b0efa8",
+   "number": "47.0",
+   "name": "Zeff (OP03-047) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Zeff-OP03-047-V3"
+  },
+  {
+   "id": "op_f7d5b5a162c50dd8b47e37adb87ff62d22eea22b05ea753678fa17b9b578215db6495ee153981d1fa46b5aef",
+   "number": "5.0",
+   "name": "Thatch (OP03-005)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Pillars-of-Strength/Thatch-OP03-005"
+  },
+  {
+   "id": "op_224b63002a78af06a249f9fb76104f583a4b05d7e77ad900890eedd08233262e035adca3bb8aeb85908683c98a",
+   "number": "86.0",
+   "name": "Spandam (OP03-086) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Spandam-OP03-086-V3"
+  },
+  {
+   "id": "op_389d0e3b08f830976ab7477b7e1d69104d02fdbeea8d0be52d2aad2bb930263f06fa61b2cbefa4f496dda2a6c0",
+   "number": "86.0",
+   "name": "Spandam (OP03-086) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Spandam-OP03-086-V2"
+  },
+  {
+   "id": "op_7a54dddace2b57b6cba044bc07f62a3b8de9e5bde3f463d82c064e64fcb81367b1f97dae02e5c4bc92688c22e7",
+   "number": "86.0",
+   "name": "Spandam (OP03-086) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Spandam-OP03-086-V1"
+  },
+  {
    "id": "op_1d10499bbf9b107d5c9c35b1200fa7e986c59cd3ca3ae3a8208796ac599893290f11909e5a028c31a3f87856a10a2fd0c4",
    "number": "OP01-051",
    "name": "Eustass\"Captain\"Kid (Wanted Poster)",
@@ -1130,8 +1172,7 @@
    "number": "OP03-115",
    "name": "Streusen",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Pillars-of-Strength/Streusen-OP03-115"
+   "rarity": "R"
   },
   {
    "id": "op_4f7efbd87222c788c634c80a8974d5b147fb9c2a5b13cbc64e09fa9fd2530278a0cc3f035c9ff1e304a698460250071c6b",

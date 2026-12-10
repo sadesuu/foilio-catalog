@@ -1,0 +1,609 @@
+{
+ "set": {
+  "id": "OP18 RE",
+  "name": "The Dominance of God Release Event Cards",
+  "releaseDate": "2026-11-13"
+ },
+ "cards": [
+  {
+   "id": "op_962f5ea2732b56e509d628b268183f43997c20d6b4003c959945ffeed49799b860878d3cb56cb4c2c29c3079e41661a094",
+   "number": "OP18-002",
+   "name": "Igaram",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Igaram-OP18-002"
+  },
+  {
+   "id": "op_304cc9941de42108c8fa2361d57894c4de95f1f9fcb18a43b71ef0537f8cc2ba47054c3925e1c68db9a807579fedd14ffe",
+   "number": "OP18-003",
+   "name": "Sea Cat",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Sea-Cat-OP18-003"
+  },
+  {
+   "id": "op_adf3e05137412446f9186cb345e99bf81e8ed8d1a193cf88e637445bb829257b7e34885829954a90d2468e484d8825fae2",
+   "number": "OP18-005",
+   "name": "Kung Fu Jugon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Kung-Fu-Jugon-OP18-005"
+  },
+  {
+   "id": "op_adb62d1144aa08f6b16c215c8d0440ed895dc2620b221fe8ddf7d9e372bc03f67541a1fa9ad86139e62c169f8eb2d1382c",
+   "number": "OP18-006",
+   "name": "Koza",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Koza-OP18-006"
+  },
+  {
+   "id": "op_53e1d2bc9cc8544f04f63313f53459f569e5d69fd5ee1e52a4835605e9bb810d0d77c7f9c8f8b906817431d7c7d6904295",
+   "number": "OP18-007",
+   "name": "Smoker",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Smoker-OP18-007"
+  },
+  {
+   "id": "op_20d60817fb42514026b294b8fd48fb51c8c9b6c4c48e56f57ac5efe53278e03e813007bedcb5812ad031b0372f58524577",
+   "number": "OP18-010",
+   "name": "Tony Tony.Chopper (010)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Tony-TonyChopper-OP18-010"
+  },
+  {
+   "id": "op_a93008166334e3e0281c653765de30d271fd76cc14f1056daf9e5fae3c2bb9945162b8bbcaf7c2b8d2ddb541c283bfa7e3",
+   "number": "OP18-012",
+   "name": "Pincers",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Pincers-OP18-012"
+  },
+  {
+   "id": "op_168c5f99d731f61d05af07828bf496dc49086074a519432f9552920f2b969a2a5c59fa12c177ffe1a32517da4377427e4b",
+   "number": "OP18-014",
+   "name": "Portgas.D.Ace",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/PortgasDAce-OP18-014"
+  },
+  {
+   "id": "op_fcaed817fcf5a25cb6b3e698923adeb495b4529b87ceb06552a06c1049c1b4c8110d3c4c058d20120f0cccedbfd06785d7",
+   "number": "OP18-015",
+   "name": "Eyelashes",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Eyelashes-OP18-015"
+  },
+  {
+   "id": "op_40246335ec79e6f52c193550520f0137c20faf649fa29935b6a11c4fa1c677d68b45e1df078e53b2850c711b0c4e72c47f",
+   "number": "OP18-016",
+   "name": "Monkey.D.Luffy (016)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/MonkeyDLuffy-OP18-016"
+  },
+  {
+   "id": "op_82e87351436691e44a1082d713aa285c973849d2ae4f7b7efe1e526d5ee966aa9ab4051f02422502d9eafb5bf76b86e3fc",
+   "number": "OP18-017",
+   "name": "Roronoa Zoro (017)",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Roronoa-Zoro-OP18-017"
+  },
+  {
+   "id": "op_471bc147743b6298e466ef10d608bf1a126c61169cf84a011495e476f8fa1cabf2ab4a4e3bc865336b58cf5a83c541f671",
+   "number": "OP18-018",
+   "name": "Let's Go, Karoo!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Lets-Go-Karoo-OP18-018"
+  },
+  {
+   "id": "op_b38c7bd5a27c30ebfdc539c9c41f27d7d48496260413cdee36b058b7446ca86f1d8c873af7614a28dd814e3f6c6ac8f7f0",
+   "number": "OP18-020",
+   "name": "Stop Fighting!!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Stop-Fighting-OP18-020"
+  },
+  {
+   "id": "op_53f2f42a896ccba7a3169a223e3e22784662796a5f88d55161da410cd1d322627ed47be2b57fb39476130429988efa408b",
+   "number": "OP18-023",
+   "name": "Gaimon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Gaimon-OP18-023"
+  },
+  {
+   "id": "op_ff96df696dda986dd623661447639e60445c7e660c6219e04f604d01f44beb3a399b756ab9dc7b94822fa327b935b8e779",
+   "number": "OP18-024",
+   "name": "Kokoro",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Kokoro-OP18-024"
+  },
+  {
+   "id": "op_cbcebeed69fc1f038b6aca6d3c9ac06e0a162a6e306e8a3fcfdd9b1f4b4894d51d6c4af0ba402f7217d279130f0448499e",
+   "number": "OP18-025",
+   "name": "Gonbe",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Gonbe-OP18-025"
+  },
+  {
+   "id": "op_e39fc319ef4b053eadcfeb56b8e27a3c08990345ac40aae671d5afaed2677bea313264e3b6b3ad6e7136fadc7f32335528",
+   "number": "OP18-028",
+   "name": "Chimney",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Chimney-OP18-028"
+  },
+  {
+   "id": "op_d92535f67150c38b0e3000f3d7b4c9968aac65277dffb4739fbfa3db0536e9b67fd0f7a018da22af83cd9366fda845fe9f",
+   "number": "OP18-030",
+   "name": "Nami",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Nami-OP18-030"
+  },
+  {
+   "id": "op_ef494ea5f5b0c16571b6e73b5fdaf4b5b5bba8a61952d17dc28e09b92d8a69bd310f228120cbced105c5b3cd97fd209f36",
+   "number": "OP18-032",
+   "name": "Buggy",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Buggy-OP18-032"
+  },
+  {
+   "id": "op_a52b54c8dbf7d9598a3ded80d7014b1cff285eded913b6d5dcaaa91b9447172f79faa98f414a86688dc6f413461acc49e7",
+   "number": "OP18-033",
+   "name": "Banban",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Banban-OP18-033"
+  },
+  {
+   "id": "op_fcbad3f563dc4e681a04ec00d24cc92211f18ebd4cfa827d2e9bbeb21070506fc60a3c07e5c0058d1919733be6f87fb165",
+   "number": "OP18-035",
+   "name": "Michael & Hoichael",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Michael-Hoichael-OP18-035"
+  },
+  {
+   "id": "op_d9689c4100501b3b33f8804d8f004d1b7ff0161ada9abeaa289c70c6273927f09a11f2e419d18e0cd3ff503898381467b2",
+   "number": "OP18-036",
+   "name": "Monkey.D.Luffy (036)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/MonkeyDLuffy-OP18-036"
+  },
+  {
+   "id": "op_1c86500d2fc4d5f7e4ca21fbfc1bda0b8a398a903e0b203253ec38d2c852d36c36ce74d4dafdc4321cfd0999d46752ba8f",
+   "number": "OP18-037",
+   "name": "Yokozuna",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Yokozuna-OP18-037"
+  },
+  {
+   "id": "op_9fbb3680868d2d7915557eef0bd311f1091a40226099881e1ddfcced1005c38ce96315fc921d89387a27c81adc54331357",
+   "number": "OP18-038",
+   "name": "Shoot Down That Flag.",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Shoot-Down-That-Flag-OP18-038"
+  },
+  {
+   "id": "op_368dac9c0a2bf51acd3bcf08eaa4586b9a7c3bede6449f5b42cc2543c0597b2a27d51f2a47bce48e677621e0adca86575d",
+   "number": "OP18-040",
+   "name": "Diable Jambe Flambe Shot",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Diable-Jambe-Flambe-Shot-OP18-040"
+  },
+  {
+   "id": "op_c17805cd7207eedefd96cab13f36214833a20df369ee26909e9a7306e560efdcfb704565fc3f9433c6c69d73d4cf7fe2b9",
+   "number": "OP18-042",
+   "name": "Hack",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Hack-OP18-042"
+  },
+  {
+   "id": "op_592b2e3a9820b6c3fe427906be1a3f1ee11a50138239a5c4e7dfb2783e7216d33810e78f07985a234c02b6d72d2b2822cb",
+   "number": "OP18-043",
+   "name": "Accelegator",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Accelegator-OP18-043"
+  },
+  {
+   "id": "op_ea23ad8b078e49eb18b37dd7f30729f91bc0251f4dec7e90bf6fc61b1b73234e16d557431f0147ec9fef9c1afda67dd060",
+   "number": "OP18-044",
+   "name": "Mr.Beans & Miss.Katherina",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/MrBeans-MissKatherina-OP18-044"
+  },
+  {
+   "id": "op_21100a80f436947f02b6dda2e413f59b08af5e0207203d02bb04215caf0e2116ced448b1c4f8fa21a3c366abb2f1cf433f",
+   "number": "OP18-045",
+   "name": "Mr.Prince",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/MrPrince-OP18-045"
+  },
+  {
+   "id": "op_801c8066e3b96e572114b22e85b797bfda21519964fe2b725610e82db1d3993e4967e79ca519c07682a6ad2a2db46ccc5b",
+   "number": "OP18-047",
+   "name": "Mr.1 (Daz.Bonez)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Mr1DazBonez-OP18-047"
+  },
+  {
+   "id": "op_f12e8da69433e4186b98dd239c58fee2f0e02efb1ec55937bad1a0a4f6344e10cca455afe613156c528a8f6993353436f6",
+   "number": "OP18-052",
+   "name": "Mr.5 & Miss.Valentine",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Mr5-MissValentine-OP18-052"
+  },
+  {
+   "id": "op_d26681021cfa6d3bc182fd08971e1c8ee3fc1eb07a35be8707d977f8db99ab2ad1095c7c8a9aaa7f90288220ae8d092b4d",
+   "number": "OP18-053",
+   "name": "Mr.7 & Miss.Father'sDay",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Mr7-MissFathersDay-OP18-053"
+  },
+  {
+   "id": "op_343a018996b940930a60c3a310d2056151a276021443962a8f94e8a673f3234c5a5f94a1c4f473a3a9191e5c8387cd470a",
+   "number": "OP18-054",
+   "name": "Mr.8 & Ms. Monday",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Mr8-Ms-Monday-OP18-054"
+  },
+  {
+   "id": "op_4a957330457541a1cd2b1950d38e778eff21177bb49be35dd8d29513b60b782fe8c870d781e9e46fe632e3623e1266e8eb",
+   "number": "OP18-055",
+   "name": "Mr.9 & Ms.Wednesday",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Mr9-Ms-Wednesday-OP18-055"
+  },
+  {
+   "id": "op_f21081a955d86c576cff65a100031fdadf432479e5ddaf843f8a738aa7ab168d6d8ae83e300c88f475a90ecb7e287d6ead",
+   "number": "OP18-056",
+   "name": "Mr.13 & Ms.Friday",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Mr13-MsFriday-OP18-056"
+  },
+  {
+   "id": "op_d091c9aa051969d1e560769ef9c61cf5fe99639f615ba9b5fa217cea5bfa239efcf047eeb824906f04948ab2f3abecc400",
+   "number": "OP18-057",
+   "name": "Atomic Dicer",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Atomic-Dicer-OP18-057"
+  },
+  {
+   "id": "op_edfc9d1a1c76777076125a5b85c25920b97b56e678d4c4a9203bdcfc05f1740543226c2adc01d5290bac7f7390fb82ee45",
+   "number": "OP18-058",
+   "name": "This Kingdom is Doomed. You Can't Save It!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/This-Kingdom-is-Doomed-You-Cant-Save-It-OP18-058"
+  },
+  {
+   "id": "op_20247972d76eb2a9b05dcd408b774fbb7138ef8a5199a8c7fb13e962bee8109dca9dba512a6e14f1d2a7a80b2232988468",
+   "number": "OP18-062",
+   "name": "Oimo & Kashii",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Oimo-Kashii-OP18-062"
+  },
+  {
+   "id": "op_8fa7933530afa7645312ec1e63ec99ce4b711df3621d1ed2ed49c88535049b8a6c6230c21e2aa53bb54deb10d9791e2d4b",
+   "number": "OP18-063",
+   "name": "Kiwi & Mozu",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Kiwi-Mozu-OP18-063"
+  },
+  {
+   "id": "op_037862dcaf8cd4eda0298f77c48372d3db6955d8b023eb6246b932bae83c0899876e58e9663391791079e4b056cd845aa7",
+   "number": "OP18-064",
+   "name": "Saint Killingham (064)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Saint-Killingham-OP18-064"
+  },
+  {
+   "id": "op_e0392e145eeffc1f6b5b04ec44f0d499024d479f6a9d7f9ceb5b5fdc2be9b31ded5ec53e7c8f20577737bb34095146192d",
+   "number": "OP18-066",
+   "name": "Zambai",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Zambai-OP18-066"
+  },
+  {
+   "id": "op_732c71dbc3020aa59e48f7ca45649f05a9fe9422d5cb91091915bd499de60ee08458b88f8d3673f79a48ea5ea9f753bee3",
+   "number": "OP18-067",
+   "name": "Charlotte Smoothie",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Charlotte-Smoothie-OP18-067"
+  },
+  {
+   "id": "op_0f42699f10ad66033ee21ce26ede8b79bcc6ef440b8aa759be1d2b5a9384d3f2a9910fe0be6bac42749e2fa71b59cd4d0c",
+   "number": "OP18-068",
+   "name": "Senor Pink",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Senor-Pink-OP18-068"
+  },
+  {
+   "id": "op_6ab4175ab5775a348617239dbd1060fee996b2beb1b4ae7d1eda9fccd7ffd87c2f2db0a23fc46a812bfa96a7a3f4a71d9b",
+   "number": "OP18-069",
+   "name": "Sodomu & Gomora",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Sodomu-Gomora-OP18-069"
+  },
+  {
+   "id": "op_e9c54a287cd784be8e257a4f8a2f9c2e703e0670de44427da6f156c28dd744d4ea32fa7e4fb90d3b37f6beb2fef1d6b219",
+   "number": "OP18-071",
+   "name": "Trebol",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Trebol-OP18-071"
+  },
+  {
+   "id": "op_0772c0ce5d3c3cafb2fe0566fbf610426a25820e0857ce1f939fb97999ca017417b4db770bb2bf87834d4a468140aa29a2",
+   "number": "OP18-073",
+   "name": "T-Bone",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/T-Bone-OP18-073"
+  },
+  {
+   "id": "op_a37753dc28d87bb7c5c59f8315089d091a0fdeff26990bb266181e4a073271c2942b4e46422258ebd3ae2e50f8af7fadc4",
+   "number": "OP18-076",
+   "name": "Shark Submerge 3",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Shark-Submerge-3-OP18-076"
+  },
+  {
+   "id": "op_21b81781113b2c4db33337260e398bd4d8d37cb4fadf717c695f6a92f98ae5ed17e9b00a87c4fd55e1406c1970b7a5408a",
+   "number": "OP18-077",
+   "name": "White Hobby Horse 1",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/White-Hobby-Horse-1-OP18-077"
+  },
+  {
+   "id": "op_c09be82fd0f12914aec71c6c5e19f2a10d624bece2acfe7f7349bc55bf8c3d43b364acbc77ca9c3fbc64796dd8c2304354",
+   "number": "OP18-078",
+   "name": "Mini-Merry",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Mini-Merry-OP18-078"
+  },
+  {
+   "id": "op_ac325c868dccf121f124763eabeaa78ad1d15a1356697df09cc5ff42eda916dd27a7f5fed7feeb3634c1e54fb469f3c9ed",
+   "number": "OP18-080",
+   "name": "Van Augur",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Van-Augur-OP18-080"
+  },
+  {
+   "id": "op_f25a1577f03d0f5f1d28e6bb9fa401e391595d45a8c3f8cdad1b6dfbc9a22a30acbd65d2e188d4011bfce144f4e7b577a3",
+   "number": "OP18-081",
+   "name": "Oars",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Oars-OP18-081"
+  },
+  {
+   "id": "op_e50626dc71e36571b9cbaff86fc3543a6cfba2d6b8318d0e38a03710b79806227fc0a2736552a6990ba4117394d5b0cb38",
+   "number": "OP18-082",
+   "name": "Catarina Devon",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Catarina-Devon-OP18-082"
+  },
+  {
+   "id": "op_0c6afe6c6fa030c762e56385d28038d1527a12f43933b18546a979546e5b9f28fd85219b022351377d0bf5eebbd2226f07",
+   "number": "OP18-085",
+   "name": "Cerberus",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Cerberus-OP18-085"
+  },
+  {
+   "id": "op_c4c1b35c37ccf0c0d380bdb7a0dcf8237533ff23a255c0b36da1e224a8711a4e684abc002d5cb0eaa9e5ed2c2077ea8df0",
+   "number": "OP18-086",
+   "name": "Goldberg",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Goldberg-OP18-086"
+  },
+  {
+   "id": "op_9118a177c98036e6be5bf5cc13c95891374f2cb960811f3639a7fc4d86aaf2ce757eceea73309d86f5b3870b16e1ccaf58",
+   "number": "OP18-087",
+   "name": "Stansen",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Stansen-OP18-087"
+  },
+  {
+   "id": "op_d29b610dc49c61f67550e757c67584619b9c0c8e7779f20d9c583fbc73ee0e7aac9202b71e9fe907bf4d8b9777705c9aac",
+   "number": "OP18-089",
+   "name": "Dorry",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Dorry-OP18-089"
+  },
+  {
+   "id": "op_061c213f7847387a830d5e8009fbd9d6a91c9d3a130256c358c645837bfb53c2018ebc7748992e7a8f7dfa64a67d92f5da",
+   "number": "OP18-090",
+   "name": "Brook",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Brook-OP18-090"
+  },
+  {
+   "id": "op_d79e00fb82486759deb515daeea8c3320dd9e9e2dd2d6f76a982e41fe8eb50a7a8d6ed93cb5bf5062910af8c3da008085f",
+   "number": "OP18-091",
+   "name": "Brogy",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Brogy-OP18-091"
+  },
+  {
+   "id": "op_d70f781bc76576af58793692a9c7a72ad6ebf373d7b02f37064d8eb213af3ccad41789407c9a13ba32d100364376c18960",
+   "number": "OP18-092",
+   "name": "Roronoa Zoro (092)",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Roronoa-Zoro-OP18-092"
+  },
+  {
+   "id": "op_bf73bd13e3a2294544b4cf3e897d3bcc16cc345f615ee9cf3e23217f165360cad71670d503b201a226930e1eb2be380e6f",
+   "number": "OP18-094",
+   "name": "Hee Hee Hee!! I Smell Adventure!!",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Hee-Hee-Hee-I-Smell-Adventure-OP18-094"
+  },
+  {
+   "id": "op_5a36379ce5b8e09dcf05a626800e5639a99b0a9ef16cab9e946412de19c3f542829b446ff4b26e779bb6fc03d241a4c7ee",
+   "number": "OP18-095",
+   "name": "I'm Late, I'm Very Late!!",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Im-Late-Im-Very-Late-OP18-095"
+  },
+  {
+   "id": "op_11b0e1c54f994e3d4928ebd8a6d382f620418222f3c753969718ade6db06cf08708950c2b17d687183e7933726f1f37fc7",
+   "number": "OP18-097",
+   "name": "Abyss Pentagram",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Abyss-Pentagram-OP18-097"
+  },
+  {
+   "id": "op_c7a1bd467d725b37b10a81d1bd57c39983b83d89b67b9a3518b7436e3909dc1a0c2a90ac37fb5326c9767f4a4c63eadbae",
+   "number": "OP18-098",
+   "name": "Onigumo",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Onigumo-OP18-098"
+  },
+  {
+   "id": "op_be18261d257526a2c90cd5526a1e5be7fa23c19c6a1230916a8753c7a042566476e80689510aa5ded50eacb1bd9f823bc6",
+   "number": "OP18-101",
+   "name": "Kumadori",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Kumadori-OP18-101"
+  },
+  {
+   "id": "op_97982521c26995ec708ce2c318853994578d51cb6460153f8c3ed9536df334fe72e7a492fc8b5af97e095cdfe3b4e80c6f",
+   "number": "OP18-102",
+   "name": "Jerry",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Jerry-OP18-102"
+  },
+  {
+   "id": "op_504d1d01b67f1f3ce47e337f770f92a0188ce20f71108674cac95797bec5b44228965558bbcdded3455754e5bc7b878068",
+   "number": "OP18-104",
+   "name": "Strawberry",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Strawberry-OP18-104"
+  },
+  {
+   "id": "op_1625f54e997fa08d9018fa5f3e1e8fddbcc7ee4c62cab3533ec481175efab4f1cef4b0568ece20b6480bb0c13a704382c6",
+   "number": "OP18-106",
+   "name": "Doberman",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Doberman-OP18-106"
+  },
+  {
+   "id": "op_b2fee50a400c7ee34c56a49d3d0ed6ccab26b1b582ea213d4cde615d36ece8f0c46c91fdd7dbb3320f85de3acb741757c0",
+   "number": "OP18-107",
+   "name": "Nero",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Nero-OP18-107"
+  },
+  {
+   "id": "op_0625c2e6dfcfbab3df54d7ee337dec323538adbb36b195528dd21623ac38f72bf885725b365ad46c253e6667cbf7358e9a",
+   "number": "OP18-108",
+   "name": "Funkfreed",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Funkfreed-OP18-108"
+  },
+  {
+   "id": "op_3dbb47ec75ab10034dc0f38a70edf56cce46b734b4e1089362eb188081b1b709dc370d7dec264455f37ab20745b48dab38",
+   "number": "OP18-109",
+   "name": "Fukurou",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Fukurou-OP18-109"
+  },
+  {
+   "id": "op_b3d650c27d5e422945011de5f2d9a04e67115904ed0308ecdcbc3e5ab50db849e44e571320a0bcce2c767cf0fbf4c4ff7e",
+   "number": "OP18-111",
+   "name": "Momonga",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Momonga-OP18-111"
+  },
+  {
+   "id": "op_777e42d7ee680585eb4dd3b98bfe5face5421e1d6bda1ff16c387ef2bd6aedf2bd1d1b0443d99e9cf2e88f22aa51f44c5d",
+   "number": "OP18-112",
+   "name": "Yamakaji",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Yamakaji-OP18-112"
+  },
+  {
+   "id": "op_ca2363c46629839976a017fac5186065e7927b50927577d932a9e8456b23f002d30dc6f6885edeba3305c80ee7533e9e83",
+   "number": "OP18-114",
+   "name": "Wanze",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Wanze-OP18-114"
+  },
+  {
+   "id": "op_998a0fbc0303eaeac51717aa54e355f43f5d091e75c0930ef792bcf1c5d5bf4c8a8281201e0173eaea7f4a9d011f68372c",
+   "number": "OP18-115",
+   "name": "Ten Finger Pistol",
+   "subType": "Normal",
+   "rarity": "UC",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Ten-Finger-Pistol-OP18-115"
+  },
+  {
+   "id": "op_18e688ccedccd538112ee79a75d2d5aba0289f408adacf6a6180981b79f7e4225bf66053834e8da36b6a342f60d4b3291f",
+   "number": "OP18-116",
+   "name": "Iron Body Empty Tree",
+   "subType": "Normal",
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-The-Dominance-of-God/Iron-Body-Empty-Tree-OP18-116"
+  }
+ ]
+}

@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""Downloads the English One Piece TCG catalog from PokeWallet and keeps it as JSON files.
+"""Downloads the English One Piece TCG catalog and its prices from PokeWallet as JSON files.
 
-  data/onepiece/index.json        the sets, with their card count and a hash of their file
-  data/onepiece/sets/<id>.json    the cards of one set
+  data/onepiece/index.json          the sets, with their card count and a hash of their files
+  data/onepiece/sets/<id>.json      the cards of one set
+  data/onepiece/prices/<id>.json    Cardmarket (EUR) and TCGplayer (USD) prices of one set
 
 It needs the API key in the POKEWALLET_API_KEY environment variable (never written anywhere).
 Without it the script does nothing and exits normally.
 
-Only what is new is asked for: a set is downloaded again only when its card count changed or its
-file is missing. A normal run costs 1 request; the first one about 95. The free plan allows 100 per
-hour, so the script stops by itself before the quota runs out and the next run continues.
-Prices are NOT stored: they go stale in hours and the app asks for them live.
+The listing of a set already carries the prices, so a full run is one request for the list of sets
+plus one or two per set: about 90 requests. The free plan allows 100 per hour, so the script stops
+before the quota runs out, waits a while for it to come back and, if it still cannot finish, leaves
+the sets it did not reach with their old prices. The least recently updated sets go first, so the
+next run continues where this one stopped.
 
 Source: PokeWallet (https://pokewallet.io) - "Data by PokeWallet".
 """
@@ -28,16 +30,22 @@ import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
+import pricefile
+
 API = "https://api.pokewallet.io"
 PAGE_SIZE = 200
 SCHEMA = 1
 # Leave a few requests of the hourly quota for the app's own searches.
 STOP_AT_REMAINING = 3
 PAUSE = 0.6
+# When the hourly quota runs low, wait for it to come back (in steps) before giving up.
+WAIT_STEP = 300
+MAX_WAIT = 75 * 60
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "onepiece"
 SETS_DIR = DATA / "sets"
+PRICES_DIR = DATA / "prices"
 INDEX = DATA / "index.json"
 
 
@@ -98,7 +106,7 @@ def slug(code):
 
 
 def entry_of(raw):
-    """The fields the app needs. Prices are left out on purpose."""
+    """The fields of the card itself. Its prices go to their own file (see price_of)."""
     cardmarket = raw.get("cardmarket") or {}
     entry = {
         "id": raw["id"],
@@ -114,8 +122,30 @@ def entry_of(raw):
     return entry
 
 
+def positive(value):
+    return isinstance(value, (int, float)) and not isinstance(value, bool) and value > 0
+
+
+def price_of(raw):
+    """The prices of an entry as the app reads them. {} when the source has none."""
+    result = {}
+    for key, fields in (
+        ("cardmarket", ("trend", "low", "avg7", "avg30")),
+        ("tcgplayer", ("market_price", "low_price")),
+    ):
+        prices = (raw.get(key) or {}).get("prices")
+        if not isinstance(prices, dict):
+            continue
+        kept = {name: prices[name] for name in fields if positive(prices.get(name))}
+        if kept:
+            if prices.get("updated_at"):
+                kept["updated_at"] = prices["updated_at"]
+            result[key] = kept
+    return result
+
+
 def fetch_set(client, code):
-    cards = {}
+    cards, prices = {}, {}
     page = 1
     while True:
         query = urllib.parse.quote(code, safe="")
@@ -124,10 +154,11 @@ def fetch_set(client, code):
         for raw in batch:
             if raw.get("card_number") and raw.get("product_type", "card") == "card":
                 cards[raw["id"]] = entry_of(raw)
+                prices[raw["id"]] = price_of(raw)
         if not batch or page * PAGE_SIZE >= (body.get("total") or 0):
             break
         page += 1
-    return sorted(cards.values(), key=lambda c: (c["number"], c["id"]))
+    return sorted(cards.values(), key=lambda c: (c["number"], c["id"])), prices
 
 
 def dump(value):
@@ -138,10 +169,29 @@ def short_hash(text):
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
 
 
+def fetch_with_wait(client, code, waited):
+    """fetch_set, waiting for the hourly quota to come back when it runs low.
+
+    Returns (result, seconds waited so far); result is None when it gave up waiting.
+    """
+    while True:
+        try:
+            return fetch_set(client, code), waited
+        except QuotaLow:
+            if waited >= MAX_WAIT:
+                return None, waited
+            print(f"  quota low: waiting {WAIT_STEP // 60} minutes")
+            time.sleep(WAIT_STEP)
+            waited += WAIT_STEP
+            client.remaining = None
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--force", action="store_true", help="download every set again")
+    parser.add_argument("--no-wait", action="store_true", help="stop instead of waiting for quota")
     args = parser.parse_args()
+    # Set by the workflow: on a push (not on the schedule) recent prices are not asked again.
+    max_age = float(os.environ.get("PRICES_MAX_AGE_DAYS", "0") or 0)
 
     key = os.environ.get("POKEWALLET_API_KEY", "").strip()
     if not key:
@@ -166,32 +216,48 @@ def main():
         raise SystemExit("Two sets would share a file name: not writing.")
 
     SETS_DIR.mkdir(parents=True, exist_ok=True)
-    entries, written, stopped = [], [], False
-    for item in listed:
+    PRICES_DIR.mkdir(parents=True, exist_ok=True)
+
+    def priced_at(item):
+        old = known.get(item["set_code"]) or {}
+        return (old.get("prices") or {}).get("updatedAt") or ""
+
+    # Sets never priced first, then the least recently priced: a partial run leaves the freshest
+    # ones for last, and the next run picks up where this one stopped.
+    order = sorted(listed, key=lambda item: (priced_at(item), item["set_code"]))
+
+    entries, written, repriced, gave_up = {}, [], [], False
+    stamp = pricefile.now_utc()
+    waited = 0 if not args.no_wait else MAX_WAIT
+    for item in order:
         code = item["set_code"]
-        path = SETS_DIR / f"{slug(code)}.json"
+        name_path = SETS_DIR / f"{slug(code)}.json"
+        price_path = PRICES_DIR / f"{slug(code)}.json"
         old = known.get(code)
-        fresh = (
+        old_prices = (old or {}).get("prices")
+
+        recent = (
             old is not None
-            and path.exists()
+            and old_prices
+            and name_path.exists()
+            and price_path.exists()
             and old.get("apiCardCount") == item["card_count"]
-            and not args.force
+            and pricefile.is_recent(old_prices.get("updatedAt"), max_age)
         )
-        if fresh:
-            entries.append(old)
+        if recent or gave_up:
+            if old is not None and name_path.exists():
+                entries[code] = old
             continue
-        if stopped:
-            if old is not None and path.exists():
-                entries.append(old)
+
+        result, waited = fetch_with_wait(client, code, waited)
+        if result is None:
+            print("Hourly quota not back in time: the rest keeps its old prices.")
+            gave_up = True
+            if old is not None and name_path.exists():
+                entries[code] = old
             continue
-        try:
-            cards = fetch_set(client, code)
-        except QuotaLow:
-            print("Hourly quota almost used up: the rest is left for the next run.")
-            stopped = True
-            if old is not None and path.exists():
-                entries.append(old)
-            continue
+        (cards, prices) = result
+
         text = dump(
             {
                 "set": {
@@ -202,46 +268,62 @@ def main():
                 "cards": cards,
             }
         )
-        if not path.exists() or path.read_text(encoding="utf-8") != text:
-            path.write_text(text, encoding="utf-8", newline="\n")
+        if not name_path.exists() or name_path.read_text(encoding="utf-8") != text:
+            name_path.write_text(text, encoding="utf-8", newline="\n")
             written.append(code)
-        entries.append(
-            {
-                "id": code,
-                "name": item.get("name") or code,
-                "cards": len(cards),
-                "apiCardCount": item["card_count"],
-                "hash": short_hash(text),
-                "file": f"sets/{slug(code)}.json",
-            }
+
+        price_text, price_date, price_changed = pricefile.write_if_changed(
+            price_path, code, prices, pricefile.read(price_path), stamp
         )
+        if price_changed:
+            repriced.append(code)
+        entries[code] = {
+            "id": code,
+            "name": item.get("name") or code,
+            "cards": len(cards),
+            "apiCardCount": item["card_count"],
+            "hash": short_hash(text),
+            "file": f"sets/{slug(code)}.json",
+            "prices": {
+                "file": f"prices/{slug(code)}.json",
+                "hash": pricefile.short_hash(price_text),
+                "cards": len(prices),
+                "updatedAt": price_date,
+            },
+        }
 
     # Sets that disappeared from the source are removed, but only after a complete listing.
     removed = sorted(set(known) - set(ids))
     for code in removed:
-        stale = SETS_DIR / f"{slug(code)}.json"
-        if stale.exists():
-            stale.unlink()
+        for folder in (SETS_DIR, PRICES_DIR):
+            stale = folder / f"{slug(code)}.json"
+            if stale.exists():
+                stale.unlink()
 
-    entries.sort(key=lambda e: e["id"])
+    ordered = [entries[code] for code in sorted(entries)]
     old_entries = previous["sets"] if previous else None
-    if not written and not removed and old_entries == entries:
+    if not written and not repriced and not removed and old_entries == ordered:
         print("Nothing new: the catalog stays as it is.")
         return 0
 
+    dates = [e["prices"]["updatedAt"] for e in ordered if e.get("prices")]
     index = {
         "schema": SCHEMA,
         "game": "onePiece",
         "language": "en",
-        "updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "updatedAt": pricefile.now_utc(),
         "source": {"name": "PokeWallet", "url": "https://pokewallet.io"},
-        "totalCards": sum(e["cards"] for e in entries),
-        "complete": not stopped,
-        "sets": entries,
+        "totalCards": sum(e["cards"] for e in ordered),
+        "complete": len(entries) == len(listed),
+        "sets": ordered,
     }
+    if dates:
+        index["pricesUpdatedAt"] = max(dates)
     INDEX.write_text(dump(index), encoding="utf-8", newline="\n")
-    print(f"Updated: {len(written)} sets written, {len(removed)} removed, "
-          f"{len(entries)}/{len(listed)} sets in the catalog.")
+    print(
+        f"Updated: {len(written)} sets written, {len(repriced)} repriced, {len(removed)} removed, "
+        f"{len(entries)}/{len(listed)} sets in the catalog."
+    )
     return 0
 
 

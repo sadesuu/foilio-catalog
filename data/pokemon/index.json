@@ -16,7 +16,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "ad086966234face8",
-   "file": "sets/2011bw.json"
+   "file": "sets/2011bw.json",
+   "prices": {
+    "file": "prices/2011bw.json",
+    "hash": "071a7316a442cc6f",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2012bw",
@@ -24,7 +30,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "5306e72ba8e22b28",
-   "file": "sets/2012bw.json"
+   "file": "sets/2012bw.json",
+   "prices": {
+    "file": "prices/2012bw.json",
+    "hash": "5cb551459d620057",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2014xy",
@@ -32,7 +44,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "cf4c5c92ce476620",
-   "file": "sets/2014xy.json"
+   "file": "sets/2014xy.json",
+   "prices": {
+    "file": "prices/2014xy.json",
+    "hash": "b869a902a5ec9ce5",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2015xy",
@@ -40,7 +58,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "042f88d3dff9409d",
-   "file": "sets/2015xy.json"
+   "file": "sets/2015xy.json",
+   "prices": {
+    "file": "prices/2015xy.json",
+    "hash": "13fca1fd6cacf7b8",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2016xy",
@@ -48,7 +72,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "78fab5892aa3c969",
-   "file": "sets/2016xy.json"
+   "file": "sets/2016xy.json",
+   "prices": {
+    "file": "prices/2016xy.json",
+    "hash": "c31fb8e8bd6e0714",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2017sm",
@@ -56,7 +86,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "210cdf2c5dd84b0b",
-   "file": "sets/2017sm.json"
+   "file": "sets/2017sm.json",
+   "prices": {
+    "file": "prices/2017sm.json",
+    "hash": "e8f39609b4028663",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2018sm",
@@ -64,7 +100,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "dfa36f56277c2df0",
-   "file": "sets/2018sm.json"
+   "file": "sets/2018sm.json",
+   "prices": {
+    "file": "prices/2018sm.json",
+    "hash": "e92412fac1ed8813",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2019sm",
@@ -72,7 +114,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "ec3e1dd7e6ead885",
-   "file": "sets/2019sm.json"
+   "file": "sets/2019sm.json",
+   "prices": {
+    "file": "prices/2019sm.json",
+    "hash": "fe6ca00b0f174feb",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2021swsh",
@@ -80,7 +128,13 @@
    "printedTotal": 25,
    "cards": 25,
    "hash": "42cf5e5ee511c29a",
-   "file": "sets/2021swsh.json"
+   "file": "sets/2021swsh.json",
+   "prices": {
+    "file": "prices/2021swsh.json",
+    "hash": "780b637971103276",
+    "cards": 25,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2022swsh",
@@ -88,7 +142,13 @@
    "printedTotal": 15,
    "cards": 15,
    "hash": "93e47b17a7139283",
-   "file": "sets/2022swsh.json"
+   "file": "sets/2022swsh.json",
+   "prices": {
+    "file": "prices/2022swsh.json",
+    "hash": "4da576e8cee47663",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2023sv",
@@ -96,7 +156,13 @@
    "printedTotal": 15,
    "cards": 15,
    "hash": "595a76c79671a8fe",
-   "file": "sets/2023sv.json"
+   "file": "sets/2023sv.json",
+   "prices": {
+    "file": "prices/2023sv.json",
+    "hash": "61916a798ea56cf2",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "2024sv",
@@ -104,7 +170,13 @@
    "printedTotal": 15,
    "cards": 15,
    "hash": "4aa326beb3cba54d",
-   "file": "sets/2024sv.json"
+   "file": "sets/2024sv.json",
+   "prices": {
+    "file": "prices/2024sv.json",
+    "hash": "bf4d19ed6f9b560d",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "30th",
@@ -112,7 +184,13 @@
    "printedTotal": 128,
    "cards": 161,
    "hash": "f8becb45ed14c25d",
-   "file": "sets/30th.json"
+   "file": "sets/30th.json",
+   "prices": {
+    "file": "prices/30th.json",
+    "hash": "ccc5443914dd39c3",
+    "cards": 161,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "30th-c",
@@ -120,7 +198,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "48c5ebcac0678dc3",
-   "file": "sets/30th-c.json"
+   "file": "sets/30th-c.json",
+   "prices": {
+    "file": "prices/30th-c.json",
+    "hash": "217dc53912107046",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "base1",
@@ -128,7 +212,13 @@
    "printedTotal": 102,
    "cards": 102,
    "hash": "4b38de64c3f6c7eb",
-   "file": "sets/base1.json"
+   "file": "sets/base1.json",
+   "prices": {
+    "file": "prices/base1.json",
+    "hash": "93df90d3856aa694",
+    "cards": 102,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "base2",
@@ -136,7 +226,13 @@
    "printedTotal": 64,
    "cards": 64,
    "hash": "4593f800db7efd6b",
-   "file": "sets/base2.json"
+   "file": "sets/base2.json",
+   "prices": {
+    "file": "prices/base2.json",
+    "hash": "cbe59885fe531e6e",
+    "cards": 64,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "base3",
@@ -144,7 +240,13 @@
    "printedTotal": 62,
    "cards": 62,
    "hash": "f4aba6e8964cb624",
-   "file": "sets/base3.json"
+   "file": "sets/base3.json",
+   "prices": {
+    "file": "prices/base3.json",
+    "hash": "d450f5da4e1e07a7",
+    "cards": 62,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "base4",
@@ -152,7 +254,13 @@
    "printedTotal": 130,
    "cards": 130,
    "hash": "fd59843d2ad80da6",
-   "file": "sets/base4.json"
+   "file": "sets/base4.json",
+   "prices": {
+    "file": "prices/base4.json",
+    "hash": "3d8137d650b929e1",
+    "cards": 130,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "base5",
@@ -160,7 +268,13 @@
    "printedTotal": 82,
    "cards": 83,
    "hash": "e4675b6505dd414a",
-   "file": "sets/base5.json"
+   "file": "sets/base5.json",
+   "prices": {
+    "file": "prices/base5.json",
+    "hash": "4f76e723a24efd3d",
+    "cards": 83,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "basep",
@@ -168,7 +282,13 @@
    "printedTotal": 53,
    "cards": 53,
    "hash": "ab18f2bcb51bb24f",
-   "file": "sets/basep.json"
+   "file": "sets/basep.json",
+   "prices": {
+    "file": "prices/basep.json",
+    "hash": "6f9dde8c6faac1dd",
+    "cards": 53,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bog",
@@ -176,7 +296,13 @@
    "printedTotal": 9,
    "cards": 9,
    "hash": "7f10ae178bbb1747",
-   "file": "sets/bog.json"
+   "file": "sets/bog.json",
+   "prices": {
+    "file": "prices/bog.json",
+    "hash": "d5891bf0af647633",
+    "cards": 9,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw1",
@@ -184,7 +310,13 @@
    "printedTotal": 114,
    "cards": 115,
    "hash": "89b966c408ad406a",
-   "file": "sets/bw1.json"
+   "file": "sets/bw1.json",
+   "prices": {
+    "file": "prices/bw1.json",
+    "hash": "bdf61246b3f4074c",
+    "cards": 115,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw10",
@@ -192,7 +324,13 @@
    "printedTotal": 101,
    "cards": 105,
    "hash": "c8f35e0f9b226958",
-   "file": "sets/bw10.json"
+   "file": "sets/bw10.json",
+   "prices": {
+    "file": "prices/bw10.json",
+    "hash": "7a6fa6dc413b3a15",
+    "cards": 105,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw11",
@@ -200,7 +338,13 @@
    "printedTotal": 113,
    "cards": 140,
    "hash": "c14d1d5d2280dcc2",
-   "file": "sets/bw11.json"
+   "file": "sets/bw11.json",
+   "prices": {
+    "file": "prices/bw11.json",
+    "hash": "8ac3521b0f0fe5d8",
+    "cards": 140,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw2",
@@ -208,7 +352,13 @@
    "printedTotal": 98,
    "cards": 98,
    "hash": "9e52aa81d1ad63ca",
-   "file": "sets/bw2.json"
+   "file": "sets/bw2.json",
+   "prices": {
+    "file": "prices/bw2.json",
+    "hash": "550b6c063c519d21",
+    "cards": 98,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw3",
@@ -216,7 +366,13 @@
    "printedTotal": 101,
    "cards": 102,
    "hash": "01332bebe2812281",
-   "file": "sets/bw3.json"
+   "file": "sets/bw3.json",
+   "prices": {
+    "file": "prices/bw3.json",
+    "hash": "922aa585f8210830",
+    "cards": 102,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw4",
@@ -224,7 +380,13 @@
    "printedTotal": 99,
    "cards": 103,
    "hash": "1230c90649a3780e",
-   "file": "sets/bw4.json"
+   "file": "sets/bw4.json",
+   "prices": {
+    "file": "prices/bw4.json",
+    "hash": "8e40371bd131fb7b",
+    "cards": 103,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw5",
@@ -232,7 +394,13 @@
    "printedTotal": 108,
    "cards": 111,
    "hash": "a63521ae2c6a5749",
-   "file": "sets/bw5.json"
+   "file": "sets/bw5.json",
+   "prices": {
+    "file": "prices/bw5.json",
+    "hash": "348593eedeef9183",
+    "cards": 111,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw6",
@@ -240,7 +408,13 @@
    "printedTotal": 124,
    "cards": 128,
    "hash": "cf825e0821125971",
-   "file": "sets/bw6.json"
+   "file": "sets/bw6.json",
+   "prices": {
+    "file": "prices/bw6.json",
+    "hash": "7a6144f60dab7ec1",
+    "cards": 128,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw7",
@@ -248,7 +422,13 @@
    "printedTotal": 149,
    "cards": 153,
    "hash": "a315a8ab086cddb9",
-   "file": "sets/bw7.json"
+   "file": "sets/bw7.json",
+   "prices": {
+    "file": "prices/bw7.json",
+    "hash": "35afb50600dec591",
+    "cards": 153,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw8",
@@ -256,7 +436,13 @@
    "printedTotal": 135,
    "cards": 138,
    "hash": "d6272ffa129c5a52",
-   "file": "sets/bw8.json"
+   "file": "sets/bw8.json",
+   "prices": {
+    "file": "prices/bw8.json",
+    "hash": "f00ec42dbcd1ddd3",
+    "cards": 138,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bw9",
@@ -264,7 +450,13 @@
    "printedTotal": 116,
    "cards": 122,
    "hash": "9cdd5f6abf7d2945",
-   "file": "sets/bw9.json"
+   "file": "sets/bw9.json",
+   "prices": {
+    "file": "prices/bw9.json",
+    "hash": "dfaf8dbe80fcca2b",
+    "cards": 122,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "bwp",
@@ -272,7 +464,13 @@
    "printedTotal": 101,
    "cards": 101,
    "hash": "017b86505bcfc930",
-   "file": "sets/bwp.json"
+   "file": "sets/bwp.json",
+   "prices": {
+    "file": "prices/bwp.json",
+    "hash": "5a7af2ee7bd1dbed",
+    "cards": 101,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "cel25",
@@ -280,7 +478,13 @@
    "printedTotal": 25,
    "cards": 25,
    "hash": "fc1d5692a6551d7e",
-   "file": "sets/cel25.json"
+   "file": "sets/cel25.json",
+   "prices": {
+    "file": "prices/cel25.json",
+    "hash": "ef0929dd3fdeb019",
+    "cards": 25,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "cel25cc",
@@ -288,7 +492,13 @@
    "printedTotal": 25,
    "cards": 25,
    "hash": "9ab022d454ab2cbe",
-   "file": "sets/cel25cc.json"
+   "file": "sets/cel25cc.json",
+   "prices": {
+    "file": "prices/cel25cc.json",
+    "hash": "e50a2b18cc912987",
+    "cards": 25,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "col1",
@@ -296,7 +506,13 @@
    "printedTotal": 95,
    "cards": 106,
    "hash": "595b87e150274516",
-   "file": "sets/col1.json"
+   "file": "sets/col1.json",
+   "prices": {
+    "file": "prices/col1.json",
+    "hash": "b345d1cb3ba92349",
+    "cards": 106,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "dc1",
@@ -304,7 +520,13 @@
    "printedTotal": 34,
    "cards": 34,
    "hash": "c509d92609061071",
-   "file": "sets/dc1.json"
+   "file": "sets/dc1.json",
+   "prices": {
+    "file": "prices/dc1.json",
+    "hash": "30d09df2acb61cf5",
+    "cards": 34,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "det1",
@@ -312,7 +534,13 @@
    "printedTotal": 18,
    "cards": 18,
    "hash": "ed4ac6d117fe9860",
-   "file": "sets/det1.json"
+   "file": "sets/det1.json",
+   "prices": {
+    "file": "prices/det1.json",
+    "hash": "9f48e0edcad8bd33",
+    "cards": 18,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "dp1",
@@ -320,7 +548,13 @@
    "printedTotal": 130,
    "cards": 130,
    "hash": "6f65a7002d2161e7",
-   "file": "sets/dp1.json"
+   "file": "sets/dp1.json",
+   "prices": {
+    "file": "prices/dp1.json",
+    "hash": "57e0a30f57dbb94d",
+    "cards": 130,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "dp2",
@@ -328,7 +562,13 @@
    "printedTotal": 123,
    "cards": 124,
    "hash": "d77da53abe0a7a98",
-   "file": "sets/dp2.json"
+   "file": "sets/dp2.json",
+   "prices": {
+    "file": "prices/dp2.json",
+    "hash": "5504ff4cf8fb3a1f",
+    "cards": 124,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "dp3",
@@ -336,7 +576,13 @@
    "printedTotal": 132,
    "cards": 132,
    "hash": "0043307708d2ddc3",
-   "file": "sets/dp3.json"
+   "file": "sets/dp3.json",
+   "prices": {
+    "file": "prices/dp3.json",
+    "hash": "0c7aef34facd4ff8",
+    "cards": 132,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "dp4",
@@ -344,7 +590,13 @@
    "printedTotal": 106,
    "cards": 106,
    "hash": "75083a9d0588c43f",
-   "file": "sets/dp4.json"
+   "file": "sets/dp4.json",
+   "prices": {
+    "file": "prices/dp4.json",
+    "hash": "93c7b3681f007daa",
+    "cards": 106,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "dp5",
@@ -352,7 +604,13 @@
    "printedTotal": 100,
    "cards": 100,
    "hash": "51dbcee33d2d390c",
-   "file": "sets/dp5.json"
+   "file": "sets/dp5.json",
+   "prices": {
+    "file": "prices/dp5.json",
+    "hash": "8bdbdbff2d419c39",
+    "cards": 100,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "dp6",
@@ -360,7 +618,13 @@
    "printedTotal": 146,
    "cards": 146,
    "hash": "0657060832987a6f",
-   "file": "sets/dp6.json"
+   "file": "sets/dp6.json",
+   "prices": {
+    "file": "prices/dp6.json",
+    "hash": "f732d457ea26c6f8",
+    "cards": 146,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "dp7",
@@ -368,7 +632,13 @@
    "printedTotal": 100,
    "cards": 106,
    "hash": "ceb8c7b41ae864d0",
-   "file": "sets/dp7.json"
+   "file": "sets/dp7.json",
+   "prices": {
+    "file": "prices/dp7.json",
+    "hash": "e5c0df4270cbba32",
+    "cards": 106,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "dpp",
@@ -376,7 +646,13 @@
    "printedTotal": 56,
    "cards": 56,
    "hash": "3c8e55ee9a7311cd",
-   "file": "sets/dpp.json"
+   "file": "sets/dpp.json",
+   "prices": {
+    "file": "prices/dpp.json",
+    "hash": "79f6fb30f299c6de",
+    "cards": 56,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "dv1",
@@ -384,7 +660,13 @@
    "printedTotal": 20,
    "cards": 21,
    "hash": "e02fd4ec11ca06cc",
-   "file": "sets/dv1.json"
+   "file": "sets/dv1.json",
+   "prices": {
+    "file": "prices/dv1.json",
+    "hash": "95bddbae0c762120",
+    "cards": 21,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ecard1",
@@ -392,7 +674,13 @@
    "printedTotal": 165,
    "cards": 165,
    "hash": "9dd2b2547b42b6e6",
-   "file": "sets/ecard1.json"
+   "file": "sets/ecard1.json",
+   "prices": {
+    "file": "prices/ecard1.json",
+    "hash": "64d0e6ba648b79b9",
+    "cards": 165,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ecard2",
@@ -400,7 +688,13 @@
    "printedTotal": 147,
    "cards": 186,
    "hash": "089bf9a93751b466",
-   "file": "sets/ecard2.json"
+   "file": "sets/ecard2.json",
+   "prices": {
+    "file": "prices/ecard2.json",
+    "hash": "95a0fa6f77f98514",
+    "cards": 186,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ecard3",
@@ -408,7 +702,13 @@
    "printedTotal": 144,
    "cards": 182,
    "hash": "333734306f6eabf9",
-   "file": "sets/ecard3.json"
+   "file": "sets/ecard3.json",
+   "prices": {
+    "file": "prices/ecard3.json",
+    "hash": "e5edc01661494c1e",
+    "cards": 182,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex1",
@@ -416,7 +716,13 @@
    "printedTotal": 109,
    "cards": 109,
    "hash": "816b6c8784c4265c",
-   "file": "sets/ex1.json"
+   "file": "sets/ex1.json",
+   "prices": {
+    "file": "prices/ex1.json",
+    "hash": "3d171aa7d9cb925b",
+    "cards": 109,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex10",
@@ -424,7 +730,13 @@
    "printedTotal": 115,
    "cards": 117,
    "hash": "3f84e80f2277dbb0",
-   "file": "sets/ex10.json"
+   "file": "sets/ex10.json",
+   "prices": {
+    "file": "prices/ex10.json",
+    "hash": "5f860fb32e929676",
+    "cards": 117,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex11",
@@ -432,7 +744,13 @@
    "printedTotal": 113,
    "cards": 114,
    "hash": "d7315c4a9e54b89c",
-   "file": "sets/ex11.json"
+   "file": "sets/ex11.json",
+   "prices": {
+    "file": "prices/ex11.json",
+    "hash": "94f0c963f555af1b",
+    "cards": 114,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex12",
@@ -440,7 +758,13 @@
    "printedTotal": 92,
    "cards": 93,
    "hash": "1be88c57380a8b66",
-   "file": "sets/ex12.json"
+   "file": "sets/ex12.json",
+   "prices": {
+    "file": "prices/ex12.json",
+    "hash": "96a562c414754987",
+    "cards": 93,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex13",
@@ -448,7 +772,13 @@
    "printedTotal": 110,
    "cards": 111,
    "hash": "99ef226ec24db6f6",
-   "file": "sets/ex13.json"
+   "file": "sets/ex13.json",
+   "prices": {
+    "file": "prices/ex13.json",
+    "hash": "d0e049933e2744fb",
+    "cards": 111,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex14",
@@ -456,7 +786,13 @@
    "printedTotal": 100,
    "cards": 100,
    "hash": "50c23873f2b80af0",
-   "file": "sets/ex14.json"
+   "file": "sets/ex14.json",
+   "prices": {
+    "file": "prices/ex14.json",
+    "hash": "c9f46e4da14a9061",
+    "cards": 100,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex15",
@@ -464,7 +800,13 @@
    "printedTotal": 101,
    "cards": 101,
    "hash": "ef872a76e528e871",
-   "file": "sets/ex15.json"
+   "file": "sets/ex15.json",
+   "prices": {
+    "file": "prices/ex15.json",
+    "hash": "d440f9ef5da1a96a",
+    "cards": 101,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex16",
@@ -472,7 +814,13 @@
    "printedTotal": 108,
    "cards": 108,
    "hash": "2708fe1245a19205",
-   "file": "sets/ex16.json"
+   "file": "sets/ex16.json",
+   "prices": {
+    "file": "prices/ex16.json",
+    "hash": "3b1d2f123e8f2f6c",
+    "cards": 108,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex2",
@@ -480,7 +828,13 @@
    "printedTotal": 100,
    "cards": 100,
    "hash": "84dc477753c204de",
-   "file": "sets/ex2.json"
+   "file": "sets/ex2.json",
+   "prices": {
+    "file": "prices/ex2.json",
+    "hash": "b3ab4e2cf3d9b713",
+    "cards": 100,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex3",
@@ -488,7 +842,13 @@
    "printedTotal": 97,
    "cards": 100,
    "hash": "46c86f4e4d92f567",
-   "file": "sets/ex3.json"
+   "file": "sets/ex3.json",
+   "prices": {
+    "file": "prices/ex3.json",
+    "hash": "2c2746a64f12ed8f",
+    "cards": 100,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex4",
@@ -496,7 +856,13 @@
    "printedTotal": 95,
    "cards": 97,
    "hash": "938eb4e80eab8b46",
-   "file": "sets/ex4.json"
+   "file": "sets/ex4.json",
+   "prices": {
+    "file": "prices/ex4.json",
+    "hash": "de07ecd42f5051b5",
+    "cards": 97,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex5",
@@ -504,7 +870,13 @@
    "printedTotal": 101,
    "cards": 102,
    "hash": "a0afc2558889a23c",
-   "file": "sets/ex5.json"
+   "file": "sets/ex5.json",
+   "prices": {
+    "file": "prices/ex5.json",
+    "hash": "b010fa1f073c1f38",
+    "cards": 102,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex5.5",
@@ -512,7 +884,13 @@
    "printedTotal": 5,
    "cards": 5,
    "hash": "25d66282ac14585f",
-   "file": "sets/ex5.5.json"
+   "file": "sets/ex5.5.json",
+   "prices": {
+    "file": "prices/ex5.5.json",
+    "hash": "f9a7d0654cb9c6ec",
+    "cards": 5,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex6",
@@ -520,7 +898,13 @@
    "printedTotal": 112,
    "cards": 116,
    "hash": "4ac5f0566372c353",
-   "file": "sets/ex6.json"
+   "file": "sets/ex6.json",
+   "prices": {
+    "file": "prices/ex6.json",
+    "hash": "06b250d266cf7b76",
+    "cards": 116,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex7",
@@ -528,7 +912,13 @@
    "printedTotal": 109,
    "cards": 111,
    "hash": "de1604f4382df026",
-   "file": "sets/ex7.json"
+   "file": "sets/ex7.json",
+   "prices": {
+    "file": "prices/ex7.json",
+    "hash": "16ff4fc612c10684",
+    "cards": 111,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex8",
@@ -536,7 +926,13 @@
    "printedTotal": 107,
    "cards": 108,
    "hash": "2dcc476ba50516ac",
-   "file": "sets/ex8.json"
+   "file": "sets/ex8.json",
+   "prices": {
+    "file": "prices/ex8.json",
+    "hash": "5ae64e9d030962a0",
+    "cards": 108,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ex9",
@@ -544,7 +940,13 @@
    "printedTotal": 106,
    "cards": 107,
    "hash": "bc8075254e5a766e",
-   "file": "sets/ex9.json"
+   "file": "sets/ex9.json",
+   "prices": {
+    "file": "prices/ex9.json",
+    "hash": "5c342ccb06bfee2f",
+    "cards": 107,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "exu",
@@ -552,7 +954,13 @@
    "printedTotal": 28,
    "cards": 28,
    "hash": "1ba56709f47b7958",
-   "file": "sets/exu.json"
+   "file": "sets/exu.json",
+   "prices": {
+    "file": "prices/exu.json",
+    "hash": "fc8f8e32bbb86ec9",
+    "cards": 28,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "fut2020",
@@ -560,7 +968,13 @@
    "printedTotal": 5,
    "cards": 5,
    "hash": "687f1a9e6f84b1b7",
-   "file": "sets/fut2020.json"
+   "file": "sets/fut2020.json",
+   "prices": {
+    "file": "prices/fut2020.json",
+    "hash": "1648f1a23aa047ad",
+    "cards": 5,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "g1",
@@ -568,7 +982,13 @@
    "printedTotal": 83,
    "cards": 117,
    "hash": "270d370f7ed72fb4",
-   "file": "sets/g1.json"
+   "file": "sets/g1.json",
+   "prices": {
+    "file": "prices/g1.json",
+    "hash": "12317883ae628ed9",
+    "cards": 117,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "gym1",
@@ -576,7 +996,13 @@
    "printedTotal": 132,
    "cards": 132,
    "hash": "3d9eb85e7380caa2",
-   "file": "sets/gym1.json"
+   "file": "sets/gym1.json",
+   "prices": {
+    "file": "prices/gym1.json",
+    "hash": "d28581ba33a8d6d4",
+    "cards": 132,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "gym2",
@@ -584,7 +1010,13 @@
    "printedTotal": 132,
    "cards": 132,
    "hash": "a9524f12e5e8b625",
-   "file": "sets/gym2.json"
+   "file": "sets/gym2.json",
+   "prices": {
+    "file": "prices/gym2.json",
+    "hash": "b16919578f4f738a",
+    "cards": 132,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "hgss1",
@@ -592,7 +1024,13 @@
    "printedTotal": 123,
    "cards": 124,
    "hash": "2af8ee99453b195e",
-   "file": "sets/hgss1.json"
+   "file": "sets/hgss1.json",
+   "prices": {
+    "file": "prices/hgss1.json",
+    "hash": "523e3136d8f545ad",
+    "cards": 124,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "hgss2",
@@ -600,7 +1038,13 @@
    "printedTotal": 95,
    "cards": 96,
    "hash": "f18d26ae747cc32c",
-   "file": "sets/hgss2.json"
+   "file": "sets/hgss2.json",
+   "prices": {
+    "file": "prices/hgss2.json",
+    "hash": "0332f1ef3a1bc1d6",
+    "cards": 96,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "hgss3",
@@ -608,7 +1052,13 @@
    "printedTotal": 90,
    "cards": 91,
    "hash": "66e4f22c7b466121",
-   "file": "sets/hgss3.json"
+   "file": "sets/hgss3.json",
+   "prices": {
+    "file": "prices/hgss3.json",
+    "hash": "3759bece56bedd9f",
+    "cards": 91,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "hgss4",
@@ -616,7 +1066,13 @@
    "printedTotal": 102,
    "cards": 103,
    "hash": "24ba0af5e0afc94c",
-   "file": "sets/hgss4.json"
+   "file": "sets/hgss4.json",
+   "prices": {
+    "file": "prices/hgss4.json",
+    "hash": "513a0860e8cc1fc7",
+    "cards": 103,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "hgssp",
@@ -624,7 +1080,13 @@
    "printedTotal": 25,
    "cards": 25,
    "hash": "3abac9e40579b070",
-   "file": "sets/hgssp.json"
+   "file": "sets/hgssp.json",
+   "prices": {
+    "file": "prices/hgssp.json",
+    "hash": "d75d73029236bbc4",
+    "cards": 25,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "lc",
@@ -632,7 +1094,13 @@
    "printedTotal": 110,
    "cards": 110,
    "hash": "3fc60b8ee961e3d4",
-   "file": "sets/lc.json"
+   "file": "sets/lc.json",
+   "prices": {
+    "file": "prices/lc.json",
+    "hash": "bc9e46d9ffbc1814",
+    "cards": 110,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "me01",
@@ -640,7 +1108,13 @@
    "printedTotal": 132,
    "cards": 188,
    "hash": "8860e90189efdf7f",
-   "file": "sets/me01.json"
+   "file": "sets/me01.json",
+   "prices": {
+    "file": "prices/me01.json",
+    "hash": "abc8b0d3d96ff393",
+    "cards": 188,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "me02",
@@ -648,7 +1122,13 @@
    "printedTotal": 94,
    "cards": 130,
    "hash": "53b40063617416ac",
-   "file": "sets/me02.json"
+   "file": "sets/me02.json",
+   "prices": {
+    "file": "prices/me02.json",
+    "hash": "2d60704b9f8b2406",
+    "cards": 130,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "me02.5",
@@ -656,7 +1136,13 @@
    "printedTotal": 217,
    "cards": 295,
    "hash": "51cac9ee95807dfa",
-   "file": "sets/me02.5.json"
+   "file": "sets/me02.5.json",
+   "prices": {
+    "file": "prices/me02.5.json",
+    "hash": "fe5ea1c1794f6254",
+    "cards": 295,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "me03",
@@ -664,7 +1150,13 @@
    "printedTotal": 88,
    "cards": 124,
    "hash": "e6ac2c1204a93c2b",
-   "file": "sets/me03.json"
+   "file": "sets/me03.json",
+   "prices": {
+    "file": "prices/me03.json",
+    "hash": "4a41deb7aaea9775",
+    "cards": 124,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "me04",
@@ -672,7 +1164,13 @@
    "printedTotal": 86,
    "cards": 122,
    "hash": "6042ca007a9663d6",
-   "file": "sets/me04.json"
+   "file": "sets/me04.json",
+   "prices": {
+    "file": "prices/me04.json",
+    "hash": "b1d86a2def7a7c89",
+    "cards": 122,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "me05",
@@ -680,7 +1178,13 @@
    "printedTotal": 84,
    "cards": 120,
    "hash": "304b471459f89f1d",
-   "file": "sets/me05.json"
+   "file": "sets/me05.json",
+   "prices": {
+    "file": "prices/me05.json",
+    "hash": "89dca91eb19138f2",
+    "cards": 120,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "me06",
@@ -688,7 +1192,13 @@
    "printedTotal": 103,
    "cards": 141,
    "hash": "c8d78c181354931d",
-   "file": "sets/me06.json"
+   "file": "sets/me06.json",
+   "prices": {
+    "file": "prices/me06.json",
+    "hash": "428b393ffd38df2e",
+    "cards": 141,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "mee",
@@ -696,7 +1206,13 @@
    "printedTotal": 16,
    "cards": 16,
    "hash": "6bab6208d5961fc3",
-   "file": "sets/mee.json"
+   "file": "sets/mee.json",
+   "prices": {
+    "file": "prices/mee.json",
+    "hash": "528ccb29c6a1a3f9",
+    "cards": 16,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "mep",
@@ -704,7 +1220,13 @@
    "printedTotal": 0,
    "cards": 119,
    "hash": "6816a8498bf2288d",
-   "file": "sets/mep.json"
+   "file": "sets/mep.json",
+   "prices": {
+    "file": "prices/mep.json",
+    "hash": "652465d3f7235e40",
+    "cards": 119,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "mfb",
@@ -712,7 +1234,13 @@
    "printedTotal": 48,
    "cards": 34,
    "hash": "2bf0618640f522fd",
-   "file": "sets/mfb.json"
+   "file": "sets/mfb.json",
+   "prices": {
+    "file": "prices/mfb.json",
+    "hash": "f8ba4d92fdb31690",
+    "cards": 34,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "miscp",
@@ -720,7 +1248,13 @@
    "printedTotal": 1,
    "cards": 1,
    "hash": "856eae9dab2933a7",
-   "file": "sets/miscp.json"
+   "file": "sets/miscp.json",
+   "prices": {
+    "file": "prices/miscp.json",
+    "hash": "dfb0ab310f2dfc82",
+    "cards": 1,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "neo1",
@@ -728,7 +1262,13 @@
    "printedTotal": 111,
    "cards": 111,
    "hash": "3e531949bdefe2dd",
-   "file": "sets/neo1.json"
+   "file": "sets/neo1.json",
+   "prices": {
+    "file": "prices/neo1.json",
+    "hash": "1e77de7f875dde01",
+    "cards": 111,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "neo2",
@@ -736,7 +1276,13 @@
    "printedTotal": 75,
    "cards": 75,
    "hash": "633a8bbdca7385a4",
-   "file": "sets/neo2.json"
+   "file": "sets/neo2.json",
+   "prices": {
+    "file": "prices/neo2.json",
+    "hash": "37ffae83f1ad844c",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "neo3",
@@ -744,7 +1290,13 @@
    "printedTotal": 64,
    "cards": 66,
    "hash": "8916840a6e7e4ab4",
-   "file": "sets/neo3.json"
+   "file": "sets/neo3.json",
+   "prices": {
+    "file": "prices/neo3.json",
+    "hash": "82e3ee5860ec1581",
+    "cards": 66,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "neo4",
@@ -752,7 +1304,13 @@
    "printedTotal": 105,
    "cards": 113,
    "hash": "e5667906ee8415d6",
-   "file": "sets/neo4.json"
+   "file": "sets/neo4.json",
+   "prices": {
+    "file": "prices/neo4.json",
+    "hash": "df359311b3a3eb96",
+    "cards": 113,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "np",
@@ -760,7 +1318,13 @@
    "printedTotal": 40,
    "cards": 40,
    "hash": "6f15e0ac56e7a0aa",
-   "file": "sets/np.json"
+   "file": "sets/np.json",
+   "prices": {
+    "file": "prices/np.json",
+    "hash": "3557baab3481b9a0",
+    "cards": 40,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pl1",
@@ -768,7 +1332,13 @@
    "printedTotal": 127,
    "cards": 133,
    "hash": "c97683df113c40d1",
-   "file": "sets/pl1.json"
+   "file": "sets/pl1.json",
+   "prices": {
+    "file": "prices/pl1.json",
+    "hash": "d8f11a3161091c0f",
+    "cards": 133,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pl2",
@@ -776,7 +1346,13 @@
    "printedTotal": 111,
    "cards": 120,
    "hash": "646f24fa8ea6cf2c",
-   "file": "sets/pl2.json"
+   "file": "sets/pl2.json",
+   "prices": {
+    "file": "prices/pl2.json",
+    "hash": "31eadb9ed3f1d0d8",
+    "cards": 120,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pl3",
@@ -784,7 +1360,13 @@
    "printedTotal": 147,
    "cards": 153,
    "hash": "fa20b94f956aad40",
-   "file": "sets/pl3.json"
+   "file": "sets/pl3.json",
+   "prices": {
+    "file": "prices/pl3.json",
+    "hash": "658782194abf1eb3",
+    "cards": 153,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pl4",
@@ -792,7 +1374,13 @@
    "printedTotal": 99,
    "cards": 111,
    "hash": "768401b3b8a53e8b",
-   "file": "sets/pl4.json"
+   "file": "sets/pl4.json",
+   "prices": {
+    "file": "prices/pl4.json",
+    "hash": "90924b54fcd11f7b",
+    "cards": 111,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pop1",
@@ -800,7 +1388,13 @@
    "printedTotal": 17,
    "cards": 17,
    "hash": "5c3fd2e10c1e9ac5",
-   "file": "sets/pop1.json"
+   "file": "sets/pop1.json",
+   "prices": {
+    "file": "prices/pop1.json",
+    "hash": "2981a30565b69623",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pop2",
@@ -808,7 +1402,13 @@
    "printedTotal": 17,
    "cards": 17,
    "hash": "aa7da670b0e01939",
-   "file": "sets/pop2.json"
+   "file": "sets/pop2.json",
+   "prices": {
+    "file": "prices/pop2.json",
+    "hash": "526cd4906b0fafcf",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pop3",
@@ -816,7 +1416,13 @@
    "printedTotal": 17,
    "cards": 17,
    "hash": "3ce5908743374f30",
-   "file": "sets/pop3.json"
+   "file": "sets/pop3.json",
+   "prices": {
+    "file": "prices/pop3.json",
+    "hash": "9f213728fec9e32a",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pop4",
@@ -824,7 +1430,13 @@
    "printedTotal": 17,
    "cards": 17,
    "hash": "7c7155cbed00b816",
-   "file": "sets/pop4.json"
+   "file": "sets/pop4.json",
+   "prices": {
+    "file": "prices/pop4.json",
+    "hash": "35199fe1f71d60d4",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pop5",
@@ -832,7 +1444,13 @@
    "printedTotal": 17,
    "cards": 17,
    "hash": "4b6d20ab1bc1fb22",
-   "file": "sets/pop5.json"
+   "file": "sets/pop5.json",
+   "prices": {
+    "file": "prices/pop5.json",
+    "hash": "22f177d61834e512",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pop6",
@@ -840,7 +1458,13 @@
    "printedTotal": 17,
    "cards": 17,
    "hash": "28e7e31ee4892f82",
-   "file": "sets/pop6.json"
+   "file": "sets/pop6.json",
+   "prices": {
+    "file": "prices/pop6.json",
+    "hash": "bf45a5ad9d727961",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pop7",
@@ -848,7 +1472,13 @@
    "printedTotal": 17,
    "cards": 17,
    "hash": "672e5b266f91a5c9",
-   "file": "sets/pop7.json"
+   "file": "sets/pop7.json",
+   "prices": {
+    "file": "prices/pop7.json",
+    "hash": "dd791b6779892986",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pop8",
@@ -856,7 +1486,13 @@
    "printedTotal": 17,
    "cards": 17,
    "hash": "7d7f94dd3368e1ea",
-   "file": "sets/pop8.json"
+   "file": "sets/pop8.json",
+   "prices": {
+    "file": "prices/pop8.json",
+    "hash": "9a783564070be430",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "pop9",
@@ -864,7 +1500,13 @@
    "printedTotal": 17,
    "cards": 17,
    "hash": "fb59557cee70fc8b",
-   "file": "sets/pop9.json"
+   "file": "sets/pop9.json",
+   "prices": {
+    "file": "prices/pop9.json",
+    "hash": "feb66ac5d1c93245",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "ru1",
@@ -872,7 +1514,13 @@
    "printedTotal": 16,
    "cards": 16,
    "hash": "0c5c1c4b5a076efc",
-   "file": "sets/ru1.json"
+   "file": "sets/ru1.json",
+   "prices": {
+    "file": "prices/ru1.json",
+    "hash": "07c7764c881f294f",
+    "cards": 16,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "si1",
@@ -880,7 +1528,13 @@
    "printedTotal": 18,
    "cards": 18,
    "hash": "6289ec48cc7f860c",
-   "file": "sets/si1.json"
+   "file": "sets/si1.json",
+   "prices": {
+    "file": "prices/si1.json",
+    "hash": "8ba60e9af266684b",
+    "cards": 18,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm1",
@@ -888,7 +1542,13 @@
    "printedTotal": 149,
    "cards": 172,
    "hash": "3e76b97b93638031",
-   "file": "sets/sm1.json"
+   "file": "sets/sm1.json",
+   "prices": {
+    "file": "prices/sm1.json",
+    "hash": "486a483d2c2f75e3",
+    "cards": 172,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm10",
@@ -896,7 +1556,13 @@
    "printedTotal": 214,
    "cards": 235,
    "hash": "82723a3d7eaf8765",
-   "file": "sets/sm10.json"
+   "file": "sets/sm10.json",
+   "prices": {
+    "file": "prices/sm10.json",
+    "hash": "9d4d01180b1d096a",
+    "cards": 235,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm11",
@@ -904,7 +1570,13 @@
    "printedTotal": 236,
    "cards": 258,
    "hash": "b5f7b9bbd211730b",
-   "file": "sets/sm11.json"
+   "file": "sets/sm11.json",
+   "prices": {
+    "file": "prices/sm11.json",
+    "hash": "9659994dc27be512",
+    "cards": 258,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm115",
@@ -912,7 +1584,13 @@
    "printedTotal": 68,
    "cards": 69,
    "hash": "8c3c3bdae4d78184",
-   "file": "sets/sm115.json"
+   "file": "sets/sm115.json",
+   "prices": {
+    "file": "prices/sm115.json",
+    "hash": "03119b85d80cf266",
+    "cards": 69,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm12",
@@ -920,7 +1598,13 @@
    "printedTotal": 236,
    "cards": 271,
    "hash": "d46bdce53a597ed3",
-   "file": "sets/sm12.json"
+   "file": "sets/sm12.json",
+   "prices": {
+    "file": "prices/sm12.json",
+    "hash": "cfb7d9a48d029489",
+    "cards": 271,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm2",
@@ -928,7 +1612,13 @@
    "printedTotal": 145,
    "cards": 169,
    "hash": "1a4f0c319de8c828",
-   "file": "sets/sm2.json"
+   "file": "sets/sm2.json",
+   "prices": {
+    "file": "prices/sm2.json",
+    "hash": "240a4a1801c96986",
+    "cards": 169,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm3",
@@ -936,7 +1626,13 @@
    "printedTotal": 147,
    "cards": 169,
    "hash": "1696cd610f3acbde",
-   "file": "sets/sm3.json"
+   "file": "sets/sm3.json",
+   "prices": {
+    "file": "prices/sm3.json",
+    "hash": "6c85163514070c43",
+    "cards": 169,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm3.5",
@@ -944,7 +1640,13 @@
    "printedTotal": 73,
    "cards": 78,
    "hash": "e63ffc318ee9017d",
-   "file": "sets/sm3.5.json"
+   "file": "sets/sm3.5.json",
+   "prices": {
+    "file": "prices/sm3.5.json",
+    "hash": "253f2800c4a9bd81",
+    "cards": 78,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm4",
@@ -952,7 +1654,13 @@
    "printedTotal": 111,
    "cards": 125,
    "hash": "afbc6a76a91d9dda",
-   "file": "sets/sm4.json"
+   "file": "sets/sm4.json",
+   "prices": {
+    "file": "prices/sm4.json",
+    "hash": "1108189dc5558861",
+    "cards": 125,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm5",
@@ -960,7 +1668,13 @@
    "printedTotal": 156,
    "cards": 173,
    "hash": "ae063bf726a59fb9",
-   "file": "sets/sm5.json"
+   "file": "sets/sm5.json",
+   "prices": {
+    "file": "prices/sm5.json",
+    "hash": "a548d6f33a95680d",
+    "cards": 173,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm6",
@@ -968,7 +1682,13 @@
    "printedTotal": 131,
    "cards": 146,
    "hash": "c5560d04a531e6f0",
-   "file": "sets/sm6.json"
+   "file": "sets/sm6.json",
+   "prices": {
+    "file": "prices/sm6.json",
+    "hash": "721854ebb61ec53e",
+    "cards": 146,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm7",
@@ -976,7 +1696,13 @@
    "printedTotal": 168,
    "cards": 183,
    "hash": "1d9b6876ce3f824f",
-   "file": "sets/sm7.json"
+   "file": "sets/sm7.json",
+   "prices": {
+    "file": "prices/sm7.json",
+    "hash": "4a26e24d5af0d3c0",
+    "cards": 183,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm7.5",
@@ -984,7 +1710,13 @@
    "printedTotal": 70,
    "cards": 78,
    "hash": "8c7d9f8e513ab5ec",
-   "file": "sets/sm7.5.json"
+   "file": "sets/sm7.5.json",
+   "prices": {
+    "file": "prices/sm7.5.json",
+    "hash": "dfb65bfabfa1bd43",
+    "cards": 78,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm8",
@@ -992,7 +1724,13 @@
    "printedTotal": 214,
    "cards": 236,
    "hash": "db7e2003188184e1",
-   "file": "sets/sm8.json"
+   "file": "sets/sm8.json",
+   "prices": {
+    "file": "prices/sm8.json",
+    "hash": "a26b548d92f8b694",
+    "cards": 236,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sm9",
@@ -1000,7 +1738,13 @@
    "printedTotal": 181,
    "cards": 196,
    "hash": "e18f15d0472260d9",
-   "file": "sets/sm9.json"
+   "file": "sets/sm9.json",
+   "prices": {
+    "file": "prices/sm9.json",
+    "hash": "d72362ac1768dd19",
+    "cards": 196,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sma",
@@ -1008,7 +1752,13 @@
    "printedTotal": 94,
    "cards": 94,
    "hash": "5bdeb0305b6fe825",
-   "file": "sets/sma.json"
+   "file": "sets/sma.json",
+   "prices": {
+    "file": "prices/sma.json",
+    "hash": "b5cdf5b802bc6118",
+    "cards": 94,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "smp",
@@ -1016,7 +1766,13 @@
    "printedTotal": 248,
    "cards": 248,
    "hash": "708660c2c7cd5be0",
-   "file": "sets/smp.json"
+   "file": "sets/smp.json",
+   "prices": {
+    "file": "prices/smp.json",
+    "hash": "39a57965b876e435",
+    "cards": 248,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv01",
@@ -1024,7 +1780,13 @@
    "printedTotal": 198,
    "cards": 258,
    "hash": "ca8484a06e6146c2",
-   "file": "sets/sv01.json"
+   "file": "sets/sv01.json",
+   "prices": {
+    "file": "prices/sv01.json",
+    "hash": "7e941ef427007026",
+    "cards": 258,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv02",
@@ -1032,7 +1794,13 @@
    "printedTotal": 193,
    "cards": 279,
    "hash": "aeb00458fb532f54",
-   "file": "sets/sv02.json"
+   "file": "sets/sv02.json",
+   "prices": {
+    "file": "prices/sv02.json",
+    "hash": "32515d551d015bac",
+    "cards": 279,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv03",
@@ -1040,7 +1808,13 @@
    "printedTotal": 197,
    "cards": 230,
    "hash": "17677a6f481da6ff",
-   "file": "sets/sv03.json"
+   "file": "sets/sv03.json",
+   "prices": {
+    "file": "prices/sv03.json",
+    "hash": "c5e8669c9b6a4cef",
+    "cards": 230,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv03.5",
@@ -1048,7 +1822,13 @@
    "printedTotal": 165,
    "cards": 207,
    "hash": "f8cc619e2a49acf9",
-   "file": "sets/sv03.5.json"
+   "file": "sets/sv03.5.json",
+   "prices": {
+    "file": "prices/sv03.5.json",
+    "hash": "6cdde224e1a595fc",
+    "cards": 207,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv04",
@@ -1056,7 +1836,13 @@
    "printedTotal": 182,
    "cards": 266,
    "hash": "d50a2bd100ba0a48",
-   "file": "sets/sv04.json"
+   "file": "sets/sv04.json",
+   "prices": {
+    "file": "prices/sv04.json",
+    "hash": "303677c909478ecd",
+    "cards": 266,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv04.5",
@@ -1064,7 +1850,13 @@
    "printedTotal": 91,
    "cards": 245,
    "hash": "9226bc988fea6969",
-   "file": "sets/sv04.5.json"
+   "file": "sets/sv04.5.json",
+   "prices": {
+    "file": "prices/sv04.5.json",
+    "hash": "dce82fbdb183ed6a",
+    "cards": 245,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv05",
@@ -1072,7 +1864,13 @@
    "printedTotal": 162,
    "cards": 218,
    "hash": "3878127e332d3ea1",
-   "file": "sets/sv05.json"
+   "file": "sets/sv05.json",
+   "prices": {
+    "file": "prices/sv05.json",
+    "hash": "00d667a2fcdc31d3",
+    "cards": 218,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv06",
@@ -1080,7 +1878,13 @@
    "printedTotal": 167,
    "cards": 226,
    "hash": "ae91168f8bf9bd23",
-   "file": "sets/sv06.json"
+   "file": "sets/sv06.json",
+   "prices": {
+    "file": "prices/sv06.json",
+    "hash": "589ab68b35553ab0",
+    "cards": 226,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv06.5",
@@ -1088,7 +1892,13 @@
    "printedTotal": 64,
    "cards": 99,
    "hash": "3f869a6c90448411",
-   "file": "sets/sv06.5.json"
+   "file": "sets/sv06.5.json",
+   "prices": {
+    "file": "prices/sv06.5.json",
+    "hash": "dae0c233adfd95e0",
+    "cards": 99,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv07",
@@ -1096,7 +1906,13 @@
    "printedTotal": 142,
    "cards": 175,
    "hash": "338c807b745122d4",
-   "file": "sets/sv07.json"
+   "file": "sets/sv07.json",
+   "prices": {
+    "file": "prices/sv07.json",
+    "hash": "e5ad9bb4a0ab3b6c",
+    "cards": 175,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv08",
@@ -1104,7 +1920,13 @@
    "printedTotal": 191,
    "cards": 252,
    "hash": "9ab4caa938a8df72",
-   "file": "sets/sv08.json"
+   "file": "sets/sv08.json",
+   "prices": {
+    "file": "prices/sv08.json",
+    "hash": "b04aa4f50bb61853",
+    "cards": 252,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv08.5",
@@ -1112,7 +1934,13 @@
    "printedTotal": 131,
    "cards": 180,
    "hash": "7ce1321ecaa1919d",
-   "file": "sets/sv08.5.json"
+   "file": "sets/sv08.5.json",
+   "prices": {
+    "file": "prices/sv08.5.json",
+    "hash": "31fd4279b05be9bf",
+    "cards": 180,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv09",
@@ -1120,7 +1948,13 @@
    "printedTotal": 159,
    "cards": 190,
    "hash": "01d4727150d4f427",
-   "file": "sets/sv09.json"
+   "file": "sets/sv09.json",
+   "prices": {
+    "file": "prices/sv09.json",
+    "hash": "4f2bf9edcc826fad",
+    "cards": 190,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv10",
@@ -1128,7 +1962,13 @@
    "printedTotal": 182,
    "cards": 244,
    "hash": "a68bbd1ff88a2ff0",
-   "file": "sets/sv10.json"
+   "file": "sets/sv10.json",
+   "prices": {
+    "file": "prices/sv10.json",
+    "hash": "c7ffd32b81e8e866",
+    "cards": 244,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv10.5b",
@@ -1136,7 +1976,13 @@
    "printedTotal": 86,
    "cards": 172,
    "hash": "cf2dcf37dd372c92",
-   "file": "sets/sv10.5b.json"
+   "file": "sets/sv10.5b.json",
+   "prices": {
+    "file": "prices/sv10.5b.json",
+    "hash": "b8bfb21e981e24de",
+    "cards": 172,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sv10.5w",
@@ -1144,7 +1990,13 @@
    "printedTotal": 86,
    "cards": 173,
    "hash": "e1f2ab785169ef64",
-   "file": "sets/sv10.5w.json"
+   "file": "sets/sv10.5w.json",
+   "prices": {
+    "file": "prices/sv10.5w.json",
+    "hash": "f03cb4a07aaa072c",
+    "cards": 173,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "sve",
@@ -1152,7 +2004,13 @@
    "printedTotal": 24,
    "cards": 24,
    "hash": "2147e0e4b35fea8f",
-   "file": "sets/sve.json"
+   "file": "sets/sve.json",
+   "prices": {
+    "file": "prices/sve.json",
+    "hash": "d4ba49f96bb15daa",
+    "cards": 24,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "svp",
@@ -1160,7 +2018,13 @@
    "printedTotal": 225,
    "cards": 226,
    "hash": "e0b93fd4d0f81a2f",
-   "file": "sets/svp.json"
+   "file": "sets/svp.json",
+   "prices": {
+    "file": "prices/svp.json",
+    "hash": "8afd1087658ae532",
+    "cards": 226,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh1",
@@ -1168,7 +2032,13 @@
    "printedTotal": 202,
    "cards": 216,
    "hash": "f47338133cda0ed0",
-   "file": "sets/swsh1.json"
+   "file": "sets/swsh1.json",
+   "prices": {
+    "file": "prices/swsh1.json",
+    "hash": "09f871705b12f72f",
+    "cards": 216,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh10",
@@ -1176,7 +2046,13 @@
    "printedTotal": 189,
    "cards": 216,
    "hash": "9f8943d81124f506",
-   "file": "sets/swsh10.json"
+   "file": "sets/swsh10.json",
+   "prices": {
+    "file": "prices/swsh10.json",
+    "hash": "fe1f4c5301dcb1f8",
+    "cards": 216,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh10.5",
@@ -1184,7 +2060,13 @@
    "printedTotal": 78,
    "cards": 88,
    "hash": "605d851bee4a915b",
-   "file": "sets/swsh10.5.json"
+   "file": "sets/swsh10.5.json",
+   "prices": {
+    "file": "prices/swsh10.5.json",
+    "hash": "b64aed006db43317",
+    "cards": 88,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh10tg",
@@ -1192,7 +2074,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "efe8b192f98f4c8d",
-   "file": "sets/swsh10tg.json"
+   "file": "sets/swsh10tg.json",
+   "prices": {
+    "file": "prices/swsh10tg.json",
+    "hash": "c4ee846a392c0319",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh11",
@@ -1200,7 +2088,13 @@
    "printedTotal": 196,
    "cards": 217,
    "hash": "973288f5c0fed35a",
-   "file": "sets/swsh11.json"
+   "file": "sets/swsh11.json",
+   "prices": {
+    "file": "prices/swsh11.json",
+    "hash": "fbf54c15a8f73c2d",
+    "cards": 217,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh11tg",
@@ -1208,7 +2102,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "07297a8379655ee5",
-   "file": "sets/swsh11tg.json"
+   "file": "sets/swsh11tg.json",
+   "prices": {
+    "file": "prices/swsh11tg.json",
+    "hash": "1141c6860d252812",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh12",
@@ -1216,7 +2116,13 @@
    "printedTotal": 195,
    "cards": 215,
    "hash": "290947d01f38bf5a",
-   "file": "sets/swsh12.json"
+   "file": "sets/swsh12.json",
+   "prices": {
+    "file": "prices/swsh12.json",
+    "hash": "104856fa9214af0f",
+    "cards": 215,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh12.5",
@@ -1224,7 +2130,13 @@
    "printedTotal": 159,
    "cards": 160,
    "hash": "b8a01b9afce23b58",
-   "file": "sets/swsh12.5.json"
+   "file": "sets/swsh12.5.json",
+   "prices": {
+    "file": "prices/swsh12.5.json",
+    "hash": "dc3f5511d4871054",
+    "cards": 160,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh12.5gg",
@@ -1232,7 +2144,13 @@
    "printedTotal": 70,
    "cards": 70,
    "hash": "d032b2df45e1ac29",
-   "file": "sets/swsh12.5gg.json"
+   "file": "sets/swsh12.5gg.json",
+   "prices": {
+    "file": "prices/swsh12.5gg.json",
+    "hash": "7b16757b22d2796d",
+    "cards": 70,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh12tg",
@@ -1240,7 +2158,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "46cb4ec067840d05",
-   "file": "sets/swsh12tg.json"
+   "file": "sets/swsh12tg.json",
+   "prices": {
+    "file": "prices/swsh12tg.json",
+    "hash": "bf6d27bef93a4b60",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh2",
@@ -1248,7 +2172,13 @@
    "printedTotal": 192,
    "cards": 209,
    "hash": "711a42893513ad81",
-   "file": "sets/swsh2.json"
+   "file": "sets/swsh2.json",
+   "prices": {
+    "file": "prices/swsh2.json",
+    "hash": "03394adff951aa7b",
+    "cards": 209,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh3",
@@ -1256,7 +2186,13 @@
    "printedTotal": 189,
    "cards": 201,
    "hash": "cec870fc8a0b1be6",
-   "file": "sets/swsh3.json"
+   "file": "sets/swsh3.json",
+   "prices": {
+    "file": "prices/swsh3.json",
+    "hash": "f61a0a39ba7c7b49",
+    "cards": 201,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh3.5",
@@ -1264,7 +2200,13 @@
    "printedTotal": 73,
    "cards": 80,
    "hash": "428da9319ecd6dee",
-   "file": "sets/swsh3.5.json"
+   "file": "sets/swsh3.5.json",
+   "prices": {
+    "file": "prices/swsh3.5.json",
+    "hash": "d0e3f888d4918e48",
+    "cards": 80,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh4",
@@ -1272,7 +2214,13 @@
    "printedTotal": 185,
    "cards": 203,
    "hash": "cdbf97ffd5747cd0",
-   "file": "sets/swsh4.json"
+   "file": "sets/swsh4.json",
+   "prices": {
+    "file": "prices/swsh4.json",
+    "hash": "e8df35dba61b3559",
+    "cards": 203,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh4.5",
@@ -1280,7 +2228,13 @@
    "printedTotal": 72,
    "cards": 73,
    "hash": "365defc477854779",
-   "file": "sets/swsh4.5.json"
+   "file": "sets/swsh4.5.json",
+   "prices": {
+    "file": "prices/swsh4.5.json",
+    "hash": "6b19ebd386353f1c",
+    "cards": 73,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh4.5sv",
@@ -1288,7 +2242,13 @@
    "printedTotal": 122,
    "cards": 122,
    "hash": "891430a1b5918b9f",
-   "file": "sets/swsh4.5sv.json"
+   "file": "sets/swsh4.5sv.json",
+   "prices": {
+    "file": "prices/swsh4.5sv.json",
+    "hash": "40659cff1ab55cfb",
+    "cards": 122,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh5",
@@ -1296,7 +2256,13 @@
    "printedTotal": 163,
    "cards": 183,
    "hash": "c72d385e487daf44",
-   "file": "sets/swsh5.json"
+   "file": "sets/swsh5.json",
+   "prices": {
+    "file": "prices/swsh5.json",
+    "hash": "ef57a726b5b6c4a9",
+    "cards": 183,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh6",
@@ -1304,7 +2270,13 @@
    "printedTotal": 198,
    "cards": 233,
    "hash": "8708818037d09af9",
-   "file": "sets/swsh6.json"
+   "file": "sets/swsh6.json",
+   "prices": {
+    "file": "prices/swsh6.json",
+    "hash": "18d62e80c8fcb778",
+    "cards": 233,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh7",
@@ -1312,7 +2284,13 @@
    "printedTotal": 203,
    "cards": 237,
    "hash": "14e75361c73f4a3a",
-   "file": "sets/swsh7.json"
+   "file": "sets/swsh7.json",
+   "prices": {
+    "file": "prices/swsh7.json",
+    "hash": "3253cb927c6e4b72",
+    "cards": 237,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh8",
@@ -1320,7 +2298,13 @@
    "printedTotal": 264,
    "cards": 284,
    "hash": "8e15476f0b57c5ab",
-   "file": "sets/swsh8.json"
+   "file": "sets/swsh8.json",
+   "prices": {
+    "file": "prices/swsh8.json",
+    "hash": "74c59c9b0d3a572a",
+    "cards": 284,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh9",
@@ -1328,7 +2312,13 @@
    "printedTotal": 172,
    "cards": 186,
    "hash": "5c477df3156b5a36",
-   "file": "sets/swsh9.json"
+   "file": "sets/swsh9.json",
+   "prices": {
+    "file": "prices/swsh9.json",
+    "hash": "015c108b749606f2",
+    "cards": 186,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swsh9tg",
@@ -1336,7 +2326,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "cf36e237f15234ba",
-   "file": "sets/swsh9tg.json"
+   "file": "sets/swsh9tg.json",
+   "prices": {
+    "file": "prices/swsh9tg.json",
+    "hash": "c74653591841c8f1",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "swshp",
@@ -1344,7 +2340,13 @@
    "printedTotal": 307,
    "cards": 307,
    "hash": "fa7fd064278508f9",
-   "file": "sets/swshp.json"
+   "file": "sets/swshp.json",
+   "prices": {
+    "file": "prices/swshp.json",
+    "hash": "c959a0702530d28a",
+    "cards": 307,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-bw-e",
@@ -1352,7 +2354,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "08af0b19354aba5d",
-   "file": "sets/tk-bw-e.json"
+   "file": "sets/tk-bw-e.json",
+   "prices": {
+    "file": "prices/tk-bw-e.json",
+    "hash": "41b774c0d7aa5d05",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-bw-z",
@@ -1360,7 +2368,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "b561c9dd29152af0",
-   "file": "sets/tk-bw-z.json"
+   "file": "sets/tk-bw-z.json",
+   "prices": {
+    "file": "prices/tk-bw-z.json",
+    "hash": "b61af4169d5d1e6b",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-dp-l",
@@ -1368,7 +2382,13 @@
    "printedTotal": 11,
    "cards": 11,
    "hash": "4886139cda0aa7dd",
-   "file": "sets/tk-dp-l.json"
+   "file": "sets/tk-dp-l.json",
+   "prices": {
+    "file": "prices/tk-dp-l.json",
+    "hash": "5ec9e045496f25d2",
+    "cards": 11,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-dp-m",
@@ -1376,7 +2396,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "071964a1b60c7e37",
-   "file": "sets/tk-dp-m.json"
+   "file": "sets/tk-dp-m.json",
+   "prices": {
+    "file": "prices/tk-dp-m.json",
+    "hash": "6014a033a710d6ed",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-ex-latia",
@@ -1384,7 +2410,13 @@
    "printedTotal": 10,
    "cards": 10,
    "hash": "700c87db9ac8926a",
-   "file": "sets/tk-ex-latia.json"
+   "file": "sets/tk-ex-latia.json",
+   "prices": {
+    "file": "prices/tk-ex-latia.json",
+    "hash": "0aeca2fff877876b",
+    "cards": 10,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-ex-latio",
@@ -1392,7 +2424,13 @@
    "printedTotal": 10,
    "cards": 10,
    "hash": "61a839fc064a5381",
-   "file": "sets/tk-ex-latio.json"
+   "file": "sets/tk-ex-latio.json",
+   "prices": {
+    "file": "prices/tk-ex-latio.json",
+    "hash": "5498747164a2c874",
+    "cards": 10,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-ex-m",
@@ -1400,7 +2438,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "6aa96e572cf7580b",
-   "file": "sets/tk-ex-m.json"
+   "file": "sets/tk-ex-m.json",
+   "prices": {
+    "file": "prices/tk-ex-m.json",
+    "hash": "7cd0c2743d0f4510",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-ex-p",
@@ -1408,7 +2452,13 @@
    "printedTotal": 12,
    "cards": 12,
    "hash": "163414a4306f1d6d",
-   "file": "sets/tk-ex-p.json"
+   "file": "sets/tk-ex-p.json",
+   "prices": {
+    "file": "prices/tk-ex-p.json",
+    "hash": "a3d0052d03df60c8",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-hs-g",
@@ -1416,7 +2466,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "6fcdc82756a87c61",
-   "file": "sets/tk-hs-g.json"
+   "file": "sets/tk-hs-g.json",
+   "prices": {
+    "file": "prices/tk-hs-g.json",
+    "hash": "34254f376d0796cb",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-hs-r",
@@ -1424,7 +2480,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "770b1a6a8616aee4",
-   "file": "sets/tk-hs-r.json"
+   "file": "sets/tk-hs-r.json",
+   "prices": {
+    "file": "prices/tk-hs-r.json",
+    "hash": "93def00fde770f9a",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-sm-l",
@@ -1432,7 +2494,13 @@
    "printedTotal": 30,
    "cards": 18,
    "hash": "46371914ec96b579",
-   "file": "sets/tk-sm-l.json"
+   "file": "sets/tk-sm-l.json",
+   "prices": {
+    "file": "prices/tk-sm-l.json",
+    "hash": "5ca1c341da7e71e4",
+    "cards": 18,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-sm-r",
@@ -1440,7 +2508,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "a3c23cbdbce73b3c",
-   "file": "sets/tk-sm-r.json"
+   "file": "sets/tk-sm-r.json",
+   "prices": {
+    "file": "prices/tk-sm-r.json",
+    "hash": "f11380c08f246d3c",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-xy-b",
@@ -1448,7 +2522,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "f7a072021f5cda97",
-   "file": "sets/tk-xy-b.json"
+   "file": "sets/tk-xy-b.json",
+   "prices": {
+    "file": "prices/tk-xy-b.json",
+    "hash": "39da449c6d3d8f80",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-xy-latia",
@@ -1456,7 +2536,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "9e93c0baf60348a4",
-   "file": "sets/tk-xy-latia.json"
+   "file": "sets/tk-xy-latia.json",
+   "prices": {
+    "file": "prices/tk-xy-latia.json",
+    "hash": "e39852e3f03586c8",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-xy-latio",
@@ -1464,7 +2550,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "f35ef3fd52d12cfc",
-   "file": "sets/tk-xy-latio.json"
+   "file": "sets/tk-xy-latio.json",
+   "prices": {
+    "file": "prices/tk-xy-latio.json",
+    "hash": "2361e3f72ba8bf9c",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-xy-n",
@@ -1472,7 +2564,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "b4eec3ec4eaac522",
-   "file": "sets/tk-xy-n.json"
+   "file": "sets/tk-xy-n.json",
+   "prices": {
+    "file": "prices/tk-xy-n.json",
+    "hash": "78a9a6be8d593edf",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-xy-p",
@@ -1480,7 +2578,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "32bf1b07d1474e5a",
-   "file": "sets/tk-xy-p.json"
+   "file": "sets/tk-xy-p.json",
+   "prices": {
+    "file": "prices/tk-xy-p.json",
+    "hash": "ae8a90989379c4c2",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-xy-su",
@@ -1488,7 +2592,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "b402c64312c1d2fa",
-   "file": "sets/tk-xy-su.json"
+   "file": "sets/tk-xy-su.json",
+   "prices": {
+    "file": "prices/tk-xy-su.json",
+    "hash": "acb798c04ef3eb20",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-xy-sy",
@@ -1496,7 +2606,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "2cf67bd26286e57b",
-   "file": "sets/tk-xy-sy.json"
+   "file": "sets/tk-xy-sy.json",
+   "prices": {
+    "file": "prices/tk-xy-sy.json",
+    "hash": "16eee6bd270b3ac1",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "tk-xy-w",
@@ -1504,7 +2620,13 @@
    "printedTotal": 30,
    "cards": 30,
    "hash": "c349ccfc3a52e28e",
-   "file": "sets/tk-xy-w.json"
+   "file": "sets/tk-xy-w.json",
+   "prices": {
+    "file": "prices/tk-xy-w.json",
+    "hash": "7dc3b3aa56a0d3e1",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy0",
@@ -1512,7 +2634,13 @@
    "printedTotal": 39,
    "cards": 39,
    "hash": "6e05cfcfd59cca79",
-   "file": "sets/xy0.json"
+   "file": "sets/xy0.json",
+   "prices": {
+    "file": "prices/xy0.json",
+    "hash": "05ff2163ea35b3df",
+    "cards": 39,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy1",
@@ -1520,7 +2648,13 @@
    "printedTotal": 146,
    "cards": 146,
    "hash": "a1309dc8f0a09f8e",
-   "file": "sets/xy1.json"
+   "file": "sets/xy1.json",
+   "prices": {
+    "file": "prices/xy1.json",
+    "hash": "bb709ec88f28b522",
+    "cards": 146,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy10",
@@ -1528,7 +2662,13 @@
    "printedTotal": 124,
    "cards": 129,
    "hash": "2e36df0c349cfe3d",
-   "file": "sets/xy10.json"
+   "file": "sets/xy10.json",
+   "prices": {
+    "file": "prices/xy10.json",
+    "hash": "e6a1218cffaa51da",
+    "cards": 129,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy11",
@@ -1536,7 +2676,13 @@
    "printedTotal": 114,
    "cards": 116,
    "hash": "7a539b206b30ec9e",
-   "file": "sets/xy11.json"
+   "file": "sets/xy11.json",
+   "prices": {
+    "file": "prices/xy11.json",
+    "hash": "73ade6322944c846",
+    "cards": 116,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy12",
@@ -1544,7 +2690,13 @@
    "printedTotal": 108,
    "cards": 113,
    "hash": "2fecf54f5036e38f",
-   "file": "sets/xy12.json"
+   "file": "sets/xy12.json",
+   "prices": {
+    "file": "prices/xy12.json",
+    "hash": "0a66f373688b5dfa",
+    "cards": 113,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy2",
@@ -1552,7 +2704,13 @@
    "printedTotal": 106,
    "cards": 110,
    "hash": "6bdf6274c09e5584",
-   "file": "sets/xy2.json"
+   "file": "sets/xy2.json",
+   "prices": {
+    "file": "prices/xy2.json",
+    "hash": "b6ad8bc7353821f8",
+    "cards": 110,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy3",
@@ -1560,7 +2718,13 @@
    "printedTotal": 111,
    "cards": 114,
    "hash": "a3131b425c3687cf",
-   "file": "sets/xy3.json"
+   "file": "sets/xy3.json",
+   "prices": {
+    "file": "prices/xy3.json",
+    "hash": "c7d23e814bd497f1",
+    "cards": 114,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy4",
@@ -1568,7 +2732,13 @@
    "printedTotal": 119,
    "cards": 124,
    "hash": "2bc46f722b727072",
-   "file": "sets/xy4.json"
+   "file": "sets/xy4.json",
+   "prices": {
+    "file": "prices/xy4.json",
+    "hash": "897e9e350373ccaa",
+    "cards": 124,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy5",
@@ -1576,7 +2746,13 @@
    "printedTotal": 160,
    "cards": 164,
    "hash": "e9b36cc78d9ee554",
-   "file": "sets/xy5.json"
+   "file": "sets/xy5.json",
+   "prices": {
+    "file": "prices/xy5.json",
+    "hash": "9f63eafe1ba084ae",
+    "cards": 164,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy6",
@@ -1584,7 +2760,13 @@
    "printedTotal": 108,
    "cards": 112,
    "hash": "fdd2784c4c3b8fa9",
-   "file": "sets/xy6.json"
+   "file": "sets/xy6.json",
+   "prices": {
+    "file": "prices/xy6.json",
+    "hash": "65806030dce2faf2",
+    "cards": 112,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy7",
@@ -1592,7 +2774,13 @@
    "printedTotal": 98,
    "cards": 101,
    "hash": "85b5d9031d12ce1f",
-   "file": "sets/xy7.json"
+   "file": "sets/xy7.json",
+   "prices": {
+    "file": "prices/xy7.json",
+    "hash": "ddd73bd239f144c4",
+    "cards": 101,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy8",
@@ -1600,7 +2788,13 @@
    "printedTotal": 162,
    "cards": 165,
    "hash": "5a35aef35ee2df99",
-   "file": "sets/xy8.json"
+   "file": "sets/xy8.json",
+   "prices": {
+    "file": "prices/xy8.json",
+    "hash": "02163b6250d71219",
+    "cards": 165,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xy9",
@@ -1608,7 +2802,13 @@
    "printedTotal": 122,
    "cards": 126,
    "hash": "bcbbe0d34e092659",
-   "file": "sets/xy9.json"
+   "file": "sets/xy9.json",
+   "prices": {
+    "file": "prices/xy9.json",
+    "hash": "76b58e96b3dd7b06",
+    "cards": 126,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xya",
@@ -1616,7 +2816,13 @@
    "printedTotal": 6,
    "cards": 6,
    "hash": "6033c965f5b32449",
-   "file": "sets/xya.json"
+   "file": "sets/xya.json",
+   "prices": {
+    "file": "prices/xya.json",
+    "hash": "757c6b462cefdb5e",
+    "cards": 6,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   },
   {
    "id": "xyp",
@@ -1624,7 +2830,14 @@
    "printedTotal": 211,
    "cards": 216,
    "hash": "922764af758860dc",
-   "file": "sets/xyp.json"
+   "file": "sets/xyp.json",
+   "prices": {
+    "file": "prices/xyp.json",
+    "hash": "daec8247f7ae59ca",
+    "cards": 216,
+    "updatedAt": "2026-12-10T09:46:31Z"
+   }
   }
- ]
+ ],
+ "pricesUpdatedAt": "2026-12-10T09:46:31Z"
 }

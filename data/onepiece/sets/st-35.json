@@ -6,6 +6,42 @@
  },
  "cards": [
   {
+   "id": "op_bdc50cc80afd86260ca76afc7208bc007c284cc7372b6a95dab6fb426c00cd9dfa8c2e7ded73817da22e51e0cf",
+   "number": "19.0",
+   "name": "Koala (OP13-019)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Koala-OP13-019"
+  },
+  {
+   "id": "op_6c7cebf12295a5fa9c315dad20a903a0d378b037e883b6dee038fe53b1845e37833b83b3b0d37a01f726c67f",
+   "number": "5.0",
+   "name": "Inazuma (OP13-005)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Inazuma-OP13-005"
+  },
+  {
+   "id": "op_e02763dd69080ed14ae3f61e0a12059ad9e00afec80628f65349a2a459dfab1148fb383be623a8dc0cc4bb6c",
+   "number": "8.0",
+   "name": "Emporio.Ivankov (OP13-008)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/EmporioIvankov-OP13-008"
+  },
+  {
+   "id": "op_92582fb60c5a4b0746ac9c881cfd018665ac5381c57fd4bab087823ac139d244eff0d878ff998c5538a4577737",
+   "number": "90.0",
+   "name": "Belo Betty (OP12-090)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Belo-Betty-OP12-090"
+  },
+  {
+   "id": "op_8a3ee6f80b74756d51d1836c3f858138dafc408d7fbc8aa990945a3a8a5c97a6a67e38a51f753db3f1299a43ca",
+   "number": "93.0",
+   "name": "Morley (OP12-093)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Morley-OP12-093"
+  },
+  {
+   "id": "op_61459fe9192dc2ed4a07deca798b5aec35729cf042575991933e1b3e25fa80c49975fa5edc533d4c97551a1b60",
+   "number": "98.0",
+   "name": "Hair Removal Fist (OP12-098)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Hair-Removal-Fist-OP12-098"
+  },
+  {
    "id": "op_7216a88584bc52c59161a44753aa863898bc4fa0b6371c48c3af512b0693d1c7184be66f7db2eb0556659e557c25b7182c",
    "number": "OP13-004",
    "name": "Sabo (OP13-004)",

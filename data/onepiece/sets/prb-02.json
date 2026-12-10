@@ -6,6 +6,12 @@
  },
  "cards": [
   {
+   "id": "op_e9e3a77aeb45bedf0f871fb10f21eff67c72a5b737a82e3f28826f69a492bca10eeddc0c647a31be83210ab4",
+   "number": "3.0",
+   "name": "Charlotte Brulee (ST20-003) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Charlotte-Brulee-ST20-003-V1"
+  },
+  {
    "id": "op_bc51a776f53090b3c1a9e59e29ea5ed260b0a49eadfafdea70061043898cb74c4a6cef646b48fd80333e4a37ed4467f0c5",
    "number": "EB01-009",
    "name": "Just Shut Up and Come with Us!!!! (Reprint)",
@@ -698,8 +704,7 @@
    "number": "OP06-118",
    "name": "Roronoa Zoro - OP06-118 (Reprint)",
    "subType": "Foil",
-   "rarity": "SEC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Roronoa-Zoro-OP06-118"
+   "rarity": "SEC"
   },
   {
    "id": "op_7e87512500acb63458f130b7858fe24c2a0aa8f36e9635a86f9516d50d7029950e665789017f74921c07dceab4d9732788",
@@ -1466,8 +1471,7 @@
    "number": "OP10-109",
    "name": "Basil Hawkins - OP10-109 (Reprint)",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best-Vol2/Basil-Hawkins-OP10-109-V1"
+   "rarity": "R"
   },
   {
    "id": "op_ed885798b41066a2a621ce569c6ba1c92626c4dcb38edab3faba402fe91adbabc5ee9135418d23abb813458a7cf3ba4326",

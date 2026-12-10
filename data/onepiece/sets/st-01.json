@@ -6,6 +6,48 @@
  },
  "cards": [
   {
+   "id": "op_d68f1127f7b32190afcb4f0aed6016ee7d045b9703470e20f614495e0609c8d822470fb4aabe431cc6",
+   "number": "1",
+   "name": "Monkey.D.Luffy (ST01-001) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Straw-Hat-Crew/MonkeyDLuffy-ST01-001-V1"
+  },
+  {
+   "id": "op_ae06e8770850a3076f751a25d630d5075ea21ff669606cfab9061ad774e277cf5e0587e4c1855e131888cd0c",
+   "number": "14.0",
+   "name": "Guard Point (ST01-014) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/STARTER-DECK-Straw-Hat-Crew/Guard-Point-ST01-014-V3"
+  },
+  {
+   "id": "op_b71228f984e17001ec7edcd568fec57b43b7877b64e817e52aebd6ddd90ebc12e3505bcd8f37311f6013e2ac",
+   "number": "15.0",
+   "name": "Gum-Gum Jet Pistol (ST01-015) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/STARTER-DECK-Straw-Hat-Crew/Gum-Gum-Jet-Pistol-ST01-015-V3"
+  },
+  {
+   "id": "op_a46178a53b04647513e302708020060faf11dbc861c8d009af81cdb8c53bcc4550d625556fbabb78a9608d25",
+   "number": "16.0",
+   "name": "Diable Jambe (ST01-016) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/STARTER-DECK-Straw-Hat-Crew/Diable-Jambe-ST01-016-V3"
+  },
+  {
+   "id": "op_b22d41f49fc60c6b08b4dcb2f089bac2e2fa0e9127dbc22d0e6f7c39ef9d21fa60fd866dbeefef0254e300a7",
+   "number": "17.0",
+   "name": "Thousand Sunny (ST01-017) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/STARTER-DECK-Straw-Hat-Crew/Thousand-Sunny-ST01-017-V3"
+  },
+  {
+   "id": "op_05683baa3bf63cbcf2ba0c337be20ab5a918c72260a1d4240ea7efe2617b4e22d1331e1b93da646917a5fd",
+   "number": "5.0",
+   "name": "Jinbe (ST01-005) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/STARTER-DECK-Straw-Hat-Crew/Jinbe-ST01-005-V3"
+  },
+  {
+   "id": "op_0d54194f3a4e491cfc532ac982f25ce0cb5048f234f6bf4da03ef607c47b3731c86ee8db5edeebd640d7ea",
+   "number": "7.0",
+   "name": "Nami (ST01-007) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/STARTER-DECK-Straw-Hat-Crew/Nami-ST01-007-V3"
+  },
+  {
    "id": "op_9fc521994b52aa39c1f4e3b7ed512e8706639087390eb9c355ae6987bd544a8e5329f88f854731631eedcf2af82e0c1b",
    "number": "ST01-001",
    "name": "Monkey.D.Luffy (001)",

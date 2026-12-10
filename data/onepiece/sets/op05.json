@@ -6,6 +6,30 @@
  },
  "cards": [
   {
+   "id": "op_4e62ccbb25e2ae2f661c32508e37fb8333a871fa972a2ddc23379ccd4b778879c82d75acbc9dd52b3ea240f56e89",
+   "number": "102.0",
+   "name": "Gedatsu (OP05-102) (V.6)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Gedatsu-OP05-102-V6"
+  },
+  {
+   "id": "op_f41fe7fe055e5ce5426a7a3841317b53342047d9751c3d5879352856abba8b6e7158f9d4d89b69000b51167abdcd",
+   "number": "102.0",
+   "name": "Gedatsu (OP05-102) (V.5)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Gedatsu-OP05-102-V5"
+  },
+  {
+   "id": "op_fbe4225bc2b497325b63b689f72d3f6559e9f82467bd175e55f6d923683cd2346fafaa5e4264648ed6a23c9848",
+   "number": "86.0",
+   "name": "Nefeltari Vivi (OP05-086) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Nefeltari-Vivi-OP05-086-V1"
+  },
+  {
+   "id": "op_aeb375e75547906844ce31c4d15c7e9312945209e03eef78e40918583b82b6d70c621fa7d19dd2418d59f22b59",
+   "number": "91.0",
+   "name": "Rebecca (OP05-091) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Rebecca-OP05-091-V1"
+  },
+  {
    "id": "op_313fd224cddc9fe2634420b8a0481c52a80b5bf3534d64edbdcff6d1f4745fc08708d9ca720313dd3e43eba7f5395cda9a",
    "number": "OP01-016",
    "name": "Nami (SP)",

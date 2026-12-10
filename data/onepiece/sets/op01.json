@@ -6,6 +6,48 @@
  },
  "cards": [
   {
+   "id": "op_3b37161cdc0b60d56c18305c14411e1f38442413098c755af98aa3a084ea22cb187b9e95d67c59f44ef0ab451d",
+   "number": "101.0",
+   "name": "Sasaki (OP01-101) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Sasaki-OP01-101-V2"
+  },
+  {
+   "id": "op_008c0b75b08dcebbb2bb2213661d28e995bf36132860954842366f105e7ae8f1b38ae2ba5d7377b24b57e721",
+   "number": "15.0",
+   "name": "Tony Tony.Chopper (OP01-015) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-OP01-015-V1"
+  },
+  {
+   "id": "op_4268ca079180cbfe0a0c1e919245b5d2a2b5432fb66848706f4475e994d0247b8b391120716058a92e1ab65b",
+   "number": "15.0",
+   "name": "Tony Tony.Chopper (OP01-015) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-OP01-015-V3"
+  },
+  {
+   "id": "op_d5b9c9ea2d150539e1dc234d70932bfaf086230657294490b8ca8442d078e7597050a3a58002ed6b1c462563",
+   "number": "15.0",
+   "name": "Tony Tony.Chopper (OP01-015) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-OP01-015-V2"
+  },
+  {
+   "id": "op_bc86d25d22a9e2d0401087d131ad1f285945cb941aa7e2d72c7610cc7c2f5360f47eb93d3caee9647e02084f",
+   "number": "52.0",
+   "name": "Raizo (OP01-052) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Raizo-OP01-052-V2"
+  },
+  {
+   "id": "op_2a5243bf237c449c17169a626dcd7de300e94a429cbf9c3582d645d92b9f16cdd04a025ddbaa041087a03a0d",
+   "number": "77.0",
+   "name": "Perona (OP01-077) (V.5)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Perona-OP01-077-V5"
+  },
+  {
+   "id": "op_55c9f6bd73687b834a8a8e9920ce7519414ebe72e52f072d20b0d122b2bb823df419c991cfd40bae8498d854",
+   "number": "77.0",
+   "name": "Perona (OP01-077) (V.6)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Perona-OP01-077-V6"
+  },
+  {
    "id": "op_0f7d2687ec1143b5118027ccb9fb52060de6c5eb63cb4e7bf04f9b7b7666d2ad51f0acbabeff512c13fbd2fb4538de82",
    "number": "OP01-001",
    "name": "Roronoa Zoro (001)",
@@ -59,15 +101,14 @@
    "name": "Usopp",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Usopp-OP01-004-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Romance-Dawn/Usopp-OP01-004"
   },
   {
    "id": "op_7ec314cee19eedb42bca48f8e7dc81d7a3f01b8dff1a315df1ed5bd71acfaf669f4fc2d8529ebc41f3437aa2ee1528fa7fcf295e42",
    "number": "OP01-005",
    "name": "Uta",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Romance-Dawn/Uta-OP01-005"
+   "rarity": "R"
   },
   {
    "id": "op_e318ab900f149e3a38d94c9c00149cb843e0910cbc07d2bebb7f704642fce7efc7641f8805ac696b49eba5d020acb882",
@@ -714,8 +755,7 @@
    "number": "OP01-068",
    "name": "Gecko Moria",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Romance-Dawn/Gecko-Moria-OP01-068"
+   "rarity": "R"
   },
   {
    "id": "op_b4acc69fd5a186f8065f92f6c89424376ce9c7b4c5bbfeb9789f21cc9c439047af765b136873dae0aee720d536897edd",
@@ -898,8 +938,7 @@
    "number": "OP01-086",
    "name": "Overheat",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Romance-Dawn/Overheat-OP01-086"
+   "rarity": "R"
   },
   {
    "id": "op_e7f2349060cb8f621dc20bd42b6c3b7b9975e009a2f63a61a62f71d8f35bfc3c8d152101003bf59f68466d4f96591e56",

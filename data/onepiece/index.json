@@ -2,21 +2,27 @@
  "schema": 1,
  "game": "onePiece",
  "language": "en",
- "updatedAt": "2026-12-04T11:33:45Z",
+ "updatedAt": "2026-12-10T10:02:08Z",
  "source": {
   "name": "PokeWallet",
   "url": "https://pokewallet.io"
  },
- "totalCards": 7371,
+ "totalCards": 7679,
  "complete": true,
  "sets": [
   {
    "id": "EB-01",
    "name": "Extra Booster: Memorial Collection",
-   "cards": 80,
-   "apiCardCount": 80,
-   "hash": "4602ba4d913f7a18",
-   "file": "sets/eb-01.json"
+   "cards": 85,
+   "apiCardCount": 85,
+   "hash": "5b1ec999b1dc89d1",
+   "file": "sets/eb-01.json",
+   "prices": {
+    "file": "prices/eb-01.json",
+    "hash": "a6d4b3dfa610cd7e",
+    "cards": 85,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "EB-02",
@@ -24,15 +30,27 @@
    "cards": 105,
    "apiCardCount": 105,
    "hash": "220250d95d2c1b8a",
-   "file": "sets/eb-02.json"
+   "file": "sets/eb-02.json",
+   "prices": {
+    "file": "prices/eb-02.json",
+    "hash": "b02941cc8bb7d6d7",
+    "cards": 105,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "EB-03",
    "name": "Extra Booster: One Piece Heroines Edition",
    "cards": 94,
-   "apiCardCount": 108,
+   "apiCardCount": 118,
    "hash": "941f7665b4facb57",
-   "file": "sets/eb-03.json"
+   "file": "sets/eb-03.json",
+   "prices": {
+    "file": "prices/eb-03.json",
+    "hash": "49a62b2b90865ae5",
+    "cards": 94,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "EB-03-ASIA",
@@ -40,7 +58,13 @@
    "cards": 90,
    "apiCardCount": 100,
    "hash": "a9aaad3e2ccc94f0",
-   "file": "sets/eb-03-asia.json"
+   "file": "sets/eb-03-asia.json",
+   "prices": {
+    "file": "prices/eb-03-asia.json",
+    "hash": "f034dd39078c14ba",
+    "cards": 90,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "EB-04-ASIA",
@@ -48,47 +72,97 @@
    "cards": 85,
    "apiCardCount": 87,
    "hash": "0c2a9ebcfabc7736",
-   "file": "sets/eb-04-asia.json"
+   "file": "sets/eb-04-asia.json",
+   "prices": {
+    "file": "prices/eb-04-asia.json",
+    "hash": "c90d97ec62b9df3d",
+    "cards": 85,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "EB-05",
    "name": "Extra Booster: One Piece Heroines Edition Vol. 2",
-   "cards": 96,
-   "apiCardCount": 98,
-   "hash": "9dbb01f74028a18d",
-   "file": "sets/eb-05.json"
+   "cards": 97,
+   "apiCardCount": 102,
+   "hash": "5f3a4db023565bf5",
+   "file": "sets/eb-05.json",
+   "prices": {
+    "file": "prices/eb-05.json",
+    "hash": "41731e4c6326b541",
+    "cards": 97,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
+  },
+  {
+   "id": "EB-06",
+   "name": "Extra Booster: East Blue",
+   "cards": 11,
+   "apiCardCount": 12,
+   "hash": "6a91fe5b1bf863bc",
+   "file": "sets/eb-06.json",
+   "prices": {
+    "file": "prices/eb-06.json",
+    "hash": "03ee2d5c8b59dd3e",
+    "cards": 11,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "LT-01",
    "name": "Learn Together Deck Set",
-   "cards": 51,
-   "apiCardCount": 51,
-   "hash": "9703aadeb9d70005",
-   "file": "sets/lt-01.json"
+   "cards": 55,
+   "apiCardCount": 55,
+   "hash": "d58b0bf64713ce68",
+   "file": "sets/lt-01.json",
+   "prices": {
+    "file": "prices/lt-01.json",
+    "hash": "2bcf93386ee3117e",
+    "cards": 55,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP-PR",
    "name": "One Piece Promotion Cards",
-   "cards": 1296,
-   "apiCardCount": 1354,
-   "hash": "19d93a8c3e7a246b",
-   "file": "sets/op-pr.json"
+   "cards": 1339,
+   "apiCardCount": 1397,
+   "hash": "af7823ac2ecefbb4",
+   "file": "sets/op-pr.json",
+   "prices": {
+    "file": "prices/op-pr.json",
+    "hash": "47cc103bf700e920",
+    "cards": 1339,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP01",
    "name": "Romance Dawn",
-   "cards": 157,
-   "apiCardCount": 159,
-   "hash": "9648929e7449f3e8",
-   "file": "sets/op01.json"
+   "cards": 164,
+   "apiCardCount": 167,
+   "hash": "3b99b253324d9af4",
+   "file": "sets/op01.json",
+   "prices": {
+    "file": "prices/op01.json",
+    "hash": "6c3f777ac7763b64",
+    "cards": 164,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP02",
    "name": "Paramount War",
-   "cards": 156,
-   "apiCardCount": 158,
-   "hash": "30cae361a35570e9",
-   "file": "sets/op02.json"
+   "cards": 160,
+   "apiCardCount": 162,
+   "hash": "a81c76ec24c381eb",
+   "file": "sets/op02.json",
+   "prices": {
+    "file": "prices/op02.json",
+    "hash": "8a07ac35ddae2ada",
+    "cards": 160,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP02 PRE",
@@ -96,15 +170,27 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "806bc5edc8353c04",
-   "file": "sets/op02-pre.json"
+   "file": "sets/op02-pre.json",
+   "prices": {
+    "file": "prices/op02-pre.json",
+    "hash": "20426a57d03096b4",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP03",
    "name": "Pillars of Strength",
-   "cards": 155,
-   "apiCardCount": 156,
-   "hash": "6f6fbc1d6641f653",
-   "file": "sets/op03.json"
+   "cards": 162,
+   "apiCardCount": 163,
+   "hash": "aa156cc73b5a702d",
+   "file": "sets/op03.json",
+   "prices": {
+    "file": "prices/op03.json",
+    "hash": "8de2135912e98e75",
+    "cards": 162,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP03 PRE",
@@ -112,7 +198,13 @@
    "cards": 77,
    "apiCardCount": 77,
    "hash": "9c6a6d4a73efd790",
-   "file": "sets/op03-pre.json"
+   "file": "sets/op03-pre.json",
+   "prices": {
+    "file": "prices/op03-pre.json",
+    "hash": "98b53fdfa2c4073d",
+    "cards": 77,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP04",
@@ -120,7 +212,13 @@
    "cards": 155,
    "apiCardCount": 158,
    "hash": "1dda9ef73631ccb6",
-   "file": "sets/op04.json"
+   "file": "sets/op04.json",
+   "prices": {
+    "file": "prices/op04.json",
+    "hash": "be3185e17e0fd748",
+    "cards": 155,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP04 PRE",
@@ -128,15 +226,27 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "5951b6aacee53aa2",
-   "file": "sets/op04-pre.json"
+   "file": "sets/op04-pre.json",
+   "prices": {
+    "file": "prices/op04-pre.json",
+    "hash": "5d103595c47b40b0",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP05",
    "name": "Awakening of the New Era",
-   "cards": 154,
-   "apiCardCount": 157,
-   "hash": "79fcb2eb9ecad94b",
-   "file": "sets/op05.json"
+   "cards": 158,
+   "apiCardCount": 161,
+   "hash": "c03754301ac2a2fc",
+   "file": "sets/op05.json",
+   "prices": {
+    "file": "prices/op05.json",
+    "hash": "393588db108b46ec",
+    "cards": 158,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP05 ANN",
@@ -144,15 +254,27 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "633dc1a2be24e284",
-   "file": "sets/op05-ann.json"
+   "file": "sets/op05-ann.json",
+   "prices": {
+    "file": "prices/op05-ann.json",
+    "hash": "6f226848138fb897",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP06",
    "name": "Wings of the Captain",
-   "cards": 151,
-   "apiCardCount": 154,
-   "hash": "9fb24746bae31c69",
-   "file": "sets/op06.json"
+   "cards": 159,
+   "apiCardCount": 162,
+   "hash": "73e1681f123caf22",
+   "file": "sets/op06.json",
+   "prices": {
+    "file": "prices/op06.json",
+    "hash": "23f55ab212bf1d37",
+    "cards": 159,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP06 PRE",
@@ -160,15 +282,27 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "3808025b73c9fc92",
-   "file": "sets/op06-pre.json"
+   "file": "sets/op06-pre.json",
+   "prices": {
+    "file": "prices/op06-pre.json",
+    "hash": "dc752b1bae4365e4",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP07",
    "name": "500 Years in the Future",
-   "cards": 151,
-   "apiCardCount": 154,
-   "hash": "e32aefe7f12170f3",
-   "file": "sets/op07.json"
+   "cards": 159,
+   "apiCardCount": 162,
+   "hash": "d71b44324925f2ab",
+   "file": "sets/op07.json",
+   "prices": {
+    "file": "prices/op07.json",
+    "hash": "70fa34005b36f4c9",
+    "cards": 159,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP07 PRE",
@@ -176,7 +310,13 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "7cecaea6b851d0e5",
-   "file": "sets/op07-pre.json"
+   "file": "sets/op07-pre.json",
+   "prices": {
+    "file": "prices/op07-pre.json",
+    "hash": "d7d43f2e8ac1afae",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP08",
@@ -184,7 +324,13 @@
    "cards": 151,
    "apiCardCount": 154,
    "hash": "b40e5c40b61030ce",
-   "file": "sets/op08.json"
+   "file": "sets/op08.json",
+   "prices": {
+    "file": "prices/op08.json",
+    "hash": "fb5804ec1bf17407",
+    "cards": 151,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP08 PRE",
@@ -192,15 +338,27 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "fd43274e5b23b843",
-   "file": "sets/op08-pre.json"
+   "file": "sets/op08-pre.json",
+   "prices": {
+    "file": "prices/op08-pre.json",
+    "hash": "ac06fc5a35a5701f",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP09",
    "name": "Emperors in the New World",
-   "cards": 159,
-   "apiCardCount": 162,
-   "hash": "2b710cb7da5065c9",
-   "file": "sets/op09.json"
+   "cards": 160,
+   "apiCardCount": 163,
+   "hash": "c636b95a7ce6f74f",
+   "file": "sets/op09.json",
+   "prices": {
+    "file": "prices/op09.json",
+    "hash": "3a4b3af57bd74dd3",
+    "cards": 160,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP09 ANN",
@@ -208,15 +366,27 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "651abd8e6f4c9c66",
-   "file": "sets/op09-ann.json"
+   "file": "sets/op09-ann.json",
+   "prices": {
+    "file": "prices/op09-ann.json",
+    "hash": "c6cbc02a255a79cd",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP10",
    "name": "Royal Blood",
-   "cards": 151,
-   "apiCardCount": 153,
-   "hash": "434ac2c1627fd76d",
-   "file": "sets/op10.json"
+   "cards": 153,
+   "apiCardCount": 155,
+   "hash": "8baa32a7b82a1db8",
+   "file": "sets/op10.json",
+   "prices": {
+    "file": "prices/op10.json",
+    "hash": "78e2d2bd1d9ac8e0",
+    "cards": 153,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP10 RE",
@@ -224,15 +394,27 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "1230959e077b8c98",
-   "file": "sets/op10-re.json"
+   "file": "sets/op10-re.json",
+   "prices": {
+    "file": "prices/op10-re.json",
+    "hash": "b195dca345ee2b28",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP11",
    "name": "A Fist of Divine Speed",
-   "cards": 156,
-   "apiCardCount": 159,
-   "hash": "a57c484c156fb986",
-   "file": "sets/op11.json"
+   "cards": 157,
+   "apiCardCount": 160,
+   "hash": "94c953e2fcc8dcd1",
+   "file": "sets/op11.json",
+   "prices": {
+    "file": "prices/op11.json",
+    "hash": "5df158e9293ade07",
+    "cards": 157,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP11 RE",
@@ -240,15 +422,27 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "3972915a953ea287",
-   "file": "sets/op11-re.json"
+   "file": "sets/op11-re.json",
+   "prices": {
+    "file": "prices/op11-re.json",
+    "hash": "a9ecb313ce12d159",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP12",
    "name": "Legacy of the Master",
-   "cards": 155,
-   "apiCardCount": 158,
-   "hash": "ced85a13f8155c9f",
-   "file": "sets/op12.json"
+   "cards": 156,
+   "apiCardCount": 159,
+   "hash": "2a7cf382f37c2dad",
+   "file": "sets/op12.json",
+   "prices": {
+    "file": "prices/op12.json",
+    "hash": "cb17e261ba039127",
+    "cards": 156,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP12 RE",
@@ -256,15 +450,27 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "c1eb8a7a58c311b4",
-   "file": "sets/op12-re.json"
+   "file": "sets/op12-re.json",
+   "prices": {
+    "file": "prices/op12-re.json",
+    "hash": "32a0f74dab1c33c3",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP13",
    "name": "Carrying On His Will",
-   "cards": 175,
-   "apiCardCount": 177,
-   "hash": "455786d44e8d694e",
-   "file": "sets/op13.json"
+   "cards": 177,
+   "apiCardCount": 181,
+   "hash": "e6d09ce838cfbd7d",
+   "file": "sets/op13.json",
+   "prices": {
+    "file": "prices/op13.json",
+    "hash": "7d58760629ec4c07",
+    "cards": 177,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP13 ANN",
@@ -272,15 +478,27 @@
    "cards": 78,
    "apiCardCount": 79,
    "hash": "85b8bd4d91ccc056",
-   "file": "sets/op13-ann.json"
+   "file": "sets/op13-ann.json",
+   "prices": {
+    "file": "prices/op13-ann.json",
+    "hash": "af5c447b5ff15098",
+    "cards": 78,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP14",
    "name": "The Azure Sea's Seven",
-   "cards": 205,
-   "apiCardCount": 211,
-   "hash": "573c3505b7ccc6fa",
-   "file": "sets/op14.json"
+   "cards": 206,
+   "apiCardCount": 212,
+   "hash": "7aa2725c4b8836e4",
+   "file": "sets/op14.json",
+   "prices": {
+    "file": "prices/op14.json",
+    "hash": "08bf60dbaaefbe56",
+    "cards": 206,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP14 RE",
@@ -288,7 +506,13 @@
    "cards": 89,
    "apiCardCount": 89,
    "hash": "b991cf5ff5d4249f",
-   "file": "sets/op14-re.json"
+   "file": "sets/op14-re.json",
+   "prices": {
+    "file": "prices/op14-re.json",
+    "hash": "9fe8ea64da9f3746",
+    "cards": 89,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP15 RE",
@@ -296,23 +520,41 @@
    "cards": 90,
    "apiCardCount": 90,
    "hash": "1cfe01fdff55104e",
-   "file": "sets/op15-re.json"
+   "file": "sets/op15-re.json",
+   "prices": {
+    "file": "prices/op15-re.json",
+    "hash": "f289a7fcd1a16902",
+    "cards": 90,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP15-EB04",
    "name": "Adventure on Kami's Island",
-   "cards": 203,
-   "apiCardCount": 207,
-   "hash": "b812edd74dbc790b",
-   "file": "sets/op15-eb04.json"
+   "cards": 204,
+   "apiCardCount": 208,
+   "hash": "573e03d6853b45b4",
+   "file": "sets/op15-eb04.json",
+   "prices": {
+    "file": "prices/op15-eb04.json",
+    "hash": "266388147092b79e",
+    "cards": 204,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP16",
    "name": "The Time of Battle",
-   "cards": 155,
-   "apiCardCount": 159,
-   "hash": "aa8a3453a767cbbb",
-   "file": "sets/op16.json"
+   "cards": 156,
+   "apiCardCount": 160,
+   "hash": "d3c9e21ec8319c6f",
+   "file": "sets/op16.json",
+   "prices": {
+    "file": "prices/op16.json",
+    "hash": "51f3e27ebf1c497e",
+    "cards": 156,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP16 RE",
@@ -320,15 +562,27 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "f1fdea18eda22f6d",
-   "file": "sets/op16-re.json"
+   "file": "sets/op16-re.json",
+   "prices": {
+    "file": "prices/op16-re.json",
+    "hash": "f8db0c97e0d46b21",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP17",
    "name": "The world's strongest warriors",
-   "cards": 169,
-   "apiCardCount": 179,
-   "hash": "5233f5aa240cb004",
-   "file": "sets/op17.json"
+   "cards": 170,
+   "apiCardCount": 180,
+   "hash": "3c1196e87eb897f5",
+   "file": "sets/op17.json",
+   "prices": {
+    "file": "prices/op17.json",
+    "hash": "afe9e3542308a547",
+    "cards": 170,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP17 RE",
@@ -336,63 +590,139 @@
    "cards": 75,
    "apiCardCount": 75,
    "hash": "d8827c788d069c9b",
-   "file": "sets/op17-re.json"
+   "file": "sets/op17-re.json",
+   "prices": {
+    "file": "prices/op17-re.json",
+    "hash": "8e5f3bbbe3ab9ba0",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OP18",
    "name": "The Dominance of God",
-   "cards": 139,
-   "apiCardCount": 139,
-   "hash": "6f9f4a2da247f5ef",
-   "file": "sets/op18.json"
+   "cards": 161,
+   "apiCardCount": 163,
+   "hash": "692854182e5551d7",
+   "file": "sets/op18.json",
+   "prices": {
+    "file": "prices/op18.json",
+    "hash": "6a3fd480968c2191",
+    "cards": 161,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
+  },
+  {
+   "id": "OP18 RE",
+   "name": "The Dominance of God Release Event Cards",
+   "cards": 75,
+   "apiCardCount": 75,
+   "hash": "343a9ad9ba7b9a02",
+   "file": "sets/op18-re.json",
+   "prices": {
+    "file": "prices/op18-re.json",
+    "hash": "0e131d00e74601fc",
+    "cards": 75,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
+  },
+  {
+   "id": "OP19",
+   "name": "Come In, World",
+   "cards": 0,
+   "apiCardCount": 3,
+   "hash": "99546dfb7a934ada",
+   "file": "sets/op19.json",
+   "prices": {
+    "file": "prices/op19.json",
+    "hash": "25cc5bf5b6ba1000",
+    "cards": 0,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OPDD",
    "name": "One Piece Demo Deck Cards",
-   "cards": 25,
-   "apiCardCount": 26,
-   "hash": "003da02a6fe73367",
-   "file": "sets/opdd.json"
+   "cards": 26,
+   "apiCardCount": 27,
+   "hash": "087f13ceb69a27a1",
+   "file": "sets/opdd.json",
+   "prices": {
+    "file": "prices/opdd.json",
+    "hash": "cb99af698c8914c6",
+    "cards": 26,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "OPRP",
    "name": "Revision Pack Cards",
    "cards": 41,
    "apiCardCount": 41,
-   "hash": "b1695ee84d27c0ee",
-   "file": "sets/oprp.json"
+   "hash": "ef7f0f4dede830fa",
+   "file": "sets/oprp.json",
+   "prices": {
+    "file": "prices/oprp.json",
+    "hash": "714030d11d91500b",
+    "cards": 41,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "PRB-01",
    "name": "Premium Booster -The Best-",
-   "cards": 266,
-   "apiCardCount": 356,
-   "hash": "137bc1e3e4190cc6",
-   "file": "sets/prb-01.json"
+   "cards": 319,
+   "apiCardCount": 409,
+   "hash": "c3dad292bdc51d5d",
+   "file": "sets/prb-01.json",
+   "prices": {
+    "file": "prices/prb-01.json",
+    "hash": "9a4ae2aa032bac91",
+    "cards": 319,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "PRB-02",
    "name": "Premium Booster -The Best- Vol. 2",
-   "cards": 318,
-   "apiCardCount": 408,
-   "hash": "bc7412ad7d9f89c4",
-   "file": "sets/prb-02.json"
+   "cards": 319,
+   "apiCardCount": 409,
+   "hash": "99e9fbdc21537cf6",
+   "file": "sets/prb-02.json",
+   "prices": {
+    "file": "prices/prb-02.json",
+    "hash": "f268a1ad792693b9",
+    "cards": 319,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "SD01",
    "name": "Set Sail Deck Set",
    "cards": 30,
    "apiCardCount": 30,
-   "hash": "4b2a1d60870982d0",
-   "file": "sets/sd01.json"
+   "hash": "8985f4e7b5e3d4fc",
+   "file": "sets/sd01.json",
+   "prices": {
+    "file": "prices/sd01.json",
+    "hash": "c5b5dbaa7588a0f7",
+    "cards": 30,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-01",
    "name": "Starter Deck 1: Straw Hat Crew",
-   "cards": 17,
-   "apiCardCount": 18,
-   "hash": "07ddf3d0710d2ddc",
-   "file": "sets/st-01.json"
+   "cards": 24,
+   "apiCardCount": 25,
+   "hash": "bb8ee2a03b474b75",
+   "file": "sets/st-01.json",
+   "prices": {
+    "file": "prices/st-01.json",
+    "hash": "c4ed97d80d186577",
+    "cards": 24,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-01 PRE",
@@ -400,15 +730,27 @@
    "cards": 17,
    "apiCardCount": 18,
    "hash": "c9ff0403e9e7d9c5",
-   "file": "sets/st-01-pre.json"
+   "file": "sets/st-01-pre.json",
+   "prices": {
+    "file": "prices/st-01-pre.json",
+    "hash": "5191fefec377e25e",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-02",
    "name": "Starter Deck 2: Worst Generation",
-   "cards": 17,
-   "apiCardCount": 17,
-   "hash": "7a3d980ac3b0f6ac",
-   "file": "sets/st-02.json"
+   "cards": 18,
+   "apiCardCount": 18,
+   "hash": "196bcf1ac42fd164",
+   "file": "sets/st-02.json",
+   "prices": {
+    "file": "prices/st-02.json",
+    "hash": "a31d03799cc897f0",
+    "cards": 18,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-02 PRE",
@@ -416,15 +758,27 @@
    "cards": 17,
    "apiCardCount": 17,
    "hash": "4ee25c4f6dc041e6",
-   "file": "sets/st-02-pre.json"
+   "file": "sets/st-02-pre.json",
+   "prices": {
+    "file": "prices/st-02-pre.json",
+    "hash": "8fde2a3fdaa9737b",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-03",
    "name": "Starter Deck 3: The Seven Warlords of The Sea",
-   "cards": 17,
-   "apiCardCount": 17,
-   "hash": "527578b61cb36799",
-   "file": "sets/st-03.json"
+   "cards": 18,
+   "apiCardCount": 18,
+   "hash": "7db3eda2bcc415c0",
+   "file": "sets/st-03.json",
+   "prices": {
+    "file": "prices/st-03.json",
+    "hash": "75b66f12895ca42b",
+    "cards": 18,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-03 PRE",
@@ -432,15 +786,27 @@
    "cards": 17,
    "apiCardCount": 17,
    "hash": "9a10bb83b7f51b3a",
-   "file": "sets/st-03-pre.json"
+   "file": "sets/st-03-pre.json",
+   "prices": {
+    "file": "prices/st-03-pre.json",
+    "hash": "250293b521fb3afb",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-04",
    "name": "Starter Deck 4: Animal Kingdom Pirates",
    "cards": 18,
    "apiCardCount": 18,
-   "hash": "a021b2df61115695",
-   "file": "sets/st-04.json"
+   "hash": "eb666878ca461636",
+   "file": "sets/st-04.json",
+   "prices": {
+    "file": "prices/st-04.json",
+    "hash": "0e15b0caf18e5c09",
+    "cards": 18,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-04 PRE",
@@ -448,7 +814,13 @@
    "cards": 17,
    "apiCardCount": 17,
    "hash": "c491ce77e6cf0f3d",
-   "file": "sets/st-04-pre.json"
+   "file": "sets/st-04-pre.json",
+   "prices": {
+    "file": "prices/st-04-pre.json",
+    "hash": "52cd6fddc84d68dd",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-05",
@@ -456,7 +828,13 @@
    "cards": 17,
    "apiCardCount": 17,
    "hash": "0d6b07ff3caee0d9",
-   "file": "sets/st-05.json"
+   "file": "sets/st-05.json",
+   "prices": {
+    "file": "prices/st-05.json",
+    "hash": "030d13f11e0d8586",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-06",
@@ -464,7 +842,13 @@
    "cards": 17,
    "apiCardCount": 17,
    "hash": "c81f93256789c62a",
-   "file": "sets/st-06.json"
+   "file": "sets/st-06.json",
+   "prices": {
+    "file": "prices/st-06.json",
+    "hash": "875c89f97c75fd44",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-07",
@@ -472,7 +856,13 @@
    "cards": 17,
    "apiCardCount": 17,
    "hash": "1e00c6cf15553500",
-   "file": "sets/st-07.json"
+   "file": "sets/st-07.json",
+   "prices": {
+    "file": "prices/st-07.json",
+    "hash": "5a6dc3770f7d8b97",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-08",
@@ -480,7 +870,13 @@
    "cards": 15,
    "apiCardCount": 15,
    "hash": "95749816d4091953",
-   "file": "sets/st-08.json"
+   "file": "sets/st-08.json",
+   "prices": {
+    "file": "prices/st-08.json",
+    "hash": "a076e370aaf9fac9",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-09",
@@ -488,7 +884,13 @@
    "cards": 15,
    "apiCardCount": 15,
    "hash": "181fe1b9abc726ce",
-   "file": "sets/st-09.json"
+   "file": "sets/st-09.json",
+   "prices": {
+    "file": "prices/st-09.json",
+    "hash": "7a45bd5de853828d",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-10",
@@ -496,7 +898,13 @@
    "cards": 17,
    "apiCardCount": 18,
    "hash": "c55fe8caee8d3197",
-   "file": "sets/st-10.json"
+   "file": "sets/st-10.json",
+   "prices": {
+    "file": "prices/st-10.json",
+    "hash": "73a551d1acc82ea0",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-11",
@@ -504,7 +912,13 @@
    "cards": 5,
    "apiCardCount": 5,
    "hash": "6c300cb4a695f6eb",
-   "file": "sets/st-11.json"
+   "file": "sets/st-11.json",
+   "prices": {
+    "file": "prices/st-11.json",
+    "hash": "c58d53e411d7295a",
+    "cards": 5,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-12",
@@ -512,7 +926,13 @@
    "cards": 17,
    "apiCardCount": 17,
    "hash": "54a603df068a7bf5",
-   "file": "sets/st-12.json"
+   "file": "sets/st-12.json",
+   "prices": {
+    "file": "prices/st-12.json",
+    "hash": "05f9175ad510c515",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-13",
@@ -520,7 +940,13 @@
    "cards": 35,
    "apiCardCount": 35,
    "hash": "6965721abfdc9e8f",
-   "file": "sets/st-13.json"
+   "file": "sets/st-13.json",
+   "prices": {
+    "file": "prices/st-13.json",
+    "hash": "cd31f3c57f6f6075",
+    "cards": 35,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-14",
@@ -528,7 +954,13 @@
    "cards": 17,
    "apiCardCount": 17,
    "hash": "3fda27f841d9afc9",
-   "file": "sets/st-14.json"
+   "file": "sets/st-14.json",
+   "prices": {
+    "file": "prices/st-14.json",
+    "hash": "4fb7efdb02217b02",
+    "cards": 17,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-15",
@@ -536,7 +968,13 @@
    "cards": 13,
    "apiCardCount": 13,
    "hash": "9c3ee6c76e0c2e57",
-   "file": "sets/st-15.json"
+   "file": "sets/st-15.json",
+   "prices": {
+    "file": "prices/st-15.json",
+    "hash": "18c9dfbae1736006",
+    "cards": 13,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-16",
@@ -544,15 +982,27 @@
    "cards": 15,
    "apiCardCount": 15,
    "hash": "8516da124de833e7",
-   "file": "sets/st-16.json"
+   "file": "sets/st-16.json",
+   "prices": {
+    "file": "prices/st-16.json",
+    "hash": "edbc1abfa9fd4dc0",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-17",
    "name": "Starter Deck 17: BLUE Donquixote Doflamingo",
-   "cards": 10,
-   "apiCardCount": 10,
-   "hash": "75df43eb3b288163",
-   "file": "sets/st-17.json"
+   "cards": 11,
+   "apiCardCount": 11,
+   "hash": "6ecbb04ebf99f02b",
+   "file": "sets/st-17.json",
+   "prices": {
+    "file": "prices/st-17.json",
+    "hash": "5e1dcac149d4c360",
+    "cards": 11,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-18",
@@ -560,7 +1010,13 @@
    "cards": 15,
    "apiCardCount": 15,
    "hash": "5be2ca28bf4702b4",
-   "file": "sets/st-18.json"
+   "file": "sets/st-18.json",
+   "prices": {
+    "file": "prices/st-18.json",
+    "hash": "338475d7c23f3a2d",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-19",
@@ -568,15 +1024,27 @@
    "cards": 14,
    "apiCardCount": 14,
    "hash": "cfea888c043f52e2",
-   "file": "sets/st-19.json"
+   "file": "sets/st-19.json",
+   "prices": {
+    "file": "prices/st-19.json",
+    "hash": "df03f3088359e482",
+    "cards": 14,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-20",
    "name": "Starter Deck 20: YELLOW Charlotte Katakuri",
-   "cards": 11,
-   "apiCardCount": 11,
-   "hash": "bb4f0cb06d2056dc",
-   "file": "sets/st-20.json"
+   "cards": 12,
+   "apiCardCount": 12,
+   "hash": "e4f9d82a7d887d73",
+   "file": "sets/st-20.json",
+   "prices": {
+    "file": "prices/st-20.json",
+    "hash": "619b12ba924d1acf",
+    "cards": 12,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-21",
@@ -584,7 +1052,13 @@
    "cards": 32,
    "apiCardCount": 33,
    "hash": "b239b2cae89ff3b3",
-   "file": "sets/st-21.json"
+   "file": "sets/st-21.json",
+   "prices": {
+    "file": "prices/st-21.json",
+    "hash": "51eaff8a3da53cb9",
+    "cards": 32,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-22",
@@ -592,7 +1066,13 @@
    "cards": 31,
    "apiCardCount": 31,
    "hash": "3a4c78515d14a472",
-   "file": "sets/st-22.json"
+   "file": "sets/st-22.json",
+   "prices": {
+    "file": "prices/st-22.json",
+    "hash": "b65907bfe474a91f",
+    "cards": 31,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-23",
@@ -600,7 +1080,13 @@
    "cards": 15,
    "apiCardCount": 15,
    "hash": "779ac310fb4b83fb",
-   "file": "sets/st-23.json"
+   "file": "sets/st-23.json",
+   "prices": {
+    "file": "prices/st-23.json",
+    "hash": "af08df4618e006a6",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-24",
@@ -608,7 +1094,13 @@
    "cards": 15,
    "apiCardCount": 15,
    "hash": "f153c7568d0c751f",
-   "file": "sets/st-24.json"
+   "file": "sets/st-24.json",
+   "prices": {
+    "file": "prices/st-24.json",
+    "hash": "f7c7025d0b11bfd1",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-25",
@@ -616,7 +1108,13 @@
    "cards": 15,
    "apiCardCount": 15,
    "hash": "02e9c79d62da3da6",
-   "file": "sets/st-25.json"
+   "file": "sets/st-25.json",
+   "prices": {
+    "file": "prices/st-25.json",
+    "hash": "f2570d8032601f67",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-26",
@@ -624,7 +1122,13 @@
    "cards": 15,
    "apiCardCount": 15,
    "hash": "f80c817a538ecb30",
-   "file": "sets/st-26.json"
+   "file": "sets/st-26.json",
+   "prices": {
+    "file": "prices/st-26.json",
+    "hash": "f85b7dbe33ca3b0c",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-27",
@@ -632,7 +1136,13 @@
    "cards": 15,
    "apiCardCount": 15,
    "hash": "ab77707a3cb67f09",
-   "file": "sets/st-27.json"
+   "file": "sets/st-27.json",
+   "prices": {
+    "file": "prices/st-27.json",
+    "hash": "e1ed4708749f8abd",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-28",
@@ -640,7 +1150,13 @@
    "cards": 15,
    "apiCardCount": 15,
    "hash": "195f78e772639644",
-   "file": "sets/st-28.json"
+   "file": "sets/st-28.json",
+   "prices": {
+    "file": "prices/st-28.json",
+    "hash": "b1c87d9ea3a28479",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-29",
@@ -648,7 +1164,13 @@
    "cards": 31,
    "apiCardCount": 31,
    "hash": "39a8c3afda2e0c42",
-   "file": "sets/st-29.json"
+   "file": "sets/st-29.json",
+   "prices": {
+    "file": "prices/st-29.json",
+    "hash": "e9cc9491c34af607",
+    "cards": 31,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-30",
@@ -656,55 +1178,126 @@
    "cards": 34,
    "apiCardCount": 34,
    "hash": "35e7c54ebf9d3832",
-   "file": "sets/st-30.json"
+   "file": "sets/st-30.json",
+   "prices": {
+    "file": "prices/st-30.json",
+    "hash": "a72ff04d15e2b030",
+    "cards": 34,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-31",
    "name": "Starter Deck 31: RED Monkey.D.Luffy",
-   "cards": 10,
-   "apiCardCount": 10,
-   "hash": "cd754666d1282878",
-   "file": "sets/st-31.json"
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "ab6bd06bce412bef",
+   "file": "sets/st-31.json",
+   "prices": {
+    "file": "prices/st-31.json",
+    "hash": "7302b03a60244814",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-32",
    "name": "Starter Deck 32: GREEN Roronoa Zoro",
-   "cards": 9,
-   "apiCardCount": 9,
-   "hash": "0c1b968bcdbaee83",
-   "file": "sets/st-32.json"
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "d2f9f65d21bd4b2a",
+   "file": "sets/st-32.json",
+   "prices": {
+    "file": "prices/st-32.json",
+    "hash": "6776bb7080145b76",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-33",
    "name": "Starter Deck 33: BLUE Kuzan",
-   "cards": 9,
-   "apiCardCount": 9,
-   "hash": "1c2c7302cd0bbd82",
-   "file": "sets/st-33.json"
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "072f7323ee16db27",
+   "file": "sets/st-33.json",
+   "prices": {
+    "file": "prices/st-33.json",
+    "hash": "73387e6388e2441f",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-34",
    "name": "Starter Deck 34: PURPLE Charlotte Katakuri",
-   "cards": 10,
-   "apiCardCount": 10,
-   "hash": "d0d752544ee8f705",
-   "file": "sets/st-34.json"
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "61a7445e5fd3532d",
+   "file": "sets/st-34.json",
+   "prices": {
+    "file": "prices/st-34.json",
+    "hash": "ab244238e87ba6fe",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-35",
    "name": "Starter Deck 35: RED/BLACK Sabo",
-   "cards": 9,
-   "apiCardCount": 9,
-   "hash": "41830d86754ee539",
-   "file": "sets/st-35.json"
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "e976a53655fbea29",
+   "file": "sets/st-35.json",
+   "prices": {
+    "file": "prices/st-35.json",
+    "hash": "fef6bcd0cb1fac1b",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   },
   {
    "id": "ST-36",
    "name": "Starter Deck 36: YELLOW Eustass\"Captain\"Kid",
-   "cards": 11,
-   "apiCardCount": 11,
-   "hash": "19d317ebbffe6472",
-   "file": "sets/st-36.json"
+   "cards": 15,
+   "apiCardCount": 15,
+   "hash": "9a36e8de0f7c61c2",
+   "file": "sets/st-36.json",
+   "prices": {
+    "file": "prices/st-36.json",
+    "hash": "c150ac7f2eabe245",
+    "cards": 15,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
+  },
+  {
+   "id": "ST-37",
+   "name": "Starter Deck 37: The Desert Princess and the Pirates",
+   "cards": 0,
+   "apiCardCount": 1,
+   "hash": "ffee2747417c98cc",
+   "file": "sets/st-37.json",
+   "prices": {
+    "file": "prices/st-37.json",
+    "hash": "b094259a1a7a8876",
+    "cards": 0,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
+  },
+  {
+   "id": "ST-38",
+   "name": "Starter Deck 38: Baroque Works",
+   "cards": 0,
+   "apiCardCount": 1,
+   "hash": "cb517837bff45106",
+   "file": "sets/st-38.json",
+   "prices": {
+    "file": "prices/st-38.json",
+    "hash": "2c6f8e1787188f5d",
+    "cards": 0,
+    "updatedAt": "2026-12-10T09:49:51Z"
+   }
   }
- ]
+ ],
+ "pricesUpdatedAt": "2026-12-10T09:49:51Z"
 }

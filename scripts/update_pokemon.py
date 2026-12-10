@@ -7,7 +7,7 @@ Only what changed is written, so a run with nothing new leaves the repository un
   data/pokemon/sets/<id>.json    the cards of one set
 
 The app reads index.json first and downloads only the set files whose hash changed.
-Prices are NOT stored here: they go stale in hours and are always asked live.
+Prices are stored separately (data/pokemon/prices/, see update_pokemon_prices.py).
 
 Source: TCGdex (https://tcgdex.dev), MIT licensed. No key is needed.
 Uses only the standard library.
@@ -170,6 +170,8 @@ def main():
         raise SystemExit(f"Only {total} cards came back: not writing.")
 
     SETS_DIR.mkdir(parents=True, exist_ok=True)
+    # The prices of a set live in their own file, added by update_pokemon_prices.py: keep them.
+    known = {entry["id"]: entry for entry in previous["sets"]} if previous else {}
     changed, entries = [], []
     for set_id, (meta, items) in sets.items():
         text = dump({"set": meta, "cards": items})
@@ -178,16 +180,17 @@ def main():
             changed.append(set_id)
             if not args.dry_run:
                 path.write_text(text, encoding="utf-8", newline="\n")
-        entries.append(
-            {
-                "id": set_id,
-                "name": meta["name"],
-                "printedTotal": meta["printedTotal"],
-                "cards": len(items),
-                "hash": short_hash(text),
-                "file": f"sets/{set_id}.json",
-            }
-        )
+        entry = {
+            "id": set_id,
+            "name": meta["name"],
+            "printedTotal": meta["printedTotal"],
+            "cards": len(items),
+            "hash": short_hash(text),
+            "file": f"sets/{set_id}.json",
+        }
+        if "prices" in known.get(set_id, {}):
+            entry["prices"] = known[set_id]["prices"]
+        entries.append(entry)
 
     removed = []
     if previous:
@@ -212,6 +215,8 @@ def main():
         "totalCards": total,
         "sets": entries,
     }
+    if previous and "pricesUpdatedAt" in previous:
+        index["pricesUpdatedAt"] = previous["pricesUpdatedAt"]
     if not args.dry_run:
         INDEX.write_text(dump(index), encoding="utf-8", newline="\n")
     print(f"Updated: {len(changed)} sets written, {len(removed)} removed.")

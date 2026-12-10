@@ -6,6 +6,12 @@
  },
  "cards": [
   {
+   "id": "op_66d5afaa5fd77e6d7203b23d2d2c757d9f48fc617e4cffd6b7dfcf83d607b5902e2ddc9c8b1fd73b32cc4d298e53",
+   "number": "113.0",
+   "name": "Roronoa Zoro (OP12-113)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Roronoa-Zoro-OP12-113"
+  },
+  {
    "id": "op_92684373a225131cb4548b7200b3537fa13b7fef42a60ff6aa15fed53ce446a2e86be6d942d1e2727212f78cc23e8cb7c9",
    "number": "EB01-003",
    "name": "Kid & Killer - EB01-003 (SP)",
@@ -530,8 +536,7 @@
    "number": "OP14-014",
    "name": "Eustass\"Captain\"Kid - OP14-014 (Dash Pack)",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/EustassCaptainKid-OP14-014"
+   "rarity": "R"
   },
   {
    "id": "op_c6106c667aa777cc0718027c29bf2ee61f30c19b8a12e92a78128c80b9ed2cddb6efd38414129e6533007dc15a88338f28",
@@ -682,8 +687,7 @@
    "number": "OP14-029",
    "name": "Tashigi (Dash Pack)",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Tashigi-OP14-029"
+   "rarity": "R"
   },
   {
    "id": "op_7f9ec750ca86d47d6207818899c2b46a0d568e9315f2bab4722bbbce7db827cbd38fe057a6087f0a8f854f3a8776bee20b",
@@ -1138,8 +1142,7 @@
    "number": "OP14-074",
    "name": "Monet (Dash Pack)",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Monet-OP14-074"
+   "rarity": "R"
   },
   {
    "id": "op_9755d0b132a5c00863aa0e14d49556f3c31aa46e251135a5049c68ab7bb27b21ccfbc743732911d9c4e0bacb08d1f05eec",
@@ -1266,8 +1269,7 @@
    "number": "OP14-087",
    "name": "Miss.Valentine(Mikita) (Dash Pack)",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/MissValentineMikita-OP14-087"
+   "rarity": "R"
   },
   {
    "id": "op_48b4f516ba103c327b9b4d6f05a6cd39ac35941778e2b3c4eb153d39dd71c4372b0c52239ab58a9a297f2bdedc2920c528",
@@ -1482,8 +1484,7 @@
    "number": "OP14-108",
    "name": "Silvers Rayleigh (Dash Pack)",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven/Silvers-Rayleigh-OP14-108"
+   "rarity": "R"
   },
   {
    "id": "op_d7c8b46e7d3368a926e8d8cdf1604249bf60ef7356d102da9c004a240745b296653155330ec4ce4782a2e31e44c3e2ff66",

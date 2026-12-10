@@ -6,6 +6,36 @@
  },
  "cards": [
   {
+   "id": "op_0a64d192ee9eabe08fe9dba73cc082e1d237957fa5310c8ab1a04c722b3f69c95f00563e7d87d8ca251c474419",
+   "number": "12.0",
+   "name": "Franky (OP11-012)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Franky-OP11-012"
+  },
+  {
+   "id": "op_5a5897d4ae106494bd00c2accf2e1046f614e6ea305b561354d26dbb06a7ba808730fd22e14a5980955308940c",
+   "number": "21.0",
+   "name": "Gum-Gum Gatling Gun (OP13-021)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Gum-Gum-Gatling-Gun-OP13-021"
+  },
+  {
+   "id": "op_1861944c6be475fb4d3c3bab00da090e2549795afefba442891eb083b8819bf7511e0458ae3a0a56e6ba2b02",
+   "number": "3.0",
+   "name": "Usopp (OP11-003)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Usopp-OP11-003"
+  },
+  {
+   "id": "op_d6413dca6374f0c34c88788757a9a17b9368d4753d0ef05d45e661f34641f86b151aacb9903f909ee9c24889",
+   "number": "4.0",
+   "name": "Monkey.D.Luffy (ST23-004)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/MonkeyDLuffy-ST23-004"
+  },
+  {
+   "id": "op_2b7b38793b187f87e93cb5c445e5a4147558b0e19bec5c2b43989f7d27470e30b14be17aefcb26019a84ca60",
+   "number": "9.0",
+   "name": "Nico Robin (OP11-009)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Red-MonkeyDLuffy/Nico-Robin-OP11-009"
+  },
+  {
    "id": "op_62951f2586d56937afc1ec562348ad94e6c854e254cb3fc5fbb37637ada01e102757748f6d8a2a1283837e2952df507fe3",
    "number": "OP01-016",
    "name": "Nami",

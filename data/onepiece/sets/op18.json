@@ -6,6 +6,18 @@
  },
  "cards": [
   {
+   "id": "op_539fc911fced3751109a79dc8a76fb00684efd70e7536c84cdc8e264dcae3c22ace3b552ed02b721100511f4d5",
+   "number": "93.0",
+   "name": "Sleeptids (OP18-093) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Sleeptids-OP18-093-V2"
+  },
+  {
+   "id": "op_e0d2c10c2e9db658d55b426232fe970fb7b25ccb12bbdc5a00fb22f7162e752b1202576ab920066ad4c861e5bf",
+   "number": "93.0",
+   "name": "Sleeptids (OP18-093) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Sleeptids-OP18-093-V3"
+  },
+  {
    "id": "op_c9d2362d3069c4b083314f499a3c11e045212d2922afdd277bd7e3fae352a89f9ff306f30ab03ad66a84e6b271e7e05afc",
    "number": "OP13-012",
    "name": "Nefeltari Vivi (SP)",
@@ -22,9 +34,25 @@
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Lilith-OP13-113"
   },
   {
+   "id": "op_c9d175ae14c74a77e6dc71c157d858d48959fd8b54969a280f467d3be933e6211dbe77069353b293c66f8cd431badddd1c",
+   "number": "OP17-040",
+   "name": "Edward.Newgate (SP)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/EdwardNewgate-OP17-040"
+  },
+  {
    "id": "op_88a0f9c8a6aa65b4d29b067aa1070a35476bac676a129a5bf6ab2a3eca35824f219f1612ea60c9a3a3c4b3d387bbba0ed7",
    "number": "OP17-119",
-   "name": "Loki (OP17-119) (Alternate Art)",
+   "name": "Loki (Alternate Art) (Gold)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Loki-OP17-119-V2"
+  },
+  {
+   "id": "op_b725f9d57e31183732357d8070d10daec851afdf7acb66bf66a878882c01cc17d3fc60e98a2ccabaa48fb985cb39b92b29",
+   "number": "OP17-119",
+   "name": "Loki (Alternate Art)",
    "subType": "Foil",
    "rarity": "SEC",
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Loki-OP17-119-V1"
@@ -60,6 +88,14 @@
    "subType": "Normal",
    "rarity": "C",
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Sea-Cat-OP18-003"
+  },
+  {
+   "id": "op_a6e2cc3fb40f52912f8d9fcfb798ca5981a88d63a97172e8fd6417465ffe184ac81e5cf64259e8c133723c0244a4c1ec0e",
+   "number": "OP18-004",
+   "name": "Karoo (004) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Karoo-OP18-004-V2"
   },
   {
    "id": "op_f45a18b50a398d5bb4877240b57bdf957a2c65dc1c71a470a9031ac1c04a8b5b895a813682beb1db3909e94d3fabc61c49",
@@ -310,6 +346,14 @@
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Nami-OP18-030"
   },
   {
+   "id": "op_419d378f6812383958cf1746fe21f7067baade11925b407f3ba9101c9f8d48d0cf06cddd2b24eb61223ed234badc92463b",
+   "number": "OP18-031",
+   "name": "Nico Robin (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Nico-Robin-OP18-031-V2"
+  },
+  {
    "id": "op_73da6d0c11a140324fa053bc4baf61c3ddef150397110a21b6ea55c6b6de7623cb830912d07962dcfb70f1d27d0476cb93",
    "number": "OP18-031",
    "name": "Nico Robin",
@@ -348,6 +392,14 @@
    "subType": "Foil",
    "rarity": "SR",
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Franky-OP18-034-V1"
+  },
+  {
+   "id": "op_efdc58b616a5b8756793b8e320c9962bd61415cbcd6dc73e0d40b50e4af6d490ffb313e0f6670015f87bc0b3dd024f68e1",
+   "number": "OP18-034",
+   "name": "Franky (034) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Franky-OP18-034-V2"
   },
   {
    "id": "op_aad1f28cb776693d1e98d0b5ba2498c8316cecbca877da6b1585dc52981e8889ac49998d2be3dcb79ef0496ed71790de5f",
@@ -510,6 +562,14 @@
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Mr3-MissGoldenweek-OP18-050"
   },
   {
+   "id": "op_06046eef901f3738ce094fb0b477580367b03578ca6978c287ce7bae45cddb9a961c4fb2fc012c9f56ae4576585a8c9099",
+   "number": "OP18-051",
+   "name": "Mr.4 & Miss.Merry Christmas (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Mr4-MissMerryChristmas-OP18-051-V2"
+  },
+  {
    "id": "op_7a81254bf4f13928ed8ce7e5e4517835e4b893f9faf537386ffa69dbcab2cdb020f906919f8cc6667bf915c6ce0a6432b2",
    "number": "OP18-051",
    "name": "Mr. 4 & Miss.Merry Christmas",
@@ -600,10 +660,18 @@
   {
    "id": "op_f3e7063e012c8fff3a4e13f5b464dfc8953f8e1385ab793d31cd72086a3cfc4b117af19a268c142935e3a5b3dde84e9a29",
    "number": "OP18-060",
-   "name": "Saint Gunko (060) (SP)",
+   "name": "Saint Gunko (060) (Super Leader Alternate Art)",
    "subType": "Foil",
    "rarity": "L",
-   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Gunko-OP18-060-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Gunko-OP18-060-V3"
+  },
+  {
+   "id": "op_89e805008e86c1d98db636e60e340d419b05e025a830961426d8a752c3fe85c81827294fd4ad94c5e6fdaeae4e128b2adf",
+   "number": "OP18-061",
+   "name": "Iceburg (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Iceburg-OP18-061-V2"
   },
   {
    "id": "op_ee7632afb44ff00cede38d8141e13b7c6fb4b26e4cec874d0690c870d7276fdfe00eea4b1ac0aea98a72baf71e6bee6888",
@@ -646,12 +714,20 @@
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Gunko-OP18-065-V1"
   },
   {
+   "id": "op_6948860c5c97f0dfedf8db686687a59a9f811a6a7349807daf508fc7d37212d680eb2bb14e80ca5a42a27a5ddc5252e1cf",
+   "number": "OP18-065",
+   "name": "Saint Gunko (065) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Gunko-OP18-065-V2"
+  },
+  {
    "id": "op_c0a919352b2524bd9f1b674fda1575ca6eb7d2f7e2dc78b28c4fca9fb27afa1981296d5fae88b4efb6ab2e45174974fa76",
    "number": "OP18-065",
    "name": "Saint Gunko (065) (Holy Knights of God Super-Alt Art)",
    "subType": "Foil",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Gunko-OP18-065-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Gunko-OP18-065-V3"
   },
   {
    "id": "op_fe0875066af29feeb5125d0c1ed56d36dee0bbf65831912b619e6339ae6b969631aee16226d908d5be58b18b5aeaa5a514",
@@ -806,6 +882,30 @@
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Killingham-OP18-083-V1"
   },
   {
+   "id": "op_b7d9418b4608923b2b50c235878af55d421560244899ac8847bc1ed1b70afffa6ed3d4900b579d464a7218571148fe8272",
+   "number": "OP18-083",
+   "name": "Saint Killingham (083) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Killingham-OP18-083-V2"
+  },
+  {
+   "id": "op_09ed689d48f67bd76f69a241c13f1604e1c6e43736a557871eb9942165c93775c08caa90f3b3d0cb0303bd9a61b6d2f9c3",
+   "number": "OP18-084",
+   "name": "Saint Gunko (084) (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Gunko-OP18-084-V3"
+  },
+  {
+   "id": "op_0edd01919bcb8eb558b372e3fa26d184ecf61b3a0cdc7930cc2154ba9be7b21223ca1b9c8a2b6ba3cee6fa0f871ef6fe3a",
+   "number": "OP18-084",
+   "name": "Saint Gunko (084) (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Gunko-OP18-084-V2"
+  },
+  {
    "id": "op_8ffce3f69a135fddfc5e2056e1615791c78107eadb65bcc4463cfca5b1f4d5876ac6c23327ec2c67fe58e919078cce3e2b",
    "number": "OP18-084",
    "name": "Saint Gunko (084)",
@@ -836,6 +936,14 @@
    "subType": "Normal",
    "rarity": "C",
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Stansen-OP18-087"
+  },
+  {
+   "id": "op_338430ca91ce21c860053818c9356b03ef03f8e45d20547ba09bbf85939a9fbc2bed43842889a4ef3c1a0d1e0948df954b",
+   "number": "OP18-088",
+   "name": "Saint Sommers (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Sommers-OP18-088-V2"
   },
   {
    "id": "op_98fffd49fa42abf8e386cffe76c2827088ce8b67b0d850ba25cb40ec6b2ec94b5766e11f1a70fc9cf950826f16cf9c44fd",
@@ -884,6 +992,20 @@
    "subType": "Foil",
    "rarity": "R",
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Sleeptids-OP18-093-V1"
+  },
+  {
+   "id": "op_952de078262c76798b75c470a6640bd61c2d5a85dee51feae23bca36d8ee627fa8d37d082588aa94da269769991313c6e0",
+   "number": "OP18-093",
+   "name": "Sleeptids",
+   "subType": "Foil",
+   "rarity": "R"
+  },
+  {
+   "id": "op_f7c3e8529dcf3e9f973bfdacfeabc5aee09c8f0e03f38269532cc5039db224d94bd4525fddbbd876ccf0896470037659b3",
+   "number": "OP18-093",
+   "name": "Sleeptids (These Things Are a Vision of the World...)",
+   "subType": "Foil",
+   "rarity": "R"
   },
   {
    "id": "op_fb577ac40778eb5c1179b7c300c606a0bfbb2717e1db3ffc8dda1310d2e6a641869c447e7735e796d88a17d615cfd63dbb",
@@ -942,12 +1064,28 @@
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Kaku-OP18-099-V1"
   },
   {
+   "id": "op_ded4aa1325a3cffafea7741b82eb6d1d3bd00d2ff457a1d66d604de06479d20f6ffb0aa471a327d111231ea992156944ad",
+   "number": "OP18-099",
+   "name": "Kaku (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "R",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Kaku-OP18-099-V2"
+  },
+  {
    "id": "op_350f1849a16048a4947ac9a836e4aa97e4782ef8ec3eb34e252a28bb77ac86b20212334d47590b60ed0914ae7078668776",
    "number": "OP18-100",
    "name": "Kalifa",
    "subType": "Foil",
    "rarity": "SR",
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Kalifa-OP18-100-V1"
+  },
+  {
+   "id": "op_c6926dfe67ee29375a903b6b3b758091dfdc138317f0b826c4a5aa9d9ceda127e3d8a21cc72433f2046f20a2a6b596589b",
+   "number": "OP18-100",
+   "name": "Kalifa (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Kalifa-OP18-100-V2"
   },
   {
    "id": "op_a6ff4c0744f9be1ca3e83025db78902d00abfef44a200c4096129dba29832f2943d18ed6dd42f7d68da8bea480ed7b10f8",
@@ -1054,6 +1192,14 @@
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Rob-Lucci-OP18-113-V1"
   },
   {
+   "id": "op_f11aaaa16b6734afc0e2dd2cf98e2aafa412562cf8e64eed218610f3d26f329ec58a8c8ed8fefa88b7c30d26de668ebb42",
+   "number": "OP18-113",
+   "name": "Rob Lucci (Alternate Art)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Rob-Lucci-OP18-113-V2"
+  },
+  {
    "id": "op_e003b7be922469f51aaf2598f1f08641a4344d7495e50551dca82c42ad455b860a8b1bb8d7e07698e4eceadcbb548c59af",
    "number": "OP18-114",
    "name": "Wanze",
@@ -1110,12 +1256,36 @@
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Shamrock-OP18-119-V1"
   },
   {
-   "id": "op_e1309a8108cefea7cae52c21453866c75181674072df5123b3d81968cc37de36856a4e68bdbf43cdaf02c36da1fe607b4f",
+   "id": "op_2a623b6f29d515546434621bd85afdfa7d505549962657572bb4ab331e6cc185a0d7a82516f214fed4ec965561e6ffb536",
    "number": "OP18-119",
    "name": "Saint Shamrock (Alternate Art)",
    "subType": "Foil",
    "rarity": "SEC",
    "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Shamrock-OP18-119-V2"
+  },
+  {
+   "id": "op_e1309a8108cefea7cae52c21453866c75181674072df5123b3d81968cc37de36856a4e68bdbf43cdaf02c36da1fe607b4f",
+   "number": "OP18-119",
+   "name": "Saint Shamrock (Alternate Art) (Gold)",
+   "subType": "Foil",
+   "rarity": "SEC",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Saint-Shamrock-OP18-119-V3"
+  },
+  {
+   "id": "op_75f927d765ce09386ce09a2d746bf5949d4ff021f303a004145e02b22744e740bc135df8bf8f33a35495e75bbd286d196d",
+   "number": "ST24-004",
+   "name": "Law & Bepo (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Law-Bepo-ST24-004"
+  },
+  {
+   "id": "op_8e27c1155b475ccdeb4ff966572d5dca495255945faee75a765aca85b65e3372885661204ec02119aaec0b7e843b498412",
+   "number": "ST34-004",
+   "name": "Charlotte Linlin (SP)",
+   "subType": "Foil",
+   "rarity": "SR",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/The-Dominance-of-God/Charlotte-Linlin-ST34-004"
   }
  ]
 }

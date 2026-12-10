@@ -6,6 +6,30 @@
  },
  "cards": [
   {
+   "id": "op_080937a91630b06d581e377b805e60cf20b9f461b4b3b3ca14a5b2f4497862dc447c1685c52f2335509b1af5339a",
+   "number": "101.0",
+   "name": "Urouge (OP10-101)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/Urouge-OP10-101"
+  },
+  {
+   "id": "op_2ad0ee4c3010bbeab29ec70b9b08e480e3a5cd54abf636f535de4357a933f822d2ab91a914ecf041f4ce7ce0d3c4",
+   "number": "113.0",
+   "name": "Roronoa Zoro (OP12-113)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/Roronoa-Zoro-OP12-113"
+  },
+  {
+   "id": "op_a52b73b581f5dc48ca22ad2f20e1c250efd2c0e6de8be376aee86bd8bba26ef83b3033c34e9078beffbef370eb8c",
+   "number": "114.0",
+   "name": "X.Drake (OP10-114)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/XDrake-OP10-114"
+  },
+  {
+   "id": "op_b5939185fc6e7560275f99be51a900d2f78f5cb49003ea94d3feacc7508167b47a9025e1993d99ac6967985343a2",
+   "number": "116.0",
+   "name": "The One Who Is the Most Free Is the Pirate King!!! (OP13-116)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Yellow-Eustass-Captain-Kid/The-One-Who-Is-the-Most-Free-Is-the-Pirate-King-OP13-116"
+  },
+  {
    "id": "op_f09b6ac74dd4af4e229c4423e5c526d0a17eb4935b96905a1bc6b972d153a6c66c87d080241eefbe591798299204a057b4",
    "number": "OP10-099",
    "name": "Eustass\"Captain\"Kid (OP10-099)",

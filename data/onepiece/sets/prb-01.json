@@ -6,6 +6,324 @@
  },
  "cards": [
   {
+   "id": "op_d79bb2e52fd3cd3850cb0421ab6dc5929aed474dd16123f513c6d2dabc55f6f4ce24ad191379c75baab1e7f59f11",
+   "number": "100.0",
+   "name": "Inuarashi (OP06-100) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Inuarashi-OP06-100-V1"
+  },
+  {
+   "id": "op_be133ad874e1d92c992680774727a9566a08749ab791a751584d140ce67c40bba8d6bfa8c975f7b1cf9441cdf42a",
+   "number": "106.0",
+   "name": "Kouzuki Hiyori (OP06-106) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Kouzuki-Hiyori-OP06-106-V1"
+  },
+  {
+   "id": "op_71df855e38284adbde6e03c74c9ef720544e349395f946a8240abba29602b883119265200138c867196d904147bc",
+   "number": "110.0",
+   "name": "Nekomamushi (OP06-110) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Nekomamushi-OP06-110-V1"
+  },
+  {
+   "id": "op_873e8a35b941aa5b2a8f3ee3ac76ca39e5c0249af483612b3cb35a70f54c0c0c67b83e87dbee58effa100de7",
+   "number": "114",
+   "name": "El Thor (OP05-114) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/El-Thor-OP05-114-V1"
+  },
+  {
+   "id": "op_31346e50df4b83cffbe8fa4729d56610a5dc049579de5ee48fde092f5d8eb0081048b11e054a5a18910d3456ad49",
+   "number": "114.0",
+   "name": "Wyper (OP06-114) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Wyper-OP06-114-V1"
+  },
+  {
+   "id": "op_6f8e0945e1f4539283b391f4da1d802e654e2b5e27eb6461af2c00d8b0e8c0c7bc03b8f66a34d3dd869fd5ca",
+   "number": "115",
+   "name": "Two-Hundred Million Volts Amaru (OP05-115) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Two-Hundred-Million-Volts-Amaru-OP05-115-V1"
+  },
+  {
+   "id": "op_88321fe0e8263162d97748ecd4e35192f1646f6d1eb9e7f6fc941151a953725d940cef636650457ce5dc535e",
+   "number": "117",
+   "name": "Ice Age (OP02-117) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Ice-Age-OP02-117-V1"
+  },
+  {
+   "id": "op_fe5d88e17fe1de050352ae9d044e4471be620b7139362b911c0ec97b8a40337feb29d238fbfdf37b882ca2ba",
+   "number": "117",
+   "name": "Upper Yard (OP05-117) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Upper-Yard-OP05-117-V1"
+  },
+  {
+   "id": "op_cff73922d8cbcb8b21d614790ccb63c99c606e25a2f14006b3f2a99d9305b07b7181a67cc531ccc574ed753e",
+   "number": "121",
+   "name": "Thunder Bolt (OP03-121) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Thunder-Bolt-OP03-121-V1"
+  },
+  {
+   "id": "op_210b39cdb4b6e58d453257864383a0c4c53f185c2e4f4d69dac694ad0e54b57ba0044c3423a4dd6ad99d62ba07",
+   "number": "13.0",
+   "name": "Boa Hancock (ST03-013) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Boa-Hancock-ST03-013-V1"
+  },
+  {
+   "id": "op_043b2600f4f0a21e85db0669558b7c0a9f4c58558aa8301be85d010b08a0ac2408de9c4a78ba8bd54ef0d99998",
+   "number": "14.0",
+   "name": "Guard Point (ST01-014) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Guard-Point-ST01-014-V1"
+  },
+  {
+   "id": "op_7726ace79855984bdfa83e45b259f8bc717fd41680e3d7f002a7b4b1f8a627335f4f9a18bfa76f346625d9ae58",
+   "number": "14.0",
+   "name": "Duval (ST12-014) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Duval-ST12-014-V1"
+  },
+  {
+   "id": "op_b63140b0d704f7dadcb7e91d0290fc083f675cfd5c54c729e0c3ff5390deb1c1755a6f62f96cc6a410c29a50df",
+   "number": "14.0",
+   "name": "Shockwave (ST06-014) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Shockwave-ST06-014-V1"
+  },
+  {
+   "id": "op_c9794b2aa86bbcdb17b16ec862662c8e5e09f36bcd553a5b317a2cadffb9d81b334606acac4d7b0833fbf8b3d4",
+   "number": "14.0",
+   "name": "Narikabura Arrow (ST09-014) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Narikabura-Arrow-ST09-014-V1"
+  },
+  {
+   "id": "op_a4199251dbbb45ed2c6d5bd8e07e783b556623bcad95cd68f4dc6f8549e31b938ca8d6e240e1b4605c3eba",
+   "number": "15",
+   "name": "Makino (OP02-015) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Makino-OP02-015-V1"
+  },
+  {
+   "id": "op_16ed09803219be727a7cbd909641941f6dfa54882c0864c895a7f7f1ef27af5280c93eaf81cb65659e02be9419",
+   "number": "16.0",
+   "name": "Blast Breath (ST04-016) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Blast-Breath-ST04-016-V1"
+  },
+  {
+   "id": "op_45eeb19e2a035b8cce0fec1f5048a4d3a62b9f27f0b2125ba265e3924b49e82009875beba8694323b97478ca2c",
+   "number": "23.0",
+   "name": "Arlong (OP06-023) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Arlong-OP06-023-V1"
+  },
+  {
+   "id": "op_1e36938d3707fe490c16cf7d0cc9a1b1af5a9e9c704f9453b5eceba28d77d7a4a80c6b18cdf9ffa97823da",
+   "number": "24",
+   "name": "Monkey.D.Luffy (OP01-024) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/MonkeyDLuffy-OP01-024-V1"
+  },
+  {
+   "id": "op_a434f4d39e9f2e45b74d7f1476501fd895afb87e65f85988986c9ab93ff11c9c741a90c312bb438dcdf771",
+   "number": "29",
+   "name": "Radical Beam!! (OP01-029) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Radical-Beam-OP01-029-V1"
+  },
+  {
+   "id": "op_43411dfc824ebb14863421455846f079d1960cd19f94eb9ef5676c180327c8378a6ef0bb37d6a3b097d1c350",
+   "number": "3.0",
+   "name": "Kaido (ST04-003) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Kaido-ST04-003-V1"
+  },
+  {
+   "id": "op_9899142cb6d71c52fea66d10424cb9d4f46197b78d16cc68eb523f2f4417662ca8951fb1040eb0b1dbbb65e9",
+   "number": "3.0",
+   "name": "Emporio.Ivankov (OP06-003) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/EmporioIvankov-OP06-003-V1"
+  },
+  {
+   "id": "op_803f31bc460781c077cdb700b9088d0342e24f3ca0471c2a1439a580a0489c3d640ecdb99af865f96a1d11",
+   "number": "33",
+   "name": "Izo (OP01-033) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Izo-OP01-033-V1"
+  },
+  {
+   "id": "op_1b33dc4a2c98dd2418e6b2c105c34b001290141a285651828d3cb4da84dcfedbed88e87f37ac10677401e0d1db",
+   "number": "35.0",
+   "name": "Hody Jones (OP06-035) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Hody-Jones-OP06-035-V1"
+  },
+  {
+   "id": "op_8d8fdd77101a2a5e5647a40bb1668c7113761e022e3dfb54bb8521d0e14e841d2c480768f9c49be7c3f577",
+   "number": "36",
+   "name": "Donquixote Family (OP04-036) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Donquixote-Family-OP04-036-V1"
+  },
+  {
+   "id": "op_ad3b6f906152185f770586b73ca11687101d20e9ed19b45315a185e900775b73e7250651eadb59c1481f7c4d76",
+   "number": "36.0",
+   "name": "Ryuma (OP06-036) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Ryuma-OP06-036-V1"
+  },
+  {
+   "id": "op_f5ff3d898eb2917876698cd1a2d6d581f980a53d1235afbd4e25617497923520d1125b504eab18392732b47eaa",
+   "number": "38.0",
+   "name": "The Billion-fold World Trichiliocosm (OP06-038) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/The-Billion-fold-World-Trichiliocosm-OP06-038-V1"
+  },
+  {
+   "id": "op_c8aefdfdee6fb560fdb2613f462eb461e432ee3a3f7db866e8144b14623580037eb4baf77a98d27fe215c2f6",
+   "number": "4.0",
+   "name": "Capone\"Gang\"Bege (ST02-004) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/CaponeGangBege-ST02-004-V1"
+  },
+  {
+   "id": "op_39f004a800850159180442fab2754b5b933e4cdfa81b8f3fae8ac963db68ddb8ccd6e9aeb47c0582c268d8",
+   "number": "41",
+   "name": "Kouzuki Momonosuke (OP01-041) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Kouzuki-Momonosuke-OP01-041-V1"
+  },
+  {
+   "id": "op_201fc1266e4e25282965b3370a5db488626a3e194eb520457c11cb647e31ae806786047fdc37141daab5e7",
+   "number": "47",
+   "name": "Trafalgar Law (OP01-047) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Trafalgar-Law-OP01-047-V1"
+  },
+  {
+   "id": "op_947b831368a54a367e459b259ea012e50f7928e321f0a7c1357e0a05211d8bd5b0d87ab940c379ac70ec8988",
+   "number": "5.0",
+   "name": "Queen (ST04-005) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Queen-ST04-005-V1"
+  },
+  {
+   "id": "op_e3cbacc2b75773e70eea2fcee4513f968e41df379678b49574f8c7bb4a1834927e5934b1a9a5f7bcc9a92509",
+   "number": "5.0",
+   "name": "Dracule Mihawk (ST03-005) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Dracule-Mihawk-ST03-005-V1"
+  },
+  {
+   "id": "op_0aea48597080f4ee1d6118d6a4c6f05891945f52fd93a5f518eaab77b7ac250f38ea7ea0fbdb49fc47c06b",
+   "number": "51",
+   "name": "Eustass\"Captain\"Kid (OP01-051) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/EustassCaptainKid-OP01-051-V1"
+  },
+  {
+   "id": "op_c7dfe926a01fbf751285d69896f073d46e966c0edba1243749fd81f9d4bff84b1d227566e9e863978e75e3",
+   "number": "55",
+   "name": "Gum-Gum Giant Gavel (OP03-055) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Gum-Gum-Giant-Gavel-OP03-055-V1"
+  },
+  {
+   "id": "op_1faf7d904104f4afaa2e3cb827c2e65db5529b1aa46370f13e3d10aaad1279442d0f2fec1c2ae69ef2b8aa",
+   "number": "56",
+   "name": "Sanji's Pilaf (OP03-056) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Sanjis-Pilaf-OP03-056-V1"
+  },
+  {
+   "id": "op_d12d197fece8998ca126b97994dfaf93f48d2b27fe8dcf5815a0c9bef91472eb43301b89834954a39f25df",
+   "number": "56",
+   "name": "Gum-Gum Red Roc (OP04-056) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Gum-Gum-Red-Roc-OP04-056-V1"
+  },
+  {
+   "id": "op_c5abf94037783b042e91d35ec378211ae5ac7f2a8ee5e165923c68e1d0f5fd09ea1783a2219eee1e296305d1cd",
+   "number": "56.0",
+   "name": "Ama no Murakumo Sword (OP06-056) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Ama-no-Murakumo-Sword-OP06-056-V1"
+  },
+  {
+   "id": "op_8191c72fd74722faba7fbbcb07281a597dd6cddb8a48bb068a15c1610e642a879264f4f09d3bd1f43d6247",
+   "number": "57",
+   "name": "Three Thousand Worlds (OP03-057) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Three-Thousand-Worlds-OP03-057-V1"
+  },
+  {
+   "id": "op_be38b5cfe8dedea209f331cf1f633f1b5eff77362a9dbb7e6351455efc0f6894c7638466708520e32f7b42",
+   "number": "57",
+   "name": "Hound Blaze (OP05-057) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Hound-Blaze-OP05-057-V1"
+  },
+  {
+   "id": "op_e8685d4830602f6ac886cbdac19457c81766026ae1817ae259e1299e82c4b31a3f7e9f638502448bd0fb8bee",
+   "number": "6.0",
+   "name": "Tony Tony.Chopper (ST01-006) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Tony-TonyChopper-ST01-006-V1"
+  },
+  {
+   "id": "op_8ffd8c8f4e39321fab4dbaa1bb276fa6f47c2966adb830a7d83eaf4f7fd216bf7e3bd68585ba524a1aef1e6709",
+   "number": "60.0",
+   "name": "Vinsmoke Ichiji (OP06-060) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Vinsmoke-Ichiji-OP06-060-V1"
+  },
+  {
+   "id": "op_c019b21a3f4272036a532c52187b2bae88189c4329ee14408eac5990de8eaa9869b9c14dde97eda7f554fd9d3f",
+   "number": "64.0",
+   "name": "Vinsmoke Niji (OP06-064) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Vinsmoke-Niji-OP06-064-V1"
+  },
+  {
+   "id": "op_ee206674472ff6c19bfac87f6db19a1bac83ad37ab1e1743bb9d2bfb4166d6ec97d4c8f0299e0a3ee55fa26c16",
+   "number": "65.0",
+   "name": "Vinsmoke Niji (OP06-065) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Vinsmoke-Niji-OP06-065-V1"
+  },
+  {
+   "id": "op_64ba8b03066dfb862d45c7e8a77221dbba8042d0dd9434792a4a59059b4e64434c904efcfca27329e4f69fe654",
+   "number": "66.0",
+   "name": "Vinsmoke Yonji (OP06-066) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Vinsmoke-Yonji-OP06-066-V1"
+  },
+  {
+   "id": "op_650d611dd7512783e03311afdba69ccb1a4e8fd8a5c90277b15ebee0432fcec4f40a8bbc4889f7e6fc5d210b1e",
+   "number": "67.0",
+   "name": "Vinsmoke Yonji (OP06-067) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Vinsmoke-Yonji-OP06-067-V1"
+  },
+  {
+   "id": "op_be57c1fc91d9e5c6cd8345d8bc2a09859bbff66863aa35ae58ec59776889b9f8d2ce7f5443c01d16f4529ae591",
+   "number": "68.0",
+   "name": "Vinsmoke Reiju (OP06-068) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Vinsmoke-Reiju-OP06-068-V1"
+  },
+  {
+   "id": "op_710a6a1a7cb9a146908532bcdb26b7d647aea7dfa1dae9d9e359d0fc4cee1b5d3034afe397fd9bcaca3bd0c6b4",
+   "number": "69.0",
+   "name": "Vinsmoke Reiju (OP06-069) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Vinsmoke-Reiju-OP06-069-V1"
+  },
+  {
+   "id": "op_e281d5f58531607952b4c69908236792f6f405c10da84cac073cc62d7afa370be6933fca4d33d09fc303fc80d9",
+   "number": "79.0",
+   "name": "Kingdom of GERMA (OP06-079) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Kingdom-of-GERMA-OP06-079-V1"
+  },
+  {
+   "id": "op_ef938c922a2b1e3f48ee4a4b743aec67f65dde72d988f89f335058b6a5175a2d8c4e62a81b5a3d4b14941824",
+   "number": "8.0",
+   "name": "Trafalgar Law (ST03-008) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Trafalgar-Law-ST03-008-V1"
+  },
+  {
+   "id": "op_00e52fa944e6fa7c9386d992aadf56688c1b2d79ef1e11485cff057a10baee5471d0ed4f0ff78f6c8a959f6f96",
+   "number": "86.0",
+   "name": "Gecko Moria (OP06-086) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Gecko-Moria-OP06-086-V1"
+  },
+  {
+   "id": "op_c300b9913ea024b213dd1d399869dfc30e8e3529a0e8881fe3fb188404d535787bbb61dea0866aa0045b1d",
+   "number": "89",
+   "name": "Judgment of Hell (OP02-089) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Judgment-of-Hell-OP02-089-V1"
+  },
+  {
+   "id": "op_f502492acbbda91e6b948c73c04a401834797f58378d01be47c574c7182a62ef37b2e1bda322b4010e42b76bf0",
+   "number": "91.0",
+   "name": "Victoria Cindry (OP06-091) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Victoria-Cindry-OP06-091-V1"
+  },
+  {
+   "id": "op_3ce5e12d68c8725167544a2ac05c54be964ba291865ee9e5603f22744b5587b3e89482b01a8cf66e3b0494",
+   "number": "94",
+   "name": "Air Door (OP03-094) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Air-Door-OP03-094-V1"
+  },
+  {
+   "id": "op_b9131bf2023a547a710d2a00a1b4c1f9e03c28c33fa50724896a31edbc7ea1ebc764f10d917ce8bf4237a6",
+   "number": "95",
+   "name": "Barrier!! (OP04-095) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Barrier-OP04-095-V1"
+  },
+  {
    "id": "op_b47d0b845447718e1ea14b8e492b25f9338c6a74eb03161c6c1ca2e6599f5deb64bcb8fecbd8b5a77f2f37dc7d617028f1",
    "number": "EB01-006",
    "name": "Tony Tony.Chopper (EB01-006) (Manga)",
@@ -179,7 +497,7 @@
    "name": "Dracule Mihawk (OP01-070) (Reprint)",
    "subType": "Foil",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Dracule-Mihawk-OP01-070-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Dracule-Mihawk-OP01-070-V1"
   },
   {
    "id": "op_17b579f2c67ccbdfac2c4fc293e71932a04ffcf990a65c2f88b7ba656222f7c81e58bfaedbc7fdb843cbe641edceb8cce9",
@@ -187,7 +505,7 @@
    "name": "Boa Hancock (OP01-078) (Reprint)",
    "subType": "Foil",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Boa-Hancock-OP01-078-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Boa-Hancock-OP01-078-V1"
   },
   {
    "id": "op_809999731f158bc1457db3cdcddde85d557e6efc6be6fb58e0b613f1d048702dc8185db4eeb9a828b62208e036d708c875",
@@ -243,7 +561,7 @@
    "name": "Edward.Newgate (Reprint)",
    "subType": "Foil",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/EdwardNewgate-OP02-004"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/EdwardNewgate-OP02-004-V1"
   },
   {
    "id": "op_c6a82d25457b61a1a9c1b5da7b760c1ccbda998ca5f2976bcfc8597abd86c3bb8bffd0866c4ba738f7537b1469765c9c1a",
@@ -291,7 +609,7 @@
    "name": "Marco (Reprint)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Marco-OP02-018-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Marco-OP02-018-V1"
   },
   {
    "id": "op_802226ecbeb3db1bb9a6c5f109079ee3d55d429eaafabe80427ccdf8325b05e55cc6a0562c349529674bf6c3f021b00118",
@@ -379,7 +697,7 @@
    "name": "Tsuru (Reprint)",
    "subType": "Normal",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Tsuru-OP02-106-V3"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Tsuru-OP02-106-V1"
   },
   {
    "id": "op_d7f5c97962b076a0e0d16ef4e5c7361eb1f319a8962d5a1f426cd415b1df6ce94c816130b44e7701c0b759069073862282",
@@ -395,7 +713,7 @@
    "name": "Borsalino (Reprint)",
    "subType": "Foil",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Borsalino-OP02-114-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Borsalino-OP02-114-V1"
   },
   {
    "id": "op_b5bcb07bd33d54ce7d396b2c2eaf8659551cbf5a8ccb05fa0f886181c28e6b1df88736436233166016fe7be27be33ebb92",
@@ -451,7 +769,7 @@
    "name": "Izo (OP03-003) (Reprint)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Izo-OP03-003-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Izo-OP03-003-V1"
   },
   {
    "id": "op_4a9d31163115587f9c04fb40fdbfa10950e13a2b9d629136dca2941800fe00e502af7751d82c79760bd76dfe4121f34a20",
@@ -547,7 +865,7 @@
    "name": "Kalifa (Reprint)",
    "subType": "Normal",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Kalifa-OP03-060-V3"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Kalifa-OP03-060-V1"
   },
   {
    "id": "op_d48534da2e193a45e0e2026588d8e08d24d9655625acf1093ba7490f9d4ae499b8bea5413471eb580115715e4bd84f66d8",
@@ -563,7 +881,7 @@
    "name": "Vergo (Reprint)",
    "subType": "Normal",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Vergo-OP03-079-V3"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Vergo-OP03-079-V1"
   },
   {
    "id": "op_e6436806d0bbd9e8f4e8bcdef7f88a510eb511832e868d5a6de4f8f34f2b2e8a40d32a80931932ab6c70acb0a31feabb0b",
@@ -595,7 +913,7 @@
    "name": "Brannew (Reprint)",
    "subType": "Normal",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Brannew-OP03-089-V3"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Brannew-OP03-089-V1"
   },
   {
    "id": "op_562d7ba00c620ef5807c7d8d31ed4ab720965fbca164864d9999093539f921d33729dacd399dbe2374bc2d7b70fb25e0f9",
@@ -618,8 +936,7 @@
    "number": "OP03-089",
    "name": "Brannew (Reprint)",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Brannew-OP03-089-V2"
+   "rarity": "R"
   },
   {
    "id": "op_41c176b70d766f55a9c149633ec7cc5649f27f8cf53864babec0cb5aca822e493eba84abf99a900efe776484db59cce6b4",
@@ -651,7 +968,7 @@
    "name": "Charlotte Cracker (Reprint)",
    "subType": "Foil",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Charlotte-Cracker-OP03-108-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Charlotte-Cracker-OP03-108-V1"
   },
   {
    "id": "op_33de3461ced4b75b7094554b13c55ee9ea90a3509521d204f91c591e0c444ca5ef702ea1cadcf8655461cef88fc007ee13",
@@ -675,7 +992,7 @@
    "name": "Charlotte Smoothie (Reprint)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Charlotte-Smoothie-OP03-110-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Charlotte-Smoothie-OP03-110-V1"
   },
   {
    "id": "op_cfd3a3c81f0a1eade44f2d317ca72a9cfa5b48913b27ce95e5cf9319cd4f3ed136eef7d0752098d264c35e5199f7d3b83b",
@@ -699,7 +1016,7 @@
    "name": "Charlotte Perospero (Reprint)",
    "subType": "Foil",
    "rarity": "SR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Charlotte-Perospero-OP03-113-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Charlotte-Perospero-OP03-113-V1"
   },
   {
    "id": "op_1ae2b00072c1b2a3a7f19dad98e8f3ee446f27855c0aad88f85e445a516e82ed63bf22861bf88b6bb7fb0cd290e9023cfc",
@@ -707,7 +1024,7 @@
    "name": "Shirahoshi (OP03-116) (Reprint)",
    "subType": "Normal",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Shirahoshi-OP03-116-V3"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Shirahoshi-OP03-116-V1"
   },
   {
    "id": "op_606b0166115ceb9f3a30850ad091966d8258ad071bcfdd5470f8a7a42fbceaa38027a125e4bb55c818e75f53e3f12f3572",
@@ -771,7 +1088,7 @@
    "name": "Dellinger (Reprint)",
    "subType": "Normal",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Dellinger-OP04-029-V3"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Dellinger-OP04-029-V1"
   },
   {
    "id": "op_af0f4db60df4e67c1c8be3e79b83158c89ffac5794465c2cff06e52bf9cf434a4192ba9f18ef683b47d767e15e9bff01d9",
@@ -811,7 +1128,7 @@
    "name": "Baby 5 (OP04-032) (Reprint)",
    "subType": "Normal",
    "rarity": "UC",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Baby-5-OP04-032-V3"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Baby-5-OP04-032-V1"
   },
   {
    "id": "op_ae604a867365c085d84b5e3c5ed8ac98e6d6ed768005ea599205f28df10737aeb63e37400f80cc2d87bfd74c271e077314",
@@ -915,7 +1232,7 @@
    "name": "Bartolomeo (OP04-089) (Reprint)",
    "subType": "Foil",
    "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Bartolomeo-OP04-089-V2"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Bartolomeo-OP04-089-V1"
   },
   {
    "id": "op_fb65916d4eba55530a94f024ee9175fb66c158047e395b09ea21ce4e38799b6a217d2267de12673b15425d5cb484ea83d4",
@@ -1850,7 +2167,7 @@
    "name": "Monkey.D.Luffy (P-055) (Reprint)",
    "subType": "Normal",
    "rarity": "PR",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/MonkeyDLuffy-P-055-V3"
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/MonkeyDLuffy-P-055-V1"
   },
   {
    "id": "op_42dfe6f41a7a7ec5ddcf1e144871210914f691e8f5732f8a89a476fd934122aa9290cf0fc38300d2ea286dfb25f75f3dac3b",

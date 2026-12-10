@@ -6,6 +6,42 @@
  },
  "cards": [
   {
+   "id": "op_4637d00b86e19946e87fc3226f4acdb5e3efeea619bd3c602b314e223672fac9247c43c98c588d0879ab6f9844",
+   "number": "26.0",
+   "name": "Bluegrass (EB04-026)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Bluegrass-EB04-026"
+  },
+  {
+   "id": "op_4943796632dde9be7b04f2c75da70803b1e9b993e5761082e6cc09218ca15a9757f6cb0a5a75083e673f47101b",
+   "number": "45.0",
+   "name": "Jango (OP12-045)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Jango-OP12-045"
+  },
+  {
+   "id": "op_25fdc3f48da2676145b9af2db5a6c13d9dab596a7107cdbd6294f29390178a4b42eadb24f679853d281b9879ba",
+   "number": "46.0",
+   "name": "Zephyr(Navy) (OP12-046)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/ZephyrNavy-OP12-046"
+  },
+  {
+   "id": "op_57718c1dee8f9a870671dd54943477b1f1bde37719d967344e9587c687cea4532bec94f7295145669ade08ef08",
+   "number": "50.0",
+   "name": "Jaguar.D.Saul (OP12-050)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/JaguarDSaul-OP12-050"
+  },
+  {
+   "id": "op_1aa36858cf0d88b036611eae3d3c6d85f1623fa967db82b4b10b943074196e0baca1160b2668ffadbda13472b3",
+   "number": "52.0",
+   "name": "Fullbody (OP12-052)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Fullbody-OP12-052"
+  },
+  {
+   "id": "op_133f2e5966fc4efb9d849d4a03c0ae1d8975c32b05ec32738b27443bc6f71f4299147eddd88c900a00af1a896a",
+   "number": "57.0",
+   "name": "Ice Block Pheasant Peck (OP12-057)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Blue-Kuzan/Ice-Block-Pheasant-Peck-OP12-057"
+  },
+  {
    "id": "op_9475fc9b2237e399839948d981ecaeb19c59fb3e7f78c442dd4dfa36572502a84f17fe23bcf01d2002a50b359477702308",
    "number": "EB04-028",
    "name": "Ice Time",

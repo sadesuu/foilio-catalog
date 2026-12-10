@@ -6,6 +6,36 @@
  },
  "cards": [
   {
+   "id": "op_7e524d4bcc26a86bf83539b957c149d9067afda8eb7590a4493df3517c4fb2b8c01d30eca11cf2d1edf6f6bd06",
+   "number": "12.0",
+   "name": "Cavendish (EB01-012) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Cavendish-EB01-012-V2"
+  },
+  {
+   "id": "op_881e54fd87aba59624ed8b0086874a9cd38817d28745caf5b372e802363f0538fa57df3eeffaf2d4fcdb15e7",
+   "number": "3.0",
+   "name": "Kid & Killer (EB01-003) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Kid-Killer-EB01-003-V1"
+  },
+  {
+   "id": "op_c6c7f0ecb3fab0c6aacee9adf18daf00fe11b589df0483f0189e57789e77238f1cfd4cb2596cd1b89f915cff",
+   "number": "3.0",
+   "name": "Kid & Killer (EB01-003) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Kid-Killer-EB01-003-V2"
+  },
+  {
+   "id": "op_4474054f1656d32ef42c91aad595e3bdec2c5d59a4234b723db5897c70c0852f604be0dd8a62759e0463859a13",
+   "number": "43.0",
+   "name": "Spandine (EB01-043)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Spandine-EB01-043"
+  },
+  {
+   "id": "op_766c5cc2cfb359a41dfa413dba0e76b3c9cb79589752384487d9f537b84370dc1c374123d451c4a88aa53ace",
+   "number": "6.0",
+   "name": "Tony Tony.Chopper (EB01-006) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tony-TonyChopper-EB01-006-V2"
+  },
+  {
    "id": "op_5302eff881ccd935ecf7cbd06f7e1a46d00e854a80adb66d351ba1f3922a28784955a46c59cc36ab05d8f3b48b90f10340",
    "number": "EB01-001",
    "name": "Kouzuki Oden",

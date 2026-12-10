@@ -6,6 +6,54 @@
  },
  "cards": [
   {
+   "id": "op_022d09ef0a3577f5608c5774c8e3d288c9e4ca9345e7e9337ddcfb3b9ce14b5774723ac103edf7b0ff8f71fbbb91",
+   "number": "110.0",
+   "name": "Nekomamushi (OP06-110) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Nekomamushi-OP06-110-V3"
+  },
+  {
+   "id": "op_e36c86b264f34698a41a7ed4fb744f29c0f14451e28e7690f1d31f62f985628a7a822e3dbf16507760415680c07b",
+   "number": "110.0",
+   "name": "Nekomamushi (OP06-110) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Nekomamushi-OP06-110-V2"
+  },
+  {
+   "id": "op_e86fdeb9f9326189d148802e9d740d02e228a3667d04b8438ee570b6af60000aa9bcc04dafb6b994b34b8a35162d",
+   "number": "110.0",
+   "name": "Nekomamushi (OP06-110) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Nekomamushi-OP06-110-V1"
+  },
+  {
+   "id": "op_bb851b914bec317ed8e921d23ade80855089fa4690e5039f780cd079e9d2db19db7c649416214162d708cca12d",
+   "number": "25.0",
+   "name": "Camie (OP06-025) (V.6)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Camie-OP06-025-V6"
+  },
+  {
+   "id": "op_d7442323332466b13dfcf0bbb4ec6a3d0ccc5b4d84cdb4ac1522ac3e61b64d5173ef40a66bd5528298ac778b22",
+   "number": "25.0",
+   "name": "Camie (OP06-025) (V.5)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Camie-OP06-025-V5"
+  },
+  {
+   "id": "op_3ba29d35b259029a66c14bb0dd5f8651edb7e72dcf06cf3a42b75fdef737cf6c68b928d4cf2528968671c69504",
+   "number": "92.0",
+   "name": "Brook (OP06-092) (V.5)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Brook-OP06-092-V5"
+  },
+  {
+   "id": "op_f92fffd9200134917e3e87b68aaa5ea091a23e07451644066bc33ab08dc9e0b05688834e7b06de66ae1aa0b6a4",
+   "number": "92.0",
+   "name": "Brook (OP06-092) (V.6)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Brook-OP06-092-V6"
+  },
+  {
+   "id": "op_061cf161239310235e86003f04458cba1d45c9515b0c8852c9afa6aa69626f2ff9d0f2bd150b4487ea62676e6d",
+   "number": "95.0",
+   "name": "Shadows Asgard (OP06-095)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Promos-Wings-of-the-Captain/Shadows-Asgard-OP06-095"
+  },
+  {
    "id": "op_a91e3c689f2d045bfc05217edf02f4d456a3f1dfaec66d2b43b08e783522ad63eedf1f2dac33cf91aac334948262e55c48",
    "number": "OP03-008",
    "name": "Buggy (SP)",

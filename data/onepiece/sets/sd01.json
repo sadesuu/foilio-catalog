@@ -18,8 +18,7 @@
    "number": "OP05-108",
    "name": "Nola (Luffy Deck)",
    "subType": "Normal",
-   "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Yama-OP05-113"
+   "rarity": "C"
   },
   {
    "id": "op_b64efe79fa66a905ffc60884a5bfea859b61cc9b497b9bc2dae78c2f61f220da9616b970adb6d1d16a557ed839131b804a",
@@ -27,14 +26,15 @@
    "name": "Yama (Luffy Deck)",
    "subType": "Normal",
    "rarity": "C",
-   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Hino-Bird-Zap-OP05-116"
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Yama-OP05-113"
   },
   {
    "id": "op_7ca4718b9f749592a721f60f50faf14b5cf81208b7a8551e53cb81e98d9a42b9747c30945a1be0853aa6c171956de6acaa",
    "number": "OP05-116",
    "name": "Hino Bird Zap (Luffy Deck)",
    "subType": "Normal",
-   "rarity": "C"
+   "rarity": "C",
+   "cardmarketUrl": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set/Hino-Bird-Zap-OP05-116"
   },
   {
    "id": "op_680928200c9c88e4ea86ada3065c5ee0e5c8177cfadaf04f0b1cfec8d160522de6b087fc252c46314fe3bad95bffe1a4cf",

@@ -6,6 +6,30 @@
  },
  "cards": [
   {
+   "id": "op_4ccbc9ba188b1de29939425830ba50034a0372cf6fc8528456a0647021bf758dc2eb81acf58095031099c90bea5d",
+   "number": "106.0",
+   "name": "Tsuru (OP02-106) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Tsuru-OP02-106-V2"
+  },
+  {
+   "id": "op_23dbef94528a474e85a5eacd5b9cb611f44c25b9d90d5a44924a9b30d495517e403a8816dffb3c7304aaa3",
+   "number": "63",
+   "name": "Mr.1 (Daz.Bonez) (OP02-063) (V.3)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Mr1-DazBonez-OP02-063-V3"
+  },
+  {
+   "id": "op_4a18c2017b51b4f7efda824f9f65079c8a8473e801b9738f9cfcedfe149f200443d47755f8c4f80de13231",
+   "number": "63",
+   "name": "Mr.1 (Daz.Bonez) (OP02-063) (V.1)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Mr1-DazBonez-OP02-063-V1"
+  },
+  {
+   "id": "op_db545b121dde314a7a25f8b92b9576dabc9a31b75c6bc5bda2f372618f344071ef1b76653a32471ef4af1e",
+   "number": "63",
+   "name": "Mr.1 (Daz.Bonez) (OP02-063) (V.2)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Mr1-DazBonez-OP02-063-V2"
+  },
+  {
    "id": "op_99d0fb7ef0ecb49312a93b25d73b53fb87d8aa149972c9f27e355370c0588623bcb5cf76683b39659adfc007eecbe04935",
    "number": "OP02-001",
    "name": "Edward.Newgate (001) (Alternate Art)",
@@ -434,8 +458,7 @@
    "number": "OP02-040",
    "name": "Brook",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/Brook-OP02-040"
+   "rarity": "R"
   },
   {
    "id": "op_4ea1899a4d8daa77f707b672a015daa950fe93cb69fbd500c55744e91a3dd4a104d7d7bcdc665fb3fbf18283c7ca875cf7cc6d3ca2282367",
@@ -458,8 +481,7 @@
    "number": "OP02-041",
    "name": "Monkey.D.Luffy (041)",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Paramount-War/MonkeyDLuffy-OP02-041-V1"
+   "rarity": "R"
   },
   {
    "id": "op_48f138b4d787b719060a59c14d5b4adfef5ca71cf4547d77137c708d8fc980220795a6aefe6da5166ae4d964d4ab6999fd",

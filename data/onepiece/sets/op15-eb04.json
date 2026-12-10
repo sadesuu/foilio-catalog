@@ -6,6 +6,12 @@
  },
  "cards": [
   {
+   "id": "op_613549522e8ec4b15942dac44ff852abf33523ded9c78143eced93e5fe6f65858a080c8b000952d477ddd0ec54",
+   "number": "43.0",
+   "name": "Otama (OP13-043)",
+   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Adventure-on-Kamis-Island/Otama-OP13-043"
+  },
+  {
    "id": "op_3e798fd07f66f247c20f20f606ee03d9ef26c6ff5a1ad1a90ddcae5959f3ea33c77390079a20af0a228797f95c298d9150",
    "number": "EB02-052",
    "name": "Enel (SP)",
@@ -1442,8 +1448,7 @@
    "number": "OP15-108",
    "name": "Nami (CS26-27 Regionals Season 2 Top 64)",
    "subType": "Foil",
-   "rarity": "R",
-   "cardmarketUrl": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Adventure-on-Kamis-Island/Nami-OP15-108"
+   "rarity": "R"
   },
   {
    "id": "op_24de04d5af752e23837a35426680ad1e48c3e2bc931b36edafe93ee0a5c4f712e31a9611001054075304de0ebb1d913acf",
